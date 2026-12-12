@@ -13,12 +13,12 @@ dimensions gives half an ebit per use. Concentrating on the good
 subspace gives one. [The example and its credit](reconstruction.md#why-optimizing-matters)
 explain why the input must be optimized.
 
-For a finite-dimensional memoryless channel $`\mathcal N`$, our
+For a finite-dimensional memoryless channel $`\mathrm{𝒩}`$, our
 argument gives
 
 ```math
- Q_2(\mathcal N)=\sup_{\tau}
- E_D\!\left((\mathrm{id}\otimes\mathcal N)
+ Q_2(\mathrm{𝒩})=\sup_{\tau}
+ E_D\!\left((\mathrm{id}\otimes\mathrm{𝒩})
           (|\phi_\tau\rangle\langle\phi_\tau|)\right).
 ```
 
@@ -43,7 +43,7 @@ $`E_D`$ is what remains when she sends the input through the channel.
   defined as a limit of finite operations at fixed block size can be
   approximated to arbitrary additional accuracy before taking the
   rate limit.
-* Errors use the **full trace norm** $`\|X\|_1=\operatorname{tr} \sqrt{X^\dagger X}`$ on normalized outputs, unless explicitly
+* Errors use the **full trace norm** $`\|X\|_1=\mathop{\mathrm{tr}}\nolimits \sqrt{X^\dagger X}`$ on normalized outputs, unless explicitly
   described as half that norm. A failure is part of the output.
   An environment is the inaccessible register in an isometric
   description of the channel. A reference keeps the correlations

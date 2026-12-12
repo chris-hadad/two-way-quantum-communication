@@ -46,8 +46,8 @@ operator, Hilbert–Schmidt and full trace norm.
  D_0,D_i\succeq d I, \\
  \sqrt N\,\|Y_i-Y_0\|_2\le y, \\
  \sqrt N\,\|D_i-D_0\|_2\le a, \\
- N\,\operatorname{tr}[(D_i-D_0)^2 D_0^{-1}]\le c .
- \end{gathered} \tag{1}
+ N\,\mathop{\mathrm{tr}}\nolimits[(D_i-D_0)^2 D_0^{-1}]\le c .
+ \end{gathered} \quad\text{(1)}
 ```
 
 One can always use $`a=2y`$ and $`c=a^2/d`$. There is no lower bound
@@ -91,7 +91,7 @@ extracting its code space. The remaining input and desired output are
  \begin{gathered}
  M=A^\dagger A=\sum_i p_i S_i^2,\qquad AA^\dagger, \\
  A=\sum_i\sqrt{p_i}|i\rangle\otimes S_i .
- \end{gathered} \tag{2}
+ \end{gathered} \quad\text{(2)}
 ```
 
 The output must finally receive $`U_i^{\otimes N}`$ coherently controlled
@@ -117,17 +117,17 @@ different bases. Summing exponentials gives
 
 ```math
  \begin{gathered}
- \mathbb E e^{2(x-z)}
+ \mathrm{𝔼} e^{2(x-z)}
  \\
- =\sum_i p_i(\operatorname{tr}[D_i^2D_0^{-1}])^N\le e^c, \\
- \mathbb E e^{-2(x-z)}=1 .
- \end{gathered} \tag{3}
+ =\sum_i p_i(\mathop{\mathrm{tr}}\nolimits[D_i^2D_0^{-1}])^N\le e^c, \\
+ \mathrm{𝔼} e^{-2(x-z)}=1 .
+ \end{gathered} \quad\text{(3)}
 ```
 
 For the first identity sum the products of spectral projectors, then
-use $`\operatorname{tr}[D_i^2D_0^{-1}]=1+ \operatorname{tr}[(D_i-D_0)^2D_0^{-1}]`$ by cyclicity and equal traces.
+use $`\mathop{\mathrm{tr}}\nolimits[D_i^2D_0^{-1}]=1+ \mathop{\mathrm{tr}}\nolimits[(D_i-D_0)^2D_0^{-1}]`$ by cyclicity and equal traces.
 In the second identity the squared amplitude cancels. Thus
-$`\mathbb E|x-z|\le \frac12\log(e^c+1)\le C=(c+1)/2`$.
+$`\mathrm{𝔼}|x-z|\le \frac12\log(e^c+1)\le C=(c+1)/2`$.
 No joint eigenbasis, commuting likelihoods or small support cutoff is
 assumed.
 
@@ -162,7 +162,7 @@ for $`L_i`$ using $`g(\tilde x-v_j)`$. For this fixed $`u`$ set
  \begin{gathered}
  Z_j=\sum_i\sqrt{p_i}|i\rangle\otimes G_{ij}F_{0j}, \\
  Z=\sum_j Z_j,\quad A_u=\sum_j e^{v_j}Z_j .
- \end{gathered} \tag{4}
+ \end{gathered} \quad\text{(4)}
 ```
 
 All have orthogonal bin domains and orthogonal bin ranges across $`j`$.
@@ -181,18 +181,18 @@ inequality in root mean square gives
 
 ```math
  \begin{gathered}
- \left(\mathbb E_u\|A_u-A\|_2^2\right)^{1/2}
+ \left(\mathrm{𝔼}_u\|A_u-A\|_2^2\right)^{1/2}
        \\
  \le h+\sqrt{(C+5)/W}=:D_* .
- \end{gathered} \tag{5}
+ \end{gathered} \quad\text{(5)}
 ```
 
 The worst small singular values will be charged through the **right**
 bin ranks $`r_j`$ for $`L_0`$. They satisfy
 
 ```math
- \sum_j e^{2v_j} r_j\le e^{2W+h}\operatorname{tr} S_0^2=e^{2W+h},
- \tag{6}
+ \sum_j e^{2v_j} r_j\le e^{2W+h}\mathop{\mathrm{tr}}\nolimits S_0^2=e^{2W+h},
+ \quad\text{(6)}
 ```
 
 since $`v_j\le z+h/2+W`$ on that bin. This replaces a potentially
@@ -219,19 +219,19 @@ alone. Write $`|p\rangle=\sum_i\sqrt{p_i}|i\rangle`$ and put
  \begin{gathered}
  J_0=(|p\rangle\langle0|+|0\rangle\langle p|)
           \otimes \sum_j |j\rangle\langle j|_{\rm bin}, \\
- \mathcal J=
+ \mathrm{𝒥}=
  \begin{pmatrix}J_0&\sqrt{I-J_0^2}\\
                  \sqrt{I-J_0^2}&-J_0\end{pmatrix}.
  \end{gathered}
 ```
 
 The sum excludes $`\perp`$. This Hermitian unitary is local to Alice.
-In the comparison circuit $`D=C_u^\dagger\mathcal J C_u`$ is an
+In the comparison circuit $`D=C_u^\dagger\mathrm{𝒥} C_u`$ is an
 involution and its compression to $`P`$ is
 
 ```math
  H=PDP|_P=\begin{pmatrix}0&Z^\dagger\\ Z&0\end{pmatrix}.
- \tag{7}
+ \quad\text{(7)}
 ```
 
 Indeed a common bin must be written and read, giving exactly the
@@ -243,7 +243,7 @@ $`v,(Dv-\lambda v)/\sqrt{1-\lambda^2}`$ the eigenvalues of $`Q`$
 are $`e^{\pm i\arccos\lambda}`$. For $`\lambda=\pm1`$ the line itself
 suffices. Orthogonal eigenvectors give orthogonal walk spaces. Thus
 the sign of the real part of the walk eigenvalue acts as
-$`\operatorname{sign} H`$ on nonzero eigenvalues in $`P`$.
+$`\mathop{\mathrm{sign}}\nolimits H`$ on nonzero eigenvalues in $`P`$.
 By singular value decomposition this sends the right singular
 vectors of $`Z`$ to their left partners. In particular it sends
 $`|0\rangle|A_u|`$ to $`A_u`$ with auxiliaries reset. No value at zero
@@ -281,7 +281,7 @@ circuit on $`|A|`$ is within
 
 ```math
  (1+\sqrt2)D_*+4 e^{W+h/2}/\sqrt T
- \tag{8}
+ \quad\text{(8)}
 ```
 
 of the original $`A`$ with the same uniform clock and all work reset.
@@ -299,8 +299,8 @@ walk is therefore the conjugate by $`\widetilde V`$ of
 
 ```math
  (2P-I) C_{\rm loc}^\dagger
-       (\widetilde V\mathcal J\widetilde V^\dagger) C_{\rm loc}.
- \tag{9}
+       (\widetilde V\mathrm{𝒥}\widetilde V^\dagger) C_{\rm loc}.
+ \quad\text{(9)}
 ```
 
 The projection $`P`$ commutes with the shifts. The outer conjugations
@@ -317,18 +317,18 @@ For either shift or its inverse and any vector $`\xi`$,
 
 ```math
  \|(V-\widetilde V)\xi\|
- \le \tfrac{\pi}{4}\|(\mathsf S_h-I)\xi\| ,
- \tag{10}
+ \le \tfrac{\pi}{4}\|(\mathrm{𝖲}_h-I)\xi\| ,
+ \quad\text{(10)}
 ```
 
-where $`\mathsf S_h`$ is the cyclic one-site clock shift. In fact
+where $`\mathrm{𝖲}_h`$ is the cyclic one-site clock shift. In fact
 the scalar discrepancy is bounded by $`|\omega|h/2`$ while
 $`|e^{-i\omega h}-1|\ge2|\omega|h/\pi`$. The argument works for
 all controls, including superposed signal labels, one shift at
 a time. It requires no common eigenbasis between labels.
 
 Initially the right side is zero. All operations except
-$`C_{\rm loc}^{\pm1}`$ commute with $`\mathsf S_h`$ when each walk
+$`C_{\rm loc}^{\pm1}`$ commute with $`\mathrm{𝖲}_h`$ when each walk
 is written in (9) order, including the individual shifts.
 The rotation angle for $`f`$ has Lipschitz constant $`\pi/2`$.
 For $`g`$, $`g\le\pi/(2e)`$ by $`f(w)\le-\pi w/2`$ and
@@ -342,15 +342,15 @@ uses and fewer than $`4T`$ shifts. A unitary telescoping bound on the
 comparison prefixes in (10) costs at most $`64T^2 h`$ in vector norm.
 
 Crucially, the *exact* $`V`$ itself is never applied. In
-$`V\mathcal J V^\dagger`$ divide every label block on the right of
+$`V\mathrm{𝒥} V^\dagger`$ divide every label block on the right of
 $`V`$ by the same unitary $`e^{-i\omega L_0}`$. This common operation
-commutes with $`\mathcal J`$. The resulting unitary is controlled by
+commutes with $`\mathrm{𝒥}`$. The resulting unitary is controlled by
 frequency and label at Alice, and on those controls its action is
 
 ```math
  e^{-i\omega L_\ell}e^{i\omega L_0}
        =\big(e^{-i\omega\log s_\ell}e^{i\omega\log s_0}\big)^{\otimes N}.
- \tag{11}
+ \quad\text{(11)}
 ```
 
 Preserve the two factors as **one controlled product** in the physical implementation.
@@ -445,7 +445,7 @@ for these products are bounded respectively by
  {}\times\sqrt N\,\log_2^2(N+2),
   \\
  6G B_*\sqrt N\,(N+2)^{-6}.
- \end{gathered} \tag{12}
+ \end{gathered} \quad\text{(12)}
 ```
 
 There is no extra reflection on the distributed data. The bin
@@ -464,7 +464,7 @@ and (12) give half the full error bounded by
  3\sqrt{(C+5)/W}+8e^W/\sqrt T\\
  {}+
  (3+64T^2)h +6G B_* N^{-11/2}.
- \end{gathered} \tag{13}
+ \end{gathered} \quad\text{(13)}
 ```
 
 Take integers rounded upwards using any certified upper bounds.
@@ -487,7 +487,7 @@ Increase an integer $`q\ge6`$ until
  2^q\ge\max\{N_*,16b^2\}, \\
  6G B_*2^{-11q/2}\le\delta/16, \\
  K_*(q+1)^2\,2^{-q/2}\le\lambda .
- \end{gathered} \tag{14}
+ \end{gathered} \quad\text{(14)}
 ```
 
 For all $`N\ge2^q`$, $`\log_2(N+2)\le1+\log_2 N`$ and

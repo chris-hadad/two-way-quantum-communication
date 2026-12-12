@@ -174,14 +174,14 @@ The $`b`$ survivors are uniform among the $`b+c`$ occupations.
 For each group
 
 ```math
- \mathbb E\frac{b_i}{c_i+1}\le\frac{b}{c+1}.
+ \mathrm{𝔼}\frac{b_i}{c_i+1}\le\frac{b}{c+1}.
 ```
 
 In the hypergeometric sum use
 $`j\binom mj/(m-j+1)=\binom m{j-1}`$ for $`m=b_i+c_i`$.
 The shifted numerator is at most $`\binom{b+c}{b-1}`$.
 Multiply by $`a_i`$ and sum to get
-$`\mathbb E\sum_i a_i b_i/(c_i+1)\le ab/(c+1)`$.
+$`\mathrm{𝔼}\sum_i a_i b_i/(c_i+1)\le ab/(c+1)`$.
 In the exchanged orientation interchange $`a,b`$ throughout this
 last calculation, giving the same inequality. The sum of the
 $`b_i`$ is always $`b`$. Jensen's inequality weighted by $`b_i`$ now
@@ -189,7 +189,7 @@ bounds the sum of the child estimates by the parent's estimate.
 Induct up the tree.
 
 For $`k>0`$ binomial weighting gives
-$`\mathbb E[b/(c+1)]=v(1-v^k)/(1-v)`$ by the same shift.
+$`\mathrm{𝔼}[b/(c+1)]=v(1-v^k)/(1-v)`$ by the same shift.
 Another weighted Jensen inequality, with $`x=k/n`$, bounds the
 per-use rate at $`0<v<1`$ by
 

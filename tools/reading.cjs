@@ -32,6 +32,7 @@ const contents = new Set(['top', 'contents']);
 const destinations = new Set();
 const programs = new Map();
 const numbers = [];
+const dampingNumbers = [];
 const counts = { inline: 0, display: 0 };
 const escape = md.utils.escapeHtml;
 const number = i => i > 0 && i < 10 ? '0' + i : '·';
@@ -44,25 +45,24 @@ function declare(id) {
 }
 
 function convert(tex, display, env) {
-  const tag = tex.match(/\\tag\{([A-Za-z0-9]+)\}/);
+  // These forms compile locally but lost notation or layout on GitHub.
+  function reject(reason) {
+    throw Error(env.file + '\n' + reason + '\n' + tex);
+  }
+  if (/\\operatorname\b/.test(tex)) reject('Use an upright operator with \\mathop and \\mathrm.');
+  if (display && /<[A-Za-z]/.test(tex)) reject('Space the < relation.');
+  if (/\\tag\b/.test(tex)) reject('Use \\quad\\text{(n)} at the end of the display.');
+  if (/\\(?:mathcal|mathsf|mathbb)\b/.test(tex)) reject('Use explicit mathematical Unicode letters.');
+  // Keep the same number beside the formula in the offline layout.
+  const tag = display && tex.match(/\\quad\\text\{\((\d+)\)\}\s*$/);
   if (tag && env.file.startsWith('proof/')) numbers.push(tag[1]);
-  const raw = tex.replace(/\\tag\{[A-Za-z0-9]+\}/, '').trim();
+  if (tag && env.file === 'damping/vacuum.md') dampingNumbers.push(tag[1]);
+  const raw = (tag ? tex.slice(0, tag.index) : tex).trim();
   let mml = env.mj.tex2mml(raw, { display });
   if (/<merror|data-mjx-error|<mlabeledtr|<annotation/.test(mml)) {
     throw Error(env.file + '\n' + raw + '\n' + mml);
   }
   mml = mml.replace(/ data-[\w-]+="[^"]*"/g, '').replace(/>\s*\n\s*</g, '><');
-  // MathML Core browsers can ignore named alphabets. Keep those glyphs explicit.
-  const variants = {
-    script: { N: '𝒩', H: 'ℋ', J: '𝒥', A: '𝒜', P: '𝒫', E: 'ℰ' },
-    'double-struck': { R: 'ℝ', E: '𝔼', N: 'ℕ', C: 'ℂ' },
-    'sans-serif': { T: '𝖳', S: '𝖲' },
-  };
-  mml = mml.replace(/<mi mathvariant="(script|double-struck|sans-serif)">([A-Z])<\/mi>/g,
-    (_, face, x) => {
-      if (!variants[face][x]) throw Error('Unmapped alphabet ' + face + ' ' + x);
-      return '<mi mathvariant="normal">' + variants[face][x] + '</mi>';
-    });
   counts[display ? 'display' : 'inline']++;
   if (!display) return '<span class="inline">' + mml + '</span>';
   const label = tag ? '<span class="tag">(' + escape(tag[1]) + ')</span>' : '';
@@ -153,6 +153,9 @@ function render(mj) {
   for (const id of destinations) if (!contents.has(id)) throw Error('Broken section #' + id);
   if (numbers.join(',') !== Array.from({ length: 23 }, (_, i) => i + 1).join(',')) {
     throw Error('Main equation sequence ' + numbers);
+  }
+  if (dampingNumbers.join(',') !== '1,2,3,4,5,6') {
+    throw Error('Damping equation sequence ' + dampingNumbers);
   }
   const css = fs.readFileSync(path.join(__dirname, 'reading.css'), 'utf8');
   const html = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8')

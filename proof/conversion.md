@@ -1,6 +1,6 @@
 # A common probe for a fixed adaptive protocol
 
-**The claim.** Let $`\mathcal N`$ be a fixed finite-dimensional
+**The claim.** Let $`\mathrm{𝒩}`$ be a fixed finite-dimensional
 memoryless channel with unlimited two-way classical communication.
 Let $`\Pi`$ be a specified finite protocol, padded to $`m\ge1`$ uses on
 every transcript. Keep the actual initial registers, any inert
@@ -12,7 +12,7 @@ Set
 ```math
  \begin{gathered}
  \bar\tau=\frac1m\sum_{j=1}^m\tau_j, \\
- \sigma_\tau=(\mathrm{id}\otimes\mathcal N)
+ \sigma_\tau=(\mathrm{id}\otimes\mathrm{𝒩})
        (|\phi_\tau\rangle\langle\phi_\tau|),
  \end{gathered}
 ```
@@ -27,7 +27,7 @@ $`n`$ repetitions from their actual initial state with
  \|\rho_{\rm out}-\rho^{\otimes n}\|_1\le\epsilon, \\
  \#\sigma_{\bar\tau}\le\lfloor(1+\epsilon)mn\rfloor, \\
  \#\text{ extra Bell pairs}\le\lfloor\epsilon mn\rfloor .
- \end{gathered} \tag{15}
+ \end{gathered} \quad\text{(15)}
 ```
 
 Only the two laboratories act. This does not manufacture an initial
@@ -72,7 +72,7 @@ Otherwise put $`s=d_A^2-1`$. Choose real Hilbert–Schmidt orthonormal
 Hermitian coordinates $`X_0=\sqrt\tau,X_1,\ldots,X_s`$ and put
 $`H_j=\tau^{1/4}X_j\tau^{1/4}`$. Then $`H_0=\tau`$, the other matrices
 are traceless, and the canonical pair density is
-$`\psi_{RA}=\sum_{j=0}^s H_j^{\mathsf T}\otimes H_j`$ by completeness.
+$`\psi_{RA}=\sum_{j=0}^s H_j^{\mathrm{𝖳}}\otimes H_j`$ by completeness.
 For any full-rank density $`\nu`$ Hölder gives
 $`\|Y\|_1\le\|\nu^{-1/4}Y\nu^{-1/4}\|_2`$. Thus on tensor powers of
 $`\tau`$ (or its transpose) the whitened words are orthonormal.
@@ -83,7 +83,7 @@ Choose an integer $`L`$ and then a positive integer $`K`$ so that
  \begin{gathered}
  \sum_{l>L}(l+1)^s e^{-fl/[2(1+f)]}<\xi/4, \\
  \sum_{l=1}^L(l+1)^s(\sqrt s L/K)^l<\xi/4 .
- \end{gathered} \tag{16}
+ \end{gathered} \quad\text{(16)}
 ```
 
 For the first test sum a geometric majorant from $`L+1`$, using the
@@ -149,7 +149,7 @@ $`-p`$. The linear term vanishes. At order $`l`$ the scalar coefficient
 is bounded by $`(e k_1/l)^{l/2}`$ using Cauchy's estimate at radius
 $`\sqrt{l/k_1}`$ on $`\prod_j(1+c_j z)`$, since
 $`\sum c_j=0`$, $`\sum c_j^2\le k_1`$ and
-$`|1+w|\le e^{\operatorname{Re}w+|w|^2/2}`$.
+$`|1+w|\le e^{\mathop{\mathrm{Re}}\nolimits w+|w|^2/2}`$.
 Whiten by $`\zeta_u`$. The two letters are orthogonal, and the
 whitened difference has Hilbert–Schmidt norm at most one by Hölder
 and $`-\zeta_u\preceq\eta_u-\tau\preceq\zeta_u`$. Thus the symmetrized
@@ -172,7 +172,7 @@ have computable masses by integrating the piecewise polynomial
 density. This step changes the position marginal only.
 
 Consequently the reference-position density is within $`\xi`$ in
-full norm of $`(\tau^{\mathsf T})^{\otimes n}\otimes\omega_N`$, where
+full norm of $`(\tau^{\mathrm{𝖳}})^{\otimes n}\otimes\omega_N`$, where
 $`\omega_N=\sum_i p_i\zeta_i^{\otimes N}`$ with a fixed finite list
 of grid points. A purification is the real query with its reference
 together with Alice's coherent label and canonical purifications of
@@ -202,7 +202,7 @@ Require $`L_*/\sqrt n\le f/2`$. Restrict the channel isometry to the
 support of $`\tau`$ and use a minimal environment there. Its Kraus
 operators $`K_a`$ are linearly independent, so the central environment
 is strictly positive. Its Gram form on any nonzero combination
-$`K=\sum_a c_a K_a`$ is $`\operatorname{tr}K\tau K^\dagger>0`$,
+$`K=\sum_a c_a K_a`$ is $`\mathop{\mathrm{tr}}\nolimits K\tau K^\dagger>0`$,
 up to basis conjugation. Use half a certified lower bound on this
 spectrum for $`d`$ in [the finite lemma](finite.md). Indeed
 $`\zeta_i\succeq\tau/2`$ and the complementary map preserves order.
@@ -324,7 +324,7 @@ output. Then
 
 ```math
  E_D(\rho_{AB})\le m E_D(\sigma_{\bar\tau}).
- \tag{17}
+ \quad\text{(17)}
 ```
 
 Indeed, concatenate with any strictly achievable distillation
@@ -365,9 +365,9 @@ for each fixed protocol. Repeating any purified probe followed by
 joint distillation gives the other direction. Thus
 
 ```math
- \boxed{\displaystyle Q_2(\mathcal N)=\max_{\tau}
-         E_D\big((\mathrm{id}\otimes\mathcal N)(\phi_\tau)\big).}
- \tag{18}
+ \boxed{\displaystyle Q_2(\mathrm{𝒩})=\max_{\tau}
+         E_D\big((\mathrm{id}\otimes\mathrm{𝒩})(\phi_\tau)\big).}
+ \quad\text{(18)}
 ```
 
 Here $`\phi_\tau`$ denotes its pure density in the displayed formula.

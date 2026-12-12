@@ -40,7 +40,7 @@ Here $`r_a\le1/s`$, $`\sigma_a\succeq I/8`$ and
 $`|r_0-r_1|=2/(Nq(0)q(1))`$. Directly taking the canonical square
 root of the two diagonal blocks shows that discarding the qutrits
 multiplies just the qubit coherence by
-$`\operatorname{tr}(\sqrt{\sigma_0}\sqrt{\sigma_1})`$.
+$`\mathop{\mathrm{tr}}\nolimits(\sqrt{\sigma_0}\sqrt{\sigma_1})`$.
 Using the Sylvester bound, the full norm difference from the
 pure qubit pair is at most
 
@@ -71,7 +71,7 @@ stock as the smallest nonnegative integer $`b_N`$ satisfying the
 following inequality for every label and every weight in its window.
 
 ```math
- 2^{b_N}\binom Nk\ \ge\ \binom N{k+d_q}. \tag{23}
+ 2^{b_N}\binom Nk\ \ge\ \binom N{k+d_q}. \quad\text{(23)}
 ```
 
 All shifted indices are in range for large $`N`$. Earlier sizes may
@@ -96,7 +96,7 @@ and amplitudes otherwise unchanged. No copy of the old weight
 remains. Large finite classical messages are allowed.
 
 The shifted conditional binomial law approaches
-$`\operatorname{Bin}(N,q_h)`$ in total variation. For clarity, at
+$`\mathop{\mathrm{Bin}}\nolimits(N,q_h)`$ in total variation. For clarity, at
 $`k=Nq+x s`$, $`|x|\le B`$ fixed, Stirling's formula gives the mass
 times $`s`$ as
 

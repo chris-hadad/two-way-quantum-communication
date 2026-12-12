@@ -39,7 +39,7 @@ referenced inputs with at most
  \frac2N+2\cdot 2^{-L/8}+2\cdot\frac{e^{-L/6}}{1-e^{-L/6}}
   \\
  \text{full trace error}.
- \end{gathered} \tag{22}
+ \end{gathered} \quad\text{(22)}
 ```
 
 Use the trivial bound two if smaller. Count the maximum initial
@@ -64,7 +64,7 @@ For any Hermitian contraction $`H`$, use the two local reflections
                          \pm\sqrt{I-H^2}&-H\end{pmatrix}.
 ```
 
-Their average is $`\operatorname{diag}(H,-H)`$. Apply this to both
+Their average is $`\mathop{\mathrm{diag}}\nolimits(H,-H)`$. Apply this to both
 laboratories. The enlarged generator is a sum of $`4d^2`$ products
 $`P\otimes Q`$ of reflections with coefficient $`C/4`$. The exact
 evolution preserves the zero auxiliary bits and restricts there to
@@ -114,7 +114,7 @@ in bits at most
 ```math
  \begin{aligned}
  H_{3/4}
- &\le6\sum_{j<J} m_j(2^j\theta)^{3/2}\\
+ &\le6\sum_{j < J} m_j(2^j\theta)^{3/2}\\
  &\le 12 M\theta^{3/2}\frac{2^{J/2}}{\sqrt2-1}
        \\
  &{}+6\theta^{3/2}\frac{2^{3J/2}}{2^{3/2}-1}
@@ -156,7 +156,7 @@ minimal environment $`F`$. The induced coefficient matrix is the
 transpose of the $`F`$ marginal. It has the exact central spectrum
 $`2/3,1/6,1/6`$. All states are positive on the full input support
 for the stipulated $`N\ge1024`$, as also checked below. In the second
-family the two derivatives are $`H_1^{\mathsf T}/2,H_3^{\mathsf T}/2`$.
+family the two derivatives are $`H_1^{\mathrm{𝖳}}/2,H_3^{\mathrm{𝖳}}/2`$.
 Their difference has a nonscalar bottom block and a nonzero
 top-to-bottom entry. Entry $`(0,1)`$ of the commutator is $`-t/64`$
 to first order, while the entire quadratic term has norm at most
@@ -164,7 +164,7 @@ $`9t^2/512`$. It cannot cancel. The two perturbed labels of the first
 family satisfy the same conclusions with both derivatives doubled.
 
 Put $`q_\mp=1/4\mp4/\sqrt N`$. The first two labels have Bob qubit
-marginal $`\operatorname{diag}(1-q_\mp,q_\mp)`$, respectively, in
+marginal $`\mathop{\mathrm{diag}}\nolimits(1-q_\mp,q_\mp)`$, respectively, in
 both families. Define
 
 ```math
@@ -239,8 +239,8 @@ least $`I/64`$. The Sylvester bound gives
  \begin{gathered}
  \|\sqrt{\zeta_i}-\sqrt{\zeta_i^0}\|_2^2
  \\
- \le16\,\frac{t^2}4 \operatorname{tr}(\tau_D^2)
-                         \max_j\operatorname{tr}(H_j^2)
+ \le16\,\frac{t^2}4 \mathop{\mathrm{tr}}\nolimits(\tau_D^2)
+                         \max_j\mathop{\mathrm{tr}}\nolimits(H_j^2)
  \\
  =\frac{15}{256N}.
  \end{gathered}

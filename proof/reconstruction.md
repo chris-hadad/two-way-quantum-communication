@@ -48,7 +48,7 @@ Use Pauli matrices $`I,X,Y,Z`$ with weights $`(.45,.25,.25,.05)`$ and
 give Bob the four-dimensional output of the **complement** of
 that Pauli channel. Its Kraus entries are
 $`(K_j)_{\alpha a}=\sqrt{p_\alpha}(\sigma_\alpha)_{ja}`$.
-Use the purification of $`\tau=\operatorname{diag}(.87,.13)`$
+Use the purification of $`\tau=\mathop{\mathrm{diag}}\nolimits(.87,.13)`$
 in its given basis. If Alice dephases her input in that basis
 before transmission, each individual marginal remains unchanged.
 The joint trace norm of the discrepancy is about 0.672607.

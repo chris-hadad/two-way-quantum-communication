@@ -5,7 +5,7 @@ one survivor. Its success probability on the vacuum can even be
 chosen to shrink with the survival probability. We give a uniform
 bound that includes this case.
 
-Let $`v`$ be the survival probability. At each use the channel has Kraus operators $`\operatorname{diag}(1,\sqrt v)`$
+Let $`v`$ be the survival probability. At each use the channel has Kraus operators $`\mathop{\mathrm{diag}}\nolimits(1,\sqrt v)`$
 and $`\sqrt{1-v}|0\rangle\langle1|`$. No prior shared entanglement.
 Permit any joint input across a finite number $`N`$ of calls, with a
 reference retained by Alice. Bob receives all outputs. Use arbitrary
@@ -34,7 +34,7 @@ block lengths $`n`$, the score in nats is at most
 
 ```math
  \sum_{\text{blocks}}\left[
-       \frac{\alpha n v}{1-v}+(nv)^2+G((nv)^2)\right].                \tag{1}
+       \frac{\alpha n v}{1-v}+(nv)^2+G((nv)^2)\right].                \quad\text{(1)}
 ```
 
 In particular the error divided by $`Nv`$ vanishes uniformly under
@@ -65,7 +65,7 @@ $`u_t(s)=\|A_t\psi_s\|^2`$, $`p_s=\|\psi_s\|^2`$. Instrument completeness
 on the entire local input spaces gives
 
 ```math
-                    \sum_t u_t(s)b_t(x)=p_s                           \tag{2}
+                    \sum_t u_t(s)b_t(x)=p_s                           \quad\text{(2)}
 ```
 
 even for $`x\not\subseteq s`$. Refining a classical mixture gives an
@@ -92,7 +92,7 @@ the classical entropy difference
  H(S)-H(E), \\
  w_t(s,x)\\
  =u_t(s)b_t(x)v^{|x|}(1-v)^{|s|-|x|}
- \end{gathered} \tag{3}
+ \end{gathered} \quad\text{(3)}
 ```
 
 on compatible pairs, normalized by the path mass. Equality holds
@@ -122,7 +122,7 @@ Take positive parts inside this upper bound. After averaging over
 transcripts the entropy charge is at most the unconditional $`H(Z)`$.
 The unconditional number $`q`$ of survivors given $`k=|S|`$ is binomial
 $`(k,v)`$ by (2), so
-$`\mathbb E Z\le\mathbb E[q(q-1)]\le(nv)^2`$. The geometric distribution
+$`\mathrm{𝔼} Z\le\mathrm{𝔼}[q(q-1)]\le(nv)^2`$. The geometric distribution
 maximizes entropy among nonnegative integer laws with given mean,
 by nonnegativity of relative entropy. This proves the $`G`$ term.
 
@@ -165,7 +165,7 @@ weights $`p(s)`$, the entropy of the outgoing row totals minus that
 of the incoming column totals is at most
 
 ```math
-                              \alpha\sum_s p(s).                       \tag{4}
+                              \alpha\sum_s p(s).                       \quad\text{(4)}
 ```
 
 Entropy on unnormalized masses means $`-\sum x\ln x`$.
@@ -184,7 +184,7 @@ $`r`$. It suffices that for each row, writing $`g=g_s`$,
  c\ln\frac{c}{(c+g)r_{s|s}}
  \\
  +\sum_{i\in s} b_i\ln\frac{b_i}{(c+g)r_{s|s-i}}\le\alpha .
- \end{gathered} \tag{5}
+ \end{gathered} \quad\text{(5)}
 ```
 
 Omit terms with zero numerator, including a whole empty row.
@@ -258,7 +258,7 @@ column. Put $`h=g_e`$ and let $`x_i`$ be the remaining weights $`b_i`$
 outside $`e`$, summing to $`1-h`$. It suffices to prove
 
 ```math
-              \sum_i x_i F(h+x_i)\le1-0.6h.                            \tag{6}
+              \sum_i x_i F(h+x_i)\le1-0.6h.                            \quad\text{(6)}
 ```
 
 Indeed $`c+h/2+(1-c)(1-0.6h)\le1`$. The maximum of $`F`$ is at

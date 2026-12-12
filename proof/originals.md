@@ -29,7 +29,7 @@ square root define
 ```math
  \begin{gathered}
  \psi_i=\sum_{a,x=0}^2(\sqrt{\zeta_i})_{xa}|a\rangle_{A'} V|x\rangle, \\
- \Omega_i=\operatorname{Tr}_E|\psi_i\rangle\langle\psi_i|.
+ \Omega_i=\mathop{\mathrm{Tr}}\nolimits_E|\psi_i\rangle\langle\psi_i|.
  \end{gathered}
 ```
 

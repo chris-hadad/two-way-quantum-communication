@@ -9,7 +9,7 @@ trace norm rules it out. The lower bounds below are analytic.
 
 Every $`H_i`$ has norm at most $`3/16`$ by absolute row sums, so every
 input is at least $`(7/48)I`$ already for $`N=1`$. The three Kraus
-operators are $`\operatorname{diag}(1,1/\sqrt2,1/\sqrt2)`$ and
+operators are $`\mathop{\mathrm{diag}}\nolimits(1,1/\sqrt2,1/\sqrt2)`$ and
 $`|0\rangle\langle j|/\sqrt2`$, $`j=1,2`$. They are independent and
 the environment is minimal. The physical complementary map equals
 the channel by swap symmetry. In the coefficient convention take
@@ -17,7 +17,7 @@ its **transpose**. Write $`D_i=D_0+tG_i`$. Direct substitution gives
 
 ```math
  \begin{gathered}
- D_0=\operatorname{diag}(2/3,1/6,1/6), \\
+ D_0=\mathop{\mathrm{diag}}\nolimits(2/3,1/6,1/6), \\
  16G_1=
  \begin{pmatrix}
  0&1/\sqrt2&0\\1/\sqrt2&1/2&-i/2\\0&i/2&-1/2
@@ -34,19 +34,19 @@ pure imaginary top coupling to the other level. Its compression
 and that of $`G_1`$ do not commute even inside the tie. All weights
 are positive. We may take $`d=7/96`$ by applying the complement
 to $`(7/48)I`$. The three values of
-$`\operatorname{tr}G_i^2 D_0^{-1}`$ are $`39/1024,39/1024,27/1024`$.
+$`\mathop{\mathrm{tr}}\nolimits G_i^2 D_0^{-1}`$ are $`39/1024,39/1024,27/1024`$.
 
 Let $`X,Y`$ be the real and imaginary Pauli quadratures on labels
 1 and 2, zero otherwise, tensored with the identity on all pairs.
 With $`Y_{12}=-i`$ in the label Pauli matrix, the pair of expectations
-is $`\langle X\rangle+i\langle Y\rangle=2\operatorname{tr}\rho_{21}`$,
+is $`\langle X\rangle+i\langle Y\rangle=2\mathop{\mathrm{tr}}\nolimits\rho_{21}`$,
 the conjugate of the 1,2 block signal. For the ideal state the complex signal is real and equals
 
 ```math
  \begin{gathered}
- 2\sqrt{p_1p_2}\operatorname{tr}[(Y_1Y_2^\dagger)^{\otimes N}]
+ 2\sqrt{p_1p_2}\mathop{\mathrm{tr}}\nolimits[(Y_1Y_2^\dagger)^{\otimes N}]
  \\
- =\tfrac45\left(\tfrac13\operatorname{tr}
+ =\tfrac45\left(\tfrac13\mathop{\mathrm{tr}}\nolimits
              \sqrt{I-9H_1^2/N}\right)^N
  \\
  \ge\tfrac45(1-9/(128N))^N\ge119/160 .
@@ -56,7 +56,7 @@ the conjugate of the 1,2 block signal. For the ideal state the complex signal is
 The channel isometry cancels under the trace. The two inputs commute
 because their deviations are opposite about a scalar, even though
 the induced environment matrices do not. Use $`\sqrt{1-z}\ge1-z`$,
-$`\operatorname{tr}H_1^2=6/256`$ and Bernoulli's inequality.
+$`\mathop{\mathrm{tr}}\nolimits H_1^2=6/256`$ and Bernoulli's inequality.
 The real signal is positive, the imaginary one zero. Complete
 label dephasing gives both zero. The certified contrast exceeds
 $`1/20`$ with zero numerical uncertainty. Direct values at one through
@@ -96,7 +96,7 @@ All three compressed one-site norms are bounded by
 $`1/6+1/(16\sqrt6)<1/4`$. Thus at least eight eigenvalues of $`M`$
 lie strictly below $`1/64`$ by the min-max principle. Put
 $`X=D_0^{-1/2}G_1D_0^{-1/2}`$. Directly
-$`\operatorname{tr}X^2=45/256`$. The average of the first two
+$`\mathop{\mathrm{tr}}\nolimits X^2=45/256`$. The average of the first two
 whitened products is $`I+\frac13\sum_{j<k}X_jX_k`$.
 The sum is at least $`-\|X\|^2I`$, since its three arguments are
 commuting and the minimum of $`xy+xz+yz`$ on the scalar cube is
@@ -144,7 +144,7 @@ that calculation small.
   is $`\sum_j s_j|\sum_{k<T}e^{ik(\phi-2\pi j/T)}|^2/T^2`$,
   with $`s_j`$ the chosen sign. On the signal subspace average over
   the two conjugate phases. This gives the cosine polynomial with
-  coefficients $`2(1-l/T)\operatorname{Re}(\widehat s_l)/T`$
+  coefficients $`2(1-l/T)\mathop{\mathrm{Re}}\nolimits(\widehat s_l)/T`$
   for $`l>0`$ using the unnormalized discrete Fourier transform.
   Express $`\cos(l\phi)`$ by Chebyshev polynomials in $`\cos\phi`$.
   Only odd terms connect input to output. Apply that odd polynomial

@@ -42,7 +42,7 @@ in preparing the first public revision.
   has an analytic proof as well as a matrix calculation.
 * **Imaginary sign.** An internal domain reader identified a
   reversed Pauli $`Y`$ sign in a diagnostic. With $`Y_{12}=-i`$,
-  $`\langle X\rangle+i\langle Y\rangle=2\operatorname{tr}\rho_{21}`$.
+  $`\langle X\rangle+i\langle Y\rangle=2\mathop{\mathrm{tr}}\nolimits\rho_{21}`$.
   We corrected the observable and checked it directly on a
   one-site matrix with nonzero imaginary expectation. The trace
   norms, integer enclosure and rate calculations were unaffected.
@@ -69,6 +69,27 @@ in preparing the first public revision.
   checks of a separate unpublished estimate, added an assertion
   that the three-site cutoff passes the observable and fails the
   state comparison, and fixed line endings for reproducible hashes.
+
+## Rendering correction
+
+**12 December 2026.** The [first public revision](https://github.com/chris-hadad/two-way-quantum-communication/commit/31374b4c64097435e72a1875c3fb8b6874cb4149)
+passed the offline build. On GitHub, the renderer rejected
+operator notation in 42 expressions and misread a summation
+limit in one display. It also stacked equation numbers vertically
+and sometimes placed individual terms in a column. In Chrome,
+some mathematical alphabets looked identical to ordinary letters.
+For instance, the channel and block length could both look like
+an italic N. The original
+[reading copy](https://raw.githubusercontent.com/chris-hadad/two-way-quantum-communication/31374b4c64097435e72a1875c3fb8b6874cb4149/reading.html)
+displayed the equations correctly when saved and opened locally.
+
+This revision uses explicit upright operators, spaces the
+inequality in the summation limit and places equation numbers
+in ordinary text within the math. It uses explicit mathematical
+letters, including 𝒩 for the channel. The reading-copy builder
+checks for the source patterns that caused these problems.
+The mathematical statements, scientific programs, input data
+and numerical results are unchanged.
 
 ## Citing and correcting a revision
 

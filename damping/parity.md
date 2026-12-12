@@ -18,7 +18,7 @@ It requires no initial Bell pairs.
 
 Use log base two. Alice entangles her label $`S`$ uniformly with
 the corresponding weight-$`k`$ basis word on $`n`$ qubits. Apply
-$`\operatorname{diag}(1,1/\sqrt2)`$ or
+$`\mathop{\mathrm{diag}}\nolimits(1,1/\sqrt2)`$ or
 $`|0\rangle\langle1|/\sqrt2`$ at each transmitted site, recording
 all losses in the environment. Bob reads his total survivor count
 $`q`$. Its probability is $`\binom kq/2^k`$, and the normalized

@@ -5,7 +5,7 @@ the way to Bob. Write $`v`$ for the probability it survives. In
 the basis $`|0\rangle,|1\rangle`$ the two Kraus operators are
 
 ```math
- K_0=\operatorname{diag}(1,\sqrt v),\qquad
+ K_0=\mathop{\mathrm{diag}}\nolimits(1,\sqrt v),\qquad
  K_1=\sqrt{1-v}|0\rangle\langle1|.
 ```
 
@@ -92,22 +92,22 @@ Let $`0<u<v<1`$. Set
  \end{gathered}
 ```
 
-Bob's successful filter $`\operatorname{diag}(\sqrt\lambda,1)`$
+Bob's successful filter $`\mathop{\mathrm{diag}}\nolimits(\sqrt\lambda,1)`$
 on $`\rho_{y,u}`$ gives exactly
 $`[u(1-v)/(v d)]\rho_{x,v}`$ before normalization, including the
 off-diagonal term. The complementary Kraus operator is
-$`\operatorname{diag}(\sqrt{1-\lambda},0)`$. The success probability
+$`\mathop{\mathrm{diag}}\nolimits(\sqrt{1-\lambda},0)`$. The success probability
 is at least $`\lambda`$. On repeated independent trials keep a
 fraction just below that probability to make any shortage unlikely.
-It follows that $`(1-v)Q_2(\mathcal A_v)/v`$ is nonincreasing.
+It follows that $`(1-v)Q_2(\mathrm{𝒜}_v)/v`$ is nonincreasing.
 Its supremum equals the high-loss coefficient
 
 ```math
- \lim_{v\downarrow0}\frac{Q_2(\mathcal A_v)}{v}
+ \lim_{v\downarrow0}\frac{Q_2(\mathrm{𝒜}_v)}{v}
  \ \in\ \left[\frac{\log_2 3}{3},\frac1{e\ln2}\right].
 ```
 
-Here $`\mathcal A_v`$ denotes the survival channel. The upper
+Here $`\mathrm{𝒜}_v`$ denotes the survival channel. The upper
 endpoint uses [Pirandola's bound](https://arxiv.org/html/2611.29650v1)
 $`\log_2[1+v(1-v)^{(1-v)/v}]`$. The leading coefficient would
 improve if a probe yield $`D`$ at some fixed $`x,v`$ satisfied

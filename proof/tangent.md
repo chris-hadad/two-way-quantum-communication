@@ -19,7 +19,7 @@ on this test family, with no claim of optimal gate count.
 
 ## The actual operations
 
-Put $`s=\operatorname{diag}(2,1,1)/\sqrt6`$, $`s_i(t)=\sqrt{D_0+tG_i}`$
+Put $`s=\mathop{\mathrm{diag}}\nolimits(2,1,1)/\sqrt6`$, $`s_i(t)=\sqrt{D_0+tG_i}`$
 and solve $`s z_i+z_i s=G_i`$. Here the $`G_i`$ are the **transposed**
 environment derivatives from the [physical computation](experiment.md).
 In label order 1, 2, 3 take the real orthonormal basis
@@ -52,12 +52,12 @@ For each pair apply
                    (e^{it\lambda B})^{\otimes N},
  \\
  t=N^{-1/2}.
- \end{gathered} \tag{20}
+ \end{gathered} \quad\text{(20)}
 ```
 
 The label is at Alice. The site action is extended through $`V_0`$ as
 in [the alignment](finite.md#alignment-in-the-laboratories). Each
-$`B`$ is centered against $`s^2`$ since $`\operatorname{tr}s z_i=0`$.
+$`B`$ is centered against $`s^2`$ since $`\mathop{\mathrm{tr}}\nolimits s z_i=0`$.
 Differentiating in the two generators gives in the $`w`$ direction
 the desired $`C_w s=\sum_i p_i w_i z_i`$. This explains the
 anti-Hermitian part of $`C_w`$ and the order of $`s^{-1}`$. Centering
@@ -76,8 +76,8 @@ implementation. The entire pure vector discrepancy squared is
 ```math
  \begin{gathered}
  E_N=\|X-X^\dagger\|_2^2\\
- =2-2\operatorname{Re}\operatorname{tr}X^2 .
- \end{gathered} \tag{21}
+ =2-2\mathop{\mathrm{Re}}\nolimits\mathop{\mathrm{tr}}\nolimits X^2 .
+ \end{gathered} \quad\text{(21)}
 ```
 
 The resulting trace error is at most $`2\sqrt{E_N}`$. No test against
@@ -97,12 +97,12 @@ For $`k,l`$ paths and $`i,j`$ original labels, define
 ```math
  \begin{gathered}
  c_{ki,lj}=a_k[j]a_l[i]p_i p_j, \\
- F_{ki,lj}(t)=\operatorname{tr}[U_k(t)s_i(t)U_l(t)s_j(t)] .
+ F_{ki,lj}(t)=\mathop{\mathrm{tr}}\nolimits[U_k(t)s_i(t)U_l(t)s_j(t)] .
  \end{gathered}
 ```
 
 Multiplying the two blocks of $`X`$ gives
-$`\operatorname{tr}X^2=\sum c_{ki,lj} F_{ki,lj}(t)^N`$.
+$`\mathop{\mathrm{tr}}\nolimits X^2=\sum c_{ki,lj} F_{ki,lj}(t)^N`$.
 There is **no conjugation** in this product. Every $`F`$ has constant
 one and linear term zero by centering. The sum of $`|c|`$ is at most
 20 since $`\sum_k\|a_k\|^2=1`$ and $`\|p\|=1`$.
@@ -179,7 +179,7 @@ eigensolver, transcendental evaluation or floating matrix products.
 For $`N<256`$ one may teleport Bob's entire block to Alice and back,
 using $`2\lceil N\log_2 3\rceil`$ ebits. At these sizes the alignment
 exists too. In fact $`Y_i=F_i V_0s`$ with the invertible positive
-filter $`F_i=(\sqrt{3\zeta_i})^{\mathsf T}\otimes I_B`$. Thus
+filter $`F_i=(\sqrt{3\zeta_i})^{\mathrm{𝖳}}\otimes I_B`$. Thus
 $`V_0^\dagger V_i=V_0^\dagger F_i V_0s s_i^{-1}`$ is invertible
 and the polar completion is
 well-defined. Equivalently just complete both isometries to bases
