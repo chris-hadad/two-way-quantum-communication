@@ -1,0 +1,175 @@
+// Regenerate reading.html locally. There is no runtime JavaScript in the note.
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const md = require('markdown-it')({ html: false, linkify: false });
+const root = path.resolve(__dirname, '..');
+const chapters = [
+  ['guide', 'proof/README.md', 'The question and the route'],
+  ['clock', 'proof/finite.md', 'The finite clock'],
+  ['conversion', 'proof/conversion.md', 'From calls to probes'],
+  ['limit', 'proof/limit.md', 'An alternative limit proof'],
+  ['inputs', 'proof/originals.md', 'The qutrit inputs'],
+  ['experiment', 'proof/experiment.md', 'A failed cutoff'],
+  ['rotations', 'proof/tangent.md', 'Four rotations'],
+  ['families', 'proof/cost-input.md', 'Two cost questions'],
+  ['stock', 'proof/cost.md', 'Cost at fixed accuracy'],
+  ['leading', 'proof/coefficient.md', 'Cost at vanishing error'],
+  ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
+  ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['cuts', 'damping/partitions.md', 'What the cuts can achieve'],
+  ['parity', 'damping/parity.md', 'Keeping two counts coherent'],
+  ['vacuum', 'damping/vacuum.md', 'The high-loss obstruction'],
+  ['checks', 'checks/README.md', 'Reproduction'],
+  ['references', 'REFERENCES.md', 'Prior work'],
+  ['contributions', 'AI-ASSISTANCE.md', 'Human and AI contributions'],
+  ['provenance', 'PROVENANCE.md', 'Evidence and corrections'],
+  ['questions', 'README.md', 'Questions and revision guide'],
+];
+const ids = new Map(chapters.map(([id, file]) => [file, id]));
+const contents = new Set(['top', 'contents']);
+const destinations = new Set();
+const programs = new Map();
+const numbers = [];
+const counts = { inline: 0, display: 0 };
+const escape = md.utils.escapeHtml;
+const number = i => i > 0 && i < 10 ? '0' + i : '·';
+const slug = s => s.toLowerCase().replace(/[^\p{L}\p{N}_ -]/gu, '').replaceAll(' ', '-');
+
+function declare(id) {
+  if (contents.has(id)) throw Error('Repeated id ' + id);
+  contents.add(id);
+  return id;
+}
+
+function convert(tex, display, env) {
+  const tag = tex.match(/\\tag\{([A-Za-z0-9]+)\}/);
+  if (tag && env.file.startsWith('proof/')) numbers.push(tag[1]);
+  const raw = tex.replace(/\\tag\{[A-Za-z0-9]+\}/, '').trim();
+  let mml = env.mj.tex2mml(raw, { display });
+  if (/<merror|data-mjx-error|<mlabeledtr|<annotation/.test(mml)) {
+    throw Error(env.file + '\n' + raw + '\n' + mml);
+  }
+  mml = mml.replace(/ data-[\w-]+="[^"]*"/g, '').replace(/>\s*\n\s*</g, '><');
+  // MathML Core browsers can ignore named alphabets. Keep those glyphs explicit.
+  const variants = {
+    script: { N: '𝒩', H: 'ℋ', J: '𝒥', A: '𝒜', P: '𝒫', E: 'ℰ' },
+    'double-struck': { R: 'ℝ', E: '𝔼', N: 'ℕ', C: 'ℂ' },
+    'sans-serif': { T: '𝖳', S: '𝖲' },
+  };
+  mml = mml.replace(/<mi mathvariant="(script|double-struck|sans-serif)">([A-Z])<\/mi>/g,
+    (_, face, x) => {
+      if (!variants[face][x]) throw Error('Unmapped alphabet ' + face + ' ' + x);
+      return '<mi mathvariant="normal">' + variants[face][x] + '</mi>';
+    });
+  counts[display ? 'display' : 'inline']++;
+  if (!display) return '<span class="inline">' + mml + '</span>';
+  const label = tag ? '<span class="tag">(' + escape(tag[1]) + ')</span>' : '';
+  return '<div class="equation"><div class="scroll" tabindex="0">' + mml + '</div>' + label + '</div>\n';
+}
+
+md.inline.ruler.before('backticks', 'inline_math', (state, silent) => {
+  if (!state.src.startsWith('$\x60', state.pos)) return false;
+  const start = state.pos + 2;
+  const end = state.src.indexOf('\x60$', start);
+  if (end < 0 || end + 2 > state.posMax) return false;
+  if (!silent) state.push('inline_math', 'math', 0).content = state.src.slice(start, end);
+  state.pos = end + 2;
+  return true;
+});
+md.renderer.rules.inline_math = (tokens, idx, opts, env) => convert(tokens[idx].content, false, env);
+const code = md.renderer.rules.fence;
+md.renderer.rules.fence = (tokens, idx, opts, env, self) =>
+  tokens[idx].info.trim() === 'math' ? convert(tokens[idx].content, true, env)
+    : code(tokens, idx, opts, env, self);
+md.renderer.rules.table_open = () => '<div class="scroll table" tabindex="0"><table>\n';
+md.renderer.rules.table_close = () => '</table></div>\n';
+md.renderer.rules.heading_open = (tokens, idx, opts, env) => {
+  const text = tokens[idx+1].content;
+  const id = declare(env.key + '-' + slug(text));
+  const level = Math.min(6, 1 + Number(tokens[idx].tag[1]));
+  return '<h' + level + ' id="' + escape(id) + '">';
+};
+md.renderer.rules.heading_close = (tokens, idx) => '</h' + Math.min(6, 1 + Number(tokens[idx].tag[1])) + '>\n';
+md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
+  const token = tokens[idx];
+  const href = token.attrGet('href');
+  if (!href.startsWith('https://')) {
+    const [rel, frag] = href.split('#');
+    const file = rel ? path.posix.join(path.posix.dirname(env.file), rel) : env.file;
+    if (path.posix.isAbsolute(file) || file.startsWith('../') ||
+        (file !== 'reading.html' && !fs.statSync(path.join(root, file)).isFile())) throw Error('Missing ' + file);
+    if (ids.has(file) || file === 'reading.html') {
+      const id = file === 'reading.html' ? (frag || 'top') :
+        ids.get(file) + (frag ? '-' + decodeURIComponent(frag) : '');
+      destinations.add(id);
+      token.attrSet('href', '#' + id);
+    } else {
+      // Keep the reading copy self-contained. The compressed cut data and
+      // optional build inputs are listed separately from the program text.
+      const id = file.endsWith('.py') ? 'listing-' + slug(file.split('/').pop()) : 'assets';
+      if (file.endsWith('.py')) programs.set(file, id);
+      token.attrSet('href', '#' + id);
+      token.attrSet('title', 'Repository file ' + file);
+      destinations.add(id);
+    }
+  }
+  return self.renderToken(tokens, idx, opts);
+};
+
+function render(mj) {
+  const nav = chapters.map(([id, , title], i) =>
+    '<a href="#' + id + '"><span>' + number(i) + '</span>' + title + '</a>').join('\n');
+  const body = chapters.map(([key, file, name], i) => {
+    declare(key);
+    const raw = fs.readFileSync(path.join(root, file), 'utf8');
+    const before = { ...counts };
+    const html = md.render(raw, { mj, key, file });
+    if (counts.inline - before.inline !== (raw.match(/\$\x60/g) || []).length ||
+        counts.display - before.display !== (raw.match(/^\x60\x60\x60math$/gm) || []).length) {
+      throw Error('Unparsed mathematics in ' + file);
+    }
+    const prefix = i === 0 ? '' : '<a href="#' + chapters[i-1][0] + '">← Previous</a>';
+    const suffix = i + 1 === chapters.length ? '' : '<a href="#' + chapters[i+1][0] + '">Next →</a>';
+    return '<article id="' + key + '"><header><span>' + number(i) + ' &nbsp; ' + name +
+      '</span><a href="#contents">Contents ↑</a></header>\n' + html +
+      '<footer>' + prefix + suffix + '</footer></article>';
+  }).join('\n');
+  const listings = [...programs.keys()].sort().map(file => {
+    const key = declare(programs.get(file));
+    const source = escape(fs.readFileSync(path.join(root, file), 'utf8'));
+    return '<details id="' + key + '"><summary>' + escape(file) +
+      '</summary><pre><code>' + source + '</code></pre></details>';
+  }).join('\n');
+  declare('assets');
+  const appendix = '<article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header>' +
+    '<h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. ' +
+    'Run the files from a checkout of the repository. The compressed policy ' +
+    '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
+    'Its SHA-256 is in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
+    'are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p>' +
+    listings + '</article>';
+  for (const id of destinations) if (!contents.has(id)) throw Error('Broken section #' + id);
+  if (numbers.join(',') !== Array.from({ length: 23 }, (_, i) => i + 1).join(',')) {
+    throw Error('Main equation sequence ' + numbers);
+  }
+  const css = fs.readFileSync(path.join(__dirname, 'reading.css'), 'utf8');
+  const html = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8')
+    .replace('/* STYLES */', () => css).replace('<!-- CONTENTS -->', () => nav)
+    .replace('<!-- TEXT -->', () => body + appendix);
+  console.error(chapters.length + ' sections, ' + counts.inline + ' inline expressions, ' +
+    counts.display + ' display equations, ' + numbers.length + ' numbered in the main note.');
+  process.stdout.write(html);
+}
+
+const extra = ['ams', 'newcommand', 'textmacros', 'mathtools', 'boldsymbol'];
+require('mathjax').init({
+  loader: { load: ['input/tex-base', ...extra.map(name => '[tex]/' + name), 'adaptors/liteDOM'] },
+  tex: { packages: ['base', ...extra] }, startup: { typeset: false },
+}).then(mj => {
+  try { render(mj); } finally { mj.done(); }
+}).catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});

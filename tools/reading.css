@@ -1,0 +1,83 @@
+:root {
+  color-scheme:light;
+  --ink:#162b35;
+  --accent:#006653;
+  --muted:#4a5e68;
+  --line:#c6d7d3;
+  --paper:#fdfcf8;
+  --wash:#e8f1ec;
+  --sans:system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.4rem}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.16rem/1.62 Charter,"Iowan Old Style",Georgia,serif}
+main{width:min(63.5rem,100%);margin:auto;padding:3rem clamp(1.2rem,5vw,4rem) 6rem}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+a:hover{color:#93412c}
+a:focus-visible,.scroll:focus-visible{outline:2px solid #944721;outline-offset:.2rem}
+header,nav,.note,footer,table,.tag{font:500 .92rem/1.5 var(--sans)}
+header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1rem}
+header{font-size:.8rem;color:var(--accent);border-top:2px solid var(--accent);letter-spacing:.085em;text-transform:uppercase;font-weight:650}
+header a,time{color:var(--muted);letter-spacing:.01em;text-transform:none;font-weight:500}
+footer{margin-top:2.6rem;color:var(--muted)}
+h1,h2,h3,h4,h5{font-weight:600;text-wrap:balance;line-height:1.12;letter-spacing:-.022em;margin:1.25em 0 .7em;overflow-wrap:anywhere}
+h1{font-size:clamp(2.3rem,5.5vw,4.25rem);max-width:21ch;margin-top:.8em}
+h2{font-size:clamp(1.95rem,4.1vw,3rem)}
+h3{font-size:clamp(1.52rem,3vw,1.88rem);margin-top:2.1em}
+h4{font-size:1.32rem;margin-top:1.95em}
+p,li{max-width:74ch;overflow-wrap:anywhere}
+p{margin:.87em auto .87em 0}
+li+li{margin-top:.7em}
+ul,ol{padding-left:1.5rem}
+li::marker{color:var(--accent);font-weight:600}
+.lead{font-size:clamp(1.28rem,2vw,1.51rem);line-height:1.48;max-width:59ch}
+.result{background:var(--wash);border-left:4px solid var(--accent);padding:.45rem 1.35rem;margin:1.9rem 0}
+.result p{max-width:72ch}
+.result p+p{font:500 .95rem/1.55 var(--sans);color:#324f4b}
+.intro{font-size:1.1rem}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));column-gap:1.7rem;margin:1.5rem 0}
+nav a{display:flex;gap:.75rem;align-items:baseline;border-top:1px solid var(--line);padding:.65rem 0;text-decoration:none}
+nav span{min-width:1.5rem;text-align:center;color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
+article{padding-top:4.1rem}
+article h2{margin-top:.85em}
+.scroll,pre{max-width:100%;min-width:0;overflow:auto}
+.equation{display:flex;align-items:center;gap:.8em;max-width:100%;margin:1rem 0;break-inside:avoid}
+.equation .scroll{flex:1;padding:.5em .16em}
+math{font-family:"STIX Two Math","Latin Modern Math","Cambria Math",math;font-size:1em;line-height:normal}
+.inline{display:contents}
+math[display=block]{margin:0 auto;width:max-content;min-width:min-content}
+menclose{padding:.26em .45em;border:1px solid var(--accent)}
+.note,.tag{color:var(--muted)}
+pre{background:#eff3f2;padding:1rem;border:1px solid var(--line);line-height:1.4}
+code{font: .88em/1.45 ui-monospace,"SFMono-Regular",Consolas,monospace;overflow-wrap:anywhere}
+pre code{font-size:.77em}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.89rem;width:100%;margin:1rem 0}
+th,td{border-bottom:1px solid var(--line);padding:.62rem .54rem;text-align:left;vertical-align:top;min-width:7rem}
+th{font-weight:680;color:var(--accent)}
+td:first-child{font-weight:600}
+details{margin:1.1rem 0}
+summary{cursor:pointer;color:var(--accent);font:600 .95rem/1.5 var(--sans)}
+@media screen and (max-width:760px){
+  body{font-size:1.08rem}
+  main{padding-top:1.7rem}
+  .inline{display:inline-block;vertical-align:middle;max-width:100%;overflow:auto;padding:.1em .04em}
+  .equation{font-size:.97rem;gap:.45em}
+  header{font-size:.73rem}
+  .result{padding:.2rem .95rem}
+  article{padding-top:3.5rem}
+}
+@page{size:A4;margin:18mm 16mm}
+@media print{
+  body{background:white;font-size:11pt;line-height:1.42}
+  main{padding:0;max-width:none}
+  article{break-before:page;padding-top:0}
+  header a,footer{display:none}
+  h2,h3,h4,header{break-after:avoid}
+  p,li{orphans:3;widows:3}
+  a{color:inherit}
+  .equation .scroll,.table{overflow:visible}
+  .equation{font-size:9.3pt;gap:.15rem}
+  table{font-size:7.8pt}
+  th,td{min-width:0;padding:.25rem}
+  pre{white-space:pre-wrap}
+}

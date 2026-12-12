@@ -1,0 +1,123 @@
+# Prior work and the comparisons it supports
+
+**Literature check through 12 December 2026.** This is a reading
+guide to the dependencies and nearby claims. The recent preprints
+are identified by version. Our comparison is limited to the material
+we could examine. A search cannot certify priority. The arguments,
+calculations and programs here are the project's own. The linked
+papers and their figures are not redistributed.
+
+## The capacity question
+
+* [Horodecki, Horodecki and Horodecki, *Binding entanglement
+  channels*](https://arxiv.org/abs/quant-ph/9904092) and
+  [Das, Bäuml and Horodecki, Theorem S2, v1](https://arxiv.org/html/2612.02372v1#S2.SS4)
+  connect positivity with Choi-state distillability. Postselecting
+  a string of Bell outcomes loses rate.
+  [Proposition S15](https://arxiv.org/html/2612.02372v1#S9.SS3)
+  is especially important here. Part (a) supplies the subspace
+  counterexample. Part (b) shows why one cannot simply subtract the
+  distillable entanglement of arbitrary shared input memory.
+  [Open Problem S7](https://arxiv.org/html/2612.02372v1#S14)
+  asks about continuity, including rank-deficient channels with
+  positive capacity.
+* [Pirandola, Laurenza, Ottaviani and Banchi](https://arxiv.org/abs/1510.08863)
+  develop teleportation stretching for adaptive communication.
+  [Pirandola, Laurenza, Lupo and Pereira, Lemma 2, v4](https://arxiv.org/html/1803.02834#S2.SS4)
+  give a port-based comparison for arbitrary protocols. Equation
+  (17) there uses $`nM`$ Choi states to bound the error by $`n\delta_M`$.
+  [Takagi et al., Corollary 5, v1](https://arxiv.org/html/2609.40215v1#S4)
+  give a universal Choi lower bound and capacity under teleportation
+  covariance. Our conversion fixes the experiment and its input,
+  designs the probe for it, keeps the reference and accounts for
+  the number of probes required.
+* [Schmitt and Sutter, *Distillable entanglement is continuous*,
+  v1](https://arxiv.org/html/2610.35722v1), Theorem 1.2, supplies
+  state continuity for attainment and the continuity estimate
+  after (18). Lemma 2.2 covers assisted distillation. Our
+  [rate proof](proof/conversion.md#passage-to-the-rate) also
+  removes the sublinear Bell supply directly.
+* [Berta et al.](https://arxiv.org/abs/1108.5357),
+  [Tang et al., v1](https://arxiv.org/abs/2609.28592v1) and
+  [Fang, v1](https://arxiv.org/html/2612.03467v1) study costs of
+  realizing channels. In particular, Fang treats qubit channels
+  against adaptive tests. The resources in (15) are outputs of the
+  channel on probes and a small additional supply of Bell pairs.
+* [Devetak and Winter, Theorem 10](https://arxiv.org/pdf/quant-ph/0306078)
+  give the hashing inequality used for achievability.
+  [Winter, Lemma 2](https://arxiv.org/pdf/1507.07775) gives the
+  conditional entropy estimate for almost perfect Bell pairs.
+
+## Implementing and pricing the conversion
+
+* [Berry, Childs, Cleve, Kothari and Somma](https://arxiv.org/abs/1412.4687)
+  give the truncated Taylor method. Here both the register routing
+  and the initial entanglement supply must be counted.
+* [Kahn and Guţă](https://arxiv.org/abs/0804.3876) provide background
+  on local asymptotic normality. [Jones, *Von Neumann algebras*](https://math.berkeley.edu/~vfr/MATH20909/VonNeumann2009.pdf#page=32)
+  covers Kaplansky density. Chapter 3 develops the particular
+  two-vector calculation including tied eigenvalues. Chapters 1
+  and 2 do not use this limit.
+* [Cirac, Dür, Kraus and Lewenstein](https://arxiv.org/abs/quant-ph/0007057)
+  and [Berry](https://arxiv.org/abs/quant-ph/0608137) are precedents
+  for small-angle gates, random signs and correction. The stock
+  estimate in (22) handles the entire growing list of shrinking
+  rotations, including truncated preparation and overflow.
+* [Nielsen, Theorem 1](https://arxiv.org/pdf/quant-ph/9811053)
+  gives the deterministic pure-state majorization criterion.
+  [Vidal](https://arxiv.org/abs/quant-ph/9902033) treats probabilistic
+  conversion. For square-root scales in dilution and second-order
+  pure-state conversion see [Harrow and Lo](https://arxiv.org/abs/quant-ph/0204096),
+  [Datta and Leditzky](https://arxiv.org/abs/1403.2543) and
+  [Kumagai and Hayashi](https://arxiv.org/abs/1306.4166). Our
+  comparison starts with a publicly sampled, changing mixed block
+  and tests the output after the environment has been discarded.
+
+## Amplitude damping
+
+* [García-Patrón, Pirandola, Lloyd and Shapiro](https://arxiv.org/abs/0808.0210)
+  develop reverse coherent information.
+  [Czechlewski, Grudka, Ishizaka and Wójcik, v2](https://arxiv.org/pdf/0811.4046v2)
+  combine weight measurements, bisection and one-way hashing on
+  mixtures of a pure entangled state and an orthogonal product
+  state. Their pure-pair-plus-vacuum description is closely related
+  by a local bit flip. Here compatible subset measurements can impose
+  a chosen occupancy, and the two parties can preserve a superposition
+  of several occupancies when they announce a parity.
+* [Abdelhadi, Jochym-O'Connor, Siddhu and Smolin, v2](https://arxiv.org/html/2410.22295v2#S2.SS2),
+  [Physical Review Research 8, 013018 (2026)](https://journals.aps.org/prresearch/abstract/10.1103/8kdf-37gp),
+  give the three-rail protocol in (3), optimize weight-one
+  encodings and investigate weight two in §2.4. Their damping
+  probability is one minus the survival probability used here.
+* [Pirandola, 22 November 2026, v1](https://arxiv.org/html/2611.29650v1),
+  especially (2), (22)–(23), Appendix C and the fixed-population
+  argument in Appendix E, gives the sector resources, their exact
+  additive relative entropy of entanglement and the upper curve.
+  [The phase-covariant extension, 1 December, v1](https://arxiv.org/html/2612.01368v1)
+  also concerns regularized relative entropy. That quantity is an
+  upper comparison. Attaining its value by distillation is a separate
+  question.
+* [Pirandola, 25 September, v1](https://arxiv.org/abs/2609.31609)
+  gives series for other capacities and analytical bounds on assisted
+  rates. We also checked [the 25 September Zenodo edition](https://zenodo.org/records/22964748).
+  Theorem IV.1, equation (26), bounds the two-way rates by optimized
+  reverse coherent information from below and a balanced-squashing
+  calculation from above. The November sector comparison improves
+  the upper bound.
+* [Barber and Pirandola, v1](https://arxiv.org/abs/2611.33317)
+  give examples where a related converse is strict. For the broader
+  open question see [Open Quantum Problems, C13](https://open-quantum-problems.vercel.app/p/C13).
+
+## Limits of the search
+
+We looked for adaptive versus parallel protocols, teleportation
+simulation, feedback, optimized inputs, amortized gains, state and
+channel continuity, small rotations, dilution, weight encodings,
+loss sectors and assisted damping rates. We followed primary
+papers and relevant journal links, checked the [QIP list](https://qipconference.org/2027/accepted-papers/)
+and [ISIT recent results](https://2026.ieee-isit.org/recent-results-session),
+and searched public repositories and deposits. Indexes, especially
+for new work, need not be complete. Public code searches were noisy.
+Private work, inaccessible versions and developments after this
+date remain outside the check. Please identify a close antecedent
+by a version and a theorem or protocol that can be compared directly.

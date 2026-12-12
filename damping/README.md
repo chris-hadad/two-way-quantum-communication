@@ -1,0 +1,145 @@
+# What reaches the receiver after amplitude damping?
+
+The excited state of a qubit may relax to its ground state on
+the way to Bob. Write $`v`$ for the probability it survives. In
+the basis $`|0\rangle,|1\rangle`$ the two Kraus operators are
+
+```math
+ K_0=\operatorname{diag}(1,\sqrt v),\qquad
+ K_1=\sqrt{1-v}|0\rangle\langle1|.
+```
+
+Alice and Bob may exchange classical messages in both directions.
+The rate counts ebits per use of this channel, averaging over
+every branch. There is no shared entanglement initially.
+
+## Two different questions
+
+**When half the excitations survive**, a [coherent parity
+protocol](parity.md) gives more than **0.3063014185 ebits per use**.
+The [published upper comparison](https://arxiv.org/html/2611.29650v1)
+is $`\log_2(5/4)=0.32192809\ldots`$. The lower bound is a direct
+construction. Its proof uses a finite menu of choices and asymptotic
+distillation of repeated outcomes. It works independently of the
+general capacity proof.
+
+**When almost nothing survives**, the question concerns the
+coefficient of $`v`$ as $`v`$ approaches zero. The three-rail protocol
+gives $`\log_2(3)/3=0.528320833573\ldots`$. The upper comparison gives
+$`1/(e\ln2)=0.5307378454\ldots`$. We prove that three rails are
+sharp for [a class of filters that can keep different survivor
+counts coherent](vacuum.md). The unrestricted coefficient and
+the exact rate at one half both remain open.
+
+## An example with twelve sites
+
+Suppose the sender put four excitations among twelve sites and
+the receiver found three survivors. The environment knows which
+site lost an excitation. If Bob reports the exact number of survivors in half of the
+block, the new public record may distinguish the original
+allocations, even for the same lost position.
+The resulting loss of coherence can cost real entanglement.
+
+Alice instead chooses a division with two possibilities. Either
+both sides started with two excitations or one side started with
+all four. She records and reports the division, keeping the
+allocation coherent. Bob reports only the parity of his count.
+The side with an odd count contains the loss. A second division
+there locates the loss within a triple, still keeping both original
+allocations possible. Nothing about this procedure asks the
+environment where the loss was.
+
+With the [specified amplitudes](parity.md#four-excitations),
+each transcript leaves 144 equally likely sender labels and three
+equally likely lost positions. Reverse hashing gives
+$`\log_2(144/3)=\log_2 48`$ bits. The best ordinary recursive
+count cut on this same sector gives $`\log_2 45`$. This difference
+is conditional. The [integer calculation](../checks/parity.py)
+prices every use in a 252-site code that can encounter this and
+other sectors on its way down a binary tree.
+
+## Why a quantum high-loss coefficient exists
+
+This section uses [the general optimized-probe result](../proof/conversion.md#passage-to-the-rate).
+The direct lower bounds and the restrictions on particular
+instruments do not require it. For a single input with population
+$`x`$ define
+
+```math
+ \begin{gathered}
+ \rho_{x,v}=|\psi\rangle\langle\psi|+x(1-v)|10\rangle\langle10|,
+  \\
+ |\psi\rangle=\sqrt{1-x}|00\rangle+\sqrt{xv}|11\rangle .
+ \end{gathered}
+```
+
+These are the outputs from purifying diagonal inputs.
+A general input at population $`x`$ and its conjugate by the
+Pauli $`Z`$ average to the diagonal input. Alice can steer its
+purification into that equiprobable ensemble and announce which
+alternative she obtained. The channel commutes with $`Z`$ conjugation,
+so local corrections recover the same probe output in either case.
+Hence the supremum in the capacity argument can be restricted
+to these $`\rho_{x,v}`$.
+
+Let $`0<u<v<1`$. Set
+
+```math
+ \begin{gathered}
+ d=(1-x)(1-u)+x(1-v), \\
+ y=\frac{x(1-v)}{d},\qquad
+ \lambda=\frac{u(1-v)}{v(1-u)} .
+ \end{gathered}
+```
+
+Bob's successful filter $`\operatorname{diag}(\sqrt\lambda,1)`$
+on $`\rho_{y,u}`$ gives exactly
+$`[u(1-v)/(v d)]\rho_{x,v}`$ before normalization, including the
+off-diagonal term. The complementary Kraus operator is
+$`\operatorname{diag}(\sqrt{1-\lambda},0)`$. The success probability
+is at least $`\lambda`$. On repeated independent trials keep a
+fraction just below that probability to make any shortage unlikely.
+It follows that $`(1-v)Q_2(\mathcal A_v)/v`$ is nonincreasing.
+Its supremum equals the high-loss coefficient
+
+```math
+ \lim_{v\downarrow0}\frac{Q_2(\mathcal A_v)}{v}
+ \ \in\ \left[\frac{\log_2 3}{3},\frac1{e\ln2}\right].
+```
+
+Here $`\mathcal A_v`$ denotes the survival channel. The upper
+endpoint uses [Pirandola's bound](https://arxiv.org/html/2611.29650v1)
+$`\log_2[1+v(1-v)^{(1-v)/v}]`$. The leading coefficient would
+improve if a probe yield $`D`$ at some fixed $`x,v`$ satisfied
+
+```math
+                 \frac{(1-v)D}{v(1-xv)}>\frac{\log_2 3}{3}.
+```
+
+This sufficient test follows by keeping the exact success
+probability as $`u`$ tends to zero. It does not require exchanging
+a limit and a maximum.
+
+## How narrow is that finite test?
+
+The published fixed-population bound gives
+$`D\le h_2(xv)-x h_2(v)`$, with $`h_2`$ binary entropy in bits.
+Write $`\theta=x(1-v)/(1-xv)`$. Substituting
+$`x=\theta/(1-v+v\theta)`$ into the test, the upper bound on
+its left side in nats becomes
+
+```math
+ -\theta\ln\theta-\sum_{j\ge1}
+ \frac{v^j[(1-\theta)-(1-\theta)^{j+1}]}{j(j+1)} .
+```
+
+Expand $`(1-z)\ln(1-z)=-z+\sum_{k\ge2}z^k/[k(k-1)]`$
+for $`0\le z<1`$. Every correction is nonpositive.
+The leading term already requires $`1/3<\theta<0.404`$.
+Then $`\theta(1-\theta)>2/9`$ and the first correction requires
+$`v<9(1/e-\ln(3)/3)<0.015079`$.
+[An integer check](../checks/ceiling.py) verifies the signs.
+This confines a particular finite certificate. It does not
+exclude other ways to determine the coefficient.
+
+[Count cuts](partitions.md) · [Parity and the rate certificate](parity.md) · [High-loss proof](vacuum.md) · [Prior work](../REFERENCES.md#amplitude-damping)

@@ -1,0 +1,76 @@
+# How this research was made
+
+**12 December 2026 · First edition.** Chris Hadad directs this
+project. AI systems developed most of the mathematical arguments
+and wrote the verification software and exposition. That contribution
+includes posing intermediate questions, finding constructions,
+trying counterexamples, checking calculations, reviewing proofs
+and making corrections. The [contribution map](PROVENANCE.md)
+identifies what happened for each result.
+
+## Human direction
+
+Chris commissioned a comparison of research questions and chose
+the audit of the optimized-input claim as the first priority.
+He selected amplitude damping as the physical test, asked for a
+sustained attempt at the hard proof with independent checks, and
+set the standards for a reproducible public record. He decided
+which research environments to use, which resources to make
+available and what may be shared.
+
+These are research direction and editorial decisions. We have
+no record of independent human verification of the proofs.
+Maintaining the repository does not by itself certify its claims.
+
+## AI research and review
+
+The work was developed in Codex. The main research sessions that
+produced the qualitative argument, finite construction and physical
+tests used GPT-6.3 Astra. Other Codex contexts tackled mathematical
+subproblems, tested adverse cases and reviewed proposed results.
+Fresh GPT-6.3 Astra contexts reconstructed key claims from the
+problem and physical inputs. GPT-6.2 Sol also helped prepare the
+public verification programs. The recorded model names identify
+the systems used. They do not imply endorsement by their developer.
+
+Separate contexts do different jobs.
+
+* A **reconstruction** gets the problem and the allowed operations.
+  We withhold the existing solution and programs and keep the new
+  answer fixed before comparing it. For a specific protocol the
+  physical measurements themselves must be given. That checks what
+  those measurements achieve. It does not independently discover
+  the same protocol.
+* A **review** gets the proposed proof, code and relevant evidence.
+  It can challenge a hidden assumption or a missing cost. It is
+  already exposed to the proposed solution.
+* A **replay** executes actual programs. The integer certificates
+  and numerical experiments have different limits, described in
+  [the checks](checks/README.md). A replay can reproduce a shared
+  mistake in the model.
+
+The independent readings were separate attempts within the same
+model family. They shared background training, the stated physical
+model and some mathematical tools. Different derivations can still
+share a mistaken assumption. These are internal checks. No outside
+specialist review, independent experimental realization, proof
+assistant certification or literature priority certification is
+claimed.
+
+## What changed under scrutiny
+
+The initial routing argument needed a tighter error budget when
+passing from a marginal to a purification. A direct singular-value
+cutoff then gave a false impression of success when judged by a
+single observable. A finite clock and a separate short circuit
+addressed different parts of that problem. A later review found a
+sign error in a Pauli observable. The [dated record](PROVENANCE.md#corrections-and-rejected-claims)
+explains what those changes affected and how to test them.
+
+The public files contain the mathematical statements, arguments,
+inputs and executable checks selected for inspection. They omit
+internal working conversations, trial prompts, model session
+records, unused search branches and machine-specific logs. No
+outside researcher is represented as an author, reviewer or
+endorser of these results. The [references](REFERENCES.md)
+describe contributions from the literature.

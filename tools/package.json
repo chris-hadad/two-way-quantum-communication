@@ -1,0 +1,13 @@
+{
+  "name": "quantum-reading-copy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Markdown and TeX conversion for the optional reading copy",
+  "dependencies": {
+    "markdown-it": "14.1.1",
+    "mathjax": "4.1.0"
+  },
+  "overrides": {
+    "@mathjax/mathjax-newcm-font": "4.1.0"
+  }
+}
