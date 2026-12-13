@@ -235,6 +235,17 @@ checks for the source patterns that caused these problems.
 The mathematical statements, scientific programs, input data
 and numerical results are unchanged.
 
+## Link correction in the decoder proof
+
+**13 December 2026 UTC.** In the [second damping
+edition](https://github.com/chris-hadad/two-way-quantum-communication/blob/b96331b7cc1ead5f181f78c07d17a4124a37246e/damping/signs.md#a-comparator-which-is-indefinite-before-transpose),
+GitHub rendered `U`, the words “Modify it to” and `W` as one
+math expression. Only `U` was inside the link. In the
+[corrected paragraph](damping/signs.md#a-comparator-which-is-indefinite-before-transpose)
+both symbols are outside the link. The reading-copy builder
+now rejects inline mathematics in link labels. The equations,
+calculations and conclusions are unchanged.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one

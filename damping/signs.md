@@ -104,7 +104,7 @@ are $`8,28/5,112/15`$. This proves the lower rate.
 ## A comparator which is indefinite before transpose
 
 Work on the five-hit input. Start from the [equal-difference
-matrix $`U`$](ppt.md#the-upper-estimate). Modify it to $`W`$ as
+matrix](ppt.md#the-upper-estimate) $`U`$. Modify it to $`W`$ as
 follows, using [the six profiles](tight.md#a-code-on-the-actual-alternatives).
 
 * Retain every $`M`$ block of ones.

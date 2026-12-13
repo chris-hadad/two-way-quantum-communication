@@ -115,6 +115,16 @@ md.renderer.rules.heading_open = (tokens, idx, opts, env) => {
 md.renderer.rules.heading_close = (tokens, idx) => '</h' + Math.min(6, 1 + Number(tokens[idx].tag[1])) + '>\n';
 md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
   const token = tokens[idx];
+  // GitHub can merge math inside a link with the following expression.
+  // Plain dollar delimiters stay in text, sometimes split by emphasis.
+  let dollars = 0;
+  for (let i = idx + 1; i < tokens.length && tokens[i].type !== 'link_close'; i++) {
+    const part = tokens[i];
+    if (part.type === 'text') dollars += (part.content.match(/\$/g) || []).length;
+    if (part.type === 'inline_math' || dollars >= 2) {
+      throw Error(env.file + '\nMove inline math outside the link label.');
+    }
+  }
   const href = token.attrGet('href');
   if (!href.startsWith('https://')) {
     const [rel, frag] = href.split('#');
