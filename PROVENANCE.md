@@ -428,6 +428,19 @@ The rate bounds are unchanged.
 See the [contribution account](AI-ASSISTANCE.md#unequal-weights-on-two-successes)
 for what was shared and the limits of this evidence.
 
+## Coefficient table in the weighted bound
+
+**13 December 2026 UTC.** On GitHub the [fourth damping
+edition](https://github.com/chris-hadad/two-way-quantum-communication/blob/4a7089488c304f46c1fa31a2af0470cac8ff31af/damping/unequal.md#a-lower-quadratic-form-on-the-surviving-cells)
+showed a rendering error in the table just before (5).
+The offline copy displayed all three rows correctly.
+The [corrected table](damping/unequal.md#a-lower-quadratic-form-on-the-surviving-cells)
+keeps the horizontal rule on the same source line as
+the header row break. The reader build now checks that
+placement. The coefficients agree with the unchanged
+[integer certificate](checks/unequal.py). No mathematical
+statement or result changed.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one

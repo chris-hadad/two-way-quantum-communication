@@ -246,8 +246,7 @@ Let $`\nu=0.009135`$ and take
 
 ```math
 \begin{array}{c|rr}
- h & d_h & w_h \\
- \hline
+ h & d_h & w_h \\ \hline
  0&0&0\\
  1&0.29956&0.03199\\
  2&0.63579&0.05643

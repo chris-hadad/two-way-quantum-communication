@@ -97,6 +97,7 @@ function convert(tex, display, env) {
   }
   if (/\\operatorname\b/.test(tex)) reject('Use an upright operator with \\mathop and \\mathrm.');
   if (display && /<[A-Za-z]/.test(tex)) reject('Space the < relation.');
+  if (display && /\\\\[ \t]*\r?\n\s*\\hline\b/.test(tex)) reject('Keep \\hline on the same line as the row break.');
   if (/\\tag\b/.test(tex)) reject('Use \\quad\\text{(n)} at the end of the display.');
   if (/\\(?:mathcal|mathsf|mathbb)\b/.test(tex)) reject('Use explicit mathematical Unicode letters.');
   // Keep the same number beside the formula in the offline layout.
