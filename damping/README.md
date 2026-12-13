@@ -95,25 +95,30 @@ from two eight-site blocks with three original excitations each.
 To beat three rails the pair would have to yield more than
 $`16\log_2(3)/9\approx2.8177111124`$ ebits, including the failures.
 
-* [A single receiver message](soft.md) gives less than 2.817091 bits
-  with the specified final hashing, even with overlapping weights
-  and an Alice message before and after. The [stream proof](stream.md)
-  covers changing the next group by feedback.
-* [The information left](information.md) can rule out an entire
-  family before Bob chooses a measurement. If he projects onto
-  a partition, the [grid calculation](palette.md) counts compatible
-  alternatives. With nine or more nonempty groups, the
-  [joint continuation bound](continuation.md) stays below the
-  threshold even with unrestricted later distillation.
+**Unequal weights before any bit.** Give each public
+outcome its positive reverse coherent information.
+In particular, negative outcomes earn zero. Ask whether
+the labs can reach the joint size comparison of about
+2.828760 bits by an actual sequence of local decisions.
+A [complete list above the target](pool.md#what-can-go-wrong-with-a-complete-list)
+is known when no local ordering is required.
 
-* [Repeated local decisions](ordered.md) give less than
-  2.816061 bits when Bob's **accumulated** effect on each
-  credited refined branch is a scalar times the diagonal projector
-  onto a subset of the original survivor cells. The final score
-  is positive reverse coherent information.
-  Alice can process both blocks jointly. Each lab may respond
-  as many times as needed. The proof also allows returns to
-  earlier pairs in a stream when Bob keeps the pairs separate.
+| Question | Result |
+| --- | --- |
+| Can more frequent long groups help? | [A weighted reply](steering.md) gives a nominal 2.818152 bits if every group were maximally entangled. The true yield is about 2.461506. With the [specified filling rule](filling.md), even unrestricted later local distillation cannot improve on independent partitions. |
+| Can any sequence of weighted diagonal filters win? | [The bound](unequal.md) is below 2.817035, even for arbitrary Alice operations if Bob's accumulated effects on credited refined paths are diagonal. He may [revisit any disjoint pair](unequal.md#revisits-and-the-rate) with joint processing at Alice. |
+| What if there are many compatible survivors of a word? | [A random subset in the proof](hits.md) recovers the correct entropy and price after summing over losses. [A second proof](stationary.md) checks the resulting six-by-six inequality independently. |
+| What if both labs group many signals? | With the diagonal receiver condition, [acyclic groupings](forests.md) have an exact optimum for every block size and bank length. There is a quantitative limit for weak interactions around long cycles. |
+| What if Bob mixes labels coherently? | [Two distinct terms](phase.md) bound the possible excess. A [complete coherent instrument](merge.md) clears the target and passes a whole interval of order tests. The [cancellation calculation](cancellation.md) rules out a leading gain from a family that includes it. |
+
+Earlier arguments give a [sharper comparison for flat effects](ordered.md),
+a different bound for [a single joint receiver message](soft.md)
+and a [five-site stream result](stream.md). The [information
+remaining](information.md) after a particular announcement
+can constrain even unrestricted continuation. See the
+[grid test](palette.md) and the [bound for nine or more
+receiver groups](continuation.md). These results do not
+determine general two-way distillation.
 
 ### What can one public bit change?
 

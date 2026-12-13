@@ -1,5 +1,8 @@
 # Any number of returns, with a condition only on Bob's last effect
 
+For arbitrary diagonal final weights see [the subsequent theorem](unequal.md).
+The flat case below still gives a smaller numerical upper bound.
+
 Use nats unless stated otherwise. Take the [original pair](halves.md)
 without specifying the first measurement. Allow finite protocols
 of local operations and classical communication in either order,
@@ -364,8 +367,8 @@ I(X;J\mid E)\le\mathrm{𝔼}\ln(b^*_E/b_X).
 
 A leading win requires more than $`(16/9)\ln3-7027/3600 =0.00114406\ldots`$ nats of mean excess on this test. A common
 ratio bound of 1.001 within every such loss is insufficient,
-since $`\ln(1.001)< 0.001`$. This is a necessary condition,
-without any presumption that hiding more uncertainty helps.
+since $`\ln(1.001)< 0.001`$. The [subsequent proof](unequal.md) rules out a leading win
+even when this necessary condition is met.
 
 ## Recheck and adverse weights
 
@@ -412,3 +415,8 @@ three times. Their entropy times $`p`$ is larger than the proposed
 price by more than 0.01596 nats. This example breaks **that
 pointwise inequality**. It does not beat either physical
 benchmark and it does not disprove other averaged prices.
+
+The example motivates [a different price](unequal.md#a-price-that-depends-on-order)
+and a [separate argument for multiple hits](hits.md). These
+cover every ratio of positive weights under the final
+diagonal condition.

@@ -118,6 +118,33 @@ review of the integrated arguments and the separate review
 of this edition.
 
 
+## Unequal weights on two successes
+
+The [fourth damping edition](PROVENANCE.md#unequal-weights-and-interference)
+addresses a question posed in the previous revision. Chris
+selected the objective and the standard for releasing work
+in progress. Codex developed the weighted comparison,
+counterexamples, proofs and computational checks. The
+mathematical work ran on GPT-6.3 Astra. GPT-6.2 Sol
+assisted with preparing and comparing check programs.
+
+Nine fresh Astra contexts addressed the original channel
+question or specific subproblems without the corresponding
+solutions or checkers. The two original-input investigations
+found important controls but did not resolve the whole
+weighted question. For the decisive graph comparison a
+separate researcher received the inequality and its numeric
+parameters. That researcher found a sharper constant and
+the equality case. A further implementation check had the
+first proof text, without the program. These distinctions
+matter when judging how independent the evidence is.
+
+A fresh Astra context reviewed the integrated science
+after the reconstructions. The full public repository has
+a separate internal reader. The mathematical claims remain
+open to challenge. None has been formally certified here
+or reviewed by an external referee.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

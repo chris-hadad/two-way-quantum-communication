@@ -154,6 +154,9 @@ specific failure.
 
 The [later proof for repeated local decisions](ordered.md)
 allows arbitrarily many returns to these pairs when the
-receiver's final effects are flat. For a particular first
+receiver's final effects are flat. A [generalization to unequal
+weights](unequal.md#revisits-and-the-rate) now covers all
+accumulated diagonal receiver effects in that bank model.
+For a particular first
 bit, [a different proof](comparison.md) allows arbitrary
 diagonal weights and collective actions across pairs.

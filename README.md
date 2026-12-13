@@ -4,71 +4,65 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**13 December 2026 UTC · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**13 December 2026 UTC · Fourth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## How much can feedback buy after a count?
+## Can unequal weights beat three rails?
 
-Alice prepares a uniform superposition over all ways of placing
-a fixed number of excitations on a block of sites. She keeps an
-orthogonal label of the occupied sites and sends the block. After Bob announces
-the count, let the labs choose **one direction** for all further
-messages within each group. [We find the exact optimum](damping/interval.md)
-over every block size and excitation count through half survival.
+Alice prepares a uniform superposition of all ways to excite
+three of eight qubits, keeps a label and sends the qubits. Bob saves
+the blocks in which just one survives. He can measure two
+such successes, ask Alice to respond and return to them
+as many times as needed. Can a sequence of unequal filters
+improve the high-loss rate of sending one excitation at a
+time over three sites?
 
-| If the survival probability is… | Send this many excitations on this many sites |
-| --- | --- |
-| Up to 0.416512 | 1 on 3 |
-| From 0.416512 to 0.467325 | 2 on 6 |
-| From 0.467325 to 0.478191 | 3 on 10 |
-| From 0.478191 to 0.5 | 4 on 13 |
+**No for the [ordered procedure](damping/unequal.md)
+studied here.** On each credited outcome Bob's accumulated
+Kraus operator must take different survivor labels to orthogonal
+vectors, allowing arbitrary lengths and zeros. Earlier
+measurements and Alice's operations are unrestricted.
+The score is the positive part of reverse coherent
+information, an achievable rate from one-way hashing.
 
-Switches are rounded. At half survival the best rate here is
-**0.274391 ebits per use**. An existing [two-way code](damping/parity.md)
-exceeds **0.306301**. The difference is over 0.03191 ebits
-per use, even allowing arbitrarily large blocks in the first
-family. [Why splitting one set of sites proves the upper bound](damping/direction.md#every-count-on-a-uniform-input)
-· [Check the four winners](checks/interval.py)
+| Same original pair of successes | Ebits per pair |
+| --- | ---: |
+| [Process the two blocks independently](damping/pool.md) | 2.779950 rounded |
+| [Any finite number of local decisions](damping/unequal.md) with those terminal conditions | Below **2.817035** |
+| Needed to beat three rails | Above $`16\log_2(3)/9\approx2.817711`$ |
+| [A complete list of product projections](damping/pool.md#what-can-go-wrong-with-a-complete-list) without local order | 2.828760 rounded |
 
-## Two survivors, three rules for decoding
+The small margin depends on the **whole measurement**.
+A [coherent list](damping/merge.md) clears the target and
+passes a range of ordering tests. Changing one threshold
+exposes why the labs cannot implement that list locally.
+The general two-way capacity of this relaxing qubit remains open.
 
-A second question is what happens when the labs hold a pair
-of successes and Bob has [reported one bit](damping/halves.md).
-A [new local protocol](damping/local.md) lets them keep two
-possible positions for longer. It beats either fixed direction
-of communication on those measured states. It still misses
-the yield needed to beat three rails in the high-loss limit.
+[The experiment that looked successful](damping/steering.md)
+· [Why the proof can stop at fourteen cells](damping/unequal.md#first-contact-and-deletion)
+· [Run the integer certificate](checks/README.md#unequal-weights-and-coherent-outputs)
 
-There is a sharper distinction at a [rank-seven target](damping/seven.md).
-A channel that remains completely positive under conjugation
-by partial transpose can reach overlap $`20/21`$. Even a complete list
-of product operations, which permits more coordination than
-local messages alone, falls strictly short. We prove a gap
-over a range of ranks on **every finite bank**. This does
-not imply a gap in the limiting rates.
-[Guide to the decoder results](damping/README.md#how-much-can-the-labs-keep)
-· [What changed and what was checked](PROVENANCE.md#counts-messages-and-coherent-decoders)
+## Other results on amplitude damping
 
-
-## The full amplitude-damping channel
-
-How much does it matter that the laboratories must make their
-decisions locally? For a relaxing qubit we obtain the
-[exact rate under two stronger rules](damping/README.md#what-additional-coordination-would-buy)
-and an [exponential bound](damping/exponent.md) that applies even
-with ordinary feedback. At half survival, an attempt to make
-126 Bell pairs with 252 calls has overlap with the target below
-**0.000599**. This is an upper limit on every such attempt, including
-all failures.
-
-[Two small blocks with one survivor each](damping/finite.md)
-show the distinction. They supply one perfect Bell pair under
-separable operations. Any
-protocol confined to local operations and classical communication
-(LOCC) has a positive error floor for this conversion. The
-**LOCC capacity of this channel remains open**. [What was checked
-and what changed](PROVENANCE.md#results-on-amplitude-damping)
+* Through half survival, [four block sizes](damping/interval.md)
+  give the optimum for uniform fixed-weight inputs with
+  an announced count and one direction of messages per group.
+  At half survival the best such rate is about 0.274391
+  ebits per use. A [two-way code](damping/parity.md)
+  exceeds 0.306301.
+* After [one particular bit](damping/halves.md), a [local
+  decoder](damping/local.md) improves the yield on those
+  measured states. For a [range of target ranks](damping/seven.md)
+  two larger operation classes have different optima on
+  every finite bank. The result does not separate their
+  asymptotic rates.
+* On the full channel we find the [exact rate with two
+  stronger forms of assistance](damping/README.md#what-additional-coordination-would-buy)
+  and an [exponential upper bound](damping/exponent.md)
+  valid even with ordinary feedback. At half survival any
+  attempt to make 126 Bell pairs with 252 calls has target
+  overlap below 0.000599.
 
 ## Why the answer is surprising
 
@@ -104,7 +98,8 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 * Can a shared clock frequency leave a residual correlation after the [common rotations cancel](proof/finite.md#the-absolute-rotations-cancel)? Check the returned auxiliary registers as well as the signal.
 * Does [replacing calls from last to first](proof/conversion.md#one-threshold-and-the-last-to-first-argument) preserve the ideal reference and the promised input on every replacement?
 * Can a receiver with measurements spanning many surviving excitations beat the [high-loss bound for small blocks](damping/vacuum.md)? The [finite test](damping/README.md#how-narrow-is-that-finite-test) has a very narrow useful range.
-* Can a receiver use [unequal weights on the same pair](damping/ordered.md#which-nonuniformity-can-change-the-comparison) to escape the bound after feedback? A single favorable branch is insufficient.
+* Can a local protocol keep enough [interference](damping/phase.md) without paying too much on the other outcomes? Check [what a different threshold rules out](damping/cancellation.md).
+* With many successes, can a cycle in [the two labs' groupings](damping/forests.md) improve the yield? For positive reverse coherent information, independent partitions are optimal without cycles when Bob's accumulated effect is diagonal on each credited refined path.
 * Can the two laboratories achieve [perfect rank six](damping/ranks.md) after the first bit with local decisions alone? What if the receiver can merge labels coherently?
 * Can a protocol beat three rails while meeting both the [communication cost](damping/weighted.md) and the [column overlap requirement](damping/coherence.md)? A negative contribution to the [test on impossible inputs](damping/signs.md) is necessary and can occur even in a lower-rate operation.
 * Does the [separable construction](damping/sector.md#select-distinct-words-without-overspending-any-profile) leave room to complete every impossible input? Try the [short check](checks/sectors.py) before testing larger examples.

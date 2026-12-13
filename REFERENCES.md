@@ -201,6 +201,34 @@ papers and their figures are not redistributed.
   asymptotic separation is inferred from strict finite gaps.
 
 
+## Ordered filters and conditional entropy
+
+* [Liu, Cuff and Verdú, v3](https://arxiv.org/pdf/1601.00899v3#page=8)
+  use marginal concavity for interactive communication.
+  [Wunderlich, v1, Appendix B](https://arxiv.org/pdf/2611.11488v1#page=23)
+  gives a computer-assisted information-complexity
+  comparison using a separately concave function. Here
+  the [two crossed tests](damping/unequal.md#a-price-that-depends-on-order)
+  concern the local basis of a quantum instrument, including
+  inputs of zero physical probability.
+* [Sakai and Iwata, v1, equation (64) and Theorem 5](https://arxiv.org/pdf/1602.04577#page=15)
+  give sharp relations between conditional Shannon entropy
+  and the expected norm of a conditional law. At order one
+  half this yields the [scalar interpolation](damping/filling.md#a-cost-for-a-nonuniform-array)
+  used to bound the contribution of long parts. We give the
+  short argument needed for this case.
+* [Bareiss](https://www.ams.org/mcom/1968-22-103/S0025-5718-1968-0226829-0/S0025-5718-1968-0226829-0.pdf)
+  gives integer-preserving elimination. The [first certificate](checks/unequal.py)
+  tests leading principal minors by this method. For the
+  relative entropy comparison in [the interference proof](damping/phase.md),
+  see also [Frenkel, v4](https://arxiv.org/abs/2208.12194)
+  on data processing by integral formulas.
+* [Rebeschini and van Handel](https://arxiv.org/abs/1308.4117)
+  give background on Dobrushin comparison. The
+  [bank argument](damping/forests.md#certifying-small-influence-around-a-long-cycle)
+  includes a direct finite coupling and derives the
+  likelihood-ratio estimate it uses.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation
@@ -211,7 +239,9 @@ papers and relevant journal links, checked the [QIP list](https://qipconference.
 and [ISIT recent results](https://2026.ieee-isit.org/recent-results-session),
 and searched public repositories and deposits. The new comparison
 adds assisted qubit capacity, exponential converses, mixed-to-pure
-conversion, separable and PPT distillation, and LOCC approximation. Indexes, especially
+conversion, separable and PPT distillation, and LOCC approximation. We also checked unequal filters,
+conditional entropy bounds, interaction, and local order tests.
+Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this
 date remain outside the check. Please identify a close antecedent

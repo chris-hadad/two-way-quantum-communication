@@ -14,7 +14,7 @@ The repository pins LF line endings and preserves the XZ policy as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 On the tested build, CPython 3.14.8 and NumPy 2.4.3 on arm64, this
-took about 40 seconds. Allow 300 MiB of memory for this replay.
+took about one to two minutes. Allow 300 MiB of memory for this replay.
 Allow more time on other machines. Most of the time goes to the parity
 policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 
@@ -160,6 +160,49 @@ argument for arbitrary joint maps. Neither the small matrix
 replay nor a numerical comparison at a selected dimension can
 replace that step.
 
+
+## Unequal weights and coherent outputs
+
+From the repository root start with the main certificate.
+
+```sh
+python3 -BS checks/unequal.py
+```
+
+Look for the exact final line
+
+```text
+Certified matrices 20831 singular 1 mean limit ln(8) minus 5707/45000
+```
+
+A singular case is expected. The probability distribution
+is uniform there on a two-by-four rectangle up to swapping
+axes and relabeling. The [proof of the cutoff](../damping/unequal.md#first-contact-and-deletion)
+excludes a counterexample with more than fourteen cells.
+The computation does not have to search a grid of weights.
+
+| Program | What it checks |
+| --- | --- |
+| [unequal.py](unequal.py) | Two ordered tests, an entropy remainder and integer leading minors. It counts orbits again by averaging over permutations. |
+| [stationary.py](stationary.py) and [orbits.py](orbits.py) | [The second proof](../damping/stationary.md) uses different bounds, stationary points and color choices. The audit checks the support counts and expands the coefficients directly. Its example decimal values are diagnostics. |
+| [hits.py](hits.py) | [Multiple hits](../damping/hits.md) on 52 losses and 2,296 subsets, including a proposed stronger price comparison that fails. |
+| [steer.py](steer.py) | [The weighted experiment](../damping/steering.md) on the original labels, including all completions and impossible inputs. Rational intervals distinguish group sizes from yield. |
+| [forests.py](forests.py) | [The grouping theorem](../damping/forests.md) tested on all six orders of a path, a pair of parallel edges and small cycles. It uses exact integer weights and rational cycle checks. Floating entropy tests use slack or absolute tolerances up to $`10^{-12}`$ with the standard relative tolerance for isclose. |
+| [merge.py](merge.py) | The [coherent list](../damping/merge.md), both orientations, all effect entries, cancellation outcomes, four corners of the threshold square and contrary controls. |
+| [cancellation.py](cancellation.py) | A second mixture and an [upper bound for a continuous family](../damping/cancellation.md) by counting rectangles and bounding derivatives with rational intervals. |
+| [interference.py](interference.py) | [Both interference terms](../damping/phase.md) on actual columns, including two complete instruments, nonreal phases, singular matrices and a zero physical mass with positive diagonal mass. Spectral comparisons use $`2\cdot10^{-10}`$ times a mass scale. |
+
+Run any of these programs with the same command and its own
+filename, except for the last, which uses NumPy.
+
+```sh
+python3 -B checks/interference.py
+```
+
+The entropy estimates use natural logarithms within their proofs
+unless bits are specified. All rates in the [main comparison](../README.md#can-unequal-weights-beat-three-rails)
+are in ebits per successful pair. Use the actual success frequency
+before comparing rates per channel use.
 
 ## Reading the output
 

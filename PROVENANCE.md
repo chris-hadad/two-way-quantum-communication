@@ -340,11 +340,99 @@ added. [Tests and tolerances](checks/README.md#tests-after-the-count)
 · [Human and AI contributions](AI-ASSISTANCE.md#counts-messages-and-coherent-decoding)
 
 
+## Unequal weights and interference
+
+**13 December 2026 UTC, fourth damping edition.** The
+[previous version](https://github.com/chris-hadad/two-way-quantum-communication/commit/e555e20a9fefeaa9a7648ab7c93a3cf19148e780)
+asked whether unequal receiver weights could beat three
+rails on two one-count successes. The [new proof](damping/unequal.md)
+excludes a leading gain for arbitrarily many local returns
+when Bob's accumulated effects on credited refined paths
+are diagonal and the credit is positive reverse coherent
+information. It also applies to the stated stream with
+disjoint receiver pairs. The optimized-probe argument,
+channel lower records, old examples and numerical inputs
+are unchanged.
+
+**Physical challenge.** Codex designed a [noisy preference
+and a reply](damping/steering.md) that make long groups
+more common. The group dimensions alone would give a false
+positive. Two derivations recovered the same sharp value
+when Alice fills the remaining sites uniformly. One varied
+the number of sites, the other proved a restriction on
+equality in the original uniform experiment. The [version
+here](damping/filling.md) uses the first derivation's
+marginal condition and allowance for later collective
+distillation. [Sakai and Iwata](REFERENCES.md#ordered-filters-and-conditional-entropy)
+give the earlier entropy relation used in that calculation.
+
+**Multiple hits.** The main investigation tried drawing
+a random subset at a fixed loss. Another researcher
+identified how the positive-part terms change only
+after [summing over losses](damping/hits.md). A fresh
+derivation given the family of prices and the question
+independently recovered this step. We include a failure
+of the stronger fixed-loss comparison.
+
+**Continuous weights.** The main argument [deletes a cell
+at first contact](damping/unequal.md#first-contact-and-deletion)
+and tests quadratic forms with integer leading minors. Its
+initial choice was $`b=0.93845`$. A programmer using the
+proof text independently confirmed that first certificate.
+The [second proof](damping/stationary.md) started from
+the proposed inequality and constants alone. It identified
+the sharp parameter and used a further stationary-point
+argument and a different support enumeration. The main
+calculation then recovered this sharper endpoint by keeping
+the full price of missing cells and evaluating a singular
+case exactly. Both final programs are included. They
+share the same scalar problem and the contact idea.
+
+**Larger banks.** Two derivations found a conditional
+entropy telescope for the [graph of the laboratories'
+groupings](damping/forests.md). The second received
+the graph and question, and derived an all-integer
+version with a bound on conditional perturbations.
+It supplies the proof in this edition. Its sparse
+and long-cycle conclusions retain their own hypotheses.
+
+**Coherent outputs.** A researcher tested a receiver
+that mixes labels. The main analysis and an independent
+reconstruction, given the two kinds of overlaps to
+compare, obtained the same entropy tangent. The
+[proof here](damping/phase.md) includes the reconstruction's
+diagonal covers and two complete adverse instruments,
+with the main argument's per-pair implication. For the
+[coherent product list](damping/merge.md), Codex proposed
+merging six labels. A separate researcher given the
+positive operator at strength $`4/5`$ recovered the pair
+cancellations, a different mixture and the [upper bound
+for variable strength](damping/cancellation.md). The
+main example at strength $`5/6`$ passes a square of order
+tests and fails outside that square. Neither complete
+list is claimed as a local protocol.
+
+The [new checks](checks/README.md#unequal-weights-and-coherent-outputs)
+are pinned in the offline replay and reproduced in the
+reading copy. The internal scientific review identified
+no actionable findings. The edition reader then found two
+overstatements. In the [fixed-loss example](damping/hits.md#a-stronger-comparison-fails),
+the bilinear part agrees in total. Individual matched entries agree
+only after summing over the losses. The replay now tests
+both the totals and the differing entries. We also specify
+which [weighted trials](damping/steering.md#results-in-bits-per-pair)
+have uniform filling and which use the relaxed comparison.
+A later check also made the diagonal receiver hypothesis in
+the forest result explicit in the opening questions.
+The rate bounds are unchanged.
+See the [contribution account](AI-ASSISTANCE.md#unequal-weights-on-two-successes)
+for what was shared and the limits of this evidence.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-13 December 2026 UTC, third damping edition. Include the repository name
+13 December 2026 UTC, fourth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

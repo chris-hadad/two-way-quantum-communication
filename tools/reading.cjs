@@ -33,6 +33,15 @@ const chapters = [
   ['continuation', 'damping/continuation.md', 'After nine or more colors'],
   ['halves', 'damping/halves.md', 'A second measurement on the same pair'],
   ['ordered', 'damping/ordered.md', 'Any number of local decisions'],
+  ['steering', 'damping/steering.md', 'How a long part can hide a shortfall'],
+  ['filling', 'damping/filling.md', 'What the filling rule costs'],
+  ['unequal', 'damping/unequal.md', 'Unequal weights in every round'],
+  ['hits', 'damping/hits.md', 'A random subset at each loss'],
+  ['stationary', 'damping/stationary.md', 'An alternative certificate'],
+  ['forests', 'damping/forests.md', 'When two groupings have no cycle'],
+  ['phase', 'damping/phase.md', 'What changes with coherent effects?'],
+  ['merge', 'damping/merge.md', 'A coherent list and its order tests'],
+  ['cancellation', 'damping/cancellation.md', 'The price of canceling a merge'],
   ['comparison', 'damping/comparison.md', 'A bound using the lost sites'],
   ['tight', 'damping/tight.md', 'An exact diagonal rate'],
   ['ppt', 'damping/ppt.md', 'A higher rate with PPT operations'],
@@ -66,6 +75,7 @@ const numbers = [];
 const dampingNumbers = new Map(Object.entries({
   vacuum: 6, exponent: 6, strip: 1, finite: 2, information: 1, soft: 8,
   stream: 1, palette: 3, continuation: 3,
+  steering: 1, filling: 9, unequal: 7, hits: 7, forests: 11, phase: 3, merge: 1,
   ordered: 6, comparison: 3, tight: 3, ppt: 4, signs: 1,
   direction: 1, interval: 2, rows: 1, ranks: 1, seven: 7, coherence: 2, sharpness: 1, weighted: 5, readout: 6, nonlinear: 2, packing: 3,
 }).map(([name, count]) => ['damping/' + name + '.md', {count, seen: []}]));

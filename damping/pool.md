@@ -78,8 +78,11 @@ the first row under a stronger operational rule.
 In the first row, more than $`16\log_2(3)/9`$ bits would change
 the leading comparison. A tempting construction really does
 give $`L(64/9)`$, if all [separable operations](sector.md) are
-free. The [one-message restriction](soft.md) identifies a
+free. The [one-message restriction](soft.md) identifies one
 difficulty with realizing it in separated laboratories.
+The [many-round comparison](unequal.md) excludes a leading
+gain even with unequal diagonal receiver effects in the
+specified procedure.
 
 Fix two lost sites on each axis. Regard a survivor word as an
 edge of a bipartite graph on the remaining sites. Use Alice's

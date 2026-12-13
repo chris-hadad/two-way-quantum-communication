@@ -46,6 +46,15 @@ PINS = {
     "packing.py": "582562c3f2cd57c0a77efdf06a9106e5bc0b8b5f3420c8c66c89fe9c9402d268",
     "noise.py": "b5c7e1e66d13c12026ad009858bf1413c608a0942fbbe68e3514c85bc26fb46e",
     "rectangles.py": "fbd0f86ce58757f40b890f32d91c285c978c7560084423f207178fc0fe81f101",
+    "unequal.py": "325cb0845df81109af2fff5c015ba89a08dc5778207fcdeee344eb656fe77a2b",
+    "hits.py": "83ada9c686ee5f483297492a7be1f0847936c4baef865dd287090881ba7fece4",
+    "stationary.py": "417bc5a2d70870fc64339e122bb6492bd8dd8b3d00b8b8bcba557a8cbe11f2e7",
+    "orbits.py": "7473211c0a17576789e38c34fff7bfe1996d933e565072fe2722879eaa66ac0b",
+    "steer.py": "327241314b2c9cc545875d283e3b2b0bd2174276f379e21bc86822694bb0eef1",
+    "forests.py": "5c34fd982807b86b27edaf29504c263388b0e8586ce95d78d52f20534b1c932f",
+    "merge.py": "d3965ab23e588c60195a99f6167fb8b933dc9c5e72cd4a530999a4ae8af66164",
+    "cancellation.py": "a417b498c93dd6987232c1d564b48d6c3aa67a9c62683cfcf9ed0b4764465b08",
+    "interference.py": "7a9ea863edbff4566a4305663f2f8761685d2fdeaf41d83c8d7280374c6d391a",
 }
 THREADS = dict.fromkeys(
     (
@@ -92,6 +101,14 @@ def replay():
                 "readout.py",
                 "packing.py",
                 "rectangles.py",
+                "unequal.py",
+                "hits.py",
+                "stationary.py",
+                "orbits.py",
+                "steer.py",
+                "forests.py",
+                "merge.py",
+                "cancellation.py",
             )
             else "-BE"
         )
