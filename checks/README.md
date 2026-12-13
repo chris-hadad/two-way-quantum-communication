@@ -14,7 +14,7 @@ The repository pins LF line endings and preserves the XZ policy as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 On the tested build, CPython 3.14.8 and NumPy 2.4.3 on arm64, this
-took about 30 seconds with peak memory below 150 MiB per subprocess.
+took about 33 seconds. Allow 300 MiB of memory for this replay.
 Allow more time on other machines. Most of the time goes to the parity
 policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 
@@ -70,6 +70,44 @@ The exact signs and rational checks apply to the indicated
 inequalities. The analytic proofs establish the asymptotic
 statements, including uniformity over the number of rounds in
 the finite Bell example.
+
+## Feedback and decoding
+
+For the quickest way into the new question, run
+`python3 -BS checks/signs.py`. It uses the shared label and
+matrix routines in [blocks.py](blocks.py). These six programs
+need only the Python standard library. The complete replay
+checks their hashes along with those above.
+
+| Program | What should survive a challenge |
+| --- | --- |
+| [halves.py](halves.py) | The first bit leaves four or five hits on each retained grid. Recompute all replies, impossible input choices and terminal ranks. The [mixed response](../damping/halves.md) gives about 2.44553 bits per pair. |
+| [ordered.py](ordered.py) | Check [the many-round inequality](../damping/ordered.md) on 5,540 row cases and 31 full column profiles. The rational certificate rounds every upper term up and the comparison limit down. |
+| [contrary.py](contrary.py) | A separate decimal calculation enumerates 1,000,704 matrices with sorted column degrees. A legal weighted branch defeats the proposed extension by more than 0.01596 nats in the single-branch inequality. The sign of that failure uses rational arithmetic. |
+| [comparison.py](comparison.py) | Verify every [fixed-loss comparison](../damping/comparison.md) on 200,704 input pairs, including words contained entirely in one half. Reducing the singleton diagonal by one makes the matrix test fail. |
+| [blocks.py](blocks.py) | Rebuild the two [PPT effects](../damping/ppt.md), apply partial transpose to every matrix entry under both XOR outcomes and check the two comparison norms. Verify [complete diagonal sampling](../damping/tight.md) through three five-hit factors. The wrong hidden-type weights overfill a physical column. |
+| [signs.py](signs.py) | Check the [restricted optimum](../damping/signs.md) and rank-six coefficients, including the correction on one-coordinate mismatches. The local control gives a signed contribution of −1/4 on impossible inputs before normalization and zero on the physical vector. |
+
+For example, the ordered calculation reports
+
+```text
+Nats per pair 7027/3600 below 2.816061 bits
+```
+
+The block calculation displays these two lines. Each decimal
+is a prefix of an exact value, verified by a rational enclosure.
+
+```text
+Bits per pair and leading coefficient, truncated 2.76024129279 0.51754524239
+Bits per pair and leading coefficient, truncated 2.82030885346 0.52880791002
+```
+
+For the first line, the [proof](../damping/comparison.md) and
+[attainment](../damping/tight.md) cover arbitrary bank size.
+The second line uses a larger operation class. Inferring that
+either number is an optimum for unrestricted LOCC would go
+beyond the calculations. No simulation of an infinite sequence
+of quantum operations is part of the checks.
 
 ## Reading the output
 

@@ -151,3 +151,9 @@ regroupings after a first receiver operation. If a later receiver
 action depends on the earlier group's quantum label, it can no
 longer be folded into an Alice message. The proof isolates that
 specific failure.
+
+The [later proof for repeated local decisions](ordered.md)
+allows arbitrarily many returns to these pairs when the
+receiver's final effects are flat. For a particular first
+bit, [a different proof](comparison.md) allows arbitrary
+diagonal weights and collective actions across pairs.

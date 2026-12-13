@@ -27,7 +27,7 @@ versions used in the comparisons.
 
 ## Results on amplitude damping
 
-**13 December 2026 UTC.** This edition extends the [corrected first
+**13 December 2026 UTC.** The first damping edition extends the [corrected first
 edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/24f5e3de7236315709a61619f375e76f0fbedcec).
 Its results on optimized channel inputs and the two direct
 half-survival certificates are unchanged. The scope of
@@ -96,6 +96,78 @@ our proof, without claiming every way of attaining capacity
 must use it. The earlier [rendering correction](#rendering-correction)
 is preserved. The [AI account](AI-ASSISTANCE.md) gives the review
 and attribution limits.
+
+## Returning to the same signals
+
+**13 December 2026 UTC, second damping edition.** This revision
+extends [the first damping results](https://github.com/chris-hadad/two-way-quantum-communication/commit/a069c73aa86236ec7bb0b4f2c9face7de10f8018).
+The earlier scientific programs, data and main proof are
+unchanged. The new work asks whether the receiver can gain by
+measuring again after a reply. Chris chose the physical goal and
+directed the sustained work and verification. The mathematical
+research and software below were developed by Codex.
+
+**Local decisions.** The [new interaction](damping/halves.md)
+and a separate reconstruction agree on the rank probabilities.
+The fresh researcher checked a matrix element that would vanish
+if the two half bits were read individually. A second investigator
+searched for a better joint measurement. Another developed the
+idea of testing the order of messages on pairs of independently
+sampled local labels. The main investigation gave different
+thresholds to the two parties and checked the resulting
+[finite inequality](damping/ordered.md) across all support sizes.
+The recursion and a separate enumeration of about a million
+matrices share the written reduction. The fresh flat-effect
+investigation confirmed a one-message obstruction and explained
+the difficulty with later messages. It did not reproduce
+the unrestricted-depth result. Another fresh derivation recovered
+a complete product list above the target, which tests the scope
+of the ordering argument.
+
+**After one bit.** A different fresh calculation using random
+matchings and an analysis using the lost sites gave the same
+bound for the next receiver measurement with split input words.
+A second reconstruction using a new conditional draw found a
+weaker bound below three rails on an arbitrary bank. The
+[matrix proof](damping/comparison.md) treats these cases together.
+A fresh coding argument and the [subsampling proof](damping/tight.md)
+recover the same exact diagonal rate with different drawings of
+codewords. The [global non-entangling comparison](damping/preserving.md)
+uses the support calculation from that fresh argument.
+
+**The decoder.** Two separate derivations obtained the same
+[PPT effects](damping/ppt.md), including essential negative
+entries outside the physical input. One converse used linear
+inequalities on symmetric matrix elements. The version here
+uses two explicit comparison matrices and gives the full
+exponent. A further fresh calculation found the same endpoint
+under the [sign and support restrictions](damping/signs.md)
+and the optimal perfect rank for those restrictions. The main
+investigation computed the intervening rank-six overlap and
+optimized the family for the exponent. The checks retain the
+distinction between having signs available and actually
+recovering a higher rate.
+
+**Limits.** The [new tests](checks/README.md#feedback-and-decoding)
+include counterexamples to two tempting extensions. The
+unequal-weight branch defeats an inequality, with no operational
+gain established. A local operation can produce the relevant
+negative sign while the physical overlap vanishes. The rate
+claims concern the stated input and operation model. The full
+two-way amplitude-damping channel with local operations and
+classical communication remains open.
+
+**Review.** An internal scientific reader found two mistakes
+in auxiliary arguments. A logarithmic ratio was inverted in
+a separate attempt to bound unequal weights. Using the correct
+ratio requires a convexity argument. That attempt did not give
+an independent proof of the bound for repeated measurements.
+Another derivation used log rank as the entanglement of every
+pure output. That is the right value for the maximally entangled
+outputs constructed here. In general the entropy of the squared
+Schmidt coefficients can be smaller. The corrected scope and
+derivative comparison passed confirmation. Neither error enters
+the rate arguments in these chapters.
 
 ## Corrections and rejected claims
 
@@ -167,7 +239,7 @@ and numerical results are unchanged.
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-13 December 2026 UTC edition. Include the repository name
+13 December 2026 UTC, second damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

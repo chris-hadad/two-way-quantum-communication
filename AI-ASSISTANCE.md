@@ -76,6 +76,25 @@ A separate reader examined the public edition. These are all
 internal AI checks. The original question of what ordinary
 separated laboratories can achieve remains open for this channel.
 
+## Returning to a pair
+
+In the next [feedback study](PROVENANCE.md#returning-to-the-same-signals),
+the main Codex investigation and two separate GPT-6.3 Astra
+researchers developed and tested local constructions and bounds.
+Eight fresh contexts in that model family received physical
+inputs and questions. They worked without the proposed solutions
+or checkers. Some recovered exact rates and matrices, others
+reached narrower conclusions. In particular the fresh attempt at
+the unrestricted sequence of flat receiver decisions stopped
+at a weaker bound. The numerical certificate for that theorem
+uses two programs by the same investigator.
+
+The integrated science and this edition have separate internal
+reviews. No human referee or laboratory implementation is
+claimed. The distinction between local operations, a complete
+list of product operators and a channel subject to a partial
+transpose condition is central to interpreting these results.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

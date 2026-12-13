@@ -8,7 +8,31 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## New results on amplitude damping
+## New results on feedback after a loss
+
+If only two excitations reach the receiver, can a second measurement
+after a reply recover more entanglement? In the [paired experiment](damping/halves.md),
+we bound **any number of exchanges** followed by reverse hashing.
+On each credited refined branch, the receiver's accumulated
+measurement effect must be a scalar times the projector onto
+a subset of the original survivor positions. This requires a
+diagonal effect in that basis. The [bound](damping/ordered.md)
+falls below the yield needed to beat a simple three-site code
+at high loss.
+
+One public bit gives a sharper test. With a larger class of
+operations called PPT, a decoder can reach a six-dimensional
+maximally entangled target perfectly. If the decoder's fidelity
+effect vanishes on all impossible **site-basis pairs**, the
+best overlap falls to **107/108**. A pair is impossible when a
+surviving site was never occupied. The same limit applies if
+every matrix entry between two such impossible pairs has
+nonnegative real part. The difference persists in the
+[rates over many pairs](damping/signs.md). The exact
+rate with ordinary local operations remains open.
+[What changed and what was checked](PROVENANCE.md#returning-to-the-same-signals)
+
+## The full amplitude-damping channel
 
 How much does it matter that the laboratories must make their
 decisions locally? For a relaxing qubit we obtain the
@@ -61,7 +85,8 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 * Can a shared clock frequency leave a residual correlation after the [common rotations cancel](proof/finite.md#the-absolute-rotations-cancel)? Check the returned auxiliary registers as well as the signal.
 * Does [replacing calls from last to first](proof/conversion.md#one-threshold-and-the-last-to-first-argument) preserve the ideal reference and the promised input on every replacement?
 * Can a receiver with measurements spanning many surviving excitations beat the [high-loss bound for small blocks](damping/vacuum.md)? The [finite test](damping/README.md#how-narrow-is-that-finite-test) has a very narrow useful range.
-* Can a receiver gain by [returning to the same pair](damping/stream.md#what-a-revisit-must-change) after Alice's response? A complete list of product projections can cross the threshold, but their order of execution matters.
+* Can a receiver use [unequal weights on the same pair](damping/ordered.md#which-nonuniformity-can-change-the-comparison) to escape the bound after feedback? A single favorable branch is insufficient.
+* Can the two laboratories achieve [perfect rank six](damping/signs.md#perfect-targets-and-the-fluctuation-scale) after the first bit with local decisions alone? A negative entry on an impossible input is necessary but does not by itself give a useful decoder.
 * Does the [separable construction](damping/sector.md#select-distinct-words-without-overspending-any-profile) leave room to complete every impossible input? Try the [short check](checks/sectors.py) before testing larger examples.
 
 To report a discrepancy, open a GitHub issue with the revision, chapter and equation or the command, expected result and actual output. A small example or a reference to earlier work is especially useful.

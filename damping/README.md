@@ -82,9 +82,59 @@ $`16\log_2(3)/9\approx2.8177111124`$ ebits, including the failures.
   [joint continuation bound](continuation.md) stays below the
   threshold even with unrestricted later distillation.
 
-A receiver can still change basis, use several rounds on the
-same pair, or work on larger groups. No positive result for these
-possibilities is assumed.
+* [Repeated local decisions](ordered.md) give less than
+  2.816061 bits when Bob's **accumulated** effect on each
+  credited refined branch is a scalar times the diagonal projector
+  onto a subset of the original survivor cells. The final score
+  is positive reverse coherent information.
+  Alice can process both blocks jointly. Each lab may respond
+  as many times as needed. The proof also allows returns to
+  earlier pairs in a stream when Bob keeps the pairs separate.
+
+### What can one public bit change?
+
+Divide each block into halves of four, keeping triples that
+meet both halves by a complete relabeling measurement. Bob reports
+whether his two surviving sites have matching half bits. He
+keeps both positions coherent. The [worked example](halves.md)
+follows a reply through a second measurement. Doing the simple
+thing and processing the original successes separately gives
+about 2.77995 bits per pair. The high-loss target is higher.
+
+Now fix that public bit measurement and vary the decoder. Each
+number below is an exact asymptotic optimum in the stated model,
+shown rounded in ebits per pair. All four rows use the same input.
+
+| What the decoder may do | Rate |
+| --- | ---: |
+| [Diagonal product filters and reverse hashing](tight.md), with no requirement that the filters be chosen locally in sequence | 2.760241293 |
+| [PPT with a restriction on the fidelity effect](signs.md) in the original site basis, as defined below | 2.760241293 |
+| [Unrestricted PPT operations](ppt.md) | 2.820308853 |
+| [One global channel preserving separable states](preserving.md), without an extension requirement | 2.821151058 |
+
+For the second row, a site-basis pair lists the occupied sites
+and the survivors. It is compatible if both survivors were
+occupied on their respective axes. Allow the fidelity effect to
+act on the **entire span of compatible pairs**, requiring it to
+vanish on the other pairs. This span is larger than the range
+of the input density matrix. Alternatively, allow action on the
+other pairs too, but require nonnegative real part **entry by
+entry** between any two incompatible pairs in that basis.
+
+The first [upper bound](comparison.md) even allows arbitrary
+initial sender filters and a joint receiver effect across many
+pairs. Its matching construction uses the displayed uniform
+split preparation. The first two rows give the same number through
+different arguments. Neither is a claim about the unrestricted
+local rate. The last row uses a different meaning of preserving
+separability from a list of product operators.
+
+The key diagnostic is [a rank-six target on one pair](signs.md#perfect-targets-and-the-fluctuation-scale).
+When testing the proposed PPT solution, try dropping the
+terms on impossible inputs. Nothing in the input state changes,
+but the resulting decoder fails its partial-transpose test.
+The [replay](../checks/README.md#feedback-and-decoding) checks
+that failure alongside the exact bounds.
 
 ## An example with twelve sites
 

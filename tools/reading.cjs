@@ -31,6 +31,13 @@ const chapters = [
   ['stream', 'damping/stream.md', 'Groups chosen by feedback'],
   ['palette', 'damping/palette.md', 'The cost of an ambiguous color'],
   ['continuation', 'damping/continuation.md', 'After nine or more colors'],
+  ['halves', 'damping/halves.md', 'A second measurement on the same pair'],
+  ['ordered', 'damping/ordered.md', 'Any number of local decisions'],
+  ['comparison', 'damping/comparison.md', 'A bound using the lost sites'],
+  ['tight', 'damping/tight.md', 'An exact diagonal rate'],
+  ['ppt', 'damping/ppt.md', 'A higher rate with PPT operations'],
+  ['signs', 'damping/signs.md', 'Why impossible inputs matter'],
+  ['preserving', 'damping/preserving.md', 'A global non-entangling decoder'],
   ['checks', 'checks/README.md', 'Reproduction'],
   ['references', 'REFERENCES.md', 'Prior work'],
   ['contributions', 'AI-ASSISTANCE.md', 'Human and AI contributions'],
@@ -45,6 +52,7 @@ const numbers = [];
 const dampingNumbers = new Map(Object.entries({
   vacuum: 6, exponent: 6, strip: 1, finite: 2, information: 1, soft: 8,
   stream: 1, palette: 3, continuation: 3,
+  ordered: 6, comparison: 3, tight: 3, ppt: 4, signs: 1,
 }).map(([name, count]) => ['damping/' + name + '.md', {count, seen: []}]));
 const counts = { inline: 0, display: 0 };
 const escape = md.utils.escapeHtml;

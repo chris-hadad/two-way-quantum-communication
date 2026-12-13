@@ -140,6 +140,35 @@ papers and their figures are not redistributed.
   uses two amplitude-damping sectors and bounds overlap at a given
   target rank even in the closure of LOCC.
 
+## Feedback and decoding
+
+* [Chitambar et al., v2](https://arxiv.org/abs/1210.4583)
+  describe LOCC instruments and distinguish finite protocols
+  from their closure. [Liu, Cuff and Verdú, v3, Definitions
+  5–6](https://arxiv.org/pdf/1601.00899#page=8) use separate
+  concavity for interactive secret key generation. In [our
+  calculation](damping/ordered.md) the two laws describe local
+  labels sampled independently in the proof. Conditioning on
+  incidence recovers the relevant quantum probabilities.
+* [Rains, Theorem 3.1](https://arxiv.org/pdf/quant-ph/0008047)
+  gives the one-shot PPT test. [Lami, v2, Theorem 1](https://arxiv.org/pdf/2610.12454v2)
+  and the absolute-value variant give a regularized measurement
+  formulation. We use a pair of orthogonal effects and an
+  explicit comparison on the [measured state](damping/ppt.md).
+  The [sign restriction](damping/signs.md) concerns the whole
+  pulled-back test in the stated basis.
+* [Brandão and Datta, v2, Theorem 1](https://arxiv.org/pdf/0905.2673)
+  and [Regula, Fang, Wang and Gu, v2, Lemma 13](https://arxiv.org/pdf/1906.01648v2#page=9)
+  discuss the non-entangling test. [Chitambar et al.,
+  v2](https://arxiv.org/abs/1711.03835) show why a tensor
+  product of such channels needs care. Our [global
+  comparison](damping/preserving.md) proves the product overlap
+  bound directly, applying one channel to the whole bank.
+  [Lami and Regula, v2](https://arxiv.org/abs/2307.11008)
+  impose a further dual restriction. [Lin, Li and Fang,
+  v3](https://arxiv.org/abs/2601.10190) treat universal
+  distillation and exponents for several free operation classes.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation

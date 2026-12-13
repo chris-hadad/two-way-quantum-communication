@@ -27,6 +27,12 @@ PINS = {
     "pool.py": "fd5f34927863f17902051e52c478bdf5248e4e08d798e1b82573ab7911766d87",
     "soft.py": "895ce4169f311e2153f6c7bc6bcb65c7b7f276872b7ba50479c5e820a08cb9f4",
     "palette.py": "57f0f851f9ad60973f09a2f76e6cd145b1e4e7b356b1e31573553a46e806121b",
+    "halves.py": "e70782b37566a3ef2a7349b72011346be8e97cc9ed097960abc576491d86fcf3",
+    "ordered.py": "cc7d6fd5b50aca79b45124dc3942717046e1b450f6e5b2d04c9c33d0fade744c",
+    "contrary.py": "38a95b2d379d9cd12bd14bce6fe6d15b75df92f0c72be0e9cc57a751bdb7b26a",
+    "comparison.py": "4e73d914fd8df31dab41e0f3db7bb20a3da09ba2e3fa3e644585d103a42d28d5",
+    "blocks.py": "659c94874f2f88fea538f62347eec9a75b783ec9220fecf58b133c674e72d163",
+    "signs.py": "d54bffb6b2a16a9c865040bffcf55057dd2d2bb7bf6da628836e8a8eebf36ec4",
 }
 THREADS = dict.fromkeys(
     (
@@ -59,6 +65,8 @@ def replay():
             in (
                 "certify.py", "ceiling.py", "eight.py", "histories.py", "parity.py",
                 "sectors.py", "finite.py", "pool.py", "soft.py", "palette.py",
+                "halves.py", "ordered.py", "contrary.py", "comparison.py",
+                "blocks.py", "signs.py",
             )
             else "-BE"
         )
