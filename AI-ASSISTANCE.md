@@ -1,6 +1,6 @@
 # How this research was made
 
-**12 December 2026 · First edition.** Chris Hadad directs this
+**Updated 13 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -56,6 +56,25 @@ share a mistaken assumption. These are internal checks. No outside
 specialist review, independent experimental realization, proof
 assistant certification or literature priority certification is
 claimed.
+
+## The amplitude-damping update
+
+The [new calculations](PROVENANCE.md#results-on-amplitude-damping)
+were developed in Codex using GPT-6.3 Astra. Separate contexts
+investigated constructions and bounds. Six fresh mathematical
+attempts addressed the paired states, general separable distillation,
+the strong converse, the small Bell pair, receiver partitions
+and nonuniform weights. They received physical rules and questions,
+without the proposed answers or programs. The resulting derivations
+were then compared. Some suggested new problems for the main
+investigator. Several bounds differ in their constants.
+The public chapters give the selected proofs and reproducible
+checks, including two routes to the exponent.
+
+A different Astra context reviewed the integrated science.
+A separate reader examined the public edition. These are all
+internal AI checks. The original question of what ordinary
+separated laboratories can achieve remains open for this channel.
 
 ## What changed under scrutiny
 

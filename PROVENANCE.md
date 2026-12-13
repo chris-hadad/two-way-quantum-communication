@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**First edition · 12 December 2026.** These results were developed
+**Updated 13 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -24,6 +24,78 @@ versions used in the comparisons.
 **[Coherent parity](damping/parity.md).** An Astra investigator found a way to announce which group suffered a loss without reading the original occupation. The construction includes a guess whose failure still leaves an entangled state. A fresh Astra context received the physical rules without predicted rates. It counted the surviving sender labels directly, reconstructed the contributions of both guess outcomes and supplied an independent small integer comparison. The full policy was checked separately, once by counting lost sites and again by counting surviving sites.
 
 **[High loss](damping/vacuum.md).** The main Codex investigation kept the vacuum in the measurement and derived a uniform restriction on receiver effects and reverse hashing. A separate Astra context received the channel, admissible class and the coefficient to test. It derived the same coefficient. The proof here combines its trial distribution for appreciable vacuum weight with the first calculation for small weights. Both arguments use the same completeness condition and entropy reduction.
+
+## Results on amplitude damping
+
+**13 December 2026 UTC.** This edition extends the [corrected first
+edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/24f5e3de7236315709a61619f375e76f0fbedcec).
+Its results on optimized channel inputs and the two direct
+half-survival certificates are unchanged. The scope of
+the new results is in the [amplitude-damping guide](damping/README.md).
+
+**Physical test.** Chris chose the channel and physical objective.
+Codex compared genuinely joint operations with independent
+processing of announced successes. An Astra researcher found a
+complete separable operation on two blocks. A fresh context
+independently reached the same value with different graphs. The
+difference between a list of product operators and a sequence of
+local decisions motivated the rest of the investigation. The
+[paired example](damping/pool.md) includes an unsuccessful attempt
+to hide a choice of partitions.
+
+**Operational rates.** The main Astra investigation developed
+[the separable protocol](damping/sector.md) using a random number
+of common positions and checked every type of incompatible input.
+A fresh Astra reconstruction used a matrix on subsets, its stochastic
+square root and rounding without repeated words. It reached the same
+asymptotic rate. A further independent derivation recovered the
+one-shot PPT test and [bounded the projected adaptive
+amplitude](damping/strip.md). Its exponent agrees with the
+[count-history calculation](damping/exponent.md). Both proofs
+use the same physical channel and the same overlap criterion.
+
+**The finite distinction.** The separate all-count reconstruction
+also found a restriction on exact local distillation. Codex reduced
+it to [two one-survivor sectors](damping/finite.md) and derived an
+explicit error floor. A fresh reader given these states recovered
+both the exact SEP conversion and a smaller positive lower bound on
+LOCC error using the transported local Schmidt line. The calculations
+share a common-phase ensemble and a cut at the first substantial
+change in a local effect. No asymptotic separation follows.
+
+**Which messages matter.** Separate researchers tried joint cell
+assignments and a bound from the order of measurement. The main
+investigation used [weighted substitutions](damping/palette.md)
+and [information still available](damping/information.md) to price
+arbitrary further distillation after a partition. A fresh reader
+with the same physical question recovered the nine-group restriction
+by counting missing row and column incidences. This led to further
+work on overlapping measurements. The [posterior proof](damping/soft.md)
+and a separate fresh derivation both charge the lost mutual
+information, including the discarded branches. They obtain
+respective lower bounds of 0.009 and 0.0089 nats on the information
+lost per pair. Either suffices to exclude a gain in this procedure.
+Only the first argument is needed here. [Extensions](damping/stream.md)
+use that argument.
+
+**Verification limits and repairs.** The primary proofs and
+[programs](checks/README.md#additional-damping-checks) were examined
+in a separate internal domain review. In a boundary test a lower
+endpoint had been used to claim a divergence was below a cutoff.
+The repaired check uses the upper endpoint and confirms why the
+five-site screen stops at eight successes. In an earlier numerical
+trial, subtracting two nearly equal numbers made an exponent
+identity miss the tolerance. The check now retains the small
+complement from its defining expression. Neither adjustment changes
+an asserted rate. The public review also caught a downward
+rounding in a displayed upper bound. We now certify the last
+decimal of each printed upper limit in those two checks. We
+specified the guaranteed rank used in the paired comparison
+and clarified that restoring a coherent label is a step in
+our proof, without claiming every way of attaining capacity
+must use it. The earlier [rendering correction](#rendering-correction)
+is preserved. The [AI account](AI-ASSISTANCE.md) gives the review
+and attribution limits.
 
 ## Corrections and rejected claims
 
@@ -83,7 +155,7 @@ an italic N. The original
 [reading copy](https://raw.githubusercontent.com/chris-hadad/two-way-quantum-communication/31374b4c64097435e72a1875c3fb8b6874cb4149/reading.html)
 displayed the equations correctly when saved and opened locally.
 
-This revision uses explicit upright operators, spaces the
+The rendering revision uses explicit upright operators, spaces the
 inequality in the summation limit and places equation numbers
 in ordinary text within the math. It uses explicit mathematical
 letters, including 𝒩 for the channel. The reading-copy builder
@@ -95,7 +167,7 @@ and numerical results are unchanged.
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-12 December 2026 edition. Include the repository name
+13 December 2026 UTC edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

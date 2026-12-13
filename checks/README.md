@@ -47,6 +47,30 @@ the analytic tail of the four-rotation enclosure and the general
 partition bound. [Conversion](../proof/conversion.md),
 [four rotations](../proof/tangent.md), [damping](../damping/README.md)
 
+## Additional damping checks
+
+From the repository root each command below can also be run
+separately. Only the exponent experiment here needs NumPy. As
+with the first calculations, run with Python assertions enabled.
+
+| Check | Reproduction and limit |
+| --- | --- |
+| [Count sectors](sectors.py) | `python3 -BS checks/sectors.py` checks exact mismatch weights through 25 sites, builds two small separable instruments and tests 13,275 rows after partial transpose. The uniform-code fault gives load $`4/3`$ on a forbidden pair. [Proof](../damping/sector.md) |
+| [Adaptive overlap](exponent.py) | `python3 -B checks/exponent.py` compares 520 dual identities, a two-use experiment with actual feedback and a three-phase completion. Matrix and scalar tolerance is $`3\cdot10^{-11}`$ absolute. The 252-call bound is exact. [Exponent](../damping/exponent.md) |
+| [Bell conversion](finite.py) | `python3 -BS checks/finite.py` verifies 108 product leaves on all 144 input columns, the 18 loss records, the disjointness eigenvalues and the rational gap constant. The uniform LOCC bound requires [the proof](../damping/finite.md). |
+| [Pair rates](pool.py) | `python3 -BS checks/pool.py` reconstructs 28,224 paired histories and two smaller comparisons. It scores the hidden switch with all messages and failures. [Rates](../damping/pool.md) |
+| [One receiver message](soft.py) | `python3 -BS checks/soft.py` encloses the scalar signs for the [posterior bound](../damping/soft.md) and [stream extension](../damping/stream.md). A 169,344-history fixture exercises a real negative branch and checks the entropy chain within $`2\cdot10^{-10}`$. |
+| [Receiver partitions](palette.py) | `python3 -BS checks/palette.py` bounds 79,403 sorted size profiles and checks the assignment condition on all color triples. [Grid proof](../damping/palette.md) and [unrestricted continuation](../damping/continuation.md) |
+
+The log enclosures use the odd series for twice the inverse
+hyperbolic tangent after reduction by powers of two. The argument
+has magnitude at most $`1/3`$. The omitted tail starting at degree
+51 is bounded by $`2z^{51}/(51(1-z^2))`$ for nonnegative $`z`$.
+The exact signs and rational checks apply to the indicated
+inequalities. The analytic proofs establish the asymptotic
+statements, including uniformity over the number of rounds in
+the finite Bell example.
+
 ## Reading the output
 
 The replay finishes with `All checks passed.` Trace error is the full trace
@@ -89,8 +113,8 @@ rotations. With the analytic tail below `0.0000003`, the squared
 distance is below `0.00006` and the ideal full trace error is below
 `0.0155`. [Enclosure](enclose.py), [tail and trace bound](../proof/tangent.md)
 
-The final line before the success message starts with
-`Parity certificate` and must give the integer ratio
+The line beginning with
+`Parity certificate` must give the integer ratio
 
 ```text
 3442697943788660178497611000192822172070033692 / 11239575580059434063334002009414774199014129664
@@ -101,6 +125,16 @@ calculations read the same cut data. The second one reoptimizes
 the smaller states and adds coherent actions. The
 [matched baseline](../damping/parity.md#checking-the-number) switches
 off those actions while retaining the same reoptimization.
+
+Three additional lines confirm the finite comparison, the
+exponential test and the analytic bound. The displayed upper
+limits round outward, as verified by rational comparisons.
+
+```text
+Centered singular gap 1 overlap deficit 1/220500
+252 calls, target 126 Bell pairs: overlap at most 0.000598950713
+Soft upper in bits per pair 2.817090743190 slope 0.528204514349
+```
 
 ## Adverse controls
 

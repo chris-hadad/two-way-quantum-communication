@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check through 12 December 2026.** This is a reading
+**Literature check updated 13 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. The recent preprints
 are identified by version. Our comparison is limited to the material
 we could examine. A search cannot certify priority. The arguments,
@@ -95,8 +95,8 @@ papers and their figures are not redistributed.
   additive relative entropy of entanglement and the upper curve.
   [The phase-covariant extension, 1 December, v1](https://arxiv.org/html/2612.01368v1)
   also concerns regularized relative entropy. That quantity is an
-  upper comparison. Attaining its value by distillation is a separate
-  question.
+  upper comparison. The [new operational results](damping/sector.md) give attainment
+  for damping under SEP and PPT assistance. LOCC is still open.
 * [Pirandola, 25 September, v1](https://arxiv.org/abs/2609.31609)
   gives series for other capacities and analytical bounds on assisted
   rates. We also checked [the 25 September Zenodo edition](https://zenodo.org/records/22964748).
@@ -108,6 +108,38 @@ papers and their figures are not redistributed.
   give examples where a related converse is strict. For the broader
   open question see [Open Quantum Problems, C13](https://open-quantum-problems.vercel.app/p/C13).
 
+## Strong converses and operation classes
+
+* [Pirandola, v1, Appendices B–E](https://arxiv.org/html/2611.29650v1#A2)
+  gives the exact simulation on fixed input weight, the phase
+  comparison, the replica argument for an adaptive experiment
+  and the upper curve. We keep the full sequence of probabilities
+  and bound the overlap on each one. The [second proof](damping/strip.md)
+  interpolates the Kraus operators directly.
+* [Rains, v2, Theorem 3.1](https://arxiv.org/pdf/quant-ph/0008047)
+  gives the PPT distillation test used in [the sector proof](damping/sector.md#exact-ppt-overlap).
+  [Lami, v2, 3 December 2026](https://arxiv.org/pdf/2610.12454v2)
+  uses three-lines interpolation for PPT state distillation,
+  including strong converse bounds. [Barber and Pirandola, v2](https://arxiv.org/html/2610.26783v2)
+  give exact PPT-assisted capacities for bosonic Gaussian channels
+  and use photon-sector estimates. Our states have qubit occupations
+  and an explicit test on each finite sector. The [separable
+  construction](damping/sector.md#a-separable-protocol-with-less-than-one-ebit-of-loss)
+  needs an additional argument about every incompatible pair.
+* [Oohama, Theorem 4, page 3](https://arxiv.org/pdf/1701.06545)
+  records the Dueck–Körner formula for the classical strong
+  converse exponent. For the binary Z-channel a zero input can
+  only give a zero output. Substitution gives [the same exponent](damping/exponent.md#result)
+  after converting units. The quantum proof does not assume the
+  classical theorem or a classical reduction of the input.
+* [Chitambar and Duan, v2, Theorem 2](https://arxiv.org/pdf/0811.3739)
+  already distinguish mixed-to-pure transformations by SEP and LOCC
+  in three local dimensions. [Childs, Leung, Mančinska and Ozols](https://arxiv.org/pdf/1206.5822)
+  bound discrimination error by examining an intermediate stage
+  of an LOCC protocol. Our [finite separation](damping/finite.md)
+  uses two amplitude-damping sectors and bounds overlap at a given
+  target rank even in the closure of LOCC.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation
@@ -116,7 +148,9 @@ channel continuity, small rotations, dilution, weight encodings,
 loss sectors and assisted damping rates. We followed primary
 papers and relevant journal links, checked the [QIP list](https://qipconference.org/2027/accepted-papers/)
 and [ISIT recent results](https://2026.ieee-isit.org/recent-results-session),
-and searched public repositories and deposits. Indexes, especially
+and searched public repositories and deposits. The new comparison
+adds assisted qubit capacity, exponential converses, mixed-to-pure
+conversion, separable and PPT distillation, and LOCC approximation. Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this
 date remain outside the check. Please identify a close antecedent

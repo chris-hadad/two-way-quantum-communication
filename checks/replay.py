@@ -21,6 +21,12 @@ PINS = {
     "eight.py": "5aded2b2da64c67ba5e08ec1bbb16d79d081a2b5549bae86a4b4b35418f1a47a",
     "histories.py": "73f541e7abad32e82f64a38202a39e59e18753f60d72fdc9e3eaefb7cc5e54b4",
     "parity.py": "edf66c8c5ad3cf259a19308c4b6ac19ee074667afbc0e259bca96703d72ee559",
+    "sectors.py": "2916e50b23fde841f62ea19eacc3391795c25fd6c6eb0a32246a93de30cc6395",
+    "finite.py": "29305f56be8bcf8488d9dd510959dc2109e33d3aee40d7db6d52e2e0f2cc3e52",
+    "exponent.py": "5bdafe0f964bf26cdbf0ea63bcd37c1521dc73e039881c1cd42c0b7e14106f99",
+    "pool.py": "fd5f34927863f17902051e52c478bdf5248e4e08d798e1b82573ab7911766d87",
+    "soft.py": "895ce4169f311e2153f6c7bc6bcb65c7b7f276872b7ba50479c5e820a08cb9f4",
+    "palette.py": "57f0f851f9ad60973f09a2f76e6cd145b1e4e7b356b1e31573553a46e806121b",
 }
 THREADS = dict.fromkeys(
     (
@@ -50,7 +56,10 @@ def replay():
         flags = (
             "-BES"
             if name
-            in ("certify.py", "ceiling.py", "eight.py", "histories.py", "parity.py")
+            in (
+                "certify.py", "ceiling.py", "eight.py", "histories.py", "parity.py",
+                "sectors.py", "finite.py", "pool.py", "soft.py", "palette.py",
+            )
             else "-BE"
         )
         subprocess.run([sys.executable, flags, name], cwd=checks, env=env, check=True)

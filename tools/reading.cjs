@@ -21,6 +21,16 @@ const chapters = [
   ['cuts', 'damping/partitions.md', 'What the cuts can achieve'],
   ['parity', 'damping/parity.md', 'Keeping two counts coherent'],
   ['vacuum', 'damping/vacuum.md', 'The high-loss obstruction'],
+  ['sector', 'damping/sector.md', 'What separable operations can achieve'],
+  ['exponent', 'damping/exponent.md', 'The strong converse and its exponent'],
+  ['strip', 'damping/strip.md', 'A direct interpolation and high rates'],
+  ['separation', 'damping/finite.md', 'A Bell pair that separates the models'],
+  ['paired', 'damping/pool.md', 'Two rare successes, one joint test'],
+  ['information', 'damping/information.md', 'How much information is left?'],
+  ['soft', 'damping/soft.md', 'One receiver message'],
+  ['stream', 'damping/stream.md', 'Groups chosen by feedback'],
+  ['palette', 'damping/palette.md', 'The cost of an ambiguous color'],
+  ['continuation', 'damping/continuation.md', 'After nine or more colors'],
   ['checks', 'checks/README.md', 'Reproduction'],
   ['references', 'REFERENCES.md', 'Prior work'],
   ['contributions', 'AI-ASSISTANCE.md', 'Human and AI contributions'],
@@ -32,7 +42,10 @@ const contents = new Set(['top', 'contents']);
 const destinations = new Set();
 const programs = new Map();
 const numbers = [];
-const dampingNumbers = [];
+const dampingNumbers = new Map(Object.entries({
+  vacuum: 6, exponent: 6, strip: 1, finite: 2, information: 1, soft: 8,
+  stream: 1, palette: 3, continuation: 3,
+}).map(([name, count]) => ['damping/' + name + '.md', {count, seen: []}]));
 const counts = { inline: 0, display: 0 };
 const escape = md.utils.escapeHtml;
 const number = i => i > 0 && i < 10 ? '0' + i : '·';
@@ -56,7 +69,7 @@ function convert(tex, display, env) {
   // Keep the same number beside the formula in the offline layout.
   const tag = display && tex.match(/\\quad\\text\{\((\d+)\)\}\s*$/);
   if (tag && env.file.startsWith('proof/')) numbers.push(tag[1]);
-  if (tag && env.file === 'damping/vacuum.md') dampingNumbers.push(tag[1]);
+  if (tag && env.file.startsWith('damping/')) dampingNumbers.get(env.file).seen.push(tag[1]);
   const raw = (tag ? tex.slice(0, tag.index) : tex).trim();
   let mml = env.mj.tex2mml(raw, { display });
   if (/<merror|data-mjx-error|<mlabeledtr|<annotation/.test(mml)) {
@@ -154,8 +167,10 @@ function render(mj) {
   if (numbers.join(',') !== Array.from({ length: 23 }, (_, i) => i + 1).join(',')) {
     throw Error('Main equation sequence ' + numbers);
   }
-  if (dampingNumbers.join(',') !== '1,2,3,4,5,6') {
-    throw Error('Damping equation sequence ' + dampingNumbers);
+  for (const [file, {count, seen}] of dampingNumbers) {
+    if (seen.join(',') !== Array.from({ length: count }, (_, i) => i+1).join(',')) {
+      throw Error(file + ' equation sequence ' + seen);
+    }
   }
   const css = fs.readFileSync(path.join(__dirname, 'reading.css'), 'utf8');
   const html = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8')

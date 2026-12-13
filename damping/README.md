@@ -13,7 +13,7 @@ Alice and Bob may exchange classical messages in both directions.
 The rate counts ebits per use of this channel, averaging over
 every branch. There is no shared entanglement initially.
 
-## Two different questions
+## Two regimes of survival
 
 **When half the excitations survive**, a [coherent parity
 protocol](parity.md) gives more than **0.3063014185 ebits per use**.
@@ -30,6 +30,61 @@ $`1/(e\ln2)=0.5307378454\ldots`$. We prove that three rails are
 sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
+
+## What additional coordination would buy
+
+Three rules for the same physical channel give a useful comparison.
+
+* **LOCC** lets Alice and Bob make local quantum operations and
+  exchange classical messages, including feedback. This is the
+  original problem.
+* **Separable operations (SEP)** specify an entire list of product
+  Kraus operators with effects summing to the identity. Finding
+  such a list can be easier than implementing it through a sequence
+  of decisions by the two labs.
+* **PPT operations** here are channels that stay completely positive
+  when conjugated by the partial transpose on Bob's input and output.
+  They include all separable operations.
+
+Define $`F`$ as the expectation of the projector on the target
+maximally entangled state, including failed branches. At survival
+$`0< v< 1`$ our arguments give the following results.
+
+| Question | What follows |
+| --- | --- |
+| How much can the larger classes extract? | Both have entanglement generation capacity $`\log_2(1+v(1-v)^{(1-v)/v})`$ ebits per call. [The count states](sector.md) · [Full rate](exponent.md#matching-the-exponent-with-sep) |
+| How quickly must $`F`$ fall above that rate? | We give a [finite bound and the exact exponent](exponent.md) for SEP and PPT. The bound applies to LOCC. [An alternative proof](strip.md) shows where LOCC attains that exponent. |
+| Must SEP and LOCC agree on a finite target? | [Two specific one-survivor blocks](finite.md) give $`F=1`$ under SEP and $`F\le1-1/220500`$ under LOCC for a Bell pair. The proof is uniform over the number of local rounds. |
+
+The upper curve is [Pirandola's](https://arxiv.org/html/2611.29650v1).
+The new constructions realize it under the two enlarged operation
+sets. Their limit at high loss has coefficient $`1/(e\ln2)`$.
+A finite separation at one rank does not show that the asymptotic
+LOCC capacity is smaller. These results and the following
+restrictions do not depend on the optimized-probe proof.
+
+## Where can a high-loss improvement still hide?
+
+Keep the blocks on which Bob sees exactly one excitation and
+process them together. This [paired experiment](pool.md) starts
+from two eight-site blocks with three original excitations each.
+To beat three rails the pair would have to yield more than
+$`16\log_2(3)/9\approx2.8177111124`$ ebits, including the failures.
+
+* [A single receiver message](soft.md) gives less than 2.817091 bits
+  with the specified final hashing, even with overlapping weights
+  and an Alice message before and after. The [stream proof](stream.md)
+  covers changing the next group by feedback.
+* [The information left](information.md) can rule out an entire
+  family before Bob chooses a measurement. If he projects onto
+  a partition, the [grid calculation](palette.md) counts compatible
+  alternatives. With nine or more nonempty groups, the
+  [joint continuation bound](continuation.md) stays below the
+  threshold even with unrestricted later distillation.
+
+A receiver can still change basis, use several rounds on the
+same pair, or work on larger groups. No positive result for these
+possibilities is assumed.
 
 ## An example with twelve sites
 
