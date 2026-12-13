@@ -31,6 +31,30 @@ sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
 
+## All counts, with one direction of messages afterward
+
+On uniform labels for every subset of a fixed size, Bob's
+count leaves a pure state of **three** registers. Complement
+Alice's original label and the three sets partition the
+sites. If the receiving lab holds at least as many sites
+as the environment, a coherent split of its set can simulate
+the environment's marginal including its correlations with
+the sender. If it holds fewer, the roles reverse.
+[This gives the exact one-way rates](direction.md#every-count-on-a-uniform-input).
+
+The [all-integer comparison](interval.md) identifies the
+four winners through half survival. At low survival the
+single-excitation three-site code remains optimal here all
+the way to $`2\ln(6/5)/\ln(12/5)`$. The two-excitation
+six-site code catches it there. At half survival four
+excitations on thirteen sites give the best rate in this
+family. The [two-way protocol](parity.md) beats every
+member by more than $`0.03191`$ ebits per use. These are
+operational statements about a specified choice of input
+and measurement, followed by arbitrarily large distillation
+in the allowed direction.
+
+
 ## What additional coordination would buy
 
 Three rules for the same physical channel give a useful comparison.
@@ -135,6 +159,34 @@ terms on impossible inputs. Nothing in the input state changes,
 but the resulting decoder fails its partial-transpose test.
 The [replay](../checks/README.md#feedback-and-decoding) checks
 that failure alongside the exact bounds.
+
+## How much can the labs keep?
+
+Here is a route through the new calculations. The common
+input is the measured pair just described. Each retained
+triple has two occupied sites in one half, called its
+majority half, and one in the other. Given the bit and
+Alice's two triples, the pair of survivor positions has
+four or five possibilities, called hits. Alice can report
+which count applies without disturbing the state. The
+more detailed loss pattern is still hidden. All costs
+below refer to operations **after** these reports.
+
+| Try this question | Result and boundary |
+| --- | --- |
+| Does it matter who speaks? | With [one direction only](direction.md#after-the-measured-bit), the rate is at most $`2/9`$ from Alice to Bob and $`2.557728`$ in reverse, in ebits per pair. A [two-way local decoder](local.md) reaches $`2.697689`$ rounded. The best pre-bit independent comparison here yields about $`2.77995`$. |
+| Can a useful decoder exploit a negative term? | [A local conversion](local.md#negative-target-entries-on-a-successful-conversion) has aggregate $`-5/9072`$ on impossible inputs and preserves the gain. An alternate completion has the same overlap and zero there. [Splitting rows](rows.md) already limits the entire later rate to below $`2.795`$ under the stated hypotheses. |
+| Can the larger classes always match each other? | [At seven](seven.md) SEP falls short of PPT by more than $`1/108864`$ in overlap. A strict gap holds for all ranks from $`7^n`$ through $`16^n-1`$ on $`n`$ measured pairs. Its size can depend on $`n`$. At [six](ranks.md) the exact restricted SEP overlap is about $`0.986330`$ if Bob's nonzero columns are orthogonal. The unrestricted SEP and LOCC rank-six optima are open. |
+| What must a winning local decoder do? | Bob must [merge many alternatives of the same word](coherence.md). Under [subexponential growth of the restricted Gram norms](sharpness.md), even SEP stops at $`2.760241293`$ rounded. At the high-loss target Alice must [send over 0.056 more bits per pair](weighted.md) by the final output. |
+| Why not simply learn which sites were lost? | [Resolving a hidden binary pattern](readout.md) already spends too much under the stated readout restrictions. [Linear parities](linear.md) and even [nonlinear one-way orientation messages](nonlinear.md) that recover it reliably leave at most $`8/3`$ bits per pair. [Feedback between checks](adaptive.md) raises that value in an experiment with SEP continuation. [The product code](packing.md) reaches the PPT rate on the resolved components. |
+
+The high-loss threshold here is about **2.817711** ebits
+per pair. It is reached in the larger PPT model. The
+smaller bounds apply to different restrictions. Combining
+those restrictions as if they exhausted all local protocols
+would leave a gap in the argument. [Checks, inputs and
+adverse cases](../checks/README.md#tests-after-the-count)
+
 
 ## An example with twelve sites
 

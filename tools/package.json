@@ -8,6 +8,6 @@
     "mathjax": "4.1.0"
   },
   "overrides": {
-    "@mathjax/mathjax-newcm-font": "4.1.0"
+    "@mathjax/mathjax-newcm-font": "4.1.3"
   }
 }

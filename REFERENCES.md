@@ -99,7 +99,7 @@ papers and their figures are not redistributed.
   for damping under SEP and PPT assistance. LOCC is still open.
 * [Pirandola, 25 September, v1](https://arxiv.org/abs/2609.31609)
   gives series for other capacities and analytical bounds on assisted
-  rates. We also checked [the 25 September Zenodo edition](https://zenodo.org/records/22964748).
+  rates. An earlier check used [the 25 September Zenodo edition](https://zenodo.org/records/22964748).
   Theorem IV.1, equation (26), bounds the two-way rates by optimized
   reverse coherent information from below and a balanced-squashing
   calculation from above. The November sector comparison improves
@@ -168,6 +168,38 @@ papers and their figures are not redistributed.
   impose a further dual restriction. [Lin, Li and Fang,
   v3](https://arxiv.org/abs/2601.10190) treat universal
   distillation and exponents for several free operation classes.
+
+## One-way protocols, parity checks and codes
+
+* [Leditzky, Datta and Smith, v4, Propositions 2.4 and 2.6
+  and Theorem 2.8](https://arxiv.org/pdf/1701.03081#page=7)
+  give one-way distillation results for degradable states
+  and bounds via decompositions. The [partition isometry](damping/direction.md)
+  applies these facts to all uniform count states. [Ahmed,
+  Smith and Wu, v1](https://arxiv.org/abs/2603.23417) study
+  further conditions in the absence of degradability.
+* [Bennett, DiVincenzo, Smolin and Wootters, v2](https://arxiv.org/pdf/quant-ph/9604024)
+  and [Vollbrecht and Verstraete, v2](https://arxiv.org/pdf/quant-ph/0404111)
+  are precedents for local parity readout, recurrence and
+  hashing. Here the posterior concerns the orientations of
+  occupied grids and actual survivors. Reading a loss type
+  can cost usable coherence. [Christandl and Ferrara, v3](https://arxiv.org/abs/1609.04696)
+  give related background on hidden systems and private states.
+* [Abawonse, Hązła and O'Donnell, Theorem 4](https://arxiv.org/pdf/2508.06940#page=5)
+  prove the linear code weight inequality used here in the
+  binary case. See also [Samorodnitsky and Sberlo, v2](https://arxiv.org/abs/2008.07236)
+  and [Erez, Ordentlich and Shamai](https://arxiv.org/pdf/2401.14710).
+  We include the argument for the chosen probabilities and
+  give a [separate inequality](damping/nonlinear.md) for
+  arbitrary posterior distributions.
+* [Biswas et al.](https://arxiv.org/abs/2212.10664) study
+  finite mixed-state transformations with separable operations.
+  [Zhu and Wang, v1](https://arxiv.org/abs/2608.12135)
+  discuss limitations of a proposed bound for exact PPT
+  distillation. Here we compare [separable and PPT maps](damping/seven.md)
+  on the same measured input for each finite bank. No
+  asymptotic separation is inferred from strict finite gaps.
+
 
 ## Limits of the search
 

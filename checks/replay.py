@@ -33,6 +33,19 @@ PINS = {
     "comparison.py": "4e73d914fd8df31dab41e0f3db7bb20a3da09ba2e3fa3e644585d103a42d28d5",
     "blocks.py": "659c94874f2f88fea538f62347eec9a75b783ec9220fecf58b133c674e72d163",
     "signs.py": "d54bffb6b2a16a9c865040bffcf55057dd2d2bb7bf6da628836e8a8eebf36ec4",
+    "direction.py": "3b48878281d325f005192bce12d7d6813635ba39be82e8b3f0fbc8f00242e080",
+    "subsets.py": "384cf580565d8db2fffb3c65a91f0e39f67a91328c7db59e6568805f6337f48e",
+    "interval.py": "e5e387581eebfb5241278e76aad221733ce8343b4993065b88d22254325824ce",
+    "local.py": "e85ce6bc25ca8f588c56c407c3c2907ab182ec5a44f78d42a6e858ba7a3af639",
+    "rows.py": "5f8278435325cb63ce4e681d8ed5e7de1eb4e17ab44dced7d9c204f82a9788e6",
+    "ranks.py": "5f175a0efdb116a97b4cc6a98e6a48dffbdc12542c001c0cc736787482669c00",
+    "coherence.py": "1217a598bf516a03ad1a67a5f9bbe85525c6efb8176ba98b313e8a1e5a4c25ed",
+    "sharpness.py": "7b5b0362ae26d9716e85013148c3c0496d15f8f394af59bafa56bae89684b3b9",
+    "weighted.py": "2c8e7174446ae969e5250e7fb82450cc4d217f29fe5d94acd110a6a18f3ae84d",
+    "readout.py": "46a9566a66f87190e4900b9cd06bb41c2c06820f0c5262f032ba816f09a71954",
+    "packing.py": "582562c3f2cd57c0a77efdf06a9106e5bc0b8b5f3420c8c66c89fe9c9402d268",
+    "noise.py": "b5c7e1e66d13c12026ad009858bf1413c608a0942fbbe68e3514c85bc26fb46e",
+    "rectangles.py": "fbd0f86ce58757f40b890f32d91c285c978c7560084423f207178fc0fe81f101",
 }
 THREADS = dict.fromkeys(
     (
@@ -67,6 +80,18 @@ def replay():
                 "sectors.py", "finite.py", "pool.py", "soft.py", "palette.py",
                 "halves.py", "ordered.py", "contrary.py", "comparison.py",
                 "blocks.py", "signs.py",
+                "direction.py",
+                "subsets.py",
+                "interval.py",
+                "local.py",
+                "rows.py",
+                "ranks.py",
+                "coherence.py",
+                "sharpness.py",
+                "weighted.py",
+                "readout.py",
+                "packing.py",
+                "rectangles.py",
             )
             else "-BE"
         )

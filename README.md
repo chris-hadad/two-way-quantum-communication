@@ -8,29 +8,48 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## New results on feedback after a loss
+## How much can feedback buy after a count?
 
-If only two excitations reach the receiver, can a second measurement
-after a reply recover more entanglement? In the [paired experiment](damping/halves.md),
-we bound **any number of exchanges** followed by reverse hashing.
-On each credited refined branch, the receiver's accumulated
-measurement effect must be a scalar times the projector onto
-a subset of the original survivor positions. This requires a
-diagonal effect in that basis. The [bound](damping/ordered.md)
-falls below the yield needed to beat a simple three-site code
-at high loss.
+Alice prepares a uniform superposition over all ways of placing
+a fixed number of excitations on a block of sites. She keeps an
+orthogonal label of the occupied sites and sends the block. After Bob announces
+the count, let the labs choose **one direction** for all further
+messages within each group. [We find the exact optimum](damping/interval.md)
+over every block size and excitation count through half survival.
 
-One public bit gives a sharper test. With a larger class of
-operations called PPT, a decoder can reach a six-dimensional
-maximally entangled target perfectly. If the decoder's fidelity
-effect vanishes on all impossible **site-basis pairs**, the
-best overlap falls to **107/108**. A pair is impossible when a
-surviving site was never occupied. The same limit applies if
-every matrix entry between two such impossible pairs has
-nonnegative real part. The difference persists in the
-[rates over many pairs](damping/signs.md). The exact
-rate with ordinary local operations remains open.
-[What changed and what was checked](PROVENANCE.md#returning-to-the-same-signals)
+| If the survival probability is… | Send this many excitations on this many sites |
+| --- | --- |
+| Up to 0.416512 | 1 on 3 |
+| From 0.416512 to 0.467325 | 2 on 6 |
+| From 0.467325 to 0.478191 | 3 on 10 |
+| From 0.478191 to 0.5 | 4 on 13 |
+
+Switches are rounded. At half survival the best rate here is
+**0.274391 ebits per use**. An existing [two-way code](damping/parity.md)
+exceeds **0.306301**. The difference is over 0.03191 ebits
+per use, even allowing arbitrarily large blocks in the first
+family. [Why splitting one set of sites proves the upper bound](damping/direction.md#every-count-on-a-uniform-input)
+· [Check the four winners](checks/interval.py)
+
+## Two survivors, three rules for decoding
+
+A second question is what happens when the labs hold a pair
+of successes and Bob has [reported one bit](damping/halves.md).
+A [new local protocol](damping/local.md) lets them keep two
+possible positions for longer. It beats either fixed direction
+of communication on those measured states. It still misses
+the yield needed to beat three rails in the high-loss limit.
+
+There is a sharper distinction at a [rank-seven target](damping/seven.md).
+A channel that remains completely positive under conjugation
+by partial transpose can reach overlap $`20/21`$. Even a complete list
+of product operations, which permits more coordination than
+local messages alone, falls strictly short. We prove a gap
+over a range of ranks on **every finite bank**. This does
+not imply a gap in the limiting rates.
+[Guide to the decoder results](damping/README.md#how-much-can-the-labs-keep)
+· [What changed and what was checked](PROVENANCE.md#counts-messages-and-coherent-decoders)
+
 
 ## The full amplitude-damping channel
 
@@ -86,7 +105,8 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 * Does [replacing calls from last to first](proof/conversion.md#one-threshold-and-the-last-to-first-argument) preserve the ideal reference and the promised input on every replacement?
 * Can a receiver with measurements spanning many surviving excitations beat the [high-loss bound for small blocks](damping/vacuum.md)? The [finite test](damping/README.md#how-narrow-is-that-finite-test) has a very narrow useful range.
 * Can a receiver use [unequal weights on the same pair](damping/ordered.md#which-nonuniformity-can-change-the-comparison) to escape the bound after feedback? A single favorable branch is insufficient.
-* Can the two laboratories achieve [perfect rank six](damping/signs.md#perfect-targets-and-the-fluctuation-scale) after the first bit with local decisions alone? A negative entry on an impossible input is necessary but does not by itself give a useful decoder.
+* Can the two laboratories achieve [perfect rank six](damping/ranks.md) after the first bit with local decisions alone? What if the receiver can merge labels coherently?
+* Can a protocol beat three rails while meeting both the [communication cost](damping/weighted.md) and the [column overlap requirement](damping/coherence.md)? A negative contribution to the [test on impossible inputs](damping/signs.md) is necessary and can occur even in a lower-rate operation.
 * Does the [separable construction](damping/sector.md#select-distinct-words-without-overspending-any-profile) leave room to complete every impossible input? Try the [short check](checks/sectors.py) before testing larger examples.
 
 To report a discrepancy, open a GitHub issue with the revision, chapter and equation or the command, expected result and actual output. A small example or a reference to earlier work is especially useful.

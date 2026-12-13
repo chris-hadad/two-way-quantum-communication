@@ -38,6 +38,20 @@ const chapters = [
   ['ppt', 'damping/ppt.md', 'A higher rate with PPT operations'],
   ['signs', 'damping/signs.md', 'Why impossible inputs matter'],
   ['preserving', 'damping/preserving.md', 'A global non-entangling decoder'],
+  ['direction', 'damping/direction.md', 'Why the direction of communication matters'],
+  ['interval', 'damping/interval.md', 'Four codes through half survival'],
+  ['local', 'damping/local.md', 'A local decoder with a useful negative sign'],
+  ['rows', 'damping/rows.md', 'A limitation of sharp row divisions'],
+  ['ranks', 'damping/ranks.md', 'The optimal overlap with orthogonal columns'],
+  ['seven', 'damping/seven.md', 'A separation on every finite bank'],
+  ['coherence', 'damping/coherence.md', 'Which columns can merge?'],
+  ['sharpness', 'damping/sharpness.md', 'Sharp rates with controlled overlap'],
+  ['weighted', 'damping/weighted.md', 'A communication cost before compression'],
+  ['readout', 'damping/readout.md', 'The price of learning where losses occurred'],
+  ['linear', 'damping/linear.md', 'Linear checks and a weight enumerator'],
+  ['nonlinear', 'damping/nonlinear.md', 'One-way messages on the orientations'],
+  ['adaptive', 'damping/adaptive.md', 'A gain from adapting the checks'],
+  ['packing', 'damping/packing.md', 'Product codes for coherent alternatives'],
   ['checks', 'checks/README.md', 'Reproduction'],
   ['references', 'REFERENCES.md', 'Prior work'],
   ['contributions', 'AI-ASSISTANCE.md', 'Human and AI contributions'],
@@ -53,6 +67,7 @@ const dampingNumbers = new Map(Object.entries({
   vacuum: 6, exponent: 6, strip: 1, finite: 2, information: 1, soft: 8,
   stream: 1, palette: 3, continuation: 3,
   ordered: 6, comparison: 3, tight: 3, ppt: 4, signs: 1,
+  direction: 1, interval: 2, rows: 1, ranks: 1, seven: 7, coherence: 2, sharpness: 1, weighted: 5, readout: 6, nonlinear: 2, packing: 3,
 }).map(([name, count]) => ['damping/' + name + '.md', {count, seen: []}]));
 const counts = { inline: 0, display: 0 };
 const escape = md.utils.escapeHtml;

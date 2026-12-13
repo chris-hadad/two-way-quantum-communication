@@ -14,7 +14,7 @@ The repository pins LF line endings and preserves the XZ policy as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 On the tested build, CPython 3.14.8 and NumPy 2.4.3 on arm64, this
-took about 33 seconds. Allow 300 MiB of memory for this replay.
+took about 40 seconds. Allow 300 MiB of memory for this replay.
 Allow more time on other machines. Most of the time goes to the parity
 policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 
@@ -108,6 +108,58 @@ The second line uses a larger operation class. Inferring that
 either number is an optimum for unrestricted LOCC would go
 beyond the calculations. No simulation of an infinite sequence
 of quantum operations is part of the checks.
+
+## Tests after the count
+
+Start with [the integer certificate](interval.py). It takes
+about a second on the tested machine and needs only Python's
+standard library. From the repository root run
+
+```sh
+python3 -BS checks/interval.py
+```
+
+It prints three disjoint switch brackets and the half-survival
+rate. The last value should start with **0.27439102**.
+The largest code tested directly is not a limit on the
+theorem. The [analytic tail](../damping/interval.md#removing-large-blocks)
+handles all larger codes. [subsets.py](subsets.py) applies
+the two physical Kraus matrices through seven sites. It
+checks 828 reduced-state simulations and rejects 156
+dephased replacements. [direction.py](direction.py) tests
+both marginals of the additional receiver, off-diagonal
+channel entries and the signed forward construction.
+
+The checks below also run in the main replay. They are
+deterministic on the indicated inputs. Only the nonlinear
+noise check uses NumPy among these additions.
+
+| Program | Question it checks |
+| --- | --- |
+| [local.py](local.py) | Do all 28,224 histories, both Fourier outcomes and the signs survive the [two-way measurement](../damping/local.md)? The two rational designs give $`221/243`$ and $`305/333`$ overlap. |
+| [rows.py](rows.py) | Does the [upper price](../damping/rows.md) cover 254 nonconstant row masks, both parities and the transposed columns? |
+| [ranks.py](ranks.py) | Which supports win [at ranks six and seven](../damping/ranks.md)? Checks the two small spectra, the integer mask budgets and the rational margin for the unrestricted rank-seven obstruction. |
+| [rectangles.py](rectangles.py) | Does the [exchange calculation](../damping/seven.md#a-numerical-gap-at-seven) account for all 36,864 five-hit product inputs and 115,200 nonzero transposed entries? This also tests a complex branch on the whole space. |
+| [coherence.py](coherence.py) and [sharpness.py](sharpness.py) | Test the signed example, [profile charges](../damping/sharpness.md), distinct-word sampling and two perfect rank-five masks. The compression test checks the dimension and union-bound inequalities proving existence. It does not construct the large measurement. |
+| [weighted.py](weighted.py) | Check all 1,048,576 entries of each of the two complementary Gram matrices including zeroes. Verify the constants in the [feedback and memory bound](../damping/weighted.md) with integer and rational arithmetic. |
+| [readout.py](readout.py) | Reconstruct both XORs and trace out one physical coordinate. Check all 464 binary linear codes through length five. Exact arithmetic tests the [price and signs](../damping/readout.md). The entropy comparison in small examples allows $`10^{-11}`$ absolute error. |
+| [noise.py](noise.py) | Check both the physical and sharp bases of the [nonlinear message inequality](../damping/nonlinear.md) with biased and correlated distributions. The grid and tensor checks use $`3\cdot10^{-12}`$ absolute tolerance, alongside 100-digit tests. A fair bit fails at base 0.65. |
+| [packing.py](packing.py) | Test the actual crossed-label multiplicities of [complete product codes](../damping/packing.md), the affine examples and exact signs comparing the [adaptive groups](../damping/adaptive.md). |
+
+Each listed file can be run using the same command as the
+interval check with the filename replaced. For [noise.py](noise.py)
+use the following command so that Python can load NumPy.
+
+```sh
+python3 -B checks/noise.py
+```
+
+The proofs establish the universal statements. For example,
+the [finite separation](../damping/seven.md) uses a polynomial
+argument for arbitrary joint maps. Neither the small matrix
+replay nor a numerical comparison at a selected dimension can
+replace that step.
+
 
 ## Reading the output
 

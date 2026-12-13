@@ -95,6 +95,29 @@ claimed. The distinction between local operations, a complete
 list of product operators and a channel subject to a partial
 transpose condition is central to interpreting these results.
 
+## Counts, messages and coherent decoding
+
+For the [next study](PROVENANCE.md#counts-messages-and-coherent-decoders)
+Chris continued the physical investigation and the practice
+of publishing reproducible work for scrutiny. Codex on GPT-6.3
+Astra developed the mathematics, tests and explanatory material.
+The main investigation included two parallel attempts, one at
+a local decoder and the other at a bound on all product maps.
+
+Fourteen additional Astra contexts were given physical questions,
+specific experiments or self-contained mathematical statements
+without the proposed answers or scripts. Their contributions
+include a second construction, a second proof of the first
+three-rail crossover, the polynomial argument for many copies,
+the coherent extension to a second receiver, a sharp binary
+inequality and a stronger estimate for compressed memories.
+Several final results combine ideas from those attempts with
+the main derivation. They share the same model family. We
+distinguish those contributions from the subsequent internal
+review of the integrated arguments and the separate review
+of this edition.
+
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

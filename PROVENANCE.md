@@ -246,11 +246,105 @@ both symbols are outside the link. The reading-copy builder
 now rejects inline mathematics in link labels. The equations,
 calculations and conclusions are unchanged.
 
+## Counts, messages and coherent decoders
+
+**13 December 2026 UTC, third damping edition.** This extends
+the [corrected second edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/85b5b09bf81c496ebb806fe07d9e6eb2386e9912).
+The optimized-probe proof and earlier numerical certificates
+are unchanged. New results concern the [direction of communication](damping/direction.md),
+[the decoder after a public bit](damping/README.md#how-much-can-the-labs-keep)
+and the cost of reading a loss pattern. Chris chose the
+physical objective. Codex supplied the constructions,
+arguments, code and internal checks described here.
+
+**Uniform count inputs.** The main Astra investigation and a
+fresh context independently found the four-register argument
+for both directions. The first crossover was checked with
+two different reductions for large integer sizes. The
+[complete envelope](damping/interval.md) through half
+survival uses the main investigation's entropy tails,
+short intervals and integer certificate. The later switches
+do not have a second independent all-integer proof.
+Another context supplied the stronger extension to a second
+receiver and the signed forward protocol for the measured pair.
+
+**Local extraction.** A researcher invented the [two-sector
+response](damping/local.md), the weighted alternative and
+the [row obstruction](damping/rows.md). A fresh researcher
+given the initial channel and question recovered the same
+canonical rate using a coloring and a dummy message.
+A different context checked the specified instruments,
+including both failures and the nonuniform rank-five
+output. The general row obstruction across correlated
+occupations relies on the integrated argument. The new
+local rate beats the earlier local response to the same
+measurement. Processing the blocks separately before
+that measurement can already do better.
+
+**Product operations.** Two calculations independently
+found a price for merging columns compatible with one
+occupied word. One supplied [matching asymptotic codes](damping/sharpness.md).
+The main investigation combined a six-cell bound and
+a weighted seven-cell example into the [all-rank answer](damping/ranks.md)
+for orthogonal columns. A fresh researcher obtained the same
+formula using a rearrangement argument and a different
+mixture of masks. Two proofs exclude exact equality with
+PPT at rank seven without that column assumption. The
+[proof here](damping/seven.md) uses the stronger stability
+estimate and the many-copy argument from the separate
+calculation. The latter has no second complete derivation.
+
+**Communication.** Independent calculations used a swap of
+two environments, a signed collision calculation, and a
+weighted purity estimate. The [communication bound](damping/weighted.md)
+combines the last estimate with the main investigator's
+accounting on an interactive protocol. Classical bits
+are counted after the initial reports. The bound does not
+assume that the two-way capacity itself charges for them.
+
+**Reporting a pattern.** Two analyses recovered the attenuation
+of a change in orientation. Two different arguments settled
+fixed linear readout. A separate context proved the sharper
+form of the [binary inequality](damping/nonlinear.md#sharp-constant-of-the-binary-inequality).
+A further reconstruction derived the [adaptive gain](damping/adaptive.md)
+and a converse for the specified grouping procedure. A
+code for the [resolved components](damping/packing.md)
+uses a common subset distribution and counts every crossed
+input. Its full product list is a mathematical operation
+with a stronger coordination rule than local communication.
+
+**Internal review.** The first statement of the sampling
+rule omitted the requirement that each compatible label pair
+identify a unique hidden component. A reviewer found a
+[four-vector counterexample](damping/packing.md#a-sampling-rule).
+Both physical applications satisfy the extra hypothesis.
+The reviewer also requested a direct check of concavity
+after rounding the logarithms used by the integer search.
+We added the check at every affected integer and repeated
+the calculation. Neither change altered a rate or an
+overlap. A separate check of the repairs found no further
+issue with those steps. The edition review then identified rounding labels, an
+unexplained secondary computation, two inaccurate test
+descriptions and ambiguous references. We marked the
+printed approximations, corrected a decimal, kept only
+the documented communication calculation in the replay
+and clarified the references and scope of the checks.
+
+**Reproducing this revision.** The new scripts are included
+in [the offline replay](checks/replay.py) with their hashes.
+Only the optional reading build uses Node.js. Its font
+dependency is pinned to version 4.1.3. MathJax remains
+at 4.1.0. With the updated pin the previous revision's
+reading copy rebuilt byte for byte before the chapters were
+added. [Tests and tolerances](checks/README.md#tests-after-the-count)
+· [Human and AI contributions](AI-ASSISTANCE.md#counts-messages-and-coherent-decoding)
+
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-13 December 2026 UTC, second damping edition. Include the repository name
+13 December 2026 UTC, third damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent
