@@ -230,6 +230,12 @@ One sufficient check on the original local factors avoids enumerating contexts. 
 
 over its allowed entries and the held arguments. Charge $`\tanh(\Delta_{jl}/4)`$ to position $`j`$ for neighbor $`l`$ at that vertex. If for each edge the sum of charges to that position at both ends is at most $`\eta_t< 1`$, (11) holds. Restrictions and relabeling to the shared variable only restrict the comparisons. For a conditional update, log ratios from several incident factors add, and $`\tanh`$ on nonnegative arguments is subadditive. To see the single comparison bound, suppose the two normalized probabilities have likelihood ratio in $`[L,U]`$ with $`L\le1\le U`$. Its mean is one, so total variation is at most $`(U-1)(1-L)/(U-L)`$ by the secant bound for the positive part. Maximizing at fixed $`U/L\le e^\Delta`$ gives $`\tanh(\Delta/4)`$, with identical distributions handled by continuity. This check permits arbitrary unary biases. It is sufficient only, since (11) itself can be strictly sharper.
 
+The [balanced-mode extension](acyclic.md) permits a
+change of basis and explains which mismatch calculation
+survives. A [different comparison](triple.md) treats
+a particular bank with three parallel edges and ordered
+messages, with no small-correlation assumption.
+
 ## Realization and resource accounting
 
 Choose ordered partitions of the $`n`$ sites into $`k`$ bins, with $`n-km`$ bins of size $`m+1`$ and the rest size $`m`$, using a fixed size order. For each partition $`P`$, Alice's operator is the diagonal projector onto labels meeting each bin exactly once, divided by $`\sqrt J`$ where $`J`$ is the number of such partitions compatible with any one label. Permuting the sites acts transitively on labels, so $`J`$ is positive and constant. These Kraus operators sum in squared effect to identity. This measurement keeps the entire compatible superposition. Alice publicly reports $`P`$, and Bob publicly measures just the bin $`j`$ containing his survivor. Both lists of squared column norms factor over singleton bank blocks.

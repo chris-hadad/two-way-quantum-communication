@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 13 December 2026 UTC.** Chris Hadad directs this
+**Updated 14 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -144,6 +144,45 @@ after the reconstructions. The full public repository has
 a separate internal reader. The mathematical claims remain
 open to challenge. None has been formally certified here
 or reviewed by an external referee.
+
+## Measurements, replies and the five-site state
+
+Chris set the priority of verifying the channel claim and
+its damping application. He asked that the physical research
+continue while useful questions remain, with a reproducible
+record and explicit decisions about publication. Codex chose
+the experiments and the mathematical routes. The two studies
+in this [fifth damping edition](PROVENANCE.md#the-cost-of-the-first-report)
+used GPT-6.3 Astra for discovery, proof, numerical work,
+independent calculations and scientific review. GPT-6.2 Sol
+helped check and prepare Python programs. Codex wrote the text.
+
+The eight-site study used twelve fresh contexts on the original
+question or a specified mathematical claim, plus distinct
+exploration of candidate measurements and bounds. The five-site
+study used ten fresh contexts and six investigations with access
+to earlier work. The first fresh investigation received the
+channel, count rule, laboratory permissions and question without
+the earlier comparisons. It found the five-symbol entropy
+argument that led to the [all-length result](damping/rotation.md).
+
+The later calculations had different inputs. Some researchers
+received the precise statement to prove, numerical constants
+or a scalar inequality as a premise. The proof of the rank
+estimate used a supplied denominator statement after an
+initial attempt. In a separate check, after an unsuccessful
+first approach, the investigator received the conjectured
+single-outcome inequality and reconstructed it including the
+case of a sequential basis. A different reader given only
+the signed measurement prescription found the stronger
+[partial-transpose comparison](damping/rival.md).
+
+These were independent derivations in separate contexts of
+the same AI model family. They shared mathematical assumptions
+and could share errors. A separate internal reader examined
+the integrated research in each study, and the complete public
+edition has its own reader. Neither process is a substitute
+for external scrutiny or formal verification.
 
 ## What changed under scrutiny
 

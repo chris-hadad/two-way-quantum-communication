@@ -8,6 +8,12 @@ group. The restriction is to finish each group in one receiver
 instrument. We also give a necessary amount of further processing
 if a group can be revisited without coupling it to other groups.
 
+A [later comparison](length.md) removes the limit of eight
+five-site successes in the one-intervention problem.
+The [quantum version](rotation.md) also allows changes of
+basis. A [three-signal test](triple.md) allows arbitrarily
+many returns with its stated terminal condition.
+
 ## Five sites and up to eight successes
 
 Take $`2\le t\le8`$ one-survivor blocks at $`(5,2)`$. Under the

@@ -92,7 +92,7 @@ restrictions do not depend on the optimized-probe proof.
 Keep the blocks on which Bob sees exactly one excitation and
 process them together. This [paired experiment](pool.md) starts
 from two eight-site blocks with three original excitations each.
-To beat three rails the pair would have to yield more than
+To improve the linear coefficient the pair would have to yield more than
 $`16\log_2(3)/9\approx2.8177111124`$ ebits, including the failures.
 
 **Unequal weights before any bit.** Give each public
@@ -119,6 +119,57 @@ can constrain even unrestricted continuation. See the
 [grid test](palette.md) and the [bound for nine or more
 receiver groups](continuation.md). These results do not
 determine general two-way distillation.
+
+### The first measurement and a choice after feedback
+
+On a fresh eight-site pair, [every nontrivial sharp first
+measurement by Bob](first.md) leaves too little even for joint
+PPT distillation afterward. The two proofs of the difficult
+rank seven charge [overlap with impossible inputs](first.md#cost-of-overlap)
+and [binary entropy curvature](curvature.md), respectively.
+With the stated conditional products the [target overlap](strong.md)
+decays exponentially above the bound. A [stopping test](stopping.md)
+applies to general conversations on the pairs without requiring
+that product structure.
+
+Now let Alice speak first. Split the eight sites on each axis
+into parts of sizes 3, 3 and 2. Bob groups the nine rectangles,
+announces the class containing his cell and keeps all coherence
+inside. A [first estimate](classes.md) can leave seeming gains
+that disappear once we [retain the occupation data](groups.md).
+With four or more classes, only a split into three sites
+and five on each axis can improve the linear coefficient,
+up to symmetry. The winning construction uses a separable
+operation. Whether LOCC can win on this split remains open.
+[One actual exchange](exchange.md) shows why preserving phase
+alone may fail. A [signed swap](rival.md) illustrates a cost
+hidden even from a comparison with the correct hit counts.
+
+For [balanced pairs of modes](basis.md), a double occupation
+leaves the same mode as the survivor in the loss register.
+With the [corrected integer estimate](line.md), [acyclic
+groupings](acyclic.md) still give exactly the independent
+score in the stated terminal bases. A [different bound](pairs.md)
+treats arbitrary two-site blocks when Bob's effects factor
+over the signals.
+
+### Three successes on five sites
+
+One side of the three-plus-five split supplies precisely the
+five-site state. Alice can also prepare it directly by sending
+two excitations on five sites and keeping the count-one
+outputs. [Both normalizations](guesses.md#physical-rate-and-error)
+give the same strict target for improving the linear
+coefficient when the three-site outputs are used separately.
+
+| Question | Where to look |
+| --- | --- |
+| What if a very good branch is rare? | A [wrong guess](guesses.md) can still yield entanglement. The last test recovers the full remaining yield, but the guess has already cost too much. |
+| How close can repeated returns get? | The [ordered bound](triple.md) and its [integer certificate](table.md) exclude three rails for diagonal terminal receiver effects and positive reverse hashing. [Changing the sender](senders.md) is allowed with its own orthogonality requirement. |
+| Does the same argument handle interference? | A [complete coherent list](coherent.md) defeats a linear repair. [Rotated doubles](double.md) can change the loss entropy in either direction. |
+| Do the initial occupied words matter? | [Two missing pairs](crossing.md) constrain even the separable score. [Repeated parity checks](affine.md) followed by new parts have the exact independent rate in the given class. |
+| How many signals can interact? | [One joint message](length.md) on any number still misses the target for the specified score. [Noncommuting effects](rotation.md) can retain this obstruction. [A quantitative test](continuous.md) measures ways to escape it. |
+| What survives more powerful distillation? | [Complex first projections and rank bounds](prefix.md) price the whole remaining PPT rate, including a specified feedback step between receiver reports. |
 
 ### What can one public bit change?
 

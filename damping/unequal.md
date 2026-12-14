@@ -36,6 +36,12 @@ every positive cell to carry more than a fifteenth of the
 mass. A quadratic bound now proves the continuous inequality
 with a short integer computation.
 
+A [later proof](triple.md) uses a four-by-sixteen table
+for three five-site successes. Its [choice of hashing
+sender](senders.md#interchanging-the-two-labels) also
+applies to the present pair with the corresponding
+terminal condition.
+
 ## Labels and two experiments
 
 The channel acts with independent Kraus operators

@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 13 December 2026 UTC.** These results were developed
+**Updated 14 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -441,11 +441,98 @@ placement. The coefficients agree with the unchanged
 [integer certificate](checks/unequal.py). No mathematical
 statement or result changed.
 
+## The cost of the first report
+
+**14 December 2026 UTC, fifth damping edition.** This edition
+extends the [corrected fourth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/5501011831a27742e5268207925f347cf5975de2).
+The channel proof, original direct rates and earlier calculation
+files retain their previous claims. The [new checks](checks/README.md#who-measures-first-and-what-survives)
+cover two studies on different count-one states. The research
+and review were AI-assisted under Chris Hadad's direction.
+See [the contribution account](AI-ASSISTANCE.md#measurements-replies-and-the-five-site-state).
+
+### What came from the eight-site pair
+
+* Codex derived the [first-projector obstruction](damping/first.md)
+  with a local marginal cost and an overlap cost. A separate
+  reconstruction used [entropy curvature](damping/curvature.md).
+  A second line of work gave the [uniform exponential estimate](damping/strong.md)
+  through local and joint spectral tests. The [stopping
+  rule](damping/stopping.md) explains why one cannot charge the
+  same marginal difference every time Bob returns.
+* The [phase experiment](damping/exchange.md) grew out of attempts
+  to retain entanglement in the compensating outcomes. Codex
+  checked [all groupings](damping/classes.md) and refined the
+  forecast using the [loss components and pinching cost](damping/groups.md).
+  An independent calculation recovered the four-class
+  distinction. The winning three-plus-five split uses stronger
+  assistance. It prompted the next physical test.
+* The first calculation with a [balanced change of basis](damping/basis.md)
+  exposed a different rule for double occupations. A direct
+  [integer estimate](damping/line.md) failed at its first segment.
+  The proof now shifts a charge between hits without changing
+  the word total. The [acyclic theorem](damping/acyclic.md) and
+  [unequal-block calculation](damping/pairs.md) had separate
+  physical checks. During preparation we activated a dormant
+  two-dimensional resolvent test and checked a redundant
+  exponential endpoint with the appropriate outward bound.
+  The full interval test already covered it. Neither change
+  alters the mathematics.
+
+### What came from the five-site triple
+
+* The [guessing protocol](damping/guesses.md) counts all reports,
+  including the branches where the guess is wrong. Codex derived
+  a [price on one signal against two](damping/triple.md) and a
+  [finite check](damping/table.md) of the continuum of terminal
+  weights. A separate derivation, given the inequality and
+  constants, used a different deletion and quadratic estimate.
+  The included proof and Python program are the complete primary
+  certificate. Two other researchers checked the physical
+  implication conditional on the scalar lemma, including
+  [choosing the hashing sender](damping/senders.md). The
+  [independent checks](checks/orientations.py) use the true
+  complex output states.
+* A proposed linear repair on coherent measurements failed
+  against a [complete product list](damping/coherent.md).
+  The [balanced-mode calculation](damping/double.md) also
+  found a counterexample to moving the ordinary table proof
+  unchanged to those coordinates. Separate constructive work
+  led to the [parity result](damping/affine.md) and the
+  [support restriction](damping/crossing.md). The latter
+  includes a complete separable measurement still above
+  independent processing.
+* A fresh derivation from the channel supplied the
+  [entropy estimate](damping/length.md#the-entropy-inequality).
+  Codex combined it with a bound on rejections, then
+  [retained the full quantum endpoint states](damping/rotation.md).
+  The sign change in the unavailable loss basis is essential.
+  A new derivation obtained the fixed-basis comparison, and
+  another reconstructed the varying-basis argument from
+  the proposed inequality. The [continuous estimate](damping/continuous.md)
+  tests deviations from the exact hypotheses.
+* The [joint projective and rank tests](damping/prefix.md)
+  include a two-way exchange that changes Alice's support.
+  The all-rank projective conclusion had a fresh reconstruction
+  with a weaker constant. The rank-110 and rank-85 arguments
+  had a further reconstruction with the proposed norm bound
+  supplied. The final calculation counts all three common
+  sites in the off-diagonal matrix elements. A separate
+  [signed-swap check](damping/rival.md) returned to the earlier
+  pair, where the direct overlap estimate and a stronger
+  partial-transpose certificate both rule out an apparent gain.
+
+The [scientific checks](checks/README.md) include the original
+qubit inputs, the counterexamples and the bounds. The open
+question is the best rate using ordinary local decisions.
+An upper bound on a hashing score has that interpretation
+only with an additional distillation argument.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-13 December 2026 UTC, fourth damping edition. Include the repository name
+14 December 2026 UTC, fifth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

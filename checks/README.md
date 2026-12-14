@@ -14,7 +14,7 @@ The repository pins LF line endings and preserves the XZ policy as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 On the tested build, CPython 3.14.8 and NumPy 2.4.3 on arm64, this
-took about one to two minutes. Allow 300 MiB of memory for this replay.
+took about two minutes. Allow 400 MiB of memory for this replay.
 Allow more time on other machines. Most of the time goes to the parity
 policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 
@@ -200,9 +200,80 @@ python3 -B checks/interference.py
 ```
 
 The entropy estimates use natural logarithms within their proofs
-unless bits are specified. All rates in the [main comparison](../README.md#can-unequal-weights-beat-three-rails)
+unless bits are specified. All rates in the [pair comparison](../damping/unequal.md)
 are in ebits per successful pair. Use the actual success frequency
 before comparing rates per channel use.
+
+## Who measures first, and what survives?
+
+For this revision a short entry point is the check of the
+[complete three-signal list](../damping/triple.md#the-complete-list).
+Run it from the repository root.
+
+```sh
+python3 -BS checks/incidence.py
+```
+
+Both crossed tests give $`49/40`$ on that list, where local
+ordering would require a nonpositive sum. The preselected
+lottery succeeds with probability $`1/512`$. For the full
+continuous-weight certificate run
+
+```sh
+python3 -BS checks/table.py
+```
+
+The expected last line is
+
+```text
+Total 12470139 967329 minimum 8601
+```
+
+These are the column multisets, the number tested after sorting
+the row degrees and the smallest certified margin in units of
+$`10^{-8}`$ at a hypothetical contact. This last number is a
+check on an inequality, not the gap to the optimal protocol.
+The search visits no grid of real or complex weights.
+
+### Reproduce each new calculation
+
+All 24 additions run as part of the single replay. They
+also run individually. Run each linked script with Python as above. Use `-B`
+instead of `-BS` for the NumPy group, for example
+`python3 -B checks/rotation.py`.
+For direct numerical runs on a multi-threaded installation,
+set the numerical thread limits as in [the runner](replay.py).
+
+| Standard library | What to check |
+| --- | --- |
+| [line.py](line.py) | The counterexample and the repaired [integer estimate](../damping/line.md), including 800 subintervals for the first segment. |
+| [parity_trace.py](parity_trace.py) | [Two sign conventions](../damping/rival.md), 1,680 signed matchings, 70 splits and an exact comparison after partial transposition. |
+| [guesses.py](guesses.py) | Four [complete trees](../damping/guesses.md) on all 125,000 pairs of local inputs. The best-guess ceiling uses integer products. Entropies use 48-digit decimals. |
+| [table.py](table.py) and [incidence.py](incidence.py) | The continuous [table proof](../damping/table.md), both [crossed sums](../damping/senders.md), all eight mismatch classes, an imaginary off-diagonal entry and its compensating outcome. |
+| [coherent.py](coherent.py) | [A complete list](../damping/coherent.md) with 144 cancelling entries. Test the stated cut and both other cuts on the very same list. |
+| [crossing.py](crossing.py) and [alternatives.py](alternatives.py) | [One support restriction](../damping/crossing.md) on 1,020 cases, 4,096 physical histories, both 28-shape and 23-transcript tests and [the rank-13 branch](../damping/affine.md). |
+| [length.py](length.py) | The [five-symbol estimate](../damping/length.md) and both exact discard thresholds, plus the failure of an entropy ordering after an extra reply. |
+
+| NumPy | What to check |
+| --- | --- |
+| [first.py](first.py) and [curvature.py](curvature.py) | [Sharp first measurements](../damping/first.md) and [an independent inequality](../damping/curvature.md), including a complex flat-diagonal rank-seven projection, all matrix units and the noncommuting logarithm. |
+| [strong.py](strong.py) | The [overlap estimates](../damping/strong.md) and the failure of a one-copy substitution for the marginal comparison. |
+| [classes.py](classes.py) and [groups.py](groups.py) | All [21,147 groupings](../damping/classes.md) and the refined [four-class test](../damping/groups.md). Floating updates propose candidates. Integer comparisons decide the claimed signs. |
+| [exchange.py](exchange.py) | [Changing a phase](../damping/exchange.md) at fixed column norms changes the actual mean. Check both complementary reports. |
+| [acyclic.py](acyclic.py) and [pairs.py](pairs.py) | [The mode basis](../damping/basis.md), [three mismatch tests](../damping/acyclic.md) and 415 rational subintervals for [unequal two-site blocks](../damping/pairs.md). |
+| [rival.py](rival.py) | A separate [signed-swap calculation](../damping/rival.md#how-physical-misses-reduce-the-forecast) using the original miss projector, plus the diagonal control. |
+| [orientations.py](orientations.py) | An independent [two-direction calculation](../damping/senders.md), including complex columns, a non-diagonal environment and 81 terminal prices. |
+| [double.py](double.py) | The [rotated double](../damping/double.md) gives an exact overcharge of $`41/1000`$ in a proposed proof. The calculation imports [incidence.py](incidence.py). |
+| [rotation.py](rotation.py) and [endpoints.py](endpoints.py) | [Changing the measurement basis](../damping/rotation.md) by report and by earlier labels in a product basis. Check the actual entropy before reading those labels. |
+| [continuous.py](continuous.py) | [Perturbing the basis](../damping/continuous.md) can make every direction entangled. The example includes rank loss. |
+| [prefix.py](prefix.py) | All 125 ranks, a singular Alice filter and [twenty complete feedback histories](../damping/prefix.md#checks-in-the-original-coordinates), including both signs and both probability laws. |
+
+The direct spectral and entropy examples are diagnostics.
+Each program specifies its tolerances. For example the
+three-signal complex measurements allow $`5\cdot10^{-10}`$
+absolute error on matrix identities. Exact comparisons use
+integer arithmetic or explicitly bounded series. The
+mathematical arguments give the domain of each result.
 
 ## Reading the output
 

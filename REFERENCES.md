@@ -1,8 +1,9 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 13 December 2026 UTC.** This is a reading
-guide to the dependencies and nearby claims. The recent preprints
-are identified by version. Our comparison is limited to the material
+**Literature check updated 14 December 2026 UTC.** This is a reading
+guide to the dependencies and nearby claims. Version labels
+identify the preprints we read. Unversioned links may change
+with later revisions. Our comparison is limited to the material
 we could examine. A search cannot certify priority. The arguments,
 calculations and programs here are the project's own. The linked
 papers and their figures are not redistributed.
@@ -229,6 +230,36 @@ papers and their figures are not redistributed.
   includes a direct finite coupling and derives the
   likelihood-ratio estimate it uses.
 
+## First measurements and information left for a reply
+
+* [Plenio, Virmani and Papadopoulos, Theorem 4](https://arxiv.org/pdf/quant-ph/0002075#page=2)
+  give a comparison for coherent information by subtracting
+  a marginal relative entropy. For the [first measurement](damping/first.md#a-local-marginal-can-be-subtracted)
+  we use a regularized comparison that pays for later distillation.
+  See [Ogawa and Hayashi](https://arxiv.org/abs/quant-ph/0110125)
+  on pinching and [Piani](https://arxiv.org/abs/0904.2705)
+  on restricted measurements and relative entropy. Related
+  questions include [conditional relative entropy, v1](https://arxiv.org/abs/2611.27769)
+  and [extensions with a prescribed marginal, v2](https://arxiv.org/abs/2502.01749).
+* [Nussbaum and Szkoła](https://arxiv.org/abs/quant-ph/0607216)
+  introduced the spectral distributions used in the
+  [overlap calculation](damping/strong.md). For the local
+  projection see [Li](https://arxiv.org/pdf/1208.1400#page=9).
+  Related finite-blocklength work includes [Tomamichel
+  and Hayashi](https://arxiv.org/abs/1208.1478) and
+  [Lizarribar-Carrillo, Vazquez-Vilar and Koch, v1](https://arxiv.org/abs/2610.39784).
+* [Horodecki, Oppenheim, Sen De and Sen](https://arxiv.org/abs/quant-ph/0405185)
+  relate information gathered locally to output entanglement.
+  [Polloreno, v1](https://arxiv.org/abs/2611.40660) studies a
+  collective advantage with limited forward communication
+  on a different state. Our [endpoint inequalities](damping/rotation.md)
+  track the difference between information in the receiver
+  and loss registers. Measurement of the loss is only a proof
+  device. See [Cohen](https://arxiv.org/abs/2310.05362)
+  for necessary conditions on approximating instruments and
+  [Li, Zhu and Wang, v2](https://arxiv.org/abs/2510.06909) for an
+  optimization approach at fixed round number.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation
@@ -240,7 +271,8 @@ and [ISIT recent results](https://2026.ieee-isit.org/recent-results-session),
 and searched public repositories and deposits. The new comparison
 adds assisted qubit capacity, exponential converses, mixed-to-pure
 conversion, separable and PPT distillation, and LOCC approximation. We also checked unequal filters,
-conditional entropy bounds, interaction, and local order tests.
+conditional entropy bounds, interaction, local order tests,
+first measurements and coherent groupings.
 Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this

@@ -118,6 +118,12 @@ since $`7^8\cdot 8>3^{16}`$. It gives no instruction for deciding
 locally which of the paired projections to attempt. The
 [small Bell-pair example](finite.md) shows why this issue matters.
 
+For the five-site row with three successes, see the
+[15- and 16-word construction](triple.md#the-complete-list),
+the [local upper bound](triple.md) and the [actual cost
+of a guess](guesses.md). They all use the same eight
+hit choices per occupied input.
+
 ## Hiding a choice of two partitions
 
 Label sites 0 through 7. Use the parts $`012,345,67`$ and a

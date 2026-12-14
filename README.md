@@ -4,44 +4,59 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**13 December 2026 UTC · Fourth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**14 December 2026 UTC · Fifth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## Can unequal weights beat three rails?
+## How much does the order of measurements matter?
 
-Alice prepares a uniform superposition of all ways to excite
-three of eight qubits, keeps a label and sends the qubits. Bob saves
-the blocks in which just one survives. He can measure two
-such successes, ask Alice to respond and return to them
-as many times as needed. Can a sequence of unequal filters
-improve the high-loss rate of sending one excitation at a
-time over three sites?
+One surviving excitation can tell two laboratories very different
+things. Bob holds its position coherently. Alice has a quantum label
+for the two sites she originally excited. Reading either label in
+full would destroy useful coherence. Can they decide what to keep
+by exchanging partial answers?
 
-**No for the [ordered procedure](damping/unequal.md)
-studied here.** On each credited outcome Bob's accumulated
-Kraus operator must take different survivor labels to orthogonal
-vectors, allowing arbitrary lengths and zeros. Earlier
-measurements and Alice's operations are unrestricted.
-The score is the positive part of reverse coherent
-information, an achievable rate from one-way hashing.
+In the [five-site experiment](damping/guesses.md) Alice uses a
+uniform superposition of occupied pairs, and Bob announces just
+the number of survivors. They store the blocks with one survivor
+and take them in threes. Compare this with sending one excitation
+across three sites at a time. As the survival probability tends
+to zero, the leading term in the rate is linear in that probability.
+To improve its coefficient the average yield per triple must
+exceed $`5\log_2(3)/2=3.96240625\ldots`$ ebits.
 
-| Same original pair of successes | Ebits per pair |
+| On the same three successes | Ebits per triple |
 | --- | ---: |
-| [Process the two blocks independently](damping/pool.md) | 2.779950 rounded |
-| [Any finite number of local decisions](damping/unequal.md) with those terminal conditions | Below **2.817035** |
-| Needed to beat three rails | Above $`16\log_2(3)/9\approx2.817711`$ |
-| [A complete list of product projections](damping/pool.md#what-can-go-wrong-with-a-complete-list) without local order | 2.828760 rounded |
+| [Process independently](damping/guesses.md#physical-rate-and-error) | 3.877444 rounded |
+| [Local decisions, with any number of replies](damping/triple.md), for the score below | At most **3.961821** |
+| [A complete separable operation](damping/triple.md#the-complete-list), without a local ordering requirement | 3.965084 rounded |
 
-The small margin depends on the **whole measurement**.
-A [coherent list](damping/merge.md) clears the target and
-passes a range of ordering tests. Changing one threshold
-exposes why the labs cannot implement that list locally.
-The general two-way capacity of this relaxing qubit remains open.
+The middle row credits positive reverse coherent information,
+a yield achievable by one-way hashing. Bob's final operation
+must keep distinct original survivor labels orthogonal on each
+credited refined outcome. The proof allows arbitrary intermediate
+operations and joint choices at Alice. [The direction can also
+change](damping/senders.md) under a corresponding condition.
+The general two-way rate of the channel remains open.
 
-[The experiment that looked successful](damping/steering.md)
-· [Why the proof can stop at fourteen cells](damping/unequal.md#first-contact-and-deletion)
-· [Run the integer certificate](checks/README.md#unequal-weights-and-coherent-outputs)
+### Where to start on the new results
+
+* [Follow one exchange](damping/guesses.md#where-the-favorable-branch-went).
+  A correct guess can leave 5.10 bits. Counting every reply gives
+  just 2.09 in that experiment.
+* [Change the first measurement](damping/first.md). On a fresh **pair** of
+  eight-site successes even joint processing that preserves
+  positive partial transpose (PPT) cannot recover enough
+  after a nontrivial sharp first measurement by Bob. Letting Alice
+  [choose the partition](damping/groups.md) changes the answer
+  with stronger assistance.
+* [Check the inequality at any length](damping/rotation.md).
+  One receiver intervention with the stated two-site bases still
+  falls short on the five-site inputs. The result allows joint
+  effects that do not commute.
+
+[Run the new checks](checks/README.md#who-measures-first-and-what-survives)
+· [What changed in this revision](PROVENANCE.md#the-cost-of-the-first-report)
 
 ## Other results on amplitude damping
 
@@ -63,6 +78,13 @@ The general two-way capacity of this relaxing qubit remains open.
   valid even with ordinary feedback. At half survival any
   attempt to make 126 Bell pairs with 252 calls has target
   overlap below 0.000599.
+
+### Can unequal weights beat three rails?
+
+[Unequal filters on the original eight-site pair](damping/unequal.md)
+cannot beat three rails with positive reverse information
+and diagonal accumulated receiver effects. A [coherent
+comparison](damping/merge.md) exposes a limit of that proof.
 
 ## Why the answer is surprising
 
@@ -98,6 +120,13 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 * Can a shared clock frequency leave a residual correlation after the [common rotations cancel](proof/finite.md#the-absolute-rotations-cancel)? Check the returned auxiliary registers as well as the signal.
 * Does [replacing calls from last to first](proof/conversion.md#one-threshold-and-the-last-to-first-argument) preserve the ideal reference and the promised input on every replacement?
 * Can a receiver with measurements spanning many surviving excitations beat the [high-loss bound for small blocks](damping/vacuum.md)? The [finite test](damping/README.md#how-narrow-is-that-finite-test) has a very narrow useful range.
+* Can an ordered protocol retain enough of the [three-signal
+  advantage](damping/triple.md#the-complete-list) with both
+  laboratories merging labels? A [complete counterexample](damping/coherent.md)
+  defeats one proposed correction. A different cut detects it.
+* Can an intermediate Alice reply save more information about
+  the [lost sites](damping/rotation.md#ordered-probabilities-and-clipping)
+  than it reveals about Bob’s surviving state?
 * Can a local protocol keep enough [interference](damping/phase.md) without paying too much on the other outcomes? Check [what a different threshold rules out](damping/cancellation.md).
 * With many successes, can a cycle in [the two labs' groupings](damping/forests.md) improve the yield? For positive reverse coherent information, independent partitions are optimal without cycles when Bob's accumulated effect is diagonal on each credited refined path.
 * Can the two laboratories achieve [perfect rank six](damping/ranks.md) after the first bit with local decisions alone? What if the receiver can merge labels coherently?
