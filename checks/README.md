@@ -7,7 +7,7 @@ Run this from the repository root with Python 3.10 or later, the Python
 python3 -B checks/replay.py
 ```
 
-The replay verifies the SHA-256 of every script it calls and the cut table,
+The replay verifies SHA-256 for its scripts, the C++ source and the cut table,
 then runs the scripts in separate processes with assertions enabled. It sets
 common numerical-library thread limits to one. The computation is offline.
 The repository pins LF line endings and preserves the XZ policy as binary.
@@ -20,6 +20,160 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## One noisy rule
+
+The Python replay above checks the [entire triple certificate](predicate_three.py),
+the [orbit counts](predicate_count.py) for both sizes and the
+two worst cases. **The full four-flag sweep is a separate C++ step.**
+The replay verifies its source hash but does not compile or run it.
+The [proof](../damping/predicates.md) explains how the finite checks
+cover arbitrary reporting probabilities. From the repository root
+these individual Python checks use only the standard library.
+
+```sh
+python3 -BS checks/predicate_count.py
+python3 -BS checks/predicate_three.py
+python3 -BS checks/literal_three.py
+python3 -BS checks/literal_four.py
+```
+
+The three-flag certificate visits 4,480 groups and 224,256
+combinations of a cut tuple and a rule. Expect
+`FULL_MAX upper_per_flag=3437989/2605056`.
+The [literal triple](literal_three.py) and [literal quadruple](literal_four.py)
+rebuild boxes directly from sites and use integer powers.
+The latter tests 65,536 boxes at the largest four-flag price.
+It cannot establish the upper bound on every rule by itself.
+
+### Full four-flag sweep
+
+Use a C++17 compiler with unsigned 128-bit integers and assertions
+enabled. The [single source](predicate_four.cpp) needs no additional
+libraries. Run in a shell with a writable temporary directory.
+The following keeps the executable out of the checkout.
+
+```sh
+work=$(mktemp -d "${TMPDIR:-/tmp}/predicate.XXXXXXXX")
+clang++ -std=c++17 -O3 -Wall -Wextra -Werror checks/predicate_four.cpp -o "$work/four"
+"$work/four"
+```
+
+On an Apple silicon Mac the default triple run took tens of seconds
+and the four-flag sweep took under a minute after compilation.
+Allow extra time on other machines. Check exit zero, the complete
+census, zero unresolved cases and both final lines.
+
+```text
+cumulative masks=26384 groups=1038792 cuts=174799760 unresolved=0
+FULL_MAX k=4 mask=fffe key=0001 ticks=-32,20 upper_per_flag=4491473/3407872
+```
+
+The optional arguments are a count limit per class (zero means
+all), a number of singleton-color axes (−1 means all) and a time
+budget in seconds (default 300, maximum 380). Budget checks are
+between masks and before the final report. Exit 2 is incomplete,
+exit 1 is inconclusive and exit 3 rejects the command.
+A `SUBSET_MAX` run can exit zero after a successful partial check.
+Neither that marker nor `CUSTOM_GRID_MAX` establishes the stated
+full result.
+
+### Failure controls
+
+Use the same shell and temporary directory. The first and last
+commands below are **expected to exit 1**. Run them separately
+if your shell stops at the first failure.
+
+```sh
+python3 -BS checks/predicate_three.py 16 1024
+"$work/four" 8 0 10
+clang++ -std=c++17 -O3 -DCELLS=4 checks/predicate_four.cpp -o "$work/coarse"
+"$work/coarse" 8 0 10
+```
+
+The coarser triple test gives 8287/2048 bits per triple and cannot
+certify the sign. The normal subset reports eight masks only.
+The four-cell version has seven unresolved masks among those
+eight. Neither failure implies a physical gain. Assertions are
+required even with compiler optimization.
+
+## Ordered reports
+
+All of the following are included in the Python replay. The
+files use only the standard library. Run them at the repository
+root with the files kept together.
+
+```sh
+python3 -BS checks/conditional_rates.py
+python3 -BS checks/endpoint_floor.py
+python3 -BS checks/checksum.py
+python3 -BS checks/syndromes.py
+python3 -BS checks/binary_trial.py
+python3 -BS checks/changing.py
+```
+
+* [conditional_rates.py](conditional_rates.py) encloses the
+  logarithms and both [physical coefficients](../damping/ordered-rate.md).
+  It extracts powers of two, sums 25 odd powers for twice the
+  inverse hyperbolic tangent, and bounds the positive remainder
+  by a geometric series. It also checks all 56 three-site
+  choices, 9,216 labelled earlier prices and two sufficient
+  concentration sizes.
+* [endpoint_floor.py](endpoint_floor.py) checks both sides of
+  the [posterior comparison](../damping/bias.md) with exact
+  probabilities and finite entropy tolerances. The 16% floor
+  gives a margin above 0.00000454 nats per flag against the
+  leading threshold. A rare event can lower the minimum to
+  one part in a hundred million. [checksum.py](checksum.py)
+  tests the correction and [two failures](../damping/limits.md).
+* [syndromes.py](syndromes.py) checks the [binary bound](../damping/syndromes.md)
+  on 1,124,864 row and matrix cases. Compare 97/81 with
+  the corrected 52/81. [binary_trial.py](binary_trial.py)
+  uses another valid weight table on all 512 three-by-three
+  binary matrices, correlated inputs and a nonuniform example.
+* [changing.py](changing.py) tests the [varying-input proof](../damping/changing.md).
+  Look for a dependence charge of about 0.5629464 nats that
+  is attained in the reconstruction. Five direct examples
+  and a separate two-position test use numerical tolerances
+  at most a billionth for the entropy comparisons.
+
+```sh
+python3 -BS checks/ordered_tables.py
+python3 -BS checks/role_check.py
+python3 -BS checks/modular_price.py
+python3 -BS checks/modular_early.py
+python3 -BS checks/modular_late.py
+python3 -BS checks/modular_control.py
+```
+
+* [ordered_tables.py](ordered_tables.py) uses actual labelled
+  probabilities for both triple experiments and checks the
+  three and five terms in the same deficit to within two
+  ten-billionths of a bit. Scores use directed integer
+  logarithms. [role_check.py](role_check.py) enumerates all
+  3,375 cut tuples, classifies their feasible roles and
+  evaluates the posteriors in the proposed optimal families.
+  For 1,296 other feasible tuples it checks classification
+  only. The [prediction proof](../damping/majority.md#why-a-better-cut-cannot-earn-more)
+  bounds arbitrary randomized replies and establishes the
+  two optima together with the attaining witnesses.
+* [modular_price.py](modular_price.py) bounds both optima for
+  [the noisy residue](../damping/missing.md) with fitted
+  forecasts and integer comparisons. The [early](modular_early.py)
+  and [late](modular_late.py) verifiers instead start from
+  fixed tables and cover 3,984 labelled inequalities per
+  full comparison before separately pricing the three outcomes
+  in the late case. They extract 96 binary digits of each log
+  using lower and upper integer squaring on a 256-bit grid.
+  Any uncertain next digit stops the calculation. The [control](modular_control.py)
+  reproduces a sign error from averaging the orientations too
+  soon. The correct score for the simple response is 3.74055836…
+  bits per triple. The compulsory earlier optimum is about
+  3.71837563 and omission gives about 3.87744375.
+
+The examples check finite instances and failure cases. Read
+the proofs for extensions to correlated inputs, arbitrarily
+large banks and the order of limits.
 
 ## Prepared pairs
 
@@ -655,7 +809,7 @@ The [downloadable note](../reading.html) already contains the
 mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
-source listings. Use
+and C++ source listings. Use
 the repository for the executable files and compressed table.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.

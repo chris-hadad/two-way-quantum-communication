@@ -855,11 +855,112 @@ alternative weaker bounds, unfinished extensions and
 internal working records are omitted. The results are open
 for scrutiny.
 
+## The order of the messages
+
+**14 December 2026 UTC, tenth damping edition.** This extends
+[the ninth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/ed93073e6f7ab92894c6750b1663ef55ad22143b).
+The earlier programs and 109 computational pins are unchanged.
+The update adds eight chapters, a [full predicate comparison](checks/README.md#one-noisy-rule)
+and [new checks on ordered reports](checks/README.md#ordered-reports).
+The optimized-probe proof is unchanged.
+
+* **Which noisy rule?** A search over channels, priors and
+  replies led to a price for every bias of a Boolean rule
+  on binary labels. One calculation used a common target
+  slope interval and integer bounds for natural logs. A
+  separate Astra investigator received the experiment and
+  the suggestion to price the midpoint forecast by a single
+  affine line. The four-block brief supplied the proposed
+  symmetry group, the target of 1.3200 ebits per flag and
+  a suggestion to try 32 equal bias intervals. The earlier
+  program, numerical results and witnesses were withheld.
+  The derivation and implementation were separate. The public
+  [three-block](checks/predicate_three.py) and [four-block](checks/predicate_four.cpp)
+  sweeps come from that second implementation. They use
+  integer powers and outward squaring respectively, plus
+  separate checks on literal site boxes. The equation of
+  the forecast was a shared idea. The earlier general
+  search trajectories and floating proposals are omitted.
+  Neither convergence of a search nor a literal replay of
+  one case can establish a full bound.
+* **A report of bounded strength.** A fresh physical
+  investigator received the channel, five-site input, grouping,
+  laboratory split, allowed operations and physical question.
+  With earlier solutions and checks withheld, that investigator
+  recovered the entropy, size estimates and integer obstruction.
+  Another researcher, given the [conditional draw](damping/resampling.md)
+  and an unrestricted comparison, found the [conditioning
+  on earlier survivors and later pairs](damping/bias.md).
+  A new context received the proposed bound and later the
+  conditioning and telescoping cues. It supplied a different
+  divergence argument and the allowance for exceptional
+  histories. Earlier pairs are averaged out of the likelihood
+  ratio. They cannot be recovered from the exposed variables.
+  Two [checksum examples](damping/limits.md) show why
+  the correction cannot simply be charged at every strength.
+* **Sharp reports.** An earlier argument covered binary
+  parity equations on two-versus-three labels. Charging
+  every sensitive bit on more general inputs led to a row
+  sum of 97/81. Choosing an independent set of columns and
+  counting the equations left after fixing coordinates
+  gives [the all-length bound](damping/syndromes.md).
+  A separate derivation received the forced-bit and
+  rank-count hints and used different denominators. Both
+  arguments check that the remaining orientation information
+  pays for deviations within a specified set of solutions.
+* **Low conditional information.** One investigator
+  obtained a [changing-law comparison](damping/changing.md)
+  using contraction on individual components. A second
+  started from the proposed statement alone and used
+  shared-neighbor paths and two entropy chains. Keeping
+  the dependence visible in the output sharpens both
+  appearances of the error term. The additional [checks](checks/changing.py)
+  include an equality case with nonzero dependence.
+* **Waiting for a majority.** Direct optimization suggested
+  removing all triples consisting solely of mixed pairs.
+  A [prediction argument](damping/majority.md) prices every
+  position of the mixed pair. Given the preparation and
+  proposed optima, a separate calculation used the entropy
+  of the two observed sides. Its program classifies all
+  3,375 cut tuples and evaluates proposed optimal posteriors
+  on 1,692 of them. The other 1,296 feasible tuples enter
+  the classification. The proof bounds all possible
+  posteriors. The [site enumeration](checks/ordered_tables.py)
+  uses all labelled outcomes, including reversal, reading
+  more labels and adding full support.
+* **The missing edge.** Multiplicative updates suggested
+  a [three-outcome rule](damping/missing.md). Two calculations
+  used the same physical input and cross-entropy principle.
+  One fitted [positive weights](checks/modular_price.py)
+  on color counts and checked every charge. Another used
+  independent numerical equations and fixed rational
+  witnesses for the [earlier](checks/modular_early.py)
+  and [later](checks/modular_late.py) optima. The latter
+  calculation received a proposed interval. An early trial
+  averaged label counts before multiplying by the report
+  probability and reversed the sign. The [failure control](checks/modular_control.py)
+  reproduces that shortcut and checks the full labelled counts.
+
+These conclusions concern the [actual communication order](damping/ordered-rate.md).
+The mathematical contexts shared a model family and a common physical
+problem. There were separate internal scientific and whole-edition
+readings. A scientific reviewer caught a missing binary-label restriction
+in one rate table and a branch in the equality check using a
+different optimal cut from the one described. We corrected the
+scope and made the program check the specified branch on each
+input. The computed entropies were unchanged. The reviewer
+confirmed both fixes. The repository reviewer identified
+where we had overstated the scope of the numerical majority
+check and understated hints shared with the mathematical
+investigators. We corrected the descriptions. The [AI account](AI-ASSISTANCE.md#boolean-tests-parity-equations-and-the-order-of-decisions)
+describes the division of work. No priority or external validation
+is claimed.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-14 December 2026 UTC, ninth damping edition. Include the repository name
+14 December 2026 UTC, tenth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

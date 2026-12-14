@@ -236,6 +236,33 @@ finishing an ambiguous branch requires its own calculation.
 See [the transcript and both physical coefficients](rates.md)
 and [how to reproduce the comparisons](../checks/README.md#how-much-to-decode).
 
+### Testing one actual conversation
+
+Can giving Alice less detail improve the outcome? See
+[the majority of three](majority.md) for an exact gain,
+including the cost of reporting one additional fact.
+[On another preparation](missing.md) waiting helps when
+the report is required, but omitting it is better even
+than the optimal reply. These examples distinguish the
+value of timing from the best absolute rate.
+
+* [One Boolean function](predicates.md) of three or four
+  binary survivor labels fails at every error probability.
+  The calculation includes all separating cuts.
+* [Exact parity checks](syndromes.md) on fixed binary
+  labels have a sharp ceiling across an arbitrary bank.
+  A rank count avoids charging a dependent bit twice.
+* [Moderate conditional bias](bias.md) gives a bound for
+  any joint report and preparation, even when the answer
+  at an individual position depends on all the pairs.
+  [A checksum](limits.md) defeats a stronger estimate.
+* [Changing priors](changing.md) can preserve or remove a
+  gain from low-cost information. The quantitative test
+  uses the dependence lost in choosing a random endpoint.
+
+[Use the actual row weights](ordered-rate.md) ·
+[Reproduce the bounds](../checks/README.md#one-noisy-rule)
+
 ### Preparing the pairs before Bob speaks
 
 What if the pairs are unevenly weighted or correlated?

@@ -78,6 +78,14 @@ const chapters = [
   ['cycles', 'damping/cycles.md', 'Testing a word of cycle bits'],
   ['transpose', 'damping/transpose.md', 'A bound before measuring'],
   ['prepared', 'damping/prepared.md', 'What the prepared flags earn per use'],
+  ['predicates', 'damping/predicates.md', 'Can a noisy Boolean rule beat three rails?'],
+  ['majority', 'damping/majority.md', 'One bit about three types'],
+  ['missing', 'damping/missing.md', 'A comparison on the missing edge'],
+  ['bias', 'damping/bias.md', 'How strongly must the report favor one endpoint?'],
+  ['syndromes', 'damping/syndromes.md', 'Exact parity reports on any number of flags'],
+  ['changing', 'damping/changing.md', 'When the preparation changes'],
+  ['obstacles', 'damping/limits.md', 'Why the strongest estimates can fail'],
+  ['conversation', 'damping/ordered-rate.md', 'The yield of the whole conversation'],
   ['timing', 'damping/timing.md', 'The value of waiting for a message'],
   ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
@@ -219,8 +227,9 @@ md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
     } else {
       // Keep the reading copy self-contained. The compressed cut data and
       // optional build inputs are listed separately from the program text.
-      const id = file.endsWith('.py') ? 'listing-' + slug(file.split('/').pop()) : 'assets';
-      if (file.endsWith('.py')) programs.set(file, id);
+      const listed = file.endsWith('.py') || file.endsWith('.cpp');
+      const id = listed ? 'listing-' + slug(file.split('/').pop()) : 'assets';
+      if (listed) programs.set(file, id);
       token.attrSet('href', '#' + id);
       token.attrSet('title', 'Repository file ' + file);
       destinations.add(id);

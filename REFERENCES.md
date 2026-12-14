@@ -359,6 +359,28 @@ papers and their figures are not redistributed.
   also explains why a zero value there leaves open more
   elaborate distillation.
 
+## Conditional reports and the new comparisons
+
+The [three-rail reference](https://arxiv.org/html/2410.22295v2#S2.SS2)
+is the coefficient to beat in the two [channel calculations](damping/ordered-rate.md).
+The [sector upper bound](https://arxiv.org/html/2611.29650v1)
+does not determine the optimum with both local messages in
+their specified order. The [PPT comparison](damping/transpose.md)
+and [after-reply entropy](damping/ordered-rate.md#one-budget)
+bound different stages of the experiment.
+
+The [proof for changing sources](damping/changing.md) uses
+the common-part graph and conditional information. Compare
+[the graph definition](https://arxiv.org/pdf/1601.06882#page=2),
+[strong data processing](https://arxiv.org/abs/1508.06025)
+and [key agreement with nearly no discussion](https://arxiv.org/abs/1904.11383).
+The last study limits public discussion. In our setting
+the length of a message is free. Its extra information
+given the losses can still matter. We give the path,
+entropy and decision arguments directly. The binary rank
+count and the affine upper prices for Boolean rules are
+derived in the corresponding chapters.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation

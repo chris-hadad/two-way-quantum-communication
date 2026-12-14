@@ -280,6 +280,27 @@ The precise inputs shared and the scope of the checks are
 in the contribution record. The checks and reviews share
 a model family and could share errors.
 
+## Boolean tests, parity equations and the order of decisions
+
+Chris asked to include the full three- and four-flag results
+and to present useful progress even while the general problem
+remains open. The [tenth damping edition](PROVENANCE.md#the-order-of-the-messages)
+combines those finite exclusions with new analytical results
+and experiments. The research, derivations and internal readings
+used GPT-6.3 Astra in Codex. GPT-6.2 Sol adapted the separate
+finite verifiers for public reproduction.
+
+A fresh mathematical context received only the physical problem
+and permitted operations before the main trials. Other contexts
+received proposed inequalities or concrete instruments. In some
+cases a later hint identified a useful conditioning or counting
+argument. The [contribution map](PROVENANCE.md#the-order-of-the-messages)
+records which ideas and inputs were shared. Independent
+implementation can expose a computational error while missing
+a shared assumption. Both the scientific reader and the separate
+reader of the whole repository are internal AI reviewers.
+No outside expert assessment or formal verification is implied.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when
