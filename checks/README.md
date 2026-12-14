@@ -21,6 +21,72 @@ policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
 
+## A small positive difference
+
+For the sixth damping edition, run these from the repository
+root. The first two programs use different ways of handling
+the same [triple](../damping/gain.md). Both use integer
+bounds for the sign, with no numerical libraries.
+
+```sh
+python3 -BS checks/gain.py
+python3 -BS checks/second_gain.py
+```
+
+The [first program](gain.py) reports the lower and upper
+endpoints in units of $`10^{-31}`$ ebits per triple.
+
+```
+Gain in units of 10^-31 bits, floor and ceiling 478098168888563765 478098168888563766
+```
+
+It checks the common prior, nonproduct effects, physical
+masses, two negative controls and the smallest nonzero
+Schmidt probabilities used in the finite estimate. The
+[second program](second_gain.py) explicitly enumerates
+the 1,728 relabelings. It computes the excess log size
+and entropy cost separately and checks the same interval
+using row probabilities. Reversing the sign or replacing
+the report with an independent coin gives a loss with the
+same Alice rules. Simply subtracting two short decimal
+printouts is unreliable here.
+
+Four more standard-library programs run in the full replay.
+
+```sh
+python3 -BS checks/signed_bound.py
+python3 -BS checks/moments.py
+python3 -BS checks/reply.py
+python3 -BS checks/ambiguity.py
+```
+
+* [signed_bound.py](signed_bound.py) verifies an upper bound
+  on the [whole parameter interval](../damping/binary.md).
+  Expect 7 and 11 balanced shapes near zero, then 18 and 39
+  shapes including singletons. It checks every interval
+  between proposed knots and both endpoints. The grid and
+  some forecasts may be proposed numerically. Only rational
+  checks determine acceptance.
+* [moments.py](moments.py) tests the [endpoint contrasts](../damping/variation.md),
+  including all positive orders through five and the constants
+  in the recurrence. The proof for larger orders and the
+  compactness argument are analytical.
+* [reply.py](reply.py) certifies [the cost of committing
+  early](../damping/timing.md) on all 100 occupied words with
+  a fixed two-signal report. Probabilities and prediction ratios
+  are rational. Fewer than a million entropy terms of magnitude
+  below 10,000 use 55-digit decimals with correctly rounded
+  natural logs. Even allowing $`10^{-42}`$ per addition and
+  $`10^{-46}`$ per weighted term gives error below $`10^{-34}`$
+  bit before display rounding. Each prediction uses at most
+  16 cells and all log arguments are ratios of integer masses.
+  The large-bank timing argument is separate and analytic.
+* [ambiguity.py](ambiguity.py) enumerates the actual
+  [ambiguous outcomes](../damping/ambiguity.md) and checks
+  the rate inequalities with rational bounds on the logs.
+  It evaluates the binning error bound without building the
+  exponentially large code.
+
 ## What the scripts check
 
 **Original channel controls.** Apply Kraus matrices to the entire reference and input. Compare the two probe choices, erasure, query routing, the heralded Bell branch and the three- and six-use damping rates. [controls.py](controls.py), [examples](../proof/reconstruction.md), [damping](../damping/README.md)
@@ -206,7 +272,7 @@ before comparing rates per channel use.
 
 ## Who measures first, and what survives?
 
-For this revision a short entry point is the check of the
+For the fifth damping edition a short entry point is the check of the
 [complete three-signal list](../damping/triple.md#the-complete-list).
 Run it from the repository root.
 

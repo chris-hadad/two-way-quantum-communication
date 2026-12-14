@@ -162,6 +162,27 @@ outputs. [Both normalizations](guesses.md#physical-rate-and-error)
 give the same strict target for improving the linear
 coefficient when the three-site outputs are used separately.
 
+A crossing reply separates the two occupied sites in every
+retained word. This makes [the yield left at the reply](gain.md#what-is-a-crossing)
+exactly computable even for collective distillation afterward.
+An ordinary joint exchange can now beat the independent crossing
+value. The difference per triple is about $`4.78\cdot10^{-14}`$
+ebits. [Accounting for the initial message](gain.md#from-an-ideal-rate-to-a-physical-comparison)
+already excludes a leading win over three rails in that example.
+The [weak-measurement calculation](variation.md) explains the
+special role of three. The [full strength bound](binary.md)
+shows why the gain remains tiny in the specified family.
+
+| Change in the experiment | Consequence |
+| --- | --- |
+| Make Alice choose the cuts before Bob's signal | The [independent ceiling](gain.md#how-strong-is-the-independent-comparison) holds at every length. |
+| Keep the uniform law without preliminary filtering | [Sufficiently weak reports](variation.md#what-happens-without-the-preliminary-filter) reduce the optimum at each fixed length. The neighborhood can depend on length. |
+| Require a particular two-signal report | Both [timing optima](timing.md) fall short despite a strict difference. |
+| Fix independent random cuts and change when Bob acts | A [one-bit difference](timing.md#should-bob-wait-for-alice) in the limit is sensitive to which outputs may be scored separately. |
+| Permit both endpoints on one side | The [ambiguous examples](ambiguity.md) beat all crossing replies for the same prior and unrefined product of Bob's first instruments. A different joint report recovers their rates. |
+
+### Earlier bounds on the triple
+
 | Question | Where to look |
 | --- | --- |
 | What if a very good branch is rare? | A [wrong guess](guesses.md) can still yield entanglement. The last test recovers the full remaining yield, but the guess has already cost too much. |

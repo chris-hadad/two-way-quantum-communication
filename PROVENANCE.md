@@ -528,11 +528,75 @@ question is the best rate using ordinary local decisions.
 An upper bound on a hashing score has that interpretation
 only with an additional distillation argument.
 
+## A gain from three successes
+
+**14 December 2026 UTC, sixth damping edition.** This revision
+extends [the fifth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/c9fb567cb20c034c9bbceb3b4e3bb3b670c51924).
+It answers an earlier question about the value of a cycle in
+the two laboratories' groupings. There is a gain in the
+five-site crossing experiment. The previous upper bounds stand.
+Neither the general capacity proof nor the earlier scientific
+programs and data have been changed.
+
+* **Timing.** An earlier investigation identified the exact
+  conditional yield on crossing words. A separate derivation
+  introduced a pair sampled on the survivor side for the
+  [early measurement bound](damping/timing.md#should-bob-wait-for-alice).
+  The main investigation and another calculation used the
+  conditional variance of its log probability to obtain the
+  limit. Scoring individual outputs gives a counterexample to
+  an unrestricted reading. In the subsequent [pair test](damping/timing.md#should-alice-wait-for-bob)
+  an independent calculation on four classes agreed with the
+  direct entropy comparison and the timing difference.
+* **Construction.** Two AI researchers working separately found
+  equivalent weak three-signal tests using a signed expansion
+  of Alice's response in crossing indicators. One started from
+  the Kraus operators and the ordering question. The other had
+  the conditional entropy expression and baseline. Both used
+  constant weights inside the extra cuts. Their examples give
+  gains of order $`10^{-14}`$ per triple. A later attempt improved
+  the value within that construction. The main investigator
+  changed those extra weights, using endpoint contrasts and
+  averaging within two permutation classes. A new context
+  given [the resulting experiment](damping/gain.md) without
+  the answer verified the common prior and [computed the
+  entropy from conditional probabilities](checks/second_gain.py).
+* **Limits.** The main [quadratic calculation](damping/variation.md)
+  and a separate derivation of its proposed signature agree.
+  The investigator on the physical problem then obtained
+  the fresh-input obstruction. The proof here combines the
+  conditional expansion with the uniform-cut average.
+  For the [binary family](damping/binary.md) the included
+  certificate uses a fourth-order predictor and then a
+  subdivision of the remaining interval. Another researcher
+  was given the proposed upper claim with a slightly wider
+  ceiling of $`4.782\cdot10^{-14}`$. That derivation used
+  direct corrections of predicted probabilities, polynomial
+  bounds in the Bernstein basis and a different interval
+  cover. The two share the orientation model and the idea of
+  charging both signs against a common prior.
+* **Changing the restriction.** A further investigation
+  constructed the [ambiguous replies](damping/ambiguity.md)
+  and the recovery by binning. The hashing bound and the
+  entropy charge at a crossing play different roles.
+  This proof does not identify the general optimum with
+  arbitrary ambiguous replies.
+
+The internal review clarified the difference between constant
+and variable auxiliary weights, which compatible cuts were
+included in a separate control, and the direction of rounding
+on the two ambiguous examples. A separate reading of the
+edition prompted more precise summaries of the fixed prior
+and receiver measurement, the two timing comparisons and the
+signed product restriction. The signed gain uses the
+complete finite calculation. The quadratic approximation alone
+would overstate it. See [how to reproduce it](checks/README.md#a-small-positive-difference).
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-14 December 2026 UTC, fifth damping edition. Include the repository name
+14 December 2026 UTC, sixth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

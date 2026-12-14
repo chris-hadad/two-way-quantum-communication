@@ -79,6 +79,12 @@ PINS = {
     "prefix.py": "3ddc11d567eb9eb7f6a6c2dfb05f6e883facc3fb0b37a391e5dbff6c5118e77a",
     "rival.py": "87368cfbd5a1b0d66d210e56f2a7deda66b2bab3c7e75dc9f4d0fcba22ec025e",
     "parity_trace.py": "93c990da76b4591d4793bae931fa5e2bf1b5453ab35842b6afb94c3cd0a5c82a",
+    "gain.py": "252e66b0b1f05d6126a00bb4ce39d194dc56012fd8b0d39e0c577cda5ebdedbf",
+    "signed_bound.py": "5a87d48667eea2565ee475332c70b5e5312f112bc0da8f96d9ec0fcdc8f6bbbb",
+    "reply.py": "d581a5324d614297899532870e0ab8dad157e4722702fff3ba876a7694499263",
+    "second_gain.py": "0b5ff3547bab827130c10109ea3a83751fbf784b918694c076ee4ab8f70edef8",
+    "moments.py": "b46f0353adbbf0f9b72e9d01fa8b95d12164e39adb97ce6f7f3abc50a9e7283b",
+    "ambiguity.py": "6bc9ee555313a6683158c2471785aa7224c8ceb6199a7d6a82656ce15639b558",
 }
 THREADS = dict.fromkeys(
     (
@@ -142,6 +148,12 @@ def replay():
                 "alternatives.py",
                 "crossing.py",
                 "parity_trace.py",
+                "gain.py",
+                "signed_bound.py",
+                "reply.py",
+                "second_gain.py",
+                "moments.py",
+                "ambiguity.py",
             )
             else "-BE"
         )

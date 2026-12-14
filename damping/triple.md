@@ -24,8 +24,9 @@ That is **3.961821 bits** rounded up, below the threshold
 of 3.96240625… for improving the linear coefficient. The [complete product list](#the-complete-list)
 without a local order gives 3.965084 bits rounded. Local order thus makes a measurable difference even with
 a genuine interaction among all three signals. The best
-local score in this class is between 3.877443 and
-3.961821 bits. A [bank version](#banks-and-where-the-condition-matters)
+local score in this class is at least the [joint crossing
+value](gain.md#checking-the-difference), just above
+3.877443751081782 bits, and below 3.961821 bits. A [bank version](#banks-and-where-the-condition-matters)
 allows joint operations at Alice. The [next comparison](senders.md)
 allows a choice of hashing direction and gives a condition
 for bounding further distillation. The unrestricted rate

@@ -54,6 +54,11 @@ const chapters = [
   ['line', 'damping/line.md', 'The integer estimate, including the first interval'],
   ['pairs', 'damping/pairs.md', 'Arbitrary two-site blocks'],
   ['rival', 'damping/rival.md', 'A signed swap and its diagonal control'],
+  ['gain', 'damping/gain.md', 'When three successes beat independent processing'],
+  ['variation', 'damping/variation.md', 'The only positive quadratic direction'],
+  ['binary', 'damping/binary.md', 'The full range of the signed test'],
+  ['timing', 'damping/timing.md', 'The value of waiting for a message'],
+  ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
   ['triple', 'damping/triple.md', 'An ordered bound on three successes'],
   ['table', 'damping/table.md', 'A four by sixteen entropy certificate'],
@@ -97,6 +102,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  variation: 2,
   first: 8, curvature: 3, strong: 6, stopping: 2, classes: 2, groups: 3, basis: 1, acyclic: 4, line: 4, pairs: 3,
   rival: 3, triple: 3, table: 4, double: 6, affine: 1, crossing: 2, length: 6, rotation: 5, continuous: 2, prefix: 7,
   vacuum: 6, exponent: 6, strip: 1, finite: 2, information: 1, soft: 8,

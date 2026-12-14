@@ -260,6 +260,29 @@ papers and their figures are not redistributed.
   [Li, Zhu and Wang, v2](https://arxiv.org/abs/2510.06909) for an
   optimization approach at fixed round number.
 
+## Crossing replies and endpoint information
+
+* [Bennett, Bernstein, Popescu and Schumacher](https://arxiv.org/abs/quant-ph/9511030)
+  give the Schmidt projection method of entanglement concentration.
+  In [the five-site example](damping/gain.md#what-is-a-crossing)
+  the side announcement lets Alice separate the pure-state labels
+  using her own register. Our [finite estimate](damping/gain.md#a-sufficient-bank-size)
+  applies [Hoeffding's bounded-sum inequality](https://www.cs.rpi.edu/academics/courses/spring06/random/hoefding.pdf)
+  to classical samples from the resulting Schmidt laws. The estimate
+  gives a sufficient bank size.
+* [Slepian and Wolf](https://web.mit.edu/6.454/www/www_fall_2001/kusuma/slepwolf.pdf)
+  supply the classical coding precedent for [binning in the first
+  report](damping/ambiguity.md#a-same-order-crossing-repair).
+  The argument here accounts for what that public bin can cost
+  in remaining entanglement. The recovery is specific to the
+  stated measurements and hypotheses.
+* [State discrimination with post-measurement information](https://arxiv.org/abs/quant-ph/0608014)
+  and [adaptive entanglement-assisted communication](https://arxiv.org/abs/2611.11333)
+  study other ways that the order can matter. In [our timing
+  comparisons](damping/timing.md) the resource being counted
+  is the entanglement left after a conversation. No preshared
+  entanglement is available.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation
@@ -272,7 +295,8 @@ and searched public repositories and deposits. The new comparison
 adds assisted qubit capacity, exponential converses, mixed-to-pure
 conversion, separable and PPT distillation, and LOCC approximation. We also checked unequal filters,
 conditional entropy bounds, interaction, local order tests,
-first measurements and coherent groupings.
+first measurements, coherent groupings, crossing partitions,
+post-measurement information and adaptive collective distillation.
 Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this

@@ -152,7 +152,7 @@ its damping application. He asked that the physical research
 continue while useful questions remain, with a reproducible
 record and explicit decisions about publication. Codex chose
 the experiments and the mathematical routes. The two studies
-in this [fifth damping edition](PROVENANCE.md#the-cost-of-the-first-report)
+in the [fifth damping edition](PROVENANCE.md#the-cost-of-the-first-report)
 used GPT-6.3 Astra for discovery, proof, numerical work,
 independent calculations and scientific review. GPT-6.2 Sol
 helped check and prepare Python programs. Codex wrote the text.
@@ -183,6 +183,27 @@ and could share errors. A separate internal reader examined
 the integrated research in each study, and the complete public
 edition has its own reader. Neither process is a substitute
 for external scrutiny or formal verification.
+
+## Crossing replies
+
+Chris continued the work on two-way communication and its
+physical test. The two studies combined in this revision used
+Codex on GPT-6.3 Astra. AI systems devised the protocols, proved
+the bounds, wrote the software and prepared the text. The
+[contribution map](PROVENANCE.md#a-gain-from-three-successes)
+distinguishes new constructions, replication and review.
+
+The initial prediction that independent crossing would be
+optimal failed. Two researchers working in separate contexts
+found essentially the same counterexample. The agreement also
+means the two arguments share a specific mathematical risk.
+The revised construction has separate implementations of
+the normalization and entropy calculation. Its strongest
+upper bound has a second, slightly looser derivation.
+The physical description, requested comparisons and in some
+cases the conjectured constants were shared. The integrated
+science received a different internal reader from this public
+edition. No external or formal verification is claimed.
 
 ## What changed under scrutiny
 
