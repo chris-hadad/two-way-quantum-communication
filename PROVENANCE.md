@@ -672,11 +672,110 @@ identifies which conclusions still require mathematical
 arguments. There is no ordinary improvement over three
 rails established by this update.
 
+## Which information must be recovered?
+
+**14 December 2026 UTC, eighth damping edition.** This update
+extends [the seventh edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/5ada4f001cc904e66e51e162f5106fe006026dff).
+It asks what can remain hidden after *both* laboratories
+have spoken. The earlier proof about channel inputs is
+unchanged. The [new checks](checks/README.md#how-much-to-decode)
+add twelve standard-library programs. All 88 earlier pins
+remain unchanged.
+
+* **The message.** Codex derived [the exact yield for a
+  decoded hint](damping/coding.md) from the conditional
+  Schmidt weights. The saving uses the classical [secure
+  source coding comparison](REFERENCES.md#coding-a-hidden-decision).
+  A separate Astra calculation derived the same optimization
+  and identified the importance of first announcing a suitable
+  part of the hint. The main investigation worked out two
+  public pairings of the rankings. An exploratory pair table
+  failed its normalization check. Correcting the factor of
+  two and returning to all 20 orientations gave the [integer
+  calculation](checks/ranking.py).
+* **The size limit.** The main calculation proposed an
+  information inequality on a binary orientation and found
+  a probability assignment for pairs with biased odds. One
+  independent context proved the inequality by concavity.
+  Another separately reconstructed the coding argument,
+  biased predictor and a binary proof by examining extremal
+  mixtures. The main investigation then [extended the
+  result to arbitrary alphabets and groups](damping/levels.md)
+  and located a previous use of the same integral for a
+  different quantity. A fresh context given the statements
+  recovered the group price using a different variational
+  comparison on the same sorted sets.
+* **Order.** An independent investigator telescoped the
+  entropy for [computing local decisions](damping/decisions.md).
+  The main investigation extended this to groups and
+  randomization, including approximate decisions based
+  on the entire message. A separate verification started
+  with the local inequality as a premise, confirmed the
+  reduction, and checked a counterexample to the Markov
+  condition with a joint choice.
+* **The three cuts.** The earlier [triple](damping/gain.md)
+  and [overlapping experiment](damping/sharing.md) gave
+  the sign and the two local cut distributions. Codex
+  constructed a [variant with independent preparations](damping/separate.md)
+  by retaining all six mixed cases. A separate context
+  received the physical specifications, including the
+  settings that needed testing, without the numerical
+  outcome or first program. The two computations used
+  different groupings of the loss rows and different
+  interval calculations. An early attempt to express the
+  preparation as a mixture of triangles failed the edge
+  sums. The corrected weights reproduce all conditional
+  loss marginals. That comparison concerns reliable
+  recovery of the site marks. A different calculation
+  prices disclosure of three noisy signs.
+* **Joint decisions.** An independent Astra investigation
+  introduced a second draw of the pairs in the proof to
+  bound what remains if [the entire reply is free](damping/posterior.md).
+  Another context received the conclusion and two scalar
+  premises and reconstructed them. Retaining the orientation
+  discrepancy led to a stronger local estimate. Codex
+  extended the comparison to general refinements, unequal
+  priors and correlated inputs. After a first continuity
+  estimate, two calculations found how to charge the
+  remaining correlations linearly. The [quadratic
+  estimate](damping/mixture.md) uses signed subsets of the
+  five sites and the shared entropy budget. One calculation
+  subdivided that budget adaptively. Another checked the
+  stronger constant with 256 fixed intervals. The examples
+  in [posterior.py](checks/posterior.py) use the full data
+  of the low-entropy coordinates in the comparison.
+* **The original flags.** One Astra calculation gave a
+  uniform obstruction by revealing the endpoints in random
+  order. A fresh researcher given the proposed deficit and a
+  local divergence question used a separate prefix estimate
+  and reached a larger gap. Both use an interpolation between
+  different kinds of information. The [proof](damping/fresh.md)
+  combines these approaches with a change-of-law estimate and
+  a separate integration of the errors for correlated inputs.
+  Both the 42 sorted patterns and the full 1,024 patterns
+  passed the finite supporting-plane tests.
+
+The independent scientific reading found that a hidden order
+could invalidate an extension of the chain rule, and that
+the growing-word construction had to count complete groups
+before partitioning them. The stated order now has to be
+fixed or determined by the actual receiver message. The
+[regression test](checks/limits.py) exhibits the half-bit
+discrepancy and checks the corrected allocation. The same
+reader confirmed both changes. The separate public-edition
+review prompted an explicit requirement of reliable whole-word
+decoding in the guide, downward rounding of the simple bin
+bounds, and a corrected command for the order test. The
+calculation now checks all five printed lower bounds before
+rounding for display. No underlying rate or ceiling changed.
+The [AI account](AI-ASSISTANCE.md#how-much-to-decode)
+describes the shared assumptions and verification limits.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-14 December 2026 UTC, seventh damping edition. Include the repository name
+14 December 2026 UTC, eighth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

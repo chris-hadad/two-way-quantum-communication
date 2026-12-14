@@ -64,6 +64,14 @@ const chapters = [
   ['flat', 'damping/flat.md', 'What exact uniformity rules out'],
   ['radius', 'damping/radius.md', 'How weak is sufficiently weak?'],
   ['hiding', 'damping/hiding.md', 'Delaying the cost of preparation'],
+  ['coding', 'damping/coding.md', 'How a public bin preserves entanglement'],
+  ['levels', 'damping/levels.md', 'The cost of a hidden decision'],
+  ['decisions', 'damping/decisions.md', 'When Alice chooses in order'],
+  ['separate', 'damping/separate.md', 'One bit and three independent flags'],
+  ['posterior', 'damping/posterior.md', 'A bound for joint decisions'],
+  ['mixture', 'damping/mixture.md', 'The price of a common loss law'],
+  ['fresh', 'damping/fresh.md', 'Arbitrary reports on uniform pairs'],
+  ['rates', 'damping/rates.md', 'From the transcript to a rate'],
   ['timing', 'damping/timing.md', 'The value of waiting for a message'],
   ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
@@ -109,6 +117,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  coding: 3, levels: 3, decisions: 3, posterior: 5, mixture: 4, fresh: 4,
   variation: 2, sums: 6, growth: 6, overlap: 4, flat: 3, hiding: 1,
   first: 8, curvature: 3, strong: 6, stopping: 2, classes: 2, groups: 3, basis: 1, acyclic: 4, line: 4, pairs: 3,
   rival: 3, triple: 3, table: 4, double: 6, affine: 1, crossing: 2, length: 6, rotation: 5, continuous: 2, prefix: 7,

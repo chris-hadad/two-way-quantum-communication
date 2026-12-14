@@ -206,6 +206,36 @@ small **per signal**. This construction includes a joint
 decision on the survivor string. No access to the losses
 or prior entanglement is needed.
 
+### How much does Alice have to decode?
+
+A fine hint need never be measured. Suppose Bob assigns
+weights to all possible rankings of the five sites. He can
+announce just a group of possible rankings. In the quantum
+operation he takes the square root **after** summing their
+probabilities. Learning the ranking first and then erasing
+his notes can destroy coherence.
+
+When the goal is to recover the ranking at Alice, she can
+use her pairs to resolve the uncertainty. The [coding proof](coding.md)
+identifies the precise saving for a fixed reply. It includes
+what the cuts themselves disclose. A simple change in which
+part Bob reveals can turn a negative entropy difference
+into a positive one.
+
+| What is allowed | What is known |
+| --- | --- |
+| A fixed fine channel and fixed reply, repeated independently, with any code recovering the whole fine word at vanishing error | [The optimum for these rules](coding.md#the-theorem-for-decoded-hints) and [an integer bound](levels.md) account for all outcomes, including decoding mistakes. |
+| A joint report, followed by [ordered choices](decisions.md) using independent groups of one or two flags | The sharp one-flag ceiling is half the log of six. Groups of two cannot beat three rails to first order. It is enough to reproduce the desired decisions approximately. |
+| Learning [just a noisy parity](separate.md) and choosing three divisions together | There is a strict gain above every ordered one-pair choice even with independent pair preparations. The earlier, larger gain uses correlated preparations. |
+| [Arbitrary joint divisions](posterior.md) with independent pair preparations and any encoding of independent fine channels | Requiring reliable recovery of the fine word leaves at most 1.320053 ebits per flag. The [local estimate](mixture.md) accounts for sparse pairs and two orientation laws. |
+| [Unfiltered uniform pairs](fresh.md), with both messages joint | Even without a decoding requirement, any diagonal receiver report followed by crossing cuts leaves at most 1.320685 ebits per flag. Several nonuniform and correlated cases also admit a strict bound. |
+
+These statements concern the crossing experiment. An unrestricted
+coherent operation before the crossing or a different way of
+finishing an ambiguous branch requires its own calculation.
+See [the transcript and both physical coefficients](rates.md)
+and [how to reproduce the comparisons](../checks/README.md#how-much-to-decode).
+
 ### Earlier bounds on the triple
 
 | Question | Where to look |

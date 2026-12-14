@@ -4,70 +4,77 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**14 December 2026 UTC · Seventh damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**14 December 2026 UTC · Eighth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
+## What if Alice decodes less?
+
+On a very lossy qubit link Bob can sometimes help by saying
+less about what survived. Alice sends two excitations across
+five sites, retaining a quantum label for the occupied pair.
+Bob saves the blocks with exactly one survivor. He can send a
+joint message without reading the survivor locations. Alice
+uses her labels and his message to divide the sites on each
+block, placing the two occupied endpoints on opposite sides.
+
+Group three saved blocks. On each give two sites opposite
+signs and the other three a zero. Bob can send a noisy indication of
+the product of the three survivor marks without recording
+the marks separately.
+
+[One noisy bit on three blocks](damping/separate.md) leaves
+more entanglement than any scheme choosing these divisions
+one pair at a time on independent inputs. Here the order is fixed or specified by Bob’s message, and
+Alice can use the past but cannot look ahead at later pairs.
+The gain is only
+about **7.34 × 10⁻²⁸ ebits per triple**. What matters is
+the difference in tasks. Even if Alice could choose all the
+divisions jointly, making her recover the individual site
+marks on these same inputs would drive the rate below **1.2**
+ebits per saved block. The noisy bit lets her keep more than
+**1.29248**.
+
+Can this beat the three-rail code when almost nothing gets
+through? A win requires **more than 1.320802… ebits per saved
+block**. We can now rule it out in several settings, including
+two that allow fully joint decisions by Alice.
+
+| Setting on the five-site blocks | Upper bound in ebits per saved block |
+| --- | ---: |
+| [Independent pairs and ordered decisions](damping/decisions.md) one pair at a time, any joint message | 1.292482 |
+| [Independent pairs and reliable recovery](damping/posterior.md) of fine symbols generated separately, any joint divisions | 1.320053 |
+| [Original uniform pairs](damping/fresh.md), arbitrary joint diagonal report and crossing divisions | 1.320685 |
+
+All three tests use diagonal measurements until the crossing
+reply, followed by collective distillation. The [ordinary
+high-loss optimum](damping/README.md#two-regimes-of-survival)
+is open. The earlier [larger gain](damping/gain.md) uses
+correlated preparation. It too misses the target.
+
+[Why a bin helps](damping/coding.md#how-much-a-ranking-saves)
+· [Run the small comparison](checks/README.md#how-much-to-decode)
+· [Check the physical rates](damping/rates.md#comparisons)
+· [How these results were obtained](PROVENANCE.md#which-information-must-be-recovered)
+
 ## Can the gain grow when the same signals are used twice?
 
-**Yes, at a fixed weak measurement strength.** Suppose two
-excitations travel on five sites. Bob counts survivors without
-reading their locations. Save six blocks with one survivor each.
-Now group the six in four ways.
-
-| Test | Blocks used |
-| --- | --- |
-| First | 1, 2, 3 |
-| Second | 1, 4, 5 |
-| Third | 2, 4, 6 |
-| Fourth | 3, 5, 6 |
-
-At each block Bob marks two sites with opposite signs and
-leaves the other three unmarked. He sends one noisy bit per
-triple, with bias proportional to the product of its three
-survivor marks. Alice uses the bits to
-divide the five sites on each block, placing one occupied site
-on each side. She can do this even though every block is in
-two tests. We give a [complete protocol](damping/sharing.md)
-and a [proof for arbitrarily large connected groups](damping/growth.md).
-
-At strength 0.000008 per triple the four tests earn about
-$`1.04\cdot10^{-14}`$ extra ebits per six above independent
-crossing. This beats two disjoint signed tests at the same
-individual strength. At its own better strength the
-[disjoint example](damping/gain.md) earns about **nine
-times that gain**. [Check the small differences](checks/README.md#sharing-signals).
-
-**Can stronger versions beat three rails at high loss?**
-A [bound at every strength](damping/overlap.md) rules that
-out for the specified sign measurements on distinct triples
-using each signal at most twice. It allows the marks to
-differ between incidences, arbitrary stochastic combinations of the signs,
-and collective distillation after the crossing reply. The
-upper limit is below 1.32076 ebits per saved block. A win
-requires more than 1.320802. The [general high-loss
-question](damping/README.md#two-regimes-of-survival) remains open.
-
-A [separable operation](damping/triple.md#the-complete-list)
-can exceed the benchmark. Its complete list of product
-operators does not specify an order of local decisions.
+Yes, when the strength of each weak test is held fixed.
+[Four triples sharing six signals](damping/sharing.md)
+beat two disjoint signed triples at that individual
+strength. The [gain grows](damping/growth.md) on connected
+groups, but a [bound at every strength](damping/overlap.md)
+limits that family to fewer than 1.32076 ebits per saved
+block with at most two tests per signal.
 
 ### Where the cost can hide
 
-A preparation can look perfectly uniform on millions of
-survivor coordinates and still conceal a choice that matters.
-[An explicit coding argument](damping/hiding.md) shows how to
-move almost the entire initial information cost to a later
-stage. If the **whole** survivor word is exactly uniform,
-a [sufficiently weak diagonal measurement](damping/radius.md)
-by Bob followed by a crossing reply from Alice cannot improve
-on independent crossing. The guaranteed range shrinks with
-the number of signals.
-
-[What changed](PROVENANCE.md#sharing-signals) · [The first
-three-signal gain](damping/gain.md) · [When timing
-misleads](damping/timing.md) · [What a separable operation
-could do](damping/triple.md#the-complete-list)
+A [hidden translation](damping/hiding.md) can make the initial
+cost per signal tend to zero while preserving the rate of
+an experiment that pays that cost later. The distribution
+of the survivors can even be exactly uniform on every small
+subset. That is a different test from using the original
+uniform occupied pairs in the table above.
 
 ## Other results on amplitude damping
 
@@ -143,6 +150,10 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
   [orientation bounds](damping/overlap.md#the-necessary-comparison)?
   The [single sum](damping/sums.md) and a [product of
   overlapping tests](damping/growth.md) behave differently.
+* Can a physically useful message evade both the
+  [product-posterior test](damping/posterior.md) and
+  [the prior constraint](damping/fresh.md) on the same
+  inputs? Price the decisions using the actual cut data.
 * Does the [uniform-survivor limit](damping/flat.md) extend to
   strong measurements? Check the full word distribution and
   the [delayed announcement](damping/hiding.md#where-the-cost-returns).

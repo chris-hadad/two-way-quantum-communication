@@ -305,6 +305,33 @@ papers and their figures are not redistributed.
   retained at each outcome and the requirement to separate
   each pair determine the comparison.
 
+## Coding a hidden decision
+
+* [Gündüz, Erkip and Poor, Corollary 4.1](https://arxiv.org/pdf/0805.2995#page=2)
+  and [Villard and Piantanida, Corollary 1](https://arxiv.org/pdf/1009.3891#page=5)
+  give antecedents for the lossless equivocation expression.
+  [Our reduction](damping/coding.md#the-theorem-for-decoded-hints)
+  takes the fine receiver hint as the source, Alice's
+  occupied pairs as side information, and the losses **and
+  Alice's subsequent reply** as the comparison information.
+  We constrain no classical communication rate. The order,
+  the quantum instrument for a bin and the price of a decoding
+  error require separate arguments.
+* For the binning and reconstruction steps see also
+  [Yassaee, Aref and Gohari, Theorem 1 and Lemma 1](https://arxiv.org/pdf/1203.0730#page=9).
+  The short code-selection proof here uses the conditional
+  surprise and a collision bound.
+* [Li and El Gamal, Proposition 1](https://arxiv.org/pdf/1701.02827#page=9)
+  give the same level-set integral, minus mutual information,
+  as a lower bound for excess functional information.
+  [Their Gray–Wyner paper](https://arxiv.org/pdf/1701.03207#page=4)
+  records the separate definition of Wyner common
+  information. The [argument for arbitrary groups](damping/levels.md)
+  proves a bound for every mixture of conditionally independent
+  variables and gives a concave remainder used in allowing
+  approximate decisions. We do not claim the integral itself
+  as new.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation
@@ -319,7 +346,8 @@ conversion, separable and PPT distillation, and LOCC approximation. We also chec
 conditional entropy bounds, interaction, local order tests,
 first measurements, coherent groupings, crossing partitions,
 post-measurement information, adaptive collective distillation,
-overlapping weak measurements and coding with side information.
+overlapping weak measurements, secure source coding, common
+information, coding with side information and joint decision rules.
 Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this

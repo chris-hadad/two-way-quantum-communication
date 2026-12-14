@@ -226,6 +226,36 @@ scientific review and a separate reading of the public
 materials are additional checks by the same model family.
 We have no independent human review or formal certification.
 
+## How much to decode
+
+For the [eighth damping edition](PROVENANCE.md#which-information-must-be-recovered),
+Chris continued the physical question and the practice of
+independent checks. Codex on GPT-6.3 Astra selected the
+comparisons and produced the mathematics, programs, tests
+and presentation. One fresh context started from the channel,
+coherent preparation, available operations and their order.
+It recovered the physical score and independent benchmark
+without the earlier solutions. Other contexts worked on
+distinct coding, measurement and converse questions.
+
+Some reconstructions received a proposed numerical target,
+a statement to prove or a specific intermediate inequality.
+For these checks we withheld the original proofs and programs.
+We combined ideas where they gave a stronger result, then
+tested the changed assumptions separately. The [contribution
+map](PROVENANCE.md#which-information-must-be-recovered)
+identifies the shared premises. In particular, both
+three-signal calculations start with the same protocol,
+and the two all-message calculations use related entropy
+interpolations.
+
+An independent internal scientific reader and a separate
+reader of the public edition check different risks. They
+are AI systems of the same model family. Agreement can miss
+a common mistake in the physical interpretation, the algebra
+or a numerical premise. No human expert review, formal
+certification or priority is claimed.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

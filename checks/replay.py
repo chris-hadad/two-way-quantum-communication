@@ -95,6 +95,18 @@ PINS = {
     "flat.py": "8ba0a921c8f1c199d951858b04adcf4a3a3cdb7319c4aa6f2e5038ec04e912ba",
     "radius.py": "27c3366e13fb50ed3b5240c8948d011bb6783b43cf45bfcf5cc796d64f975be6",
     "hiding.py": "c8e38720a3b4e3703e67decfa756c53b1f4ebfcac73a8344328155b1ca4961f0",
+    "ranking.py": "4a80a5361d3e6334d53655e48c4aeec5a984e693bfa0e84b5c726de7d602b52f",
+    "separate.py": "cb5bc9045da14625f30870696cfc7a11309ef14dd2072cc7a492ba155d10d071",
+    "fresh.py": "391574a3200d0c93bb5541a15fcecdbc9abd1322508fbd8a6c3b17f4d3986dcf",
+    "energy.py": "b9d0b8f4b3f27f00c82971b331c3d72f0378a42bd7a3c2f2337c4ec4790d14b8",
+    "limits.py": "9a7de254fdb50a14538a60f487bc601dffd8e7b5ae8bfbb0bd9cf5ef39dcf8f0",
+    "levels.py": "b1d639adb758e4d5403bd8c9c6ef438a7206f7fb1825ba29a3502db51a7d5276",
+    "decision_order.py": "2e4f3022332d5f5062e6337dc1ad5259694011f47f7e471d914c54ec2d3d2d6a",
+    "second_separate.py": "b2ad37413632a8a71424bd0a5bc7c9335936ffc22cdeb820a66ffd1ef504c47d",
+    "cut_masks.py": "ee32038252f73348bd52c2b386a21393a6e07c9d227a0ac1145b73ab56521ce9",
+    "all_masks.py": "d877a0e3df6d665539c564345d757eb8720fcad4c6270befe31eb5d1b26ed69d",
+    "bank_cases.py": "cfa890f0770414bfe3acbe4b445331e89b617d4fd4c182ee34ab05daabab2a8a",
+    "posterior.py": "5f29c6d1e41b58458c17b2babb0c557bcfc3f562fcec3813a1db1c082d6456c0",
 }
 THREADS = dict.fromkeys(
     (
@@ -174,6 +186,18 @@ def replay():
                 "flat.py",
                 "radius.py",
                 "hiding.py",
+                "ranking.py",
+                "separate.py",
+                "fresh.py",
+                "energy.py",
+                "limits.py",
+                "levels.py",
+                "decision_order.py",
+                "second_separate.py",
+                "cut_masks.py",
+                "all_masks.py",
+                "bank_cases.py",
+                "posterior.py",
             )
             else "-BE"
         )

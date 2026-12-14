@@ -21,6 +21,87 @@ policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
 
+## How much to decode
+
+Start with these two calculations of [a single noisy bit on
+three independently prepared flags](../damping/separate.md).
+Run the commands at the repository root. Like all new checks
+in this edition, they use the standard library.
+
+```sh
+python3 -BS checks/separate.py
+python3 -BS checks/second_separate.py
+```
+
+Look for a gain of **7.3424881 × 10⁻²⁸ ebits per triple**,
+a loss when the sign is reversed and a loss when the odds
+rise to 1/1000. The first program prints the gain beside the
+change in log size. The latter is much larger. The second
+prints the full decimal intervals. The difference cannot
+be recovered by subtracting the rounded rates.
+
+* [separate.py](separate.py) checks the prior for all 1,000
+  pair words, the later probabilities on cut representatives,
+  all five information charges, the compulsory earlier price
+  and the conditional loss simulator. [second_separate.py](second_separate.py)
+  counts all 91,125 loss rows and verifies the entropy defect
+  by an independent series. It also prices revealing the
+  three noisy signs.
+* [ranking.py](ranking.py) verifies both [public splittings](../damping/coding.md#how-much-a-ranking-saves)
+  of the rankings, all orientations and a two-block
+  deliberately incorrect decoder. It supplies the log
+  intervals for several other scripts. [limits.py](limits.py)
+  tests count probabilities, all three-plus-five assignments
+  and the conversion to rates. Keep the programs together.
+
+```sh
+python3 -BS checks/ranking.py
+python3 -BS checks/limits.py
+python3 -BS checks/levels.py
+python3 -BS checks/decision_order.py
+python3 -BS checks/posterior.py
+python3 -BS checks/energy.py
+```
+
+* [levels.py](levels.py) tests the [group inequality](../damping/levels.md)
+  on 125 original cases with one to three flags and the
+  common information estimate on 1,000 finite laws. All
+  probabilities are rational. Entropy comparisons use a
+  tolerance of 2 × 10⁻¹² nats. [decision_order.py](decision_order.py)
+  checks the chain identity, all six orders on three unequal
+  groups, missed cuts and an example with illegal dependence
+  on a later pair, at a tolerance of 5 × 10⁻¹¹ nats.
+* [posterior.py](posterior.py) checks five joint laws and
+  both terms that share a posterior divergence in [the
+  refinement argument](../damping/posterior.md). It uses
+  2 × 10⁻¹¹ nats of tolerance. [energy.py](energy.py)
+  uses rational square-root enclosures to verify [the
+  decisive scalar inequalities](../damping/mixture.md)
+  over the full two-dimensional budget, with 35 and 27
+  accepted boxes for the two cut sizes.
+
+```sh
+python3 -BS checks/cut_masks.py
+python3 -BS checks/all_masks.py
+python3 -BS checks/bank_cases.py
+python3 -BS checks/fresh.py
+```
+
+The [unfiltered converse](../damping/fresh.md) uses the
+supporting planes in [cut_masks.py](cut_masks.py). It checks
+42 patterns and 140 secant intervals. Floating point proposes
+trial vectors. Integer powers and rational bounds on logs
+decide acceptance. The lower bound on the mean deficit is
+0.000861951297636 nats per flag. [all_masks.py](all_masks.py)
+repeats the certificate without the monotonicity reduction
+on all 1,024 patterns. [bank_cases.py](bank_cases.py) tests
+the prefix and derivative arguments at up to three flags
+with a tolerance of 4 × 10⁻¹⁰ nats. [fresh.py](fresh.py)
+checks the change of reference, dependence prices and a
+hidden parity. The all-length conclusions and the code
+selection step need the mathematical proofs. The scripts
+do not build the large codes or simulate laboratory noise.
+
 ## Sharing signals
 
 For the seventh damping edition, start with the two independent
