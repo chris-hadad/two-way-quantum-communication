@@ -4,76 +4,70 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**14 December 2026 UTC · Sixth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**14 December 2026 UTC · Seventh damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## Can three successes be worth more than three times one?
+## Can the gain grow when the same signals are used twice?
 
-**Yes, for a particular way of processing amplitude-damping
-outputs.** The first 13 digits after the decimal point agree.
-The distinction is small enough to disappear when the results
-are rounded, yet it rules out an exact upper bound.
+**Yes, at a fixed weak measurement strength.** Suppose two
+excitations travel on five sites. Bob counts survivors without
+reading their locations. Save six blocks with one survivor each.
+Now group the six in four ways.
 
-Alice sends two excitations among five sites. She keeps a
-quantum label for the pair. Bob counts how many survive
-without reading their positions. Save the blocks with one
-survivor. Alice can divide the sites into two parts with one
-of her excitations on each side. Bob can announce the side
-of his survivor while keeping its position coherent.
+| Test | Blocks used |
+| --- | --- |
+| First | 1, 2, 3 |
+| Second | 1, 4, 5 |
+| Third | 2, 4, 6 |
+| Fourth | 3, 5, 6 |
 
-On three saved blocks Alice first reports the outcome of a
-filter that changes the weights of the occupied pairs. Bob
-assigns site marks +1, −1, 0, 0, 0 in the announced coordinates.
-He sends a nearly random bit whose bias is proportional to the
-product of the three survivor marks. Alice uses that bit when
-choosing her divisions. [Here is the complete protocol](damping/gain.md),
-including what both labs do on the other outcomes.
+At each block Bob marks two sites with opposite signs and
+leaves the other three unmarked. He sends one noisy bit per
+triple, with bias proportional to the product of its three
+survivor marks. Alice uses the bits to
+divide the five sites on each block, placing one occupied site
+on each side. She can do this even though every block is in
+two tests. We give a [complete protocol](damping/sharing.md)
+and a [proof for arbitrarily large connected groups](damping/growth.md).
 
-| On three one-survivor blocks | Ebits |
-| --- | ---: |
-| Best separate crossing strategy | 3.87744375108173427218 |
-| Joint strategy with feedback | 3.87744375108178208200 |
-| Difference | $`4.78098169\cdot10^{-14}`$ |
+At strength 0.000008 per triple the four tests earn about
+$`1.04\cdot10^{-14}`$ extra ebits per six above independent
+crossing. This beats two disjoint signed tests at the same
+individual strength. At its own better strength the
+[disjoint example](damping/gain.md) earns about **nine
+times that gain**. [Check the small differences](checks/README.md#sharing-signals).
 
-[Check the sign](checks/README.md#a-small-positive-difference)
-with integer arithmetic. The improvement is far too small to
-beat the usual [three-rail benchmark](damping/README.md#two-regimes-of-survival)
-at high loss. The physical lesson is that a reply can preserve
-more entanglement than any early choice of these divisions,
-even allowing a joint distillation step in both cases.
+**Can stronger versions beat three rails at high loss?**
+A [bound at every strength](damping/overlap.md) rules that
+out for the specified sign measurements on distinct triples
+using each signal at most twice. It allows the marks to
+differ between incidences, arbitrary stochastic combinations of the signs,
+and collective distillation after the crossing reply. The
+upper limit is below 1.32076 ebits per saved block. A win
+requires more than 1.320802. The [general high-loss
+question](damping/README.md#two-regimes-of-survival) remains open.
 
-* [Why three?](damping/variation.md) In a quadratic expansion
-  at a balanced cut, only one kind of three-way interaction
-  can give a positive term. The answer changes if Alice
-  skips the initial preparation.
-* [Can a stronger test do better?](damping/binary.md) Varying
-  only the strength of Bob's signed product test, we bound the
-  best possible gain below
-  $`4.7813\cdot10^{-14}`$ ebits per triple, allowing any initial
-  weights and every crossing reply.
-* [Can timing mislead?](damping/timing.md) On two successes,
-  skipping a costly test beats waiting for its answer.
-  [Ambiguous replies](damping/ambiguity.md) show what a
-  fixed prior and receiver measurement can miss.
+A [separable operation](damping/triple.md#the-complete-list)
+can exceed the benchmark. Its complete list of product
+operators does not specify an order of local decisions.
 
-[What changed in this revision](PROVENANCE.md#a-gain-from-three-successes)
-· [The remaining high-loss question](damping/README.md#three-successes-on-five-sites)
+### Where the cost can hide
 
-## What the earlier bounds allow
+A preparation can look perfectly uniform on millions of
+survivor coordinates and still conceal a choice that matters.
+[An explicit coding argument](damping/hiding.md) shows how to
+move almost the entire initial information cost to a later
+stage. If the **whole** survivor word is exactly uniform,
+a [sufficiently weak diagonal measurement](damping/radius.md)
+by Bob followed by a crossing reply from Alice cannot improve
+on independent crossing. The guaranteed range shrinks with
+the number of signals.
 
-Both experiments use ordinary local operations and classical
-communication (LOCC). If survival is $`v`$, the direct five-site
-method needs more than $`5\log_2(3)/2=3.96240625\ldots`$ ebits
-per triple to improve the coefficient of $`v`$ at zero.
-The [ordered upper bound](damping/triple.md) is 3.961821
-rounded up for positive reverse coherent information with
-orthogonal accumulated receiver columns. The crossing
-readout realizes its rate by that score.
-[A separable instrument](damping/triple.md#the-complete-list)
-without a local ordering requirement reaches 3.965084 rounded.
-That list alone supplies no LOCC implementation.
-[The general two-way rate](damping/README.md) remains open.
+[What changed](PROVENANCE.md#sharing-signals) · [The first
+three-signal gain](damping/gain.md) · [When timing
+misleads](damping/timing.md) · [What a separable operation
+could do](damping/triple.md#the-complete-list)
 
 ## Other results on amplitude damping
 
@@ -145,11 +139,14 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
   the [lost sites](damping/rotation.md#ordered-probabilities-and-clipping)
   than it reveals about Bob’s surviving state?
 * Can a local protocol keep enough [interference](damping/phase.md) without paying too much on the other outcomes? Check [what a different threshold rules out](damping/cancellation.md).
-* A [cycle on three successes](damping/gain.md) now improves
-  on independent processing. Can a different joint report
-  give a substantially larger gain? Test it against the
-  [weak-measurement comparison](damping/variation.md) and
-  [the acyclic bound](damping/acyclic.md).
+* Can a more general receiver report evade both
+  [orientation bounds](damping/overlap.md#the-necessary-comparison)?
+  The [single sum](damping/sums.md) and a [product of
+  overlapping tests](damping/growth.md) behave differently.
+* Does the [uniform-survivor limit](damping/flat.md) extend to
+  strong measurements? Check the full word distribution and
+  the [delayed announcement](damping/hiding.md#where-the-cost-returns).
+
 * Can the two laboratories achieve [perfect rank six](damping/ranks.md) after the first bit with local decisions alone? What if the receiver can merge labels coherently?
 * Can a protocol beat three rails while meeting both the [communication cost](damping/weighted.md) and the [column overlap requirement](damping/coherence.md)? A negative contribution to the [test on impossible inputs](damping/signs.md) is necessary and can occur even in a lower-rate operation.
 * Does the [separable construction](damping/sector.md#select-distinct-words-without-overspending-any-profile) leave room to complete every impossible input? Try the [short check](checks/sectors.py) before testing larger examples.

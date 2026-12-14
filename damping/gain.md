@@ -25,6 +25,11 @@ The improvement comes from a nearly fair binary
 report. Follow the setup below, or [go straight to the signed
 calculation](#checking-the-difference).
 
+[A later experiment](sharing.md) uses four overlapping
+triples. It improves on disjoint tests of the same small
+individual strength. At the strength used here the disjoint
+example remains better than that construction.
+
 ## What is a crossing?
 
 Alice keeps a coherent label of two excited sites among five

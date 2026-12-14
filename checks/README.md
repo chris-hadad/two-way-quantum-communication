@@ -21,6 +21,86 @@ policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
 
+## Sharing signals
+
+For the seventh damping edition, start with the two independent
+calculations of the [six-signal experiment](../damping/sharing.md).
+Use the repository root. These programs use the standard library.
+
+```sh
+python3 -BS checks/six.py
+python3 -BS checks/second_six.py
+python3 -BS checks/disjoint.py
+```
+
+Look for these rounded changes in ebits per six.
+
+```text
+single 1 change in bits 1.0414739003943e-14 1.0414739003943e-14
+product 1 change in bits 1.04147390330198e-14 1.04147390330198e-14
+```
+
+The two printed endpoints round to the same value in each
+case. [six.py](six.py) checks signed integer log bounds
+before display. It verifies the crossing marginal on all
+1,000 triple words, all 15,625 survivor probabilities,
+nonproduct effects at both labs, early choices, an uninformative
+coin, reversed signs and a lottery with the same coarse sign
+likelihood. The last three controls lose to independent crossing.
+
+[second_six.py](second_six.py) counts ordered alternatives
+by their side sizes and mark lists. A means the one-sign
+test and B the four signs. Aplus changes the sign pattern.
+The code also tests fewer triples, including two disjoint
+ones under a common preparation and two isolated experiments.
+It verifies the log-series tail at each argument, calculates
+the rank shift and the entropy loss separately, and prints
+outward intervals. The [disjoint ceiling](disjoint.py) uses
+[signed_bound.py](signed_bound.py) to check a coefficient
+for every prior and reply in the signed triple comparison.
+The code assumes those two files are in the same directory.
+
+The following programs check the estimates at growing size.
+
+```sh
+python3 -BS checks/growth.py
+python3 -BS checks/sums.py
+python3 -BS checks/product.py
+python3 -BS checks/twice.py
+python3 -BS checks/flat.py
+python3 -BS checks/radius.py
+python3 -BS checks/hiding.py
+```
+
+* [growth.py](growth.py) checks [the matching law](../damping/growth.md)
+  on networks of 6, 9, 12 and 15 axes, the ordered triple
+  moments and rational error bounds. The normalized lower
+  coefficient in nats is above 0.00002722.
+* [sums.py](sums.py) checks the [variance and information
+  bounds](../damping/sums.md), including every orientation
+  of 4,096 six-axis word types. The triple coefficients need
+  not be equal.
+* [product.py](product.py) checks the two-sign distance,
+  tilted mark means, the direct six-axis expansion and connected
+  sets on simple graphs. [twice.py](twice.py) checks the
+  [published bound](../damping/overlap.md), including multiple
+  shared axes and the decisive numerical contradiction. Look for an upper
+  orientation bias below 0.153 and a lower one above 0.1537
+  under the hypothesis of a near-optimal rate.
+* [flat.py](flat.py) checks all 57 extreme covers, the
+  local spaces and a hidden mixture with [uniform survivors](../damping/flat.md).
+  [radius.py](radius.py) tests a separate matrix identity
+  and the constants in the [finite radius](../damping/radius.md).
+* [hiding.py](hiding.py) checks the cost of [delaying the
+  translation](../damping/hiding.md), including a small code
+  with error probability 45/64 and all the original label
+  probabilities. The large code is proved to exist. The
+  script does not attempt to build it.
+
+These are finite checks of the stated arguments. The programs
+do not certify laboratory precision, global optimality, or
+the correctness of a limit by sampling a few sizes.
+
 ## A small positive difference
 
 For the sixth damping edition, run these from the repository

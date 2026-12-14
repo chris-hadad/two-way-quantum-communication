@@ -176,10 +176,35 @@ shows why the gain remains tiny in the specified family.
 | Change in the experiment | Consequence |
 | --- | --- |
 | Make Alice choose the cuts before Bob's signal | The [independent ceiling](gain.md#how-strong-is-the-independent-comparison) holds at every length. |
-| Keep the uniform law without preliminary filtering | [Sufficiently weak reports](variation.md#what-happens-without-the-preliminary-filter) reduce the optimum at each fixed length. The neighborhood can depend on length. |
+| Keep the original uniform pairs without filtering | A [sufficiently weak informative diagonal test](variation.md#what-happens-without-the-preliminary-filter) followed by a crossing reply falls below independent crossing at each fixed length. The neighborhood can depend on length. |
 | Require a particular two-signal report | Both [timing optima](timing.md) fall short despite a strict difference. |
 | Fix independent random cuts and change when Bob acts | A [one-bit difference](timing.md#should-bob-wait-for-alice) in the limit is sensitive to which outputs may be scored separately. |
 | Permit both endpoints on one side | The [ambiguous examples](ambiguity.md) beat all crossing replies for the same prior and unrefined product of Bob's first instruments. A different joint report recovers their rates. |
+
+### When triples share signals
+
+It is possible to amplify the weak effect at a fixed
+per-triple strength. In the [six-signal example](sharing.md)
+Bob marks two sites on each axis with opposite signs. Using
+four triples that share axes gives a larger gain than the
+best two disjoint signed triples at the same strength cap.
+The actual rate still loses to the [earlier example](gain.md)
+at its better strength.
+
+| What Bob reports | What limits the result |
+| --- | --- |
+| A [sum of signed triple products](sums.md) on any number of signals, with marks fixed per axis within each outcome | The gain above independent crossing is at most $`\log_2(3/2)`$ ebits for the entire group. There is also a uniform bound below three rails. |
+| [A string of signs](growth.md) using each axis twice | An explicit construction gains in proportion to the number of triples, with both a lower and an upper estimate. |
+| [Any binning of signs](overlap.md) from distinct triples, with at most two tests per axis | A different bound applies at all strengths, to all initial priors and crossing replies. It leaves fewer than 1.32076 ebits per original success. |
+| A [sufficiently weak diagonal measurement](flat.md) on exactly uniform survivor strings, followed by a crossing reply | At each fixed length the yield cannot exceed independent crossing, even with correlated pairs. The [explicit estimate](radius.md) gives a sufficient range and a quadratic penalty. |
+
+The last two hypotheses are different. By using a [hidden
+translation](hiding.md) at growing length, one can retain
+the asymptotic crossing rate of any fixed experiment while
+making its full initial divergence from uniform arbitrarily
+small **per signal**. This construction includes a joint
+decision on the survivor string. No access to the losses
+or prior entanglement is needed.
 
 ### Earlier bounds on the triple
 

@@ -33,6 +33,10 @@ additive group budgets. Concatenation gives the corresponding
 lower comparisons. It does not cover a single receiver effect
 coupling those groups.
 
+[A bound on overlapping sums](sums.md) and a
+[bound on strings of signs](overlap.md) treat larger
+families with different restrictions.
+
 ## Price every possible word
 
 Use nats, $`n=2`$ or 3, $`h=\frac12\ln6`$, $`m=2^n`$ and

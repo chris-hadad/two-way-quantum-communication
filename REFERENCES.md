@@ -283,6 +283,28 @@ papers and their figures are not redistributed.
   is the entanglement left after a conversation. No preshared
   entanglement is available.
 
+## Overlapping tests and preparation
+
+* The [all-strength proof](damping/overlap.md) uses positive
+  correlation of decreasing events on independent bits, the
+  Harris–Kleitman inequality. See [the statement and background](https://www.math.ucla.edu/~gladkovna/Papers/Induction_hypercube_inequalities.pdf#page=1).
+  The short induction, orientation test and counts of connected
+  sets are included in the chapter.
+* [Ong, Johnson and Kellett, Theorem 3](https://arxiv.org/pdf/1106.1969#page=6)
+  give a classical comparison for linear codes over finite
+  fields with additive noise. Here the [translation code](damping/hiding.md)
+  is inside the two laboratories' local measurements. We
+  prove the packing, dual distance and output entropy
+  estimates directly. There is no additional noiseless
+  communication of a quantum register.
+* [Weak measurement and compression](https://arxiv.org/abs/2610.04831)
+  address a randomness task. [Superadditivity with limited
+  forward communication](https://arxiv.org/abs/2611.40660)
+  concerns another distillation setting. In our examples
+  classical communication is free. The order, the state
+  retained at each outcome and the requirement to separate
+  each pair determine the comparison.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation
@@ -296,7 +318,8 @@ adds assisted qubit capacity, exponential converses, mixed-to-pure
 conversion, separable and PPT distillation, and LOCC approximation. We also checked unequal filters,
 conditional entropy bounds, interaction, local order tests,
 first measurements, coherent groupings, crossing partitions,
-post-measurement information and adaptive collective distillation.
+post-measurement information, adaptive collective distillation,
+overlapping weak measurements and coding with side information.
 Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this

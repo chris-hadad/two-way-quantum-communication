@@ -187,7 +187,7 @@ for external scrutiny or formal verification.
 ## Crossing replies
 
 Chris continued the work on two-way communication and its
-physical test. The two studies combined in this revision used
+physical test. The two studies combined in the sixth damping edition used
 Codex on GPT-6.3 Astra. AI systems devised the protocols, proved
 the bounds, wrote the software and prepared the text. The
 [contribution map](PROVENANCE.md#a-gain-from-three-successes)
@@ -204,6 +204,27 @@ The physical description, requested comparisons and in some
 cases the conjectured constants were shared. The integrated
 science received a different internal reader from this public
 edition. No external or formal verification is claimed.
+
+## Shared signals and hidden information
+
+Chris directed the continuing investigation of the physical
+rates and their limitations. The [seventh damping edition](PROVENANCE.md#sharing-signals)
+used Codex on GPT-6.3 Astra for the mathematics, constructions,
+independent calculations, software and editorial work. An initial
+researcher received the channel and permitted operations without
+our earlier results. Separate contexts received specific
+constructions or proposed upper bounds to challenge, without
+the original derivations or programs.
+
+In several cases we combined an independent idea with the
+first argument, then checked the stronger statement. All
+three derivations of the growing gain use the same prescribed
+operators and matching law. The orientation bounds share a graph expansion.
+The two coding arguments share the use of translations.
+Agreement can miss errors in the common premises. Internal
+scientific review and a separate reading of the public
+materials are additional checks by the same model family.
+We have no independent human review or formal certification.
 
 ## What changed under scrutiny
 

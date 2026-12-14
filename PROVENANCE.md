@@ -592,11 +592,91 @@ signed product restriction. The signed gain uses the
 complete finite calculation. The quadratic approximation alone
 would overstate it. See [how to reproduce it](checks/README.md#a-small-positive-difference).
 
+## Sharing signals
+
+**14 December 2026 UTC, seventh damping edition.** This update
+extends [the sixth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/dafd1fa1c159954aa3358e358b4d90b2fe51a989).
+It asks whether the gain from a crossing reply can grow.
+The earlier general proof, rate certificates, computational
+inputs and data retain their scope. The checks add ten
+programs and preserve the previous input hashes.
+
+* **From three to six.** A fresh Astra calculation, given
+  just the physical setup and order, independently recovered
+  the conditional entropy and the separate benchmark. It did
+  not find a gain. The main Codex investigation extended the
+  [signed response](damping/gain.md) to four triples and
+  worked out two [six-signal measurements](damping/sharing.md).
+  A new context received their definitions without the
+  answers. It reconstructed the probability law, reported
+  [separate intervals](checks/second_six.py) for both gains
+  and checked the early and disjoint comparisons. The
+  [matched ceiling](checks/disjoint.py) uses the earlier
+  word prices with an explicit coefficient bound.
+* **Growth.** The main investigation used a sum over disjoint
+  sets of corrections to make Alice's reply complete and
+  derived the lower estimate by conditioning on the signs.
+  An independent calculation started from the proposed
+  operations and gave a second entropy comparison. Its upper
+  estimate is included in the [network proof](damping/growth.md).
+  A further calculation given the target and protocol bounded
+  a logarithmic series on complex arguments. It recovered
+  the lower guarantee with room to spare. These checks use
+  different error estimates on the same matching law.
+* **Arbitrary strengths.** For a [single sum](damping/sums.md)
+  the main proof bounds the projection onto individual
+  orientations. A separate calculation with rational linear
+  programs obtained a slightly weaker exclusion. For a string
+  of signs both the main analysis and a separate one used
+  the constraints from predicting an endpoint, then a sum over
+  connected sets. The [proof for two tests per signal](damping/overlap.md)
+  uses the separate calculation's decreasing-event bound,
+  the first proof's averaging over component signs and a check
+  of parallel edges. The two derivations of the extension
+  shared the first prediction argument. The restriction to
+  distinct triples and to at most two incidences is essential
+  to the proof.
+* **Uniformity.** The first [correlated-input proof](damping/flat.md)
+  uses fractional edge covers and a noisy sample of small
+  sides. A separate investigation derived the polynomial
+  identity in the [explicit estimate](damping/radius.md).
+  After exchanging the target constant and the need to charge
+  orientation dependence, the two calculations used related
+  tests on the color counts. One corrected the whole reference
+  mixture and the other bounded the change of the polynomial
+  directly. Both support the stated radius. For the
+  [hidden translations](damping/hiding.md), an independent
+  construction also used classical coding but included the
+  decoded label in Bob's message and compared purifications.
+  The argument here uses a linear code, exact uniformity on
+  small subsets and an entropy comparison after Alice's reply.
+
+The internal scientific reading caught a missing count for
+unused axes in a supplemental concentration estimate, a
+distinction between private and public labels in the alternate
+coding argument, and an iteration check in an exploratory
+calculation. We corrected the estimates, treated the empty
+graph separately, retained private labels locally and made
+iteration exhaustion fail. The numerical gains and the
+stated uniform bounds here were unchanged. The separate
+edition review prompted a more precise statement of the
+diagonal measurement and crossing hypotheses, removal of
+diagnostics for an earlier unpublished estimate, and a
+clarification that all three growth calculations use the
+same matching law.
+
+The critical numerical differences were checked on full
+probability laws with the failed controls retained. The
+[verification guide](checks/README.md#sharing-signals)
+identifies which conclusions still require mathematical
+arguments. There is no ordinary improvement over three
+rails established by this update.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-14 December 2026 UTC, sixth damping edition. Include the repository name
+14 December 2026 UTC, seventh damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

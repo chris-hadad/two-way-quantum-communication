@@ -57,6 +57,13 @@ const chapters = [
   ['gain', 'damping/gain.md', 'When three successes beat independent processing'],
   ['variation', 'damping/variation.md', 'The only positive quadratic direction'],
   ['binary', 'damping/binary.md', 'The full range of the signed test'],
+  ['sharing', 'damping/sharing.md', 'Four triples on six survivors'],
+  ['sums', 'damping/sums.md', 'One sum of overlapping triples'],
+  ['growth', 'damping/growth.md', 'A gain on connected groups'],
+  ['overlap', 'damping/overlap.md', 'Two tests per signal at any strength'],
+  ['flat', 'damping/flat.md', 'What exact uniformity rules out'],
+  ['radius', 'damping/radius.md', 'How weak is sufficiently weak?'],
+  ['hiding', 'damping/hiding.md', 'Delaying the cost of preparation'],
   ['timing', 'damping/timing.md', 'The value of waiting for a message'],
   ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
@@ -102,7 +109,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
-  variation: 2,
+  variation: 2, sums: 6, growth: 6, overlap: 4, flat: 3, hiding: 1,
   first: 8, curvature: 3, strong: 6, stopping: 2, classes: 2, groups: 3, basis: 1, acyclic: 4, line: 4, pairs: 3,
   rival: 3, triple: 3, table: 4, double: 6, affine: 1, crossing: 2, length: 6, rotation: 5, continuous: 2, prefix: 7,
   vacuum: 6, exponent: 6, strip: 1, finite: 2, information: 1, soft: 8,

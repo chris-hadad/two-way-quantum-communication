@@ -85,6 +85,16 @@ PINS = {
     "second_gain.py": "0b5ff3547bab827130c10109ea3a83751fbf784b918694c076ee4ab8f70edef8",
     "moments.py": "b46f0353adbbf0f9b72e9d01fa8b95d12164e39adb97ce6f7f3abc50a9e7283b",
     "ambiguity.py": "6bc9ee555313a6683158c2471785aa7224c8ceb6199a7d6a82656ce15639b558",
+    "six.py": "36639258ad074e4e16257ca051184737011da84ddf0c2406c1c71a00db21ab39",
+    "second_six.py": "33299a4f7a1515805c0aae179c2e51a0425c7e8cb277dc7d987a63d25f6c22ae",
+    "disjoint.py": "4813617741fcddd2fbcfe7ee1f4be06a48763c8b6f26b5408714ae81cb490fe1",
+    "growth.py": "59bcc50d6084e1a7b4ce7f01b1694511953230e2cc61b1b215c32ba5a9541576",
+    "sums.py": "65e4fa280b7e69e7897239664ee27c96f6b00eec0b159e3091f9e8dd41ae0721",
+    "product.py": "9e946328807217109ac41fe93fd9738c0fbbba07cc1217bbbc1ebd83fbb9bd48",
+    "twice.py": "cca841d70eca279ff1253c8faaea6779b9ee100ee5d38a22cc527e3df6c4e5c4",
+    "flat.py": "8ba0a921c8f1c199d951858b04adcf4a3a3cdb7319c4aa6f2e5038ec04e912ba",
+    "radius.py": "27c3366e13fb50ed3b5240c8948d011bb6783b43cf45bfcf5cc796d64f975be6",
+    "hiding.py": "c8e38720a3b4e3703e67decfa756c53b1f4ebfcac73a8344328155b1ca4961f0",
 }
 THREADS = dict.fromkeys(
     (
@@ -154,6 +164,16 @@ def replay():
                 "second_gain.py",
                 "moments.py",
                 "ambiguity.py",
+                "six.py",
+                "second_six.py",
+                "disjoint.py",
+                "growth.py",
+                "sums.py",
+                "product.py",
+                "twice.py",
+                "flat.py",
+                "radius.py",
+                "hiding.py",
             )
             else "-BE"
         )

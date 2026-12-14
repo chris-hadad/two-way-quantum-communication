@@ -138,6 +138,10 @@ order at most $`t^2`$, so its contribution can be cubic.
 The local calculation places no bound on strong filters
 away from the reference law.
 
+See the [flat-law extension](flat.md) for correlated
+preparations and the [explicit range](radius.md) for
+arbitrary weak likelihoods with uniform survivors.
+
 ## What happens without the preliminary filter?
 
 There is a genuine difference even when Bob's test is very weak.
