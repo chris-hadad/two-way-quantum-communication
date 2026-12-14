@@ -332,6 +332,33 @@ papers and their figures are not redistributed.
   approximate decisions. We do not claim the integral itself
   as new.
 
+## Prepared pairs, common information and PPT comparison
+
+* [Gács and Körner](https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf#page=1)
+  introduced the classical common information used here.
+  For the graph definition see [Salamatian, Cohen and Médard,
+  Section II](https://arxiv.org/pdf/1601.06882#page=2).
+  [Polyanskiy and Wu](https://arxiv.org/abs/1508.06025)
+  discuss strong data-processing inequalities in information
+  theory. Our [component argument](damping/common.md) proves
+  its finite-channel estimate and compares the resulting
+  decision rule with the actual collective cut choice.
+* [Rains, Theorem 3.1](https://arxiv.org/pdf/quant-ph/0008047#page=5)
+  formulates distillation fidelity with operations preserving
+  positive partial transpose. The [new comparison](damping/transpose.md)
+  uses the individual triangles in the transposed state,
+  local weights and projection onto count classes of a
+  comparison state. It concerns a prepared input whose
+  occupied pairs can have any joint law. The unfiltered
+  [sector comparison](damping/sector.md) and the
+  [original ordered question](damping/coding.md#input-order-and-score)
+  have different hypotheses.
+* [Devetak and Winter, Theorem 10](https://arxiv.org/pdf/quant-ph/0306078#page=7)
+  support the positive coherent information used as credit
+  on ambiguous leaves. The [product comparison](damping/resampling.md#a-broader-version-and-its-boundary)
+  also explains why a zero value there leaves open more
+  elaborate distillation.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation

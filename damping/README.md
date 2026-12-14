@@ -236,6 +236,30 @@ finishing an ambiguous branch requires its own calculation.
 See [the transcript and both physical coefficients](rates.md)
 and [how to reproduce the comparisons](../checks/README.md#how-much-to-decode).
 
+### Preparing the pairs before Bob speaks
+
+What if the pairs are unevenly weighted or correlated?
+Start with [two flags and one shared bit](answer.md).
+The bit indicates whether the surviving labels have
+different types. Alice can decide how to divide the
+sites without Bob ever recording the separate types.
+The comparison gives the best choice before and after
+that test, including joint processing on repetitions.
+The [common part](common.md) also determines what is
+possible at vanishing conditional information cost on
+any fixed finite group law.
+
+For an upper bound, [draw another possible survivor](resampling.md)
+at fixed loss and transcript. This is a probability argument.
+If the original pair and the new survivor are too strongly
+related, the rate must fall. A [cycle test](cycles.md)
+uses this even when all pairs are equally frequent at
+each position. Alternatively, [complete the partial
+transpose](transpose.md) before further measurements.
+The two tests cover different classes of operations.
+[Rate comparisons](prepared.md) include both the direct
+five-site input and the three-plus-five split.
+
 ### Earlier bounds on the triple
 
 | Question | Where to look |

@@ -107,6 +107,15 @@ PINS = {
     "all_masks.py": "d877a0e3df6d665539c564345d757eb8720fcad4c6270befe31eb5d1b26ed69d",
     "bank_cases.py": "cfa890f0770414bfe3acbe4b445331e89b617d4fd4c182ee34ab05daabab2a8a",
     "posterior.py": "5f29c6d1e41b58458c17b2babb0c557bcfc3f562fcec3813a1db1c082d6456c0",
+    "prices.py": "5267efbd9b540f1c97cd37a774e784680793526c040a0a108f2e8caa334aa92f",
+    "free_reply.py": "1a9831c1d9cda82663be83e8d639703ced3cecde69697fa643cafed392c8ab72",
+    "prepared.py": "4df496cafc3db9cdeeb1268f60c9529b8c8fb69fa990273795bb5c5cb153419c",
+    "cycle_bits.py": "4b5b1e9f49f2f7e5ad010d0b3a551f185df47c4bebba4ef36b9e2952dca7e037",
+    "resampling.py": "9ac1daa3e403eee25210b3461d2d30dff0ebc05040999c50778878b108641546",
+    "product_credit.py": "bd42ab865d1323004f0b41e6362de5d0ba95a40e91be57555e74644e5b6a1709",
+    "transpose.py": "8eca9945f68b57bb62781207b8ad9935c76e8acb59e4c3c07484223b5b02fff9",
+    "second_reply.py": "b923c2c9524d7e9324d1282fb0bd15c32f111d80dcbea9bd01383f451fc7cce2",
+    "noisy_reply.py": "c12d49e4bc2813c8810b1b8004f5790a2a8091ab2d9f0f237809c17ba48e3b37",
 }
 THREADS = dict.fromkeys(
     (
@@ -198,6 +207,14 @@ def replay():
                 "all_masks.py",
                 "bank_cases.py",
                 "posterior.py",
+                "prices.py",
+                "free_reply.py",
+                "prepared.py",
+                "cycle_bits.py",
+                "resampling.py",
+                "transpose.py",
+                "second_reply.py",
+                "noisy_reply.py",
             )
             else "-BE"
         )

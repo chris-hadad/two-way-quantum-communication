@@ -771,11 +771,95 @@ rounding for display. No underlying rate or ceiling changed.
 The [AI account](AI-ASSISTANCE.md#how-much-to-decode)
 describes the shared assumptions and verification limits.
 
+## Prepared pairs
+
+**14 December 2026 UTC, ninth damping edition.** This
+extends [the eighth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/fcc5dede96e7b02ecb73e206d177dc898de45602).
+It adds six chapters and [nine checks](checks/README.md#prepared-pairs).
+All 100 earlier computational pins are unchanged. The channel
+conversion argument and the best absolute crossing example
+are unchanged.
+
+* **A bit at the right time.** The first noisy test improved
+  on requiring the same test earlier, but allowing omission
+  reversed that comparison. Codex then sought a bit already
+  predictable from the lost labels and constructed the
+  [two-flag law](damping/answer.md). A fresh Astra calculation
+  received the rule and the proposed margin of a tenth of an
+  ebit per flag. It bounded the entropy of mixing against
+  the loss within each class. The main calculation used a
+  predictor for each allowable survivor row. Both led to
+  the same earlier price. The [separate enumeration](checks/second_reply.py)
+  supplied the rational settings for the near-optimal
+  correlated marks and the matching upper price. The
+  simpler product rule already proves the claimed separation.
+  A first exploratory printout omitted the constant from
+  fair orientations. The direct checks start with the actual
+  probabilities and charge all outcomes.
+* **A limit that depends on the source.** The main
+  investigation and a fresh reader given the proposed
+  [component characterization](damping/common.md) derived
+  the contraction and the replacement of each cut decision.
+  A further calculation on the [noisy input](checks/noisy_reply.py)
+  used intersections of conditional supports. The check
+  reading both types in that program allows a new choice
+  of cuts. The control in [the main experiment](checks/free_reply.py)
+  instead keeps the original response.
+* **Second survivor.** After a conditional graph estimate
+  lost its force at groups of five, Codex suggested trying
+  replacement words and parity constraints. An independent
+  Astra attempt first overcounted information by conditioning
+  separately on earlier survivors. The [XOR control](checks/resampling.py)
+  catches that problem. The same attempt found the
+  [conditional draw](damping/resampling.md) and a count
+  through length eight. The main calculation kept every
+  original edge word fixed and compared with uniform new
+  letters, allowing arbitrary correlations, errors and
+  overlapping parity checks. It also derived conditions on
+  [the most likely edge and cycle entropy](damping/cycles.md).
+  A fresh calculation received the numerical targets,
+  resampling and the midpoint cue. It found [a different
+  price](checks/cycle_bits.py) using integer powers and
+  identified an exception to a proposed equality when
+  switching between two marked sites. The published
+  comparison uses an inequality valid on that event.
+  Another derivation and [amplitude tests](checks/product_credit.py)
+  addressed the extension to a complete list, including
+  what happens if completeness is checked only on the
+  physical histories.
+* **Before another measurement.** Codex proposed the
+  [triangle comparison](damping/transpose.md) on the full
+  prepared state. One reconstruction received the
+  square-root formula, then the site-weight suggestion
+  and numerical comparison to test. Both calculations
+  used local counts across copies of the whole state.
+  The [rational weights and matrix checks](checks/transpose.py)
+  are from the independent derivation. The upper bound
+  is for distillation under the specified operations,
+  with no claim of optimizing every comparison matrix.
+
+After the mathematical reconstructions a fresh Astra
+reader reviewed the integrated physical interpretation,
+theorems, programs and resource claims. That internal
+reading reported no findings. The separate repository reader
+pointed out that the slope qualification was missing in
+two overviews. At 9% survival, the two-survivor term
+allows a [strict finite-survival gain](damping/prepared.md#why-the-limit-matters)
+even on an input excluded to first order. We clarified
+both summaries and added the numerical countercheck.
+The bounds on the rate per saved block are unchanged.
+
+The [contribution account](AI-ASSISTANCE.md#prepared-pairs-and-a-common-bit)
+describes the internal AI work. The earlier trial programs,
+alternative weaker bounds, unfinished extensions and
+internal working records are omitted. The results are open
+for scrutiny.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-14 December 2026 UTC, eighth damping edition. Include the repository name
+14 December 2026 UTC, ninth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

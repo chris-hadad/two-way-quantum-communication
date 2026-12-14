@@ -13,20 +13,84 @@ common numerical-library thread limits to one. The computation is offline.
 The repository pins LF line endings and preserves the XZ policy as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
-On the tested build, CPython 3.14.8 and NumPy 2.4.3 on arm64, this
-took about two minutes. Allow 400 MiB of memory for this replay.
-Allow more time on other machines. Most of the time goes to the parity
-policy and the four-rotation enclosure. [Replay and input hashes](replay.py)
+Allow several minutes and about 400 MiB of working memory.
+We tested CPython 3.14.8 and NumPy 2.4.3 on arm64. Time
+varies with machine load. The individual checks below can
+be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## Prepared pairs
+
+Run these from the repository root. The first three use
+only the standard library.
+
+```sh
+python3 -BS checks/free_reply.py
+python3 -BS checks/prices.py
+python3 -BS checks/transpose.py
+```
+
+* [free_reply.py](free_reply.py) checks the [two-flag
+  protocol](../damping/answer.md). The first calculation
+  prints integers in units of ten to the minus fourteen
+  ebits per flag. Dividing by ten to the fourteenth gives
+  about 0.595600 for the best early decision and 0.696014
+  for the simple response. Check the sign reversal and
+  the loss of coherence when both survivor types are read.
+  [second_reply.py](second_reply.py) verifies the bounds on
+  all 225 cut pairs by a separate accounting of within-class
+  entropy and the remaining ambiguity. [noisy_reply.py](noisy_reply.py)
+  imports that calculation to test the [positive-noise
+  limit](../damping/common.md#why-the-law-must-be-fixed).
+* [prices.py](prices.py) checks the 18% condition,
+  [cycle entropy](../damping/cycles.md), full-support
+  example and parity limits. It encloses logarithms by
+  extracting powers of two, evaluating 38 terms of the
+  odd-power series for twice the inverse hyperbolic tangent,
+  and allowing both integer rounding and the geometric
+  tail. At length eight the parity bound excludes a
+  leading win. At nine the same estimate falls short.
+  [cycle_bits.py](cycle_bits.py) uses integer powers
+  and a different price. [resampling.py](resampling.py)
+  verifies exact identities on two coupled messages using
+  prime exponents and counts the legal replacements directly.
+* [transpose.py](transpose.py) checks the [PPT comparison](../damping/transpose.md)
+  using exact rational elimination, local counts and two
+  correlated preparations for which simply multiplying
+  marginal traces fails in opposite directions. Look for
+  a ceiling below 1.083729 bits on the 13/40 law.
+  [prepared.py](prepared.py) checks the two [physical
+  coefficients](../damping/prepared.md), the 56 splits,
+  a finite-survival reversal and a sufficient bank size.
+* [product_credit.py](product_credit.py) uses NumPy
+  to check the [extension to complete lists](../damping/resampling.md#a-broader-version-and-its-boundary).
+  It forms the pure-state amplitudes and reduced spectra.
+  Absolute and relative tolerances are two trillionths.
+  Using the wrong posterior or checking only physical
+  inputs fails separate controls.
+
+```sh
+python3 -BS checks/second_reply.py
+python3 -BS checks/noisy_reply.py
+python3 -BS checks/cycle_bits.py
+python3 -BS checks/resampling.py
+python3 -BS checks/prepared.py
+python3 -B checks/product_credit.py
+```
+
+Keep these files together. The full replay checks all
+the input hashes, including those of the shared routines,
+before running the comparisons. The programs check finite
+inequalities and examples. The proofs of the limits and
+the measurement order are in the chapters.
 
 ## How much to decode
 
 Start with these two calculations of [a single noisy bit on
 three independently prepared flags](../damping/separate.md).
-Run the commands at the repository root. Like all new checks
-in this edition, they use the standard library.
+Run the commands at the repository root. Both use the standard library.
 
 ```sh
 python3 -BS checks/separate.py

@@ -4,9 +4,66 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**14 December 2026 UTC · Eighth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**14 December 2026 UTC · Ninth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
+
+## Can a bit predictable from the losses still help?
+
+Alice sends a pair of excitations on five sites. She keeps
+a quantum label of the pair. Bob reports when exactly one
+survived. To recover entanglement, Alice can divide the sites
+into two parts with one occupied site on each side. When
+should she choose the division?
+
+Take [two successes together](damping/answer.md). Mark two
+sites in each block, and prepare the blocks so exactly two
+of the four occupied sites are marked. Bob announces whether
+exactly one survivor is marked. Anyone who knew the losses
+would already know this bit. Neither lab can read the losses.
+
+| On this same preparation | Ebits per saved block |
+| --- | ---: |
+| Best division before Bob's bit, even if he can skip it | 0.595600 |
+| Simple response to the bit | 0.696014 |
+| Best response to the bit | 0.696023 |
+
+The advantage **exceeds 0.1004 ebits per saved block**.
+It is an advantage in when to act. Choosing the input freely
+and processing each block separately already gives 1.292481…
+in this comparison. The new protocol does not raise that rate.
+
+We can also [solve the optimization over joint reports](damping/common.md)
+when the extra information they reveal given the losses
+vanishes per copy of a fixed source. Even one part per
+million of added noise can change this limit.
+
+### Which preparations can beat the three-rail slope?
+
+The three-rail code earns a **linear coefficient of
+0.52832083… ebits per channel use per unit of survival**.
+For the direct five-site code to exceed that coefficient
+as survival tends to zero, it must yield more than
+1.320802… ebits per saved block. The [comparison at a fixed
+survival probability](damping/prepared.md#why-the-limit-matters)
+can go the other way. We have two new tests of the slope,
+including for preparations correlated across the whole bank.
+
+* At each position find the probability of its most likely
+  pair. If the average is at least **18%**, no [joint
+  diagonal message and crossing response](damping/resampling.md)
+  can improve that slope. [Hidden correlations](damping/cycles.md) can
+  also exclude a leading gain even when every small subset of
+  pairs looks completely uniform.
+* At an average of at least **25%**, a [quantum upper
+  bound](damping/transpose.md) applies before the receiver
+  chooses any further measurement, even allowing the larger
+  class of PPT operations.
+
+[Run the new checks](checks/README.md#prepared-pairs)
+· [Compare the rates](damping/prepared.md)
+· [See what changed](PROVENANCE.md#prepared-pairs)
+· [What remains open](#where-to-challenge-the-argument)
 
 ## What if Alice decodes less?
 
@@ -35,9 +92,9 @@ marks on these same inputs would drive the rate below **1.2**
 ebits per saved block. The noisy bit lets her keep more than
 **1.29248**.
 
-Can this beat the three-rail code when almost nothing gets
-through? A win requires **more than 1.320802… ebits per saved
-block**. We can now rule it out in several settings, including
+Can this improve the three-rail coefficient to first order
+as survival tends to zero? That requires **more than 1.320802… ebits per saved
+block**. We can rule it out in several settings, including
 two that allow fully joint decisions by Alice.
 
 | Setting on the five-site blocks | Upper bound in ebits per saved block |
@@ -49,7 +106,7 @@ two that allow fully joint decisions by Alice.
 All three tests use diagonal measurements until the crossing
 reply, followed by collective distillation. The [ordinary
 high-loss optimum](damping/README.md#two-regimes-of-survival)
-is open. The earlier [larger gain](damping/gain.md) uses
+is open. The [larger gain over independent crossing](damping/gain.md) uses
 correlated preparation. It too misses the target.
 
 [Why a bin helps](damping/coding.md#how-much-a-ranking-saves)
@@ -100,7 +157,7 @@ uniform occupied pairs in the table above.
 ### Can unequal weights beat three rails?
 
 [Unequal filters on the original eight-site pair](damping/unequal.md)
-cannot beat three rails with positive reverse information
+cannot beat the three-rail slope with positive reverse information
 and diagonal accumulated receiver effects. A [coherent
 comparison](damping/merge.md) exposes a limit of that proof.
 
@@ -134,6 +191,13 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 | [After a partition](damping/continuation.md) | For those same pairs, if Bob projects the 64 survivor pairs into at least nine nonempty groups after Alice’s message, even unrestricted joint distillation afterward cannot reach the threshold. |
 
 ## Where to challenge the argument
+
+* In the [two-flag example](damping/answer.md), can a different
+  joint message beat the best reply to the parity bit, after
+  counting the information revealed at every outcome?
+* What extra constraints on the [second survivor](damping/resampling.md)
+  follow from having to implement the two messages in order?
+  Can they rule out a leading win on all prepared inputs?
 
 * Can a shared clock frequency leave a residual correlation after the [common rotations cancel](proof/finite.md#the-absolute-rotations-cancel)? Check the returned auxiliary registers as well as the signal.
 * Does [replacing calls from last to first](proof/conversion.md#one-threshold-and-the-last-to-first-argument) preserve the ideal reference and the promised input on every replacement?

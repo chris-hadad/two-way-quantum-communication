@@ -256,6 +256,30 @@ a common mistake in the physical interpretation, the algebra
 or a numerical premise. No human expert review, formal
 certification or priority is claimed.
 
+## Prepared pairs and a common bit
+
+For the [ninth damping edition](PROVENANCE.md#prepared-pairs),
+Chris's question about feedback led to a comparison on
+deliberately uneven and correlated inputs. Codex proposed,
+implemented and checked the experiments and theoretical
+arguments using GPT-6.3 Astra. A fresh mathematical investigator
+started with the laboratory problem, without earlier solutions.
+Further contexts worked from the definitions, numerical
+claims or proposed constructions, with the corresponding
+proofs and checkers withheld.
+
+In particular, an independent investigation found a way
+to [resample a survivor](damping/resampling.md) after fixing
+the losses and transcript. Codex used it to derive the
+pair and cycle tests. The two calculations of [the gain
+from one bit](damping/answer.md) used the same proposed
+protocol and different upper-bound calculations. Further
+derivations addressed [small information cost](damping/common.md)
+and [distillation before any further measurement](damping/transpose.md).
+The precise inputs shared and the scope of the checks are
+in the contribution record. The checks and reviews share
+a model family and could share errors.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when
