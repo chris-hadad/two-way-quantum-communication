@@ -7,7 +7,7 @@ Run this from the repository root with Python 3.10 or later, the Python
 python3 -B checks/replay.py
 ```
 
-The replay verifies SHA-256 for its scripts, the C++ source and the cut table,
+The replay verifies SHA-256 for its scripts, the C++ source and all three data tables,
 then runs the scripts in separate processes with assertions enabled. It sets
 common numerical-library thread limits to one. The computation is offline.
 The repository pins LF line endings and preserves the XZ policy as binary.
@@ -20,6 +20,83 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## Sharp reports
+
+Start with the [one-label obstruction](../damping/labels.md)
+and [the two actual sign inputs](../damping/sign.md).
+The commands below use only the Python standard library
+unless NumPy is indicated. Keep the files together.
+
+```sh
+python3 -BS checks/site_labels.py
+python3 -BS checks/product_signs.py
+python3 -BS checks/triangle_price.py
+python3 -BS checks/sign_optima.py
+python3 -BS checks/sharp_histories.py
+```
+
+* [Site labels](site_labels.py) checks 2,625 rows on the
+  original sites, including both orders of singleton labels.
+  The subdivisions end on 52,665 cones. [A second set of
+  predictions](label_collision.py) checks 41 grouped cases
+  with scalar quadratics. [Adaptive choices](chosen_labels.py)
+  tests changing partitions, the cost of hiding them and
+  a violation of the assignment rule. [Local countertests](local_countertest.py)
+  include a real row of probability 3/1000 where charging
+  every forced bit would require mass 4/3.
+* [Product tests](product_signs.py) combine exact checks of
+  37,713 multisets with a moment estimate at growing size.
+  The short cases have 526, 1,798, 5,142 and 2,732 distinct
+  tables within their respective pair types. The [second
+  calculation](trit_joint.py) uses NumPy for proposals and
+  keeps the multisets separate. It imports [array counts
+  and directed logs](trit_boxes.py). Floating-point search
+  only proposes positive multipliers. Each program retests
+  every column and product with integers. A failure to fit
+  a table cannot certify the opposite conclusion.
+* [The triangle proof](../damping/triangle.md) includes the
+  entire probability simplex. [Check 1](triangle_price.py)
+  uses [1,008 triangles](triangle-data.txt) and rejects five
+  corrupted inputs. [Check 2](triangle_again.py) uses the
+  [other half](triangle-second.txt), with 1,022 triangles.
+  [The conditioning tests](triangle_tests.py) verify the
+  likelihood ratios and detect an omitted site name.
+  The two plain text files are preorder trees of splits
+  and integer probabilities. They accompany the programs.
+* [Sign optima](sign_optima.py) checks 120 and 84 classes of
+  cut tuples on two inputs. Look for `dense adaptive`
+  between 3.63213281899 and 3.63213281900 and `dense short`
+  between 3.63207051198 and 3.63207051199. It calls the
+  [support and inverse test](sign_support.py) for all seven
+  optimizations. [Examples](sign_rows.py) include the
+  rank-32 row and intentionally incomplete column.
+  [Cut geometry](cut_geometry.py) independently checks
+  the graph distances and inverse bound. It uses NumPy to
+  propose an inverse and checks the residual by integer
+  multiplication.
+* [Direct enumeration](sharp_histories.py) sums the
+  original site probabilities, with both signs, reversal,
+  omission, added noise, all six orientation orders and the
+  [earlier checksums](../damping/limits.md). The log rates
+  are enclosed by directed squaring. Entropy identities
+  are diagnostics with absolute tolerance `4e-11` in nats
+  or in the stated comparison units. [Rates and errors](sharp_rates.py)
+  also checks a two-triple joint reading and the finite
+  concentration margins.
+* [Orientation price](orientation_price.py) proves two
+  one-variable inequalities by directed integer roots and
+  log and exponential bounds. The [fresh endpoint tests](fresh_endpoints.py)
+  reconstruct the mixed chains and disprove an exchange
+  after conditioning on one prefix. The distinction
+  between the two draws is used in [the proof](../damping/sharp.md).
+
+Use the main replay to run all these checks. The discovery
+fits for the triangle subdivisions are unnecessary. The
+tests check constants, finite reductions and physical
+examples. The arguments about arbitrary group size,
+observation order, completeness and operational rates
+are in the mathematical chapters.
 
 ## One noisy rule
 
@@ -810,7 +887,7 @@ mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
-the repository for the executable files and compressed table.
+the repository for the executable files, compressed policy and two plain text tables.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.
 

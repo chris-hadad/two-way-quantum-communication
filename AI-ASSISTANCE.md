@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 14 December 2026 UTC.** Chris Hadad directs this
+**Updated 15 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -300,6 +300,26 @@ implementation can expose a computational error while missing
 a shared assumption. Both the scientific reader and the separate
 reader of the whole repository are internal AI reviewers.
 No outside expert assessment or formal verification is implied.
+
+## Sharp joint reports
+
+Chris selected the channel and operational objective and
+set the standard for checking and sharing results. The new
+[proofs and experiments](PROVENANCE.md#sharp-reports-and-a-necessary-reply)
+used GPT-6.3 Astra in Codex. A main investigator integrated
+the work of nine mathematical contexts. The first fresh
+attempt began with the physical problem alone. The other
+tasks included research informed by earlier results,
+reconstruction from specific claims and tests of suggested
+proofs. Follow-up clues and proposed constants are identified
+in the contribution map. Fresh calculations can test a sign,
+a conditioning step or a numerical certificate while still
+sharing assumptions.
+
+The integrated science and the complete repository have
+separate internal AI readings. These checks do not supply
+external refereeing, a machine-checked formal proof or
+experimental validation.
 
 ## What changed under scrutiny
 

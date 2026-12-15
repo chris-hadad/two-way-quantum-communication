@@ -4,47 +4,66 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**14 December 2026 UTC · Tenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**15 December 2026 UTC · Eleventh damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## What can the receiver afford to reveal?
+## How much can the receiver reveal?
 
-Alice sends two excitations across five sites. Bob saves the
-blocks where one excitation survives. A joint measurement lets
-him say something about the survivors without reading their
-individual locations. Alice then divides each block so its two
-occupied sites fall on opposite sides. This can leave entanglement
-that the laboratories can recover together.
+Send two excitations among five sites. Save the blocks
+where just one survives. Bob can report a pattern across
+all those blocks without measuring the individual survivors.
+Alice can then use the report to split each pair of
+occupied sites. Joint distillation follows.
 
-**One well-chosen bit can help.** In a [three-block experiment](damping/majority.md)
-Bob announces which of two site types has a majority. Waiting
-for this bit improves the best earlier decision by exactly
-**one sixth of an ebit per saved block**, even if Bob may skip
-the test. Telling Alice all three types loses that entire gain.
-The final rate on this input is still only 0.764160… ebits
-per saved block.
+A [three-rail code](https://arxiv.org/html/2410.22295v2#S2.SS2)
+sets the high-loss benchmark. Improving its leading
+coefficient in either [five-site construction](damping/experiment.md)
+takes more than **1.320802… ebits per saved block**.
+The information bound leaves just 0.001126… ebits of room.
 
-**Can this beat three rails when survival is very low?**
-Improving the leading coefficient in either [channel setup](damping/ordered-rate.md)
-requires **more than 1.320802… ebits per saved block**. Here
-are three upper bounds, rounded up, on the stated diagonal
-measurements followed by joint distillation.
+**One binary label per survivor cannot do it.** Even
+when Bob reports an arbitrary noisy function of the whole
+label string, the rate is below the benchmark at every
+length. The following upper bounds allow arbitrary
+correlations in the prepared pairs and joint separating
+replies. Each number is rounded up.
 
-| What Bob reports | Ebits per saved block |
+| What the report can use | Ebits per saved block |
 | --- | ---: |
-| [Any noisy Boolean rule](damping/predicates.md) on one binary site label per survivor, with product reports on disjoint triples or quadruples | 1.320000 |
-| [Any number of exact parity checks](damping/syndromes.md) on fixed binary labels, including overlapping checks | 1.292482 |
-| [Any joint report](damping/bias.md) when changing one survivor multiplies each outcome likelihood by at most 5.25 in either direction | 1.320796 |
+| [One binary label per survivor](damping/labels.md) | 1.315537 |
+| [Two sites named separately, the other three alike](damping/labels.md) | 1.319583 |
+| [Products of two plus, two minus and one zero marks](damping/products.md) on disjoint groups of at least three, combined arbitrarily | 1.320792 |
+| [Exact parity checks](damping/syndromes.md) on fixed binary labels | 1.292482 |
 
-Each allows arbitrary correlated preparations of the occupied
-pairs and joint replies by Alice. The [general ordered problem](damping/limits.md#what-remains-unresolved)
-is open. At positive survival the two-survivor contribution
-can [reverse the comparison](damping/prepared.md#why-the-limit-matters).
+**What if Bob can use every site name?** On a
+[triangle of three site classes](damping/triangle.md)
+a different proof bounds the yield by 1.320730 under
+the specified preparation. For arbitrary preparations we
+can exclude both [moderate conditional biases](damping/bias.md)
+and [nearly complete disclosure](damping/sharp.md).
+The [unrestricted ordered question](damping/limits.md#what-remains-unresolved)
+remains open. None of these bounds settles general two-way
+distillation. At positive survival the ranking of the
+codes can [reverse](damping/prepared.md#why-the-limit-matters).
 
-[Check the finite bounds](checks/README.md#one-noisy-rule)
-· [Test the order of decisions](damping/missing.md)
-· [Read the evidence and limits](PROVENANCE.md#the-order-of-the-messages)
+### One reply out of 3,375
+
+In the [sharp sign experiment](damping/sign.md) with
+the [dense preparation](damping/sign.md#two-preparations),
+waiting for Bob's bit helps when the measurement is
+required. Every optimal reply must sometimes isolate the same
+neutral site in **all three** positions. Forbidding just
+that cut tuple lowers the optimum. We give a [proof of
+uniqueness](damping/unique.md) and check the allowed
+and unused replies. Even the optimum loses to omission.
+In contrast, [waiting for the majority](damping/majority.md)
+on a different input can beat omission by one sixth of an
+ebit per saved block.
+
+[Reproduce the new results](checks/README.md#sharp-reports)
+· [How the proofs were checked](PROVENANCE.md#sharp-reports-and-a-necessary-reply)
+· [Earlier finite calculations](damping/predicates.md)
 
 ## Can a bit predictable from the losses still help?
 
@@ -199,10 +218,13 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Can a report with [sharply biased conditional decisions](damping/bias.md)
-  beat three rails to first order while paying for all outcomes?
-  Try [the checksum obstruction](damping/limits.md) before bounding
-  the cost of using later pairs.
+* Can an ordered report reach the three-rail threshold on
+  [the input missing one edge](damping/missing.md) when Bob
+  distinguishes all five sites? Try the [triangle method](damping/triangle.md)
+  with more than three classes and check every split.
+* Can a report evade the [one-label price](damping/labels.md)
+  and [the orientation constraints](damping/sharp.md) while
+  retaining enough entanglement? Count even the rare replies.
 
 * In the [two-flag example](damping/answer.md), can a different
   joint message beat the best reply to the parity bit, after

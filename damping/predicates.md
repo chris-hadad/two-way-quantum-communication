@@ -1,5 +1,10 @@
 # Can any noisy Boolean rule beat three rails?
 
+A [later proof](labels.md) covers **all** joint reporting
+on fixed binary site labels at every length. This earlier
+calculation uses a different, finite certificate. Its masks,
+worst cases and failure controls remain reproducible.
+
 Take three or four saved blocks. In each block, color each
 of the five sites with one of two colors. Bob has one survivor
 in each block. He can use any Boolean function of the survivor

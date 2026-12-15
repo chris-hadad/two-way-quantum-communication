@@ -183,6 +183,12 @@ examples with nonzero dependence charges.
 
 ## What remains unresolved
 
+The [later calculation](sharp.md) pays for the correction
+when little uncertainty about the orientations remains.
+[Binary site labels](labels.md) are excluded at any bias.
+For a [different preparation](triangle.md) even a report
+on all five site names cannot improve the leading rate.
+
 The general comparison at sharply varying likelihoods is open,
 including on independent copies of the missing-edge input.
 The [three-flag decision](majority.md) also shows why simply

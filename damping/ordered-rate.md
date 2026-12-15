@@ -9,6 +9,10 @@ two channel constructions. Neither settles the best possible
 exchange. This chapter defines exactly which operations and
 which rate the comparisons use.
 
+[Further results](experiment.md) use the same experiment.
+They extend the tests to arbitrary reporting on binary
+site labels and additional sharply biased measurements.
+
 ## From physical amplitudes to probabilities
 
 At survival v each qubit has Kraus operators

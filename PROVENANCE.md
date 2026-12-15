@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 14 December 2026 UTC.** These results were developed
+**Updated 15 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -956,11 +956,103 @@ investigators. We corrected the descriptions. The [AI account](AI-ASSISTANCE.md#
 describes the division of work. No priority or external validation
 is claimed.
 
+## Sharp reports and a necessary reply
+
+**15 December 2026 UTC, eleventh damping edition.** This
+extends the [tenth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/a026422928c2d5bf08c927e21b8ed022b7cd6df5).
+The optimized-input proof and the existing scientific
+programs are unchanged. Seven new chapters concern the
+[measured five-site bank](damping/experiment.md). The
+[verification guide](checks/README.md#sharp-reports)
+distinguishes integer certificates from numerical tests.
+
+* **The physical problem.** A fresh Astra investigator
+  received the channel, occupations, grouping, laboratory
+  split, permitted operations and question, with earlier
+  results and programs withheld. The main investigation
+  and this investigator recorded initial attempts before
+  comparison. The new calculation recovered the pure
+  score and a complete list with high yield under stronger
+  assistance. The comparison uses the earlier [published
+  list](damping/triple.md#the-complete-list).
+* **[The missing entropy](damping/sharp.md).** A researcher
+  working from the earlier posterior bound introduced a
+  fresh independent orientation of the original pairs.
+  A separate reconstruction received the proposed inequality,
+  the redraw and fresh endpoint suggestion, then a cue
+  to test the less likely endpoint of the pair. It used
+  a suffix of new orientations. The main investigator
+  supplied the cancellation with both the pair and reply
+  in the conditioning. Replacing a draw by another after
+  observing its own prefix failed the [parity test](checks/fresh_endpoints.py).
+* **[One label](damping/labels.md).** One researcher found
+  a physical failure of the forced count and a quadratic
+  comparison using two independent draws from the same row.
+  The main investigation used normalized factors and
+  subdivision on the full site alphabet and extended
+  the result to two singletons and one triple. A separate
+  investigator received candidate constants, later the
+  conditional redraw, pair and side hints, and the new
+  partition. This yielded the alternative collision proof
+  and rational predictions. The main investigator proposed
+  allowing adaptive assignments and assessing a hidden
+  partition word. The other calculation confirmed those
+  extensions with an example attaining the hidden cost.
+* **[Products](damping/products.md).** The first physical
+  investigator subsequently received the product setting
+  with suggestions about the likelihood, tangents and testing
+  a subset. A proof for one product led to a stronger
+  question about hidden products. The main investigation
+  constructed a product of tests under the independent
+  comparison law and transferred a small amount of log
+  cost using equal unconditional marginals. The physical
+  investigator received this idea and some approximate
+  difficult-case weights. It produced another implementation
+  and a sharper sufficient margin. Both tests verify the
+  final bound. The methods share the signs, normalization,
+  occupancy argument and variational principle.
+* **[Triangle of classes](damping/triangle.md).** A local
+  test at classes of sizes 1, 2 and 2 admitted a false
+  zero-cost table. A new researcher worked from this
+  difficulty and the earlier conditional comparisons.
+  It found a fractional power prediction for cuts splitting
+  the classes and a bound using all eight assignments on
+  the three edges. The main investigator and that researcher
+  obtained the representative construction. A separate
+  reconstruction received the proposed statement and
+  entropy telescope, then the fractional powers, assignments
+  and numerical price suggestions. The main investigator
+  proposed the correlation cost and a range penalty.
+  The reconstruction added a shift with zero reference
+  mean and the smaller likelihood cost. Two integer checks
+  use separately fitted predictions with shared final
+  constants. Each covers the whole simplex.
+* **[Sign inputs](damping/sign.md).** An investigator
+  designed the sharp test, chose the earlier [missing-edge
+  law](damping/missing.md) as a sparse control and developed
+  the dense preparation. The investigator tested both,
+  proved the earlier optima and found feasible replies. Given
+  the physical protocols, proposed timing directions
+  and suggested reply sets, another investigator solved
+  the full optimization. It and the main investigation
+  found the missing tuple of neutral singletons in separate
+  calculations. The optimizer proved [exclusion of unused
+  replies and uniqueness](damping/unique.md). The main
+  calculation checked the mass of each sign, cut columns,
+  probabilities on the original rows, posterior tails,
+  graph distances and inverse bounds with the proposed
+  rational policies.
+
+These are internal mathematical and computer-assisted results.
+The [AI account](AI-ASSISTANCE.md#sharp-joint-reports) gives
+the review scope. No new result is claimed for unrestricted
+two-way capacity or for priority.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-14 December 2026 UTC, tenth damping edition. Include the repository name
+15 December 2026 UTC, eleventh damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

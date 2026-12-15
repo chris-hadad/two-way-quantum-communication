@@ -236,6 +236,31 @@ finishing an ambiguous branch requires its own calculation.
 See [the transcript and both physical coefficients](rates.md)
 and [how to reproduce the comparisons](../checks/README.md#how-much-to-decode).
 
+### Sharp reports at any length
+
+Start with [the measured histories](experiment.md). The
+[sign experiment](sign.md) shows how an optimal response
+can depend on a rare choice. Its [support proof](unique.md)
+charges every joint column, including the unused tuples.
+
+* [Binary labels and a three-site class](labels.md) constrain
+  arbitrary joint reports on such labels, with a separate
+  test for adaptive choices and hidden information.
+* [Products of signs](products.md) test another kind of
+  three-valued observation. Bob can combine all the products
+  in a single measurement. The numerical certificate for
+  short groups is joined to an analytic bound for long ones.
+* [The triangle law](triangle.md) restricts which pairs are
+  prepared. It permits an arbitrary first report on the
+  actual survivor sites and prices changes in the source.
+* [Low remaining uncertainty](sharp.md) excludes reports
+  that let Alice identify nearly every survivor given her
+  pairs. The unrestricted comparison at intermediate
+  uncertainty is open.
+
+[Run the checks](../checks/README.md#sharp-reports)
+· [Proof and contribution map](../PROVENANCE.md#sharp-reports-and-a-necessary-reply)
+
 ### Testing one actual conversation
 
 Can giving Alice less detail improve the outcome? See

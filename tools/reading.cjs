@@ -86,6 +86,13 @@ const chapters = [
   ['changing', 'damping/changing.md', 'When the preparation changes'],
   ['obstacles', 'damping/limits.md', 'Why the strongest estimates can fail'],
   ['conversation', 'damping/ordered-rate.md', 'The yield of the whole conversation'],
+  ['measured', 'damping/experiment.md', 'What survives the two measurements?'],
+  ['exception', 'damping/sign.md', 'One indispensable reply out of 3,375'],
+  ['unique', 'damping/unique.md', 'Proof of support and uniqueness'],
+  ['sharp', 'damping/sharp.md', 'When Alice nearly knows the orientations'],
+  ['labels', 'damping/labels.md', 'Why one binary label cannot suffice'],
+  ['products', 'damping/products.md', 'Comparing products without revealing them'],
+  ['triangle', 'damping/triangle.md', 'A preparation that defeats every first report'],
   ['timing', 'damping/timing.md', 'The value of waiting for a message'],
   ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
@@ -267,7 +274,9 @@ function render(mj) {
     '<h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. ' +
     'Run the files from a checkout of the repository. The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
-    'Its SHA-256 is in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
+    'The two probability tables <code>checks/triangle-data.txt</code> and ' +
+    '<code>checks/triangle-second.txt</code> are also in the repository. ' +
+    'All three hashes are in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
     'are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p>' +
     listings + '</article>';
   for (const id of destinations) if (!contents.has(id)) throw Error('Broken section #' + id);

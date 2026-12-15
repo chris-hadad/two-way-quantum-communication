@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 14 December 2026 UTC.** This is a reading
+**Literature check updated 15 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -380,6 +380,27 @@ given the losses can still matter. We give the path,
 entropy and decision arguments directly. The binary rank
 count and the affine upper prices for Boolean rules are
 derived in the corresponding chapters.
+
+## Testing sharp reports
+
+For the [second draw](damping/experiment.md#two-comparisons-on-the-same-histories)
+we use the finite variational bound on relative entropy.
+Compare [Mutual Information Bounds via Adjacency Events,
+Lemma 1](https://arxiv.org/pdf/1507.06296#page=4).
+Testing whether a quadratic is nonnegative on a cone by
+subdivision also has precedent. See [Sponsel, Bundfuss and
+Dür](https://link.springer.com/article/10.1007/s10898-011-9766-2)
+and their reference 11. We give the [actual subdivision](damping/labels.md#reproducing-the-certificate)
+and the separate [triangle check](damping/triangle.md#verifying-all-probabilities)
+in full. These classical tools have no implication on
+their own for the allowed quantum operations.
+
+We rechecked the rate in [equation (3) for three rails](https://arxiv.org/html/2410.22295v2#S2.SS2)
+and the earlier sector comparison. The [series calculations](https://arxiv.org/abs/2609.31609)
+include a squashing upper bound and a reverse information
+lower bound on assisted rates. The restrictions here
+depend on the actual measured histories. They leave the
+ordinary high-loss optimum open.
 
 ## Limits of the search
 
