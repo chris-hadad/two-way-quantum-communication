@@ -10,6 +10,8 @@ completely PPT-preserving operations. Whether
 LOCC alone attains this exponent throughout, or even attains the
 capacity of those larger classes, is open here.
 
+The [December revision](complementary.md) of Pirandola’s paper also gives the exact enlarged capacities and a fixed-population statement. We keep the finite overlap bound and matching exponent separate from that agreement.
+
 ## Result
 
 Use the [operational conventions and sectors](sector.md).

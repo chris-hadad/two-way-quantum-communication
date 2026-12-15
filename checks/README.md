@@ -7,10 +7,10 @@ Run this from the repository root with Python 3.10 or later, the Python
 python3 -B checks/replay.py
 ```
 
-The replay verifies SHA-256 for its scripts, both C++ sources and the data files,
+The replay verifies SHA-256 for its scripts, the C++ sources and the data files,
 then runs the scripts in separate processes with assertions enabled. It sets
 common numerical-library thread limits to one. The computation is offline.
-The repository pins LF line endings and preserves both XZ files as binary.
+The repository pins LF line endings and preserves all three XZ files as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 Allow several minutes and about 400 MiB of working memory.
@@ -20,6 +20,96 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## All ten edges
+
+The [segment result](../damping/ten-edges.md) requires a
+compiled calculation in addition to the Python replay.
+Use a C++17 compiler named clang++ or c++ on PATH with
+64-bit integers, signed 128-bit integers and the
+leading-zero builtin. From the root run
+
+```sh
+python3 -BS checks/ten_edges.py --complete
+```
+
+The [driver](ten_edges.py) checks the compressed and
+expanded hashes, compiles the four new programs in a
+temporary directory and rejects malformed or incomplete
+inputs. Use a normal Python environment with assertions.
+The standard Python replay alone checks the data, the
+margins and other examples. It does **not** establish the
+two interval bounds. Allow approximately six additional
+minutes on the tested computer and 200 MiB of temporary
+space. Hardware and compiler differences affect the search.
+Do not enable fast-math flags. A search that fails to close
+a box leaves the certificate unproved on that run.
+
+| Input | What to check |
+| --- | --- |
+| [Constants and rates](ten_join.py) | Verify both slopes, the masking cost per label and per bank, and the arithmetic where the two bounds meet. |
+| [Early tests](ten_prefix.cpp) | Look for **DIRECT OK** with 18 knots and 4,870,810 assignment and slope combinations, including the [erasure estimates](../damping/selection.md). |
+| [Fresh projection](ten_dense.cpp) | Require all seven rows, ten sorted regions apiece and **PASS for [0.01573, 0.1]**. See the [loss-dependent price](../damping/projection.md). |
+| [Complete ten-edge data](ten-edges.txt.xz) | The 22,672,988-byte binary expands to 55,587,083 bytes of ASCII. The [format](../damping/ten-check.md#how-to-read-the-input) specifies every field. |
+| [Interval verifier](ten_angles.cpp) | Require 20,940 paired rows and the **COVERED** line for 0 and 16,000 in millionths, floor 712 and biases 4,800 and 4,450. Both endpoint prices, every fine likelihood and the whole coarse simplex are needed. |
+| [Other price proof](ten_rows.cpp) | Check all 41,880 endpoint rows by a second method. The program prints progress to standard error. Look for **PASS rows=20940 endpoints=41880** with a minimum slack floor of at least 10,000 units of $`10^{-15}`$. It checks prices only. |
+
+The final line must be **PASS all four ten-edge programs**
+and the command must exit successfully. The primary
+calculation used 60,595,868 price boxes and 17,478,429
+simplex nodes in the reference build. The other price
+program checked 44,415,868 leaves with a minimum certified
+slack of 101,358 units. Counts can change with numerical
+proposals. The integer inequalities are mandatory.
+
+The tests include a valid row used on its own. It passes
+the edge prices but leaves the posterior simplex
+uncovered. Other intentional failures include an altered
+price at either endpoint, a missing row, a wrong tilt,
+an early cutoff and trailing data. [Original histories](ten_redraw.py)
+test the two predictions and reversal at an individual
+prefix. [Dependent pairs](ten_change.py) and [the parity
+example](ten_histories.py) test the perturbation prices.
+[Crossing the two ranges](mixed_cost.py) has two
+exact countertests at the same first report.
+
+## Weak and sharp reports
+
+These checks run in the main Python command. Follow
+[the two timings](../damping/witnesses.md) for units.
+Some comparisons are much smaller than machine epsilon
+at the scale of the full yield. Use the integer endpoints.
+
+* [Perturbation formula](weak_response.py), [low degrees
+  and local experiments](weak_checks.py), [three-flag
+  matrix bounds](weak_radius.py) and [the length test](length_test.py).
+  The last program checks exact tails through length 256,
+  the crossing inverse, and 24 adverse conditional laws.
+  It supplements the [proof at every length](../damping/weak-length.md).
+  [The Latin example](latin_gain.py) verifies all 1,000
+  input words at both signs and the cost of the
+  extra distinction.
+* [Five-name witness](marked_gain.py) and [tie-class
+  calculation](weak_ties.py). [Rare marked pairs](weak_prices.py)
+  prices every crossing reply on a family of nearby signs.
+  [Two full intervals](weak_lines.py) checks the retuned
+  two-mark reference and the effect of changing the other
+  coefficient. [First support calculation](weak_support.py)
+  and [the optimizer certificate](weak_timing.py) check
+  both compulsory timings on the one-percent input.
+  Compare 1,000 balanced cuts early with 892 per sign late.
+* [Three-mark measurement](marks.py) with [integer
+  guides](mark-inputs.json), [disclosed settings](binary_marks.py),
+  [conditional entropy functions](marked_profiles.py) and
+  [physical histories and rates](cost_triples.py).
+  The positive trial tables are constructed with NumPy
+  then checked by integer calculations on every orbit.
+  The guide and the fitted kernel hashes must agree.
+  Compare the actual late reply with the reversed one.
+* [Complementary sectors](complementary.py) compares
+  two counting rules on 3,275 sectors. Read the
+  [comparison with the December revision](../damping/complementary.md)
+  for the scope of that calculation.
 
 ## The missing edge
 
@@ -922,10 +1012,11 @@ mathematical arguments give the domain of each result.
 The last line of the Python replay is
 
 ```text
-Python checks passed. Run both C++17 checks separately for the complete certificates.
+Python checks passed. Also run the three compiled checks in checks/README.md for complete coverage.
 ```
 
-Look separately for `ACCEPT` in the [four-class check](#four-class-certificate)
+Look for `PASS all four ten-edge programs` in [the ten-edge check](#all-ten-edges),
+`ACCEPT` in the [four-class check](#four-class-certificate)
 and `FULL_MAX` in the [four-flag sweep](#full-four-flag-sweep).
 Each command must exit successfully.
 
@@ -1017,7 +1108,7 @@ mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
-the repository for the executable files, two compressed tables, three plain text tables and four JSON files.
+the repository for the executable files, three compressed tables, three plain text tables and five JSON files.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.
 

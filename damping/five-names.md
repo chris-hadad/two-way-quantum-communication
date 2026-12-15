@@ -26,6 +26,8 @@ properties of the same record**. Bob must assign a single likelihood
 to a survivor however it was paired. And histories with a common
 loss and public transcript must be consistent with one another.
 
+The [whole balanced segment](ten-edges.md) now has an all-length bound. The estimate here remains stronger at the missing-edge endpoint.
+
 ## The comparison to certify
 
 Write $`A,X,E`$ for the original pair, survivor and loss words,

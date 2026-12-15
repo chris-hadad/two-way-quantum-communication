@@ -4,66 +4,75 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**15 December 2026 UTC · Twelfth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**15 December 2026 UTC · Thirteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## Can one missing pair change the rate?
+## Does a rare pair make a difference?
 
-Suppose two excitations start on five sites and only
-one survives. Save many such blocks. Bob sees the
-survivors and can report a pattern across the whole
-collection. Alice knows the original pairs. She chooses
-a cut at each block, separating its occupied sites.
-How much entanglement can those two measurements leave?
+Suppose Alice puts two excitations among five sites.
+Save the blocks where just one reaches Bob. He can
+report a pattern across all the surviving sites.
+She then uses that report to split each occupied pair.
+Could the two messages improve on the high-loss rate
+of a much simpler [three-rail code](https://arxiv.org/html/2410.22295v2#S2.SS2)?
 
-**The missing-edge input cannot beat the leading
-high-loss coefficient of three rails.**
-Forbid one of the ten possible pairs and adjust the
-other probabilities so every site is equally likely
-to survive. On [the nine-edge distribution](damping/five-names.md)
-studied here, **any** joint stochastic report on the five
-site names leaves less than **1.320699 ebits per saved
-block**. A leading improvement at high loss needs more
-than **1.320802**. This holds at every length, with
-arbitrary joint choices of separating cuts and collective
-distillation after them. The general problem with both
-the input and the message free is open. At fixed survival
-the [other count outcomes](damping/ordered-rate.md#two-rates-per-channel-use)
-can change the comparison. At 9% survival the two-count
-branch raises this input’s rate above three rails per use
-even if Bob skips the site report before Alice chooses
-the cuts. He still announces the survivor sides afterwards.
+**No, on the entire [balanced segment](damping/ten-edges.md)
+from one missing pair to ten equally likely pairs.**
+The result holds for every number of blocks and every
+joint stochastic report and separating reply in this
+order. Even after collective distillation, one saved
+block yields less than **1.320800 ebits**. Improving
+the leading coefficient requires more than 1.32080208.
+At one percent on the rare pair the bound is 1.32075438.
+The general problem with both the input and the
+measurement unrestricted remains open.
 
-* [Why the order matters](damping/five-names.md#the-observers).
-  Bob sees the survivor, so his likelihood must agree
-  across different pairs containing it. Alice sees the
-  pair and the report, so she must use a common cut
-  for both orientations.
-* [Test the weakest step](damping/redraw.md#charging-the-redraw).
-  Draw another possible survivor on the same loss
-  record. The two histories agree on the cut sides.
-  Substituting the earlier survivor names for those
-  sides can invalidate a cancellation.
-* [How far the bound extends](damping/new-edges.md).
-  This includes a balanced input with every pair
-  possible and a separate result allowing 8.437% arbitrary
-  positions under a stated independence condition.
+* [Follow one loss twice](damping/other-side.md).
+  Redrawing a survivor at the same loss and public
+  transcript constrains what Alice can infer on the
+  original pair. [Check every likelihood](damping/ten-check.md)
+  or try to [join the two estimates](damping/join.md)
+  across a single message.
+* [Try a weak report](damping/weak-length.md).
+  Let Alice choose any input. As the whole report
+  tends uniformly to an uninformative one, **three
+  blocks give the best gain per block**, even when
+  we allow the number of blocks to grow. The sharp
+  coefficient comes from a [Latin square](damping/latin.md).
+  On balanced inputs sufficiently weak information
+  instead costs entanglement at each fixed length.
+* [Compare the two timings](damping/witnesses.md).
+  On the one-percent input, waiting helps for both
+  a prescribed weak and a prescribed sharp signal.
+  Skipping either measurement does better. With the
+  input free, a [retuned weak test](damping/weak-lines.md)
+  improves on skipping by about $`4.781\cdot10^{-14}`$
+  bits per triple. The best finite example and the
+  sharp small-signal coefficient are different questions.
 
-### When is a later choice worth more?
+[Reproduce the ten-edge proof](checks/README.md#all-ten-edges)
+· [Check the physical protocols](checks/README.md#weak-and-sharp-reports)
+· [What changed](PROVENANCE.md#all-ten-edges-and-the-best-length)
 
-A [test combining two signs](damping/combined.md) gives
-Alice a strict advantage for waiting on each of three
-fixed inputs, if the test is compulsory. Let her
-choose the input too, and that advantage **vanishes**.
-The [unique maximizing input](damping/single-cut.md)
-uses correlated pairs and forces one fixed cut. Both
-timings deliver about 3.79658 ebits per triple, below
-the 3.87744 available by skipping the measurement.
+**New literature comparison.** [Pirandola's December
+revision](https://arxiv.org/html/2611.29650v2#S6)
+gives an identical-probe reduction for qubit damping
+and exact capacities with stronger assistance. Read
+[the two approaches](damping/complementary.md) alongside
+the general argument here. The ordinary two-way
+damping rate is still open.
 
-[Run the new checks](checks/README.md#the-missing-edge)
-· [Scope and credit](PROVENANCE.md#five-names-and-the-order-of-the-reports)
-· [Two rate comparisons](damping/counted.md#two-normalizations)
+### The missing edge and fixed survival
+
+At one endpoint the earlier [nine-edge bound](damping/five-names.md)
+is stronger. The [changes of support](damping/new-edges.md)
+and [two-product example](damping/combined.md) remain
+useful tests. The leading comparison is not a claim
+at every survival probability. At 9% survival the
+[rank-ten outcome](damping/ordered-rate.md#two-rates-per-channel-use)
+raises that input's direct rate above three rails
+even when Bob skips the first report.
 
 ## How much can the receiver reveal?
 
@@ -256,12 +265,13 @@ From the repository root, with Python, NumPy and the standard `lzma` module avai
 python3 -B checks/replay.py
 ```
 
-Two separate C++17 commands finish the
+Three further checks use C++17. Follow the
+[ten-edge verification](checks/README.md#all-ten-edges),
 [full four-flag sweep](checks/README.md#full-four-flag-sweep)
-and the [four-class inequality](checks/README.md#four-class-certificate).
-The Python replay checks the sources and data and tests
-the latter's vertices independently. It does not replace
-the complete placement check.
+and [four-class certificate](checks/README.md#four-class-certificate).
+The Python replay verifies the files and supporting
+calculations. The compiled checks are needed for the
+complete results.
 
 In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floating-point-premise), cutting off small singular values changes one observable by about **0.028**. With a tolerance of 0.05 it looks fine. The full state changes by **0.074** in trace norm and fails. The replay includes both that failure and checks of the repair.
 
@@ -278,10 +288,16 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Can the [all-five-name proof](damping/five-names.md)
-  handle more of the [balanced positive-edge family](damping/new-edges.md#positive-support-and-exactly-uniform-survivors)?
-  How much does the price of an undisclosed missing edge
-  overestimate the true loss?
+* Can a single report exploit dependence between
+  positions from the two ranges of the [balanced family](damping/ten-edges.md)?
+  The [overlap estimate](damping/join.md) identifies a possible
+  cost. Can the unused information pay it?
+* The [weak limit](damping/weak-length.md) picks a
+  Latin square. What changes when the measurement is
+  strong enough that some reply probabilities hit zero?
+  The [one-percent example](damping/weak-timing.md)
+  gives a test with a known change of support.
+
 * Can the [small general gap](damping/site-gap.md) reach
   the three-rail threshold on arbitrary independent
   inputs? The odds on a triangle and the side comparisons

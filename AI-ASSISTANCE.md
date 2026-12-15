@@ -35,12 +35,17 @@ the systems used. They do not imply endorsement by their developer.
 
 Separate contexts do different jobs.
 
-* A **reconstruction** gets the problem and the allowed operations.
+* A **blind reconstruction** gets the problem and the allowed operations.
   We withhold the existing solution and programs and keep the new
   answer fixed before comparing it. For a specific protocol the
   physical measurements themselves must be given. That checks what
   those measurements achieve. It does not independently discover
   the same protocol.
+* A **guided reconstruction** may start from a proposed proof,
+  a numerical prediction or parts of another calculation.
+  It tests the supplied claim by a separate argument or
+  implementation. The shared inputs limit what it can confirm.
+
 * A **review** gets the proposed proof, code and relevant evidence.
   It can challenge a hidden assumption or a missing cost. It is
   already exposed to the proposed solution.
@@ -349,6 +354,56 @@ the full public edition. These checks share a model
 family and the physical assumptions. They provide no
 outside human validation, formal certification or
 evidence of priority.
+
+## Every pair and the weak limit
+
+**15 December 2026 UTC.** Chris directed the research
+program. Codex developed the mathematics, implementations,
+tests, source comparison and text in the thirteenth
+damping edition. This included extended calculations in
+separate GPT-6.3 Astra contexts. The first investigator
+received the physical question and experiment without
+the proposed methods or earlier study results. Other
+calculations explicitly reused ingredients of the
+[earlier five-site work](damping/five-names.md) and
+[weak variation](damping/variation.md).
+
+The fresh physical approach generated the projection
+through the pair channel. A second derivation used a
+different geometric argument. Other contexts developed
+the selected-position bounds and checked the direct
+accounting. A second price program was written with
+the final integer data, field order and mathematical
+inequality, without the first implementation. The
+analytic comparison at growing length used a proposed
+proof, its independent reconstruction and further
+simplifications. Checks of the physical optima included
+both separate optimizations and reconstructions given
+a proposed form of the optimizer or numerical constants.
+
+In particular, the second investigator on the
+[one-percent weak example](damping/weak-timing.md)
+knew the signal, predicted gain scale, invertible
+incidence map and prediction of 108 inactive choices
+per sign. After recording an initial approach, the
+investigator read the proposed response calculation
+and the first 65 lines of the original program.
+These supplied the input conventions, incidence
+inverse, a logarithm series and two trial scalar
+corrections. The investigator used neither trial
+correction. A different linear solve, entropy
+certificate and support proof checked the prediction.
+This was a guided reconstruction.
+
+These are internal checks using a common model family.
+Directly shared coefficients, data or proof strategies
+do not constitute independent discoveries. The final
+scientific readings were separate from the derivations.
+One caught a bound using only the constant term of a
+likelihood where its endpoint value was needed. The
+[repair](PROVENANCE.md#all-ten-edges-and-the-best-length)
+was verified again. We invite outside examination of
+the result and its assumptions.
 
 ## What changed under scrutiny
 

@@ -1113,11 +1113,93 @@ identifies shared assumptions and the limits of review.
 There is no general capacity determination for qubit
 amplitude damping here.
 
+## All ten edges and the best length
+
+**15 December 2026 UTC, thirteenth damping edition.**
+This extends the [twelfth edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/4908993cca1bdbd4d868c69a2f5a999837cf74d4).
+The [new result on the balanced segment](damping/ten-edges.md)
+fills the segment between the earlier missing-edge input
+and the uniform ten-pair law. The [weak-report theorem](damping/weak-length.md)
+optimizes the length as well as the input and response.
+The ordinary high-loss coefficient remains open.
+The [literature comparison](damping/complementary.md)
+also updates the record for the earlier channel and
+sector statements in light of [Pirandola v2](https://arxiv.org/html/2611.29650v2#S6).
+See the [contribution account](AI-ASSISTANCE.md#every-pair-and-the-weak-limit).
+
+### Which evidence supports which result
+
+* The [ordered experiment](damping/counted.md) and
+  [previous redraw](damping/redraw.md) give the setting.
+  We now charge the forward conditional information
+  directly. The redrawn pair and realized side reveal
+  the correct loss to the predictor. This permits two
+  forecasts on a [random selection](damping/selection.md)
+  and a shared adjustment at [every other position](damping/other-side.md).
+  Check the [knots](checks/ten_join.py), [assignment
+  comparisons](checks/ten_prefix.cpp), [price proof](checks/ten_angles.cpp),
+  [alternative calculation](checks/ten_rows.cpp) and
+  [complete input](checks/ten-edges.txt.xz). Independent
+  arithmetic on the early tests and a second posterior
+  subdivision were used internally as well.
+* The [other range](damping/projection.md) uses a fresh
+  pass through the pair channel with a correction depending
+  on the original loss. The [compiled test](checks/ten_dense.cpp)
+  contains the numerical inputs, seven coefficient tests
+  and all cut placements. [Changing the input](damping/variable.md)
+  and [mixing the ranges](damping/join.md) have their own
+  costs. The [two-block check](checks/mixed_cost.py)
+  illustrates why simply summing bounds can fail as an
+  argument.
+* The [fixed-cut variation](damping/variation.md)
+  already identified the positive mode involving three
+  large sides. Now we [average over designs](damping/response.md),
+  prove an [explicit radius](damping/finite-response.md),
+  and control the remainder uniformly before optimizing
+  [the length](damping/weak-length.md). The extremal
+  [Latin-square experiment](damping/latin.md) uses
+  a preparation that varies with the signal. Its finite
+  example has a smaller gain than the [retuned product](damping/weak-lines.md).
+  The verification guide links the finite calculations.
+  The uniform result requires the analytic argument.
+* The [timing comparisons](damping/witnesses.md)
+  use two different first likelihoods. For [three sharp
+  contrasts](damping/three-marks.md) both input classes and
+  all unused cuts were tested with separate primal and dual
+  calculations. [Disclosing a hidden setting](damping/sixteen.md)
+  changes the result. The [weak measurement](damping/marked-gain.md)
+  has genuine value for all five names at fixed replies,
+  yet [other filters](damping/weak-lines.md) do better.
+  The [one-percent solution](damping/weak-timing.md)
+  required dropping 108 negative trial weights at each
+  sign and checking all the dropped actions in the upper
+  bound. A [guided reconstruction](AI-ASSISTANCE.md#every-pair-and-the-weak-limit)
+  confirmed the predicted support and proved uniqueness.
+  The two calculations shared the predicted inactive
+  count, the gain scale and part of the first program.
+
+During internal review of the two continuous lines, the
+multiplier used in the log remainder was found to bound
+the constant term alone. At one neutral site and two
+marks the full multiplier reaches 1.003. Both [corrected
+line checks](checks/weak_lines.py) pass after testing the
+two ends on every orientation. The spare margins are a
+little smaller. The stated upper bound and feasible
+lower witnesses survive. This was repaired before release.
+
+The new source files, verifiers and fitted probabilities
+are project work. The [replay manifest](checks/replay.py)
+retains all 179 earlier input digests and adds 28.
+The [complete numerical checks](checks/README.md#all-ten-edges)
+include separate compiled tests. The reading copy
+was rebuilt from the corresponding chapters and source.
+None of these checks constitutes external verification.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-15 December 2026 UTC, twelfth damping edition. Include the repository name
+15 December 2026 UTC, thirteenth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

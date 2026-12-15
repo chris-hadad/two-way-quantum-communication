@@ -1,5 +1,7 @@
 # When three rare successes beat independent processing
 
+A [new comparison](weak-lines.md) improves the numerical gain slightly. See also [the optimal weak length](weak-length.md) and [the value of retaining all five names](marked-gain.md).
+
 The first differing digit is in the fourteenth decimal place.
 The construction below earns **more** than the best separate
 crossing strategy, even if both strategies distill their outputs

@@ -104,6 +104,27 @@ const chapters = [
   ['combined', 'damping/combined.md', 'Waiting helps until the input is free'],
   ['single-cut', 'damping/single-cut.md', 'One cut is forced at the optimum'],
   ['hidden-sign', 'damping/hidden-sign.md', 'Reading the component tests'],
+  ['ten-edges', 'damping/ten-edges.md', 'Every pair can occur'],
+  ['selection', 'damping/selection.md', 'Two forecasts on a random selection'],
+  ['other-side', 'damping/other-side.md', 'The same loss on two possible histories'],
+  ['ten-check', 'damping/ten-check.md', 'How to check every likelihood'],
+  ['projection', 'damping/projection.md', 'Projecting a survivor onto a fresh pair'],
+  ['variable', 'damping/variable.md', 'What changes when the pairs are dependent?'],
+  ['join', 'damping/join.md', 'Joining two bounds on one report'],
+  ['response', 'damping/response.md', 'When a little information costs entanglement'],
+  ['finite-response', 'damping/finite-response.md', 'How large is the weak neighborhood?'],
+  ['weak-length', 'damping/weak-length.md', 'Why three is the optimal length'],
+  ['latin', 'damping/latin.md', 'A Latin square for the sharp weak gain'],
+  ['three-marks', 'damping/three-marks.md', 'Three sharp contrasts on the five names'],
+  ['sixteen', 'damping/sixteen.md', 'Why the hidden settings cost entanglement'],
+  ['marked-gain', 'damping/marked-gain.md', 'When every site name matters'],
+  ['auxiliary-mass', 'damping/auxiliary-mass.md', 'How much mass must leave the main cut?'],
+  ['marked-pairs', 'damping/marked-pairs.md', 'When rare marked pairs remove the gain'],
+  ['weak-lines', 'damping/weak-lines.md', 'Reoptimizing the replies on two full intervals'],
+  ['merged-labels', 'damping/merged-labels.md', 'A strict cost for tying two labels'],
+  ['weak-timing', 'damping/weak-timing.md', 'The optimal weak replies at one percent'],
+  ['witnesses', 'damping/witnesses.md', 'What Alice gains by waiting'],
+  ['complementary', 'damping/complementary.md', 'Two approaches to damping probes'],
   ['timing', 'damping/timing.md', 'The value of waiting for a message'],
   ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
@@ -149,6 +170,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
   coding: 3, levels: 3, decisions: 3, posterior: 5, mixture: 4, fresh: 4,
   variation: 2, sums: 6, growth: 6, overlap: 4, flat: 3, hiding: 1,
   first: 8, curvature: 3, strong: 6, stopping: 2, classes: 2, groups: 3, basis: 1, acyclic: 4, line: 4, pairs: 3,
@@ -287,8 +309,9 @@ function render(mj) {
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
     'The two probability tables <code>checks/triangle-data.txt</code> and ' +
     '<code>checks/triangle-second.txt</code> are also in the repository. ' +
-    'For the new results download the four-class table <code>checks/late.txt.xz</code>, ' +
-    '<code>checks/price-controls.txt</code> and the four JSON files in <code>checks/</code>. ' +
+    'For the missing edge download the four-class table <code>checks/late.txt.xz</code>, ' +
+    '<code>checks/price-controls.txt</code> and the four earlier JSON files. The new results also require ' +
+    '<code>checks/ten-edges.txt.xz</code> and <code>checks/mark-inputs.json</code>. ' +
     'The hashes are in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
     'are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p>' +
     listings + '</article>';

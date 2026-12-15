@@ -8,6 +8,56 @@ we could examine. A search cannot certify priority. The arguments,
 calculations and programs here are the project's own. The linked
 papers and their figures are not redistributed.
 
+## December revision on amplitude damping
+
+The [version list](https://arxiv.org/abs/2611.29650)
+records a 22 November version and a 13 December 2026
+revision adding Section VI. The [new section](https://arxiv.org/html/2611.29650v2#S6)
+and [Appendix I](https://arxiv.org/html/2611.29650v2#A9)
+are material to the comparison. The earlier guide
+linked the first version for the sector simulation,
+exact resource relative entropy and upper curve.
+The revision also supplies the identical diagonal
+probe reduction for ordinary amplitude damping, and
+the exact SEP and completely PPT-preserving capacities,
+including population constraints. In particular,
+equations (46), (48) and (49) overlap the damping
+statements in this project. Neither route settles
+the ordinary capacity.
+
+Our [general proof and damping specialization](https://github.com/chris-hadad/two-way-quantum-communication/commit/31374b4c64097435e72a1875c3fb8b6874cb4149)
+and [assisted results](https://github.com/chris-hadad/two-way-quantum-communication/commit/a069c73aa86236ec7bb0b4f2c9face7de10f8018)
+are preserved in the repository history. The
+[technical comparison](damping/complementary.md)
+distinguishes joint output error from control of
+pairs of runs and shows the duality between the
+two finite sampling constructions. Version dates
+alone do not determine priority or influence.
+
+For two other distinctions, [simulation cost](https://arxiv.org/abs/2612.03467)
+asks how much shared entanglement is needed to reproduce
+a channel. [Das, Bäuml and Horodecki](https://arxiv.org/pdf/2612.02372v1#page=30),
+Proposition S15, discuss a fixed Choi comparison.
+The first question here concerns generation of entanglement
+with the input optimized.
+
+## Subset entropy and weak reports
+
+The [entropy comparison](damping/response.md#a-finite-bound-with-arbitrary-replies)
+uses a fractional-cover inequality of the type surveyed by
+[Madiman and Tetali](https://arxiv.org/abs/0901.0044).
+For channel contraction see [Polyanskiy and Wu](https://arxiv.org/abs/1508.06025).
+For perspective on complex norm bounds see [Ivanisvili
+and Kalantzopoulos](https://arxiv.org/abs/2407.18053)
+for a Gaussian setting and [Arhancet](https://arxiv.org/abs/1403.6737)
+on analyticity of semigroups. The [all-length argument](damping/weak-length.md)
+here proves its complex perturbation estimate for a
+specific finite map between survivor and pair functions.
+No Gaussian or semigroup hypothesis is imposed.
+The physical task uses unlimited classical communication.
+The [limited interaction problem](https://arxiv.org/abs/1601.00899)
+has a different resource constraint.
+
 ## The capacity question
 
 * [Horodecki, Horodecki and Horodecki, *Binding entanglement
@@ -96,8 +146,9 @@ papers and their figures are not redistributed.
   additive relative entropy of entanglement and the upper curve.
   [The phase-covariant extension, 1 December, v1](https://arxiv.org/html/2612.01368v1)
   also concerns regularized relative entropy. That quantity is an
-  upper comparison. The [new operational results](damping/sector.md) give attainment
-  for damping under SEP and PPT assistance. LOCC is still open.
+  upper comparison. Both [the project's construction](damping/sector.md)
+  and [the revised damping paper](damping/complementary.md)
+  give attainment under SEP and PPT assistance. LOCC is still open.
 * [Pirandola, 25 September, v1](https://arxiv.org/abs/2609.31609)
   gives series for other capacities and analytical bounds on assisted
   rates. An earlier check used [the 25 September Zenodo edition](https://zenodo.org/records/22964748).

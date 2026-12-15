@@ -1,5 +1,7 @@
 # Why three signals are exceptional
 
+For the optimization over lengths and input preparations, see [the uniform estimate](weak-length.md). The [new balanced-design result](response.md) covers more than the uniform ten-pair input considered here.
+
 The [construction](gain.md) began as a test of an upper bound.
 Here is the calculation that explains why it works. Among all
 weak perturbations of the uniform crossing experiment on a given

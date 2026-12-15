@@ -82,8 +82,9 @@ of their sizes is at most six. Thus the upper bound is
 $`\log_2(6)/2`$ per flag. Omission attains it on a uniform
 crossing preparation. A [tuned weak measurement](gain.md)
 beats it by about $`1.59\cdot10^{-14}`$ ebits per flag.
-That remains our strongest verified absolute comparison
-in this order. The [overlapping test](combined.md)
+A [retuned weak product](weak-lines.md) gives a slightly
+larger verified gain. The [full segment bound](ten-edges.md)
+addresses arbitrary reports on specified product inputs. The [overlapping test](combined.md)
 has real gains against a compulsory earlier choice.
 
 ## Two normalizations

@@ -49,6 +49,8 @@ $`E_D`$ is what remains when she sends the input through the channel.
   description of the channel. A reference keeps the correlations
   with other systems, including any earlier messages.
 
+For ordinary qubit amplitude damping, [Pirandola’s revised preprint](../damping/complementary.md) gives a separate argument for the reduction to identical diagonal probes. It controls pairs of runs and uses coherent information. The general conversion here targets the entire specified joint state.
+
 ## The proof in five steps
 
 The easy inequality comes from sending copies of the chosen input

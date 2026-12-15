@@ -31,6 +31,28 @@ sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
 
+## A whole segment of five-site preparations
+
+In the [one-count state](counted.md) Bob can report on
+all the surviving labels. Alice then separates each
+occupied pair. Give 01 probability d, each of its six
+mixed alternatives probability $`(.4-d)/3`$ and each pair
+of the remaining three names probability $`(.2+d)/3`$.
+For $`0\le d\le.1`$ each site is equally likely to survive.
+
+| Comparison | Result and assumptions |
+| --- | --- |
+| [All ten edges](ten-edges.md) | At any fixed d, every length and all joint reports in this order, fewer than 1.320800 ebits per saved block. A leading win requires more than 1.32080208. |
+| [Changing and correlated inputs](variable.md) | The bound extends to varying independent positions within each of two ranges. A [mixed estimate](join.md) has an explicit overlap cost and a checksum that defeats one attempted proof. |
+| [Small signals](response.md) | At fixed length a weak informative first measurement loses to omission on a larger class of balanced product laws. At three positions this holds when every likelihood deviates from its outcome probability by at most .4% of that probability. |
+| [Best length](weak-length.md) | When both the input and response are free, three positions are optimal for the gain per position as the single whole-word signal tends uniformly to a constant channel. [A Latin square](latin.md) realizes the sharp coefficient. |
+| [Concrete timing comparisons](witnesses.md) | On the one-percent law two prescribed signs have a strict gain from waiting. Both still lose to omission. The largest verified finite gain here comes from [retuning the weak product](weak-lines.md) on another preparation. |
+
+The [proof with all likelihoods](ten-check.md) uses an
+integer calculation. The [second proof range](projection.md)
+constrains a fresh pair drawn through the original
+physical channel. [Verification guide](../checks/README.md#all-ten-edges)
+
 ## All counts, with one direction of messages afterward
 
 On uniform labels for every subset of a fixed size, Bob's
@@ -81,8 +103,9 @@ $`0< v< 1`$ our arguments give the following results.
 | Must SEP and LOCC agree on a finite target? | [Two specific one-survivor blocks](finite.md) give $`F=1`$ under SEP and $`F\le1-1/220500`$ under LOCC for a Bell pair. The proof is uniform over the number of local rounds. |
 
 The upper curve is [Pirandola's](https://arxiv.org/html/2611.29650v1).
-The new constructions realize it under the two enlarged operation
-sets. Their limit at high loss has coefficient $`1/(e\ln2)`$.
+The constructions here realize it under the two enlarged
+operation sets. [Version 2 and the two sampling rules](complementary.md)
+explain the overlap with the revised preprint. Their limit at high loss has coefficient $`1/(e\ln2)`$.
 A finite separation at one rank does not show that the asymptotic
 LOCC capacity is smaller. These results and the following
 restrictions do not depend on the optimized-probe proof.
@@ -451,6 +474,8 @@ other sectors on its way down a binary tree.
 ## Why a quantum high-loss coefficient exists
 
 This section uses [the general optimized-probe result](../proof/conversion.md#passage-to-the-rate).
+[Pirandola's revised paper](complementary.md#what-the-probe-argument-needs)
+also gives the needed input reduction for this channel.
 The direct lower bounds and the restrictions on particular
 instruments do not require it. For a single input with population
 $`x`$ define

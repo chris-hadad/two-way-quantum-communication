@@ -7,6 +7,8 @@ Changing **which edge is absent** is a different operation.
 Here we price dependence, secret choices of the missing edge,
 and actual occurrences of that edge.
 
+The [whole segment comparison](ten-edges.md) handles every fixed weight up to the uniform law. See also [the new dependence comparison](variable.md). The examples here retain the role of the twin names at the endpoint.
+
 ## A table, a word of edges and two costs
 
 Allow any law on the six class edges at every coordinate

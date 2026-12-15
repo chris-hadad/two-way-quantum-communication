@@ -186,6 +186,34 @@ PINS = {
     "one_cut_bound.py": "b05c9c2eddbda3b57e6279d7bbd64818620332f776883f2c6152b0b969d06630",
     "one-cut.json": "9747bc5261933ccbf7aadefddcdfb818aadc092d9a699b0d08d50e3621dcfe05",
     "sign_histories.py": "598f79c77465f08b5ddf504eba370628f13b4ec3c85883bfac2b1447bee97a40",
+    "complementary.py": "5b6a6643477aeb411652211cbda173f3134685fe5748709bb82d8660d261cccb",
+    "ten-edges.txt.xz": "893f682b01f2df7d70b5a30ce7efe8898e8b56cb5ef709f8fb75018e4b96ce96",
+    "ten_join.py": "4c296a6659b57de74e27223cd5de572c779353ca8c268ac575d2a486a801309b",
+    "ten_dense.cpp": "bf0e0460a9434f0f4c41274fa78695219932374e81cdecce7b7aa16848350d9d",
+    "ten_prefix.cpp": "1524686ed4cfe7a53a6d1d0943a78cecf93b406da44a12abc79370ef9b5c16b5",
+    "ten_angles.cpp": "1476e20bd40dd798be2a6d18aaaf720a84fbf184cd313f8bc05bb14d21d05d9a",
+    "ten_rows.cpp": "094ccc33b5d76437e8fbbabd0625f2ef6f1e3fc2fe9de003c7a4b3469fd8c522",
+    "ten_edges.py": "515995dde8f561b247148f03cb4ca2b167a812e453dc112251fce4b197302f5b",
+    "ten_redraw.py": "33a3e30d4837d1176b805a664718e966e80ec3ccecb5d0048b5d46fe8601e0e0",
+    "ten_change.py": "e24562fb47556d4263e6115b79c02cbbf563f6495a5bc98ce2ad4ce1aaf697b9",
+    "ten_histories.py": "d7518953685877e5547d72b3b6976a395310c19af21cd9204b2e927008556273",
+    "mixed_cost.py": "8c126b04bb58b8c9e191737807dd33825b597fc6d005705c16a4f4b596349322",
+    "weak_response.py": "f5de229f3d2a89cc476f03b365be8468611f5d5c0a3f02db153a54a296ece8f7",
+    "weak_checks.py": "1629491b78b2a80a591f751a96d7ab785c6c9429beb2f8661080b442b1344515",
+    "weak_radius.py": "5e1b55bb66539c388a1990f6a0f926d7da35a0d7b5a2f6095b4e95ed0795daab",
+    "length_test.py": "df1cc35fb51bd69e492bb8bd71b8b4f163aa8f4612565ea056c8740badfc7f5d",
+    "marked_gain.py": "3b3f561506e9362eb1dc0c90ae3e6483ea682cbcbecb9606ba2af943178961b1",
+    "latin_gain.py": "705fdf61e265e9c6e7e3d4ed8b0872fe28dc10864e12fde86e8e063ec6947671",
+    "weak_ties.py": "2df6c43f5f019b34e464a3c8ecd3e70f1149b4e95039fddd50d15426eb83fe1d",
+    "weak_prices.py": "a03f8332c028597eeeb352a7b0a6694992d697a32e983afa563955a29b207d4c",
+    "weak_lines.py": "ce2c903a43dad779298f92495ef72ca8b56e3d7eeb1dc43892f6833ae20fe4ff",
+    "weak_support.py": "629d7670ea571ddee42a0751f26d8938f57889f838d2c911af0acf8d695de898",
+    "weak_timing.py": "77d320596831974267efeb195e575e076789987e97e629fadc13e98053be6cbc",
+    "mark-inputs.json": "284f666f82d3097d93c203fd4bfa964691edc59d8ca778904a06e80816a78bd2",
+    "marks.py": "20c9a9f4ff22f33a6ec313eef427b413158e8d8fdb53f0f545569b7d076d0219",
+    "binary_marks.py": "ca1639fb4ae3b1ce53d921a735d9ef4912067507c847a79c81bec26fde539322",
+    "marked_profiles.py": "e439922fb28fdc146f7cfa4124e37a1eb3adb33fce5a86d002e5b2c886a38576",
+    "cost_triples.py": "b4bee9db1e41c3d44e58b4fa81e5ad3ff3f935246fcd63489f14dce858a054ea",
 }
 THREADS = dict.fromkeys(
     (
@@ -333,11 +361,29 @@ def replay():
                 "hidden_settings.py",
                 "combined_support.py",
                 "sign_histories.py",
+                "complementary.py",
+                "ten_join.py",
+                "ten_edges.py",
+                "ten_redraw.py",
+                "ten_change.py",
+                "ten_histories.py",
+                "mixed_cost.py",
+                "weak_response.py",
+                "weak_checks.py",
+                "weak_radius.py",
+                "length_test.py",
+                "marked_gain.py",
+                "latin_gain.py",
+                "weak_ties.py",
+                "weak_prices.py",
+                "weak_lines.py",
+                "weak_support.py",
+                "weak_timing.py",
             )
             else "-BE"
         )
         subprocess.run([sys.executable, flags, name], cwd=checks, env=env, check=True)
-    print("Python checks passed. Run both C++17 checks separately for the complete certificates.")
+    print("Python checks passed. Also run the three compiled checks in checks/README.md for complete coverage.")
 
 
 if __name__ == "__main__":
