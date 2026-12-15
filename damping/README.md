@@ -236,6 +236,31 @@ finishing an ambiguous branch requires its own calculation.
 See [the transcript and both physical coefficients](rates.md)
 and [how to reproduce the comparisons](../checks/README.md#how-much-to-decode).
 
+### Reports on all five names
+
+On [one preparation](five-names.md) a forbidden edge
+creates two sites with identical companion distributions.
+Bob may still distinguish the two names. A [random
+sample](sample.md) and the [second possible survivor](redraw.md)
+together exclude a leading win. [Changing the law](new-edges.md)
+keeps a strict bound under explicit costs, including a
+case with all ten edges.
+
+For arbitrary input laws, [a positive gap](site-gap.md)
+separates all independent preparations from the information
+ceiling, uniformly in their weights and length. This is
+too small to rule out an advantage over three rails in
+general. A [side-probability test](side-odds.md)
+with a [scalar certificate](power-mean.md) can exclude
+an improvement even when individual orientations are
+certain to Alice.
+
+In the [overlapping measurement](combined.md), [revealing
+the component tests](hidden-sign.md) reduces the yield.
+With the input free, a [single optimal cut](single-cut.md)
+works at either timing. See the [rates, resources and
+errors](counted.md) and [verification instructions](../checks/README.md#the-missing-edge).
+
 ### Sharp reports at any length
 
 Start with [the measured histories](experiment.md). The

@@ -321,6 +321,35 @@ separate internal AI readings. These checks do not supply
 external refereeing, a machine-checked formal proof or
 experimental validation.
 
+## All five names
+
+Chris directed the channel investigation and chose to
+continue the high-loss comparison. The new mathematics,
+programs, fit and technical writing in the [twelfth
+damping edition](PROVENANCE.md#five-names-and-the-order-of-the-reports)
+were developed by Codex using GPT-6.3 Astra, including
+a sustained main investigation and separate fresh
+contexts for derivation and checking.
+
+The first physical investigator received the channel,
+inputs, grouping, laboratory split, allowed order and
+question. Its initial response about the known entropy
+score and a possible approach arrived before the lead's
+first written argument was finished. Those two accounts
+of the score are not fully blind replications.
+The later mathematical reconstructions had separate
+inputs. Some were given proposed inequalities, trial
+strategies or the structure of a conjectured optimizer.
+The [contribution map](PROVENANCE.md#five-names-and-the-order-of-the-reports)
+distinguishes the parts they reconstructed or changed.
+
+A separate internal reader examined the integrated
+mathematics and evidence. A different reader examined
+the full public edition. These checks share a model
+family and the physical assumptions. They provide no
+outside human validation, formal certification or
+evidence of priority.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

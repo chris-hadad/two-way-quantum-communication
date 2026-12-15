@@ -15,6 +15,11 @@ $`\log_2(5/2)=1.32192809\ldots`$ leaves little room. We can
 exclude several ways of using that room. The unrestricted
 two-message comparison is open.
 
+[The five-name result](five-names.md) uses this same
+order with a different preparation. [The new rate checks](counted.md)
+cover a fully overlapping test and the uniform gap on
+the specified nine-edge law.
+
 ## The experiment
 
 With survival probability v, the Kraus operators on a qubit are

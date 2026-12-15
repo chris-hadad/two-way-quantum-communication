@@ -153,6 +153,39 @@ PINS = {
     "triangle_again.py": "ccf95bbd9b6c32f3d45cd7733ab553eda6aa764f57e9299074620e648929f599",
     "triangle-second.txt": "4a11be7044f58ba555319bd8db695846ee91fdaad6ba5c228b19471f1c213863",
     "triangle_tests.py": "2ade2492f5b0c9df809740e7095112921bdb6eee7fc0ae8a88c29951ba3f224a",
+    "site_rates.py": "02986230e278a0162d3aa02d78c276626163f53eabe7d960b077f17001817e26",
+    "sample_edges.py": "d7b50657fcdcbd64a914a00b1f55c7acd05546389dcf7a3e4efeb7247bcb4027",
+    "prefix_slack.py": "7b9d677cf311141b4aca0b84e5ddc0f26a4cd31437432e0643a7ce31a6b8d357",
+    "joint_redraw.py": "b8bc6ce7314a8d8d8855c3e15384c4c2fd61b075d4d77625870ea1c5e7cc28f5",
+    "defect_tests.py": "b6d212750cf3d05b8c59fa63ac07272df7d2857ff5a2c6a18a55282b797b6a35",
+    "four_classes.cpp": "de9be0be3a74792f6d47f43e71bbf4275a7a7260bc4608077ec3d435366250ac",
+    "price-controls.txt": "24a269ed8db8077b2548f2a0ca8c5a9fb351b790f5adefd2d1adde28c71c0cea",
+    "price_faults.py": "c8c8764cb4a98c0faf0b98953a62bfcf1ea73d0d656b18ac1291949859ea3006",
+    "late.txt.xz": "7acfeb2dd5e19e1985058ef49f4a0c54b3d181f75185bdeb4c1aec85869552fa",
+    "four_data.py": "5363e740e4750ab8bb8c9bfcda3f927b580993c6ed1a6d4fa2ae895c31626305",
+    "graph_gap.py": "3d31572b06bf26a786e391b5032794d516c15798820a2f3fe019c9374ec4a61b",
+    "graph_again.py": "7f6e91df5c5070f0cb0b1d75f924644eb3ff381233e1b7afa068a3f8269637b1",
+    "side_price.py": "7e99a1f7a5a660f9ec8141a22c4d9acec281cf234c01c2318df3f056cdd1e2e2",
+    "side_trials.py": "988a6a05e5d2dcc7a853777af46e891b13acf3c228a616475b967b926f56dd1b",
+    "side_moments.py": "9fe7baeba0545fb6c257fce503a7665365baeb00bd6986aff296581333db9100",
+    "combined_sign.py": "cf111128bf29bfdb0688abc4422bdd83537778b4eac07d12d7727e4d4a2592ce",
+    "combined_logs.py": "15412277a09f4fdd16203fc04bb112ede7a48410ae42c84c3483bc5215613f05",
+    "hidden_settings.py": "607ea4a071a2923e3ad30e9ed9cc718de9cfb0d431993ddf32c557d954438b9e",
+    "dense.json": "2272821ab54c2fdba5cb61d7006ca7b617827723d58eb9d022c8be612db92962",
+    "missing.json": "dff7daaec392333077387201b055ff11fced8a838eaa100853b9bae485fb3de9",
+    "full.json": "f4f920942eab575656851d260fc2546033a2785c2d622afdea120645827068c0",
+    "combined_grid.py": "083a47cad36553d929e5e6b1b3aae1740857bbcae951eab2c0a6bb51a77943ef",
+    "combined_checks.py": "dee643a31875c4d56339038312016a03b107ce0db07dd5074a88d90c5547dc98",
+    "combined_fine.py": "ba04ef5f5b7c73f494bb9fcd5c0ae62b381632f3da872dd731fe2d3fb78b846b",
+    "combined_support.py": "46c0ebaea1c82993331ce1db68b1303728d7d821c159806593175798b4d1f567",
+    "sign_cells.py": "52098715e1c848b940378a8bd8912441738ba08fa242a0ac839223f1d1cbeaab",
+    "sign_newton.py": "ed83941bd71d49893880c5b1a7c577f303bb139081cbb3f946cd973290d5506f",
+    "sign_bounds.py": "36900db4e559bc2c6f21615320b5e4f63acb9e7fe72a0fd5ce97ead9f6873592",
+    "sign_reading.py": "af06e68437012cc4a12cf26fd2326efce31d17fdaf7533626be012a28a7dc73a",
+    "one_cut.py": "5d9bc7b6550b6919729ae66c1c4758d552dfae8fc0215558a0e77029a26c264b",
+    "one_cut_bound.py": "b05c9c2eddbda3b57e6279d7bbd64818620332f776883f2c6152b0b969d06630",
+    "one-cut.json": "9747bc5261933ccbf7aadefddcdfb818aadc092d9a699b0d08d50e3621dcfe05",
+    "sign_histories.py": "598f79c77465f08b5ddf504eba370628f13b4ec3c85883bfac2b1447bee97a40",
 }
 THREADS = dict.fromkeys(
     (
@@ -283,11 +316,28 @@ def replay():
                 "sign_rows.py",
                 "triangle_again.py",
                 "triangle_tests.py",
+                "site_rates.py",
+                "sample_edges.py",
+                "prefix_slack.py",
+                "joint_redraw.py",
+                "defect_tests.py",
+                "price_faults.py",
+                "four_data.py",
+                "graph_gap.py",
+                "graph_again.py",
+                "side_price.py",
+                "side_trials.py",
+                "side_moments.py",
+                "combined_sign.py",
+                "combined_logs.py",
+                "hidden_settings.py",
+                "combined_support.py",
+                "sign_histories.py",
             )
             else "-BE"
         )
         subprocess.run([sys.executable, flags, name], cwd=checks, env=env, check=True)
-    print("All checks passed.")
+    print("Python checks passed. Run both C++17 checks separately for the complete certificates.")
 
 
 if __name__ == "__main__":

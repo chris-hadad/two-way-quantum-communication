@@ -189,8 +189,12 @@ when little uncertainty about the orientations remains.
 For a [different preparation](triangle.md) even a report
 on all five site names cannot improve the leading rate.
 
-The general comparison at sharply varying likelihoods is open,
-including on independent copies of the missing-edge input.
+[A further bound](five-names.md) now excludes
+a leading gain on independent copies of the missing-edge
+input for every joint report on the five original names.
+With both preparation and report unrestricted the leading
+comparison remains open.
+
 The [three-flag decision](majority.md) also shows why simply
 forgetting the reply timing on a varying source is not a valid
 replacement. None of the calculations prices an arbitrary

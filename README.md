@@ -4,9 +4,66 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**15 December 2026 UTC · Eleventh damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**15 December 2026 UTC · Twelfth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
+
+## Can one missing pair change the rate?
+
+Suppose two excitations start on five sites and only
+one survives. Save many such blocks. Bob sees the
+survivors and can report a pattern across the whole
+collection. Alice knows the original pairs. She chooses
+a cut at each block, separating its occupied sites.
+How much entanglement can those two measurements leave?
+
+**The missing-edge input cannot beat the leading
+high-loss coefficient of three rails.**
+Forbid one of the ten possible pairs and adjust the
+other probabilities so every site is equally likely
+to survive. On [the nine-edge distribution](damping/five-names.md)
+studied here, **any** joint stochastic report on the five
+site names leaves less than **1.320699 ebits per saved
+block**. A leading improvement at high loss needs more
+than **1.320802**. This holds at every length, with
+arbitrary joint choices of separating cuts and collective
+distillation after them. The general problem with both
+the input and the message free is open. At fixed survival
+the [other count outcomes](damping/ordered-rate.md#two-rates-per-channel-use)
+can change the comparison. At 9% survival the two-count
+branch raises this input’s rate above three rails per use
+even if Bob skips the site report before Alice chooses
+the cuts. He still announces the survivor sides afterwards.
+
+* [Why the order matters](damping/five-names.md#the-observers).
+  Bob sees the survivor, so his likelihood must agree
+  across different pairs containing it. Alice sees the
+  pair and the report, so she must use a common cut
+  for both orientations.
+* [Test the weakest step](damping/redraw.md#charging-the-redraw).
+  Draw another possible survivor on the same loss
+  record. The two histories agree on the cut sides.
+  Substituting the earlier survivor names for those
+  sides can invalidate a cancellation.
+* [How far the bound extends](damping/new-edges.md).
+  This includes a balanced input with every pair
+  possible and a separate result allowing 8.437% arbitrary
+  positions under a stated independence condition.
+
+### When is a later choice worth more?
+
+A [test combining two signs](damping/combined.md) gives
+Alice a strict advantage for waiting on each of three
+fixed inputs, if the test is compulsory. Let her
+choose the input too, and that advantage **vanishes**.
+The [unique maximizing input](damping/single-cut.md)
+uses correlated pairs and forces one fixed cut. Both
+timings deliver about 3.79658 ebits per triple, below
+the 3.87744 available by skipping the measurement.
+
+[Run the new checks](checks/README.md#the-missing-edge)
+· [Scope and credit](PROVENANCE.md#five-names-and-the-order-of-the-reports)
+· [Two rate comparisons](damping/counted.md#two-normalizations)
 
 ## How much can the receiver reveal?
 
@@ -61,7 +118,7 @@ In contrast, [waiting for the majority](damping/majority.md)
 on a different input can beat omission by one sixth of an
 ebit per saved block.
 
-[Reproduce the new results](checks/README.md#sharp-reports)
+[Reproduce the sign results](checks/README.md#sharp-reports)
 · [How the proofs were checked](PROVENANCE.md#sharp-reports-and-a-necessary-reply)
 · [Earlier finite calculations](damping/predicates.md)
 
@@ -199,9 +256,12 @@ From the repository root, with Python, NumPy and the standard `lzma` module avai
 python3 -B checks/replay.py
 ```
 
-The [full four-flag sweep](checks/README.md#full-four-flag-sweep)
-additionally requires a separate C++17 command. The Python replay
-checks its source, count and hardest case.
+Two separate C++17 commands finish the
+[full four-flag sweep](checks/README.md#full-four-flag-sweep)
+and the [four-class inequality](checks/README.md#four-class-certificate).
+The Python replay checks the sources and data and tests
+the latter's vertices independently. It does not replace
+the complete placement check.
 
 In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floating-point-premise), cutting off small singular values changes one observable by about **0.028**. With a tolerance of 0.05 it looks fine. The full state changes by **0.074** in trace norm and fails. The replay includes both that failure and checks of the repair.
 
@@ -218,10 +278,15 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Can an ordered report reach the three-rail threshold on
-  [the input missing one edge](damping/missing.md) when Bob
-  distinguishes all five sites? Try the [triangle method](damping/triangle.md)
-  with more than three classes and check every split.
+* Can the [all-five-name proof](damping/five-names.md)
+  handle more of the [balanced positive-edge family](damping/new-edges.md#positive-support-and-exactly-uniform-survivors)?
+  How much does the price of an undisclosed missing edge
+  overestimate the true loss?
+* Can the [small general gap](damping/site-gap.md) reach
+  the three-rail threshold on arbitrary independent
+  inputs? The odds on a triangle and the side comparisons
+  must use one likelihood.
+
 * Can a report evade the [one-label price](damping/labels.md)
   and [the orientation constraints](damping/sharp.md) while
   retaining enough entanglement? Count even the rare replies.

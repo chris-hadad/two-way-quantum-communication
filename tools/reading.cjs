@@ -93,6 +93,17 @@ const chapters = [
   ['labels', 'damping/labels.md', 'Why one binary label cannot suffice'],
   ['products', 'damping/products.md', 'Comparing products without revealing them'],
   ['triangle', 'damping/triangle.md', 'A preparation that defeats every first report'],
+  ['counted', 'damping/counted.md', 'From a cut to a channel rate'],
+  ['five-names', 'damping/five-names.md', 'Five names and a single cut'],
+  ['sample', 'damping/sample.md', 'How the first message pays for a random prefix'],
+  ['redraw', 'damping/redraw.md', 'Pricing another possible history'],
+  ['new-edges', 'damping/new-edges.md', 'Dependence and changes of support'],
+  ['site-gap', 'damping/site-gap.md', 'A positive gap on unknown input graphs'],
+  ['side-odds', 'damping/side-odds.md', 'Predicting a side without the current pair'],
+  ['power-mean', 'damping/power-mean.md', 'The continuous scalar estimate'],
+  ['combined', 'damping/combined.md', 'Waiting helps until the input is free'],
+  ['single-cut', 'damping/single-cut.md', 'One cut is forced at the optimum'],
+  ['hidden-sign', 'damping/hidden-sign.md', 'Reading the component tests'],
   ['timing', 'damping/timing.md', 'The value of waiting for a message'],
   ['ambiguity', 'damping/ambiguity.md', 'Allowing an ambiguous reply'],
   ['guesses', 'damping/guesses.md', 'Three survivors and a guess'],
@@ -276,7 +287,9 @@ function render(mj) {
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
     'The two probability tables <code>checks/triangle-data.txt</code> and ' +
     '<code>checks/triangle-second.txt</code> are also in the repository. ' +
-    'All three hashes are in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
+    'For the new results download the four-class table <code>checks/late.txt.xz</code>, ' +
+    '<code>checks/price-controls.txt</code> and the four JSON files in <code>checks/</code>. ' +
+    'The hashes are in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
     'are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p>' +
     listings + '</article>';
   for (const id of destinations) if (!contents.has(id)) throw Error('Broken section #' + id);

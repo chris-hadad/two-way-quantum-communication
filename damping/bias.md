@@ -7,6 +7,10 @@ first order. This holds for every preparation and joint separating reply.
 The likelihood test is just one consequence of a stronger result on the
 **actual conditional probabilities**. Even some reports with zeros pass.
 
+[Another floor test](side-odds.md) can apply even when
+Alice knows every orientation. Its conditioning includes
+the actual reply and hides the current pair.
+
 ## The test
 
 Use nats. In the [five-site experiment](ordered-rate.md), after the public

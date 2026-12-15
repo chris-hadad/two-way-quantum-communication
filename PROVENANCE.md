@@ -1048,11 +1048,76 @@ The [AI account](AI-ASSISTANCE.md#sharp-joint-reports) gives
 the review scope. No new result is claimed for unrestricted
 two-way capacity or for priority.
 
+## Five names and the order of the reports
+
+**15 December 2026 UTC, twelfth damping edition.** This
+extends the [eleventh edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/1e64fdc498908fe84209f5cae631f2a799e52c57).
+The argument on optimized probes is unchanged. Eleven new
+chapters and [supporting checks](checks/README.md#the-missing-edge)
+address the measured five-site experiment.
+
+* **[The missing edge](damping/five-names.md).** The main
+  Codex investigation kept the first likelihood on each
+  class representative, coupled the competing classes
+  across the two orientations, and priced the new pair
+  obtained by resampling on the same loss record. An
+  independent physical attempt recovered the score.
+  A separate reconstruction received the physical law
+  and later the proposed reduction. It proved a
+  [stronger sampling comparison](damping/sample.md#raising-the-sampling-fraction-to-16)
+  with seven linear corrections. The lead gave a second
+  scalar test using the three uniform supports. The
+  [changing-source proof](damping/new-edges.md) includes
+  a hidden choice, a mixed block and positive support.
+  Both computations checked the balanced example.
+* **[The continuous check](damping/redraw.md).** The
+  lead developed the price conditions, searched for
+  feasible forecasts and generated the subdivision.
+  Another Astra investigator wrote the verifier from
+  the equations and traversal rules. It received
+  suggestions about the iteration and test rows, without
+  the fitting source. It rejected two early proposals.
+  The discovery calculation needed to use the correct
+  derivative where two tangents meet. Both failures
+  are regression tests. An independent decimal traversal
+  checks the vertices again. Only the directed C++ check
+  tests the whole family of placement inequalities.
+* **[More general inputs](damping/site-gap.md).** One
+  researcher compared the endpoint sets of two possible
+  histories. A second used the frequent-pair bound and
+  an odd cycle to sharpen the implication. They compared
+  the derivations and independently checked the improved
+  constants. [The side test](damping/side-odds.md)
+  started from the two entropy orders. After a first
+  attempt a fresh investigator received the power mean
+  and scalar reduction, found a second way to check the
+  continuous region and improved the exception allowance.
+* **[The overlapping signs](damping/combined.md).** An
+  investigator selected the two markings, reused the
+  earlier dense and missing-edge laws, added the full
+  input, and found a correlated optimizer with the input
+  free. Another received the experiment without the
+  fixed-input answers or programs, optimized with
+  different symmetry reductions and checked unused
+  cuts. The proposed fixed cut and correlation were
+  supplied for the free-input reconstruction without
+  prices or weights. That calculation gave the [strict
+  loss on other cuts](damping/single-cut.md#pricing-all-other-cuts).
+  The first calculation classified [the hidden settings](damping/hidden-sign.md).
+  The lead checked original site histories, likelihoods,
+  ranks and rates.
+
+All enclosures describe the stated mathematical models
+and arithmetic. The [AI account](AI-ASSISTANCE.md#all-five-names)
+identifies shared assumptions and the limits of review.
+There is no general capacity determination for qubit
+amplitude damping here.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-15 December 2026 UTC, eleventh damping edition. Include the repository name
+15 December 2026 UTC, twelfth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

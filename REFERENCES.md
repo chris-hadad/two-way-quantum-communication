@@ -402,6 +402,31 @@ lower bound on assisted rates. The restrictions here
 depend on the actual measured histories. They leave the
 ordinary high-loss optimum open.
 
+## Full site reports
+
+For the [rate comparison](damping/counted.md) we used
+the triple-rail rate of [Abdelhadi and collaborators,
+equation (3)](https://arxiv.org/html/2410.22295v2#S2.SS2)
+and compared [the fixed-excitation upper bound](https://arxiv.org/html/2611.29650v1).
+The [extension to phase-covariant channels](https://arxiv.org/html/2612.01368v1)
+also concerns upper bounds. [Wilde's feedback potential](https://arxiv.org/abs/2610.04831)
+addresses classical communication and randomness.
+The operational target and assistance matter in each
+comparison.
+
+The [sampling argument](damping/sample.md) compares
+two classical observations and explicitly pays the
+shortfall in one of the single-letter estimates.
+The [joint redraw](damping/redraw.md) uses an exponential
+tilt of relative entropy. See the [earlier method
+references](#conditional-reports-and-the-new-comparisons)
+and [tests on sharp reports](#testing-sharp-reports).
+The arguments here give the required inequalities
+directly. A renewed search of arXiv and public records
+on damping, feedback, two-way capacity and distillation
+found no solution to these same ordered comparisons.
+This was a bounded search.
+
 ## Limits of the search
 
 We looked for adaptive versus parallel protocols, teleportation

@@ -8,6 +8,10 @@ required**. Skipping the measurement altogether is better. We can
 also exclude a leading win by every joint response to much more
 general reports of bounded strength on these inputs.
 
+The [all-length comparison](five-names.md) also excludes a
+leading win on this preparation for **all** first reports,
+including sharp measurements that use the individual names.
+
 ## Actual columns
 
 Use three [five-site flags](ordered-rate.md), each independently prepared.

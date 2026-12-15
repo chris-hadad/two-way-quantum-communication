@@ -7,10 +7,10 @@ Run this from the repository root with Python 3.10 or later, the Python
 python3 -B checks/replay.py
 ```
 
-The replay verifies SHA-256 for its scripts, the C++ source and all three data tables,
+The replay verifies SHA-256 for its scripts, both C++ sources and the data files,
 then runs the scripts in separate processes with assertions enabled. It sets
 common numerical-library thread limits to one. The computation is offline.
-The repository pins LF line endings and preserves the XZ policy as binary.
+The repository pins LF line endings and preserves both XZ files as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 Allow several minutes and about 400 MiB of working memory.
@@ -20,6 +20,126 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## The missing edge
+
+The [main argument](../damping/five-names.md) has **two
+computational parts**. The Python replay checks the
+random sample, continuous estimates, rates, data and
+fixed-prior comparisons. For the complete proof also
+run the four-class C++ verifier below. The [older
+four-flag calculation](#full-four-flag-sweep) has its own
+separate command.
+
+### Four-class certificate
+
+Use a C++17 compiler with signed and unsigned 128-bit
+integers and the count-leading-zeros builtin. These
+commands assume a Unix environment with `/dev/stdin`.
+From the repository root run
+
+```sh
+python3 -BS checks/prefix_slack.py
+work=$(mktemp -d "${TMPDIR:-/tmp}/joint.XXXXXXXX")
+clang++ -std=c++17 -O3 -Wall -Wextra -Werror checks/four_classes.cpp -o "$work/sites"
+python3 -BS checks/four_data.py "$work/sites"
+```
+
+The first command imports [the 80 tests](sample_edges.py)
+and verifies [seven linear corrections](prefix_slack.py),
+including all 560 price checks. For the second calculation,
+require exit zero, the **ACCEPT** line with 48,905 leaves,
+97,809 records, 195,620 vertex checks, maximum depth 46,
+and 200,314,880 placement checks. The price controls must
+also pass. The final argument to [the data reader](four_data.py)
+is the path of the executable you just built. With no
+argument the script checks only the data and recomputes
+the vertices in decimal arithmetic. A price-only run of
+the executable misses the coverage test and cannot
+certify the result.
+
+* [The table](late.txt.xz) is a 10,383,044-byte XZ file.
+  It expands to 25,397,071 bytes of ASCII. [The proof](../damping/redraw.md#tree-format)
+  gives the preorder format. [The verifier](four_classes.cpp)
+  checks all subtrees, both orientations, every row sum
+  and each of the four bounds at all 4,096 assignments
+  per leaf. The predictions are fitted. Only the exact
+  directed checks supply the certificate. Failure to
+  find a witness for any row leaves that row unresolved.
+* [Regression tests](price_faults.py) use [three trial
+  rows](price-controls.txt). Two intentionally fail.
+  They came from an incorrect numerical fit near a change
+  of tangent. The script also tests truncated input,
+  invalid depths, normalization, vertex thresholds and
+  subdivision order.
+* [Five-name checks](joint_redraw.py) test the same-row
+  exchange, an omitted high representative and a minority
+  orientation shortcut. [Changing inputs](defect_tests.py)
+  tests two ordinary positions with a third arbitrary one,
+  including a hidden table independent of the other word
+  and the class edges separately but informative about
+  the edges when used together with that word.
+  [Rates and limits](site_rates.py) includes the separate
+  three-support calculation, rank error and the balanced
+  positive-support test. The direct probability examples
+  use numerical diagnostics. The claimed constants use
+  rational bounds.
+
+### Other preparations and reports
+
+* [Graph and odds checks](graph_gap.py) cover all 26
+  allowed labeled graphs in [the gap argument](../damping/site-gap.md).
+  An [independent calculation](graph_again.py) uses
+  integer exponential inequalities. At radius .024 the
+  cyclic odds intervals all miss one, while .025 fails.
+* The [coarse side bound](../damping/side-odds.md) uses
+  [the stronger scalar estimate](side_moments.py), with
+  686 verified rectangles. [The previous estimate](side_price.py)
+  uses different coordinates. [Original examples](side_trials.py)
+  check sharp and coarse probabilities in both orders.
+
+### Overlapping signs
+
+Run the full Python replay with NumPy for these results.
+The component and history scripts can also be used separately.
+
+* [The test and screen](combined_sign.py) define the
+  marks and three inputs. [Direct histories](sign_histories.py)
+  give all ranks and the conditional probabilities on
+  the explicit [missing](missing.json), [full](full.json)
+  and [dense](dense.json) tables. The single-cut proxy
+  has [six integer weights](one-cut.json). Entropy
+  identities on these tables use tolerance `1e-9` bits.
+  The rank lower tests use integer rounding.
+* [The explicit tables](combined_checks.py) are checked
+  with [grid forecasts](combined_grid.py) and [integer
+  logarithm intervals](combined_logs.py). The same
+  arithmetic is used for [the revealed settings](hidden_settings.py)
+  and [the tie probabilities](combined_fine.py). The upper
+  comparisons retain every unused cut.
+* [Another optimizer](sign_bounds.py) uses the [original
+  cut and site symmetries](sign_cells.py) and [Newton
+  updates](sign_newton.py) to propose the 17 separate
+  comparisons and then verifies their bounds. It prints
+  enclosures in bits. It checks widths below $`10^{-13}`$
+  before display rounding and the nine-place table for
+  all three fixed inputs. [Reading both products](sign_reading.py)
+  also admits a bound before further cuts.
+* For the [free optimum](../damping/single-cut.md),
+  [the single-cut calculation](one_cut.py) supplies
+  trial predictions. [Integer bounds](one_cut_bound.py)
+  include 511,784 off-menu choices on plus and 511,272 on
+  minus. Require the common value beginning 3.796580753473
+  and upper excesses below −.068825 and −.137205 respectively.
+  The [recorded trial](one-cut.json) includes both margins.
+  A [second support test](combined_support.py) uses
+  different trial weights and 286 classes of cuts.
+
+Some scripts are helper modules and print nothing alone.
+The optimization routines are sources of candidates.
+A different numerical platform may give different trial
+points or fail a test. The certified conclusions require
+the indicated intervals and complete coverage.
 
 ## Sharp reports
 
@@ -799,7 +919,17 @@ mathematical arguments give the domain of each result.
 
 ## Reading the output
 
-The replay finishes with `All checks passed.` Trace error is the full trace
+The last line of the Python replay is
+
+```text
+Python checks passed. Run both C++17 checks separately for the complete certificates.
+```
+
+Look separately for `ACCEPT` in the [four-class check](#four-class-certificate)
+and `FULL_MAX` in the [four-flag sweep](#full-four-flag-sweep).
+Each command must exit successfully.
+
+Trace error is the full trace
 norm of the state difference, with the orthogonal failure contribution
 included in the finite qutrit checks. `X` and `Y` are real and imaginary
 parts of the label coherence observable. At three sites the dense
@@ -887,7 +1017,7 @@ mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
-the repository for the executable files, compressed policy and two plain text tables.
+the repository for the executable files, two compressed tables, three plain text tables and four JSON files.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.
 
