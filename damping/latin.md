@@ -142,7 +142,7 @@ on the main tuple. Each positive
 conditional Schmidt probability exceeds $`1/32`$.
 
 This is a sharp **asymptotic direction** with a genuine
-finite effect. The [best finite example](weak-lines.md)
+finite effect. The [retuned weak product](weak-lines.md)
 still earns more. On a main cut of that example the
 two-mark direction has only one third the maximum
 quadratic coefficient because its centered product

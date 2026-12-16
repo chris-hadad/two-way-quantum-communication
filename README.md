@@ -4,64 +4,65 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**15 December 2026 UTC · Thirteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**16 December 2026 UTC · Fourteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## Does a rare pair make a difference?
+## Can a single bit beat silence?
 
-Suppose Alice puts two excitations among five sites.
-Save the blocks where just one reaches Bob. He can
-report a pattern across all the surviving sites.
-She then uses that report to split each occupied pair.
-Could the two messages improve on the high-loss rate
-of a much simpler [three-rail code](https://arxiv.org/html/2410.22295v2#S2.SS2)?
+Save the blocks where one of two excitations reaches the
+receiver. Bob holds the survivor in each five-site block.
+He can report a property of the **whole word** while
+keeping the alternatives inside each answer coherent. Alice
+can then decide how to split the pairs of sites she prepared.
 
-**No, on the entire [balanced segment](damping/ten-edges.md)
-from one missing pair to ten equally likely pairs.**
-The result holds for every number of blocks and every
-joint stochastic report and separating reply in this
-order. Even after collective distillation, one saved
-block yields less than **1.320800 ebits**. Improving
-the leading coefficient requires more than 1.32080208.
-At one percent on the rare pair the bound is 1.32075438.
-The general problem with both the input and the
-measurement unrestricted remains open.
+**Yes. A deterministic yes-or-no question can help.** The
+[explicit example](damping/threshold.md) beats the best
+yield possible if Alice decides first, even if that earlier
+decision uses a different input and Bob skips his report.
+The gain proved here is tiny, over $`1.08\cdot10^{-13}`$ nats
+in total on 93.6 billion saved blocks. Both answers count.
+The example distinguishes two kinds of measurements. It
+offers no practical speedup.
 
-* [Follow one loss twice](damping/other-side.md).
-  Redrawing a survivor at the same loss and public
-  transcript constrains what Alice can infer on the
-  original pair. [Check every likelihood](damping/ten-check.md)
-  or try to [join the two estimates](damping/join.md)
-  across a single message.
-* [Try a weak report](damping/weak-length.md).
-  Let Alice choose any input. As the whole report
-  tends uniformly to an uninformative one, **three
-  blocks give the best gain per block**, even when
-  we allow the number of blocks to grow. The sharp
-  coefficient comes from a [Latin square](damping/latin.md).
-  On balanced inputs sufficiently weak information
-  instead costs entanglement at each fixed length.
-* [Compare the two timings](damping/witnesses.md).
-  On the one-percent input, waiting helps for both
-  a prescribed weak and a prescribed sharp signal.
-  Skipping either measurement does better. With the
-  input free, a [retuned weak test](damping/weak-lines.md)
-  improves on skipping by about $`4.781\cdot10^{-14}`$
-  bits per triple. The best finite example and the
-  sharp small-signal coefficient are different questions.
+* [Why a linear report cannot do this](damping/density.md).
+  Announcing the full value of any linear map over five
+  elements costs at least .18 nats per rank against the
+  best silent protocol. [Try the 1,024 choices](damping/line-price.md)
+  in the tightest step.
+* [What a noisy bit can do](damping/bank-bit.md). Four
+  million saved blocks suffice for a certified gain above
+  $`2.44228\cdot10^{-11}`$ ebits **per block**. On repetition,
+  [both public decisions can be deterministic](damping/fixed-maps.md)
+  with vanishing loss per block.
+* [Can the two laboratories beat three rails?](damping/balanced.md)
+  We exclude this at first order for every fixed independent
+  design in which each site is occupied with probability
+  $`2/5`$ and every pair has probability at most $`2/15`$.
+  Even joint stochastic reports of this form at any length
+  give less than **1.32080136 ebits per saved block**.
+  They would need more than 1.32080208. The examples that
+  beat silence still fall short of this second target.
 
-[Reproduce the ten-edge proof](checks/README.md#all-ten-edges)
-· [Check the physical protocols](checks/README.md#weak-and-sharp-reports)
-· [What changed](PROVENANCE.md#all-ten-edges-and-the-best-length)
+[Check the bit](checks/README.md#one-bit-or-a-linear-report)
+· [Test the bound](checks/README.md#balanced-designs)
+· [Read the changes](PROVENANCE.md#one-bit-and-ten-possible-pairs)
 
-**New literature comparison.** [Pirandola's December
-revision](https://arxiv.org/html/2611.29650v2#S6)
+### An earlier comparison on a line of inputs
+
+The [balanced segment](damping/ten-edges.md) includes
+both a missing pair and all ten pairs equally likely. A
+sharper estimate holds there. [At the weak limit](damping/weak-length.md)
+with a free input, three blocks give the best gain per block
+as the whole report tends uniformly to an uninformative one.
+The new rare bit has zeros in its likelihood.
+
+[Pirandola's December revision](https://arxiv.org/html/2611.29650v2#S6)
 gives an identical-probe reduction for qubit damping
 and exact capacities with stronger assistance. Read
 [the two approaches](damping/complementary.md) alongside
-the general argument here. The ordinary two-way
-damping rate is still open.
+the general argument here. The ordinary two-way damping
+rate is still open.
 
 ### The missing edge and fixed survival
 
@@ -265,7 +266,8 @@ From the repository root, with Python, NumPy and the standard `lzma` module avai
 python3 -B checks/replay.py
 ```
 
-Three further checks use C++17. Follow the
+Four further checks use C++17. Follow the
+[balanced verification](checks/README.md#balanced-designs),
 [ten-edge verification](checks/README.md#all-ten-edges),
 [full four-flag sweep](checks/README.md#full-four-flag-sweep)
 and [four-class certificate](checks/README.md#four-class-certificate).
@@ -287,6 +289,15 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 | [After a partition](damping/continuation.md) | For those same pairs, if Bob projects the 64 survivor pairs into at least nine nonempty groups after Alice’s message, even unrestricted joint distillation afterward cannot reach the threshold. |
 
 ## Where to challenge the argument
+
+* Could a smaller [deterministic partition](damping/threshold.md)
+  achieve the gain? How much of the
+  [linear loss](damping/density.md) survives if Bob hides
+  part of a checksum?
+
+* Can the two [balanced-design bounds](damping/balanced.md)
+  be combined for arbitrary lists of independent inputs?
+  Both have to pay for the same first message.
 
 * Can a single report exploit dependence between
   positions from the two ranges of the [balanced family](damping/ten-edges.md)?

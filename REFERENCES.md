@@ -1,12 +1,60 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 15 December 2026 UTC.** This is a reading
+**Literature check updated 16 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
 we could examine. A search cannot certify priority. The arguments,
 calculations and programs here are the project's own. The linked
 papers and their figures are not redistributed.
+
+## Columns and public decisions
+
+This edition asks what a complete linear report can cost
+in the [five-site experiment](damping/counted.md), and what
+is gained by retaining only one decision.
+
+* [Edmonds, Theorem 1](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn1-2p67_A1b.pdf)
+  gives the partition criterion for independent classes.
+  [Devriendt and Mulas, v3](https://arxiv.org/abs/2306.15267v3)
+  treat uniform density and the constant point in the base
+  polytope. We give the arguments needed for the retained
+  columns in [the rank bound](damping/density.md#keeping-several-bases).
+  These ingredients are classical. The side count, charge
+  for orientation information and five-output calculation
+  concern this particular reporting problem.
+* For related entropy bounds in finite groups compare
+  [Abbe, Li and Madiman](https://arxiv.org/abs/1512.00135v4)
+  on weighted sums and
+  [Madiman, Wang and Woo](https://arxiv.org/abs/1710.00812v4)
+  on prime cyclic groups. We prove the scalar inequality
+  used for two bases directly. A bound on full public
+  syndromes is narrower than one on arbitrary stabilizer
+  protocols. For an example of the different coding
+  question see [Matsumoto](https://arxiv.org/abs/quant-ph/0209091v4).
+* [Li and El Gamal, v4, Theorem 1](https://arxiv.org/pdf/1701.02827v4#page=2)
+  provide the strong functional representation theorem
+  used to [fix the two decisions](damping/fixed-maps.md).
+  The sharper bound in [Li, v1, Theorem 8](https://arxiv.org/pdf/2611.13397v1#page=7)
+  also applies. We include a finite proof with enough
+  precision for the example. The application here must
+  preserve coherence within a public answer and pay the
+  conditional information about the loss. The fixed
+  tables are chosen before running the protocol.
+* For the geometry behind [the five-cycle argument](damping/pentagons.md)
+  compare [Behrend on fractional perfect matchings with
+  prescribed degrees](https://arxiv.org/abs/1301.7356v1).
+  We prove the needed five-vertex decomposition and the
+  mixed inequalities separately. The degree description
+  by itself cannot justify a reduction to tests only at
+  the extreme laws.
+
+The calculations use the [three-rail reference](https://arxiv.org/html/2410.22295v2#S2.SS2).
+The [December revision](#december-revision-on-amplitude-damping)
+remains directly relevant. A gain over an omitted report
+does not by itself improve the channel lower bound at leading
+order. We found no matching quantitative separation in the
+comparisons examined. This is a limited literature check.
 
 ## December revision on amplitude damping
 

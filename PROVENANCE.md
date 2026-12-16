@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 15 December 2026 UTC.** These results were developed
+**Updated 16 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1195,11 +1195,72 @@ include separate compiled tests. The reading copy
 was rebuilt from the corresponding chapters and source.
 None of these checks constitutes external verification.
 
+## One bit and ten possible pairs
+
+**16 December 2026 UTC, fourteenth damping edition.**
+The [previous edition](https://github.com/chris-hadad/two-way-quantum-communication/tree/2fb9d1fdb15a050075b650d3b94bcdd9c1ecc8de)
+asked whether using the whole word changes the value of
+a receiver message. Here are two answers at different
+benchmarks.
+
+| Contribution | Evidence and dependency |
+| --- | --- |
+| A binary partition beats the absolute ceiling for early decisions | [Threshold and complement](damping/threshold.md), with integer walk ratios, moment bounds and finite convolution. The probability is about one in a trillion. Both reports use the same initial pair distribution. |
+| Complete linear reports lose .18 nats per rank | [Count and orientation proof](damping/density.md) plus [critical density](damping/line-price.md), with rational endpoint checks. It covers arbitrary input correlations and leaves processing of the syndrome open. |
+| A larger gain per flag from a noisy report | [One preparation](damping/bank-bit.md), a [positive recurrence](damping/bank-steps.md) and a [separate cyclic sum](damping/bank-cycle.md). Keeping the report in the relative entropy gives the sharper bound. |
+| Fixing both decision rules | [Information identity and finite representation](damping/fixed-maps.md), applied to repetitions of any fixed prepared block. This application uses the [classical representation results](REFERENCES.md#columns-and-public-decisions). |
+| Every repeated balanced design with the pair cap | [Two overlapping regions](damping/balanced.md). The first uses [48 original](damping/pentagons.md) and [36 additional](damping/companion.md) mixed coefficients. The second uses [two forecasts](damping/light.md), [local prices](damping/joint-cost.md) and a [paid split](damping/split-forecast.md). Both require the [integer certificates](checks/README.md#balanced-designs). |
+
+The stochastic example improves the earlier verified
+gain per flag by a factor above 1,500. The earlier
+[weak-limit optimum](damping/weak-length.md) remains true.
+The new first measurement is far from uniformly weak.
+Neither bit reaches the three-rail slope. The balance
+theorem uses independent initial pairs. The gain examples
+are outside that theorem's input assumptions.
+
+**What failed during checking.** Testing a single cycle
+without a correction gave too little, and one mixed
+coefficient missed even with the original endpoint
+prices. [Both cases](damping/pentagons.md#contrary-cases)
+can be reproduced. A [more difficult local model](damping/companion.md#a-local-failure-and-repair)
+needed a transition charged for its knowledge of the loss.
+In the light-edge computation a proposal could lose the
+search at a missing edge. The checker now proposes positive
+weights even there and tests the same integer inequalities.
+A zero weight excuses no unchecked active edge.
+
+The deterministic bit has its [own target and
+error calculation](damping/threshold.md#a-separate-concentration-target-for-the-deterministic-bit).
+A first draft linked to the noisy construction in a way
+that could suggest using its much larger target. We now
+give a separate finite estimate and check the constants.
+We also aligned the unused columns of the noisy protocol,
+identified which check gives the stronger gain and
+corrected the early arithmetic description and test name.
+
+Other internal extensions needed a rank correction in
+a test, a change to an auxiliary forecast on impossible
+rows, a guard before dividing on a missing edge, and
+a stronger midpoint estimate near uniform pairs. Their
+previous versions supply no evidence for the claims here.
+We leave out those auxiliary extensions and the search
+programs, exploratory fits and experimental settings.
+Only the listed theorems, with the evidence needed to
+reproduce them, are part of this revision.
+
+The [main replay](checks/replay.py) retains all 207
+earlier hashes and adds seven. The [balanced runner](checks/balanced.py)
+checks a further 27 files including two compressed
+tables. The reading copy includes the text and source
+listings. Use a checkout for data and execution.
+[Who contributed and what was shared](AI-ASSISTANCE.md#linear-reports-one-bit-and-balanced-designs).
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-15 December 2026 UTC, thirteenth damping edition. Include the repository name
+16 December 2026 UTC, fourteenth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

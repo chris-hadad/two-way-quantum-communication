@@ -214,6 +214,13 @@ PINS = {
     "binary_marks.py": "ca1639fb4ae3b1ce53d921a735d9ef4912067507c847a79c81bec26fde539322",
     "marked_profiles.py": "e439922fb28fdc146f7cfa4124e37a1eb3adb33fce5a86d002e5b2c886a38576",
     "cost_triples.py": "b4bee9db1e41c3d44e58b4fa81e5ad3ff3f935246fcd63489f14dce858a054ea",
+    "line_price.py": "7ddaad94a10fb62866ffe5fa9e08839e0c351278e224e4dbaa71245ad659fecf",
+    "density.py": "52de361106443e8446b5e2d11d508bb32ab0d4fdcd37c5406ad2f3250aecf1df",
+    "threshold.py": "5d6af7bbddb748934b63bf72853dafe836eee6c22839e8073972050a92f9553d",
+    "bank_steps.py": "e1bcb708a935058a353b347b05689c0bd50c2643e09823df5f5e7e23fb18a28c",
+    "bank_cycle.py": "37e62d105b735ece2e637d68a630465f664c078178527cdcbd8416d5446773b0",
+    "fixed_maps.py": "9305526f34e35ba640073cc1e626e6a06b174bca5f1d992ba83593d64975c6db",
+    "balanced.py": "582ac1e23cdedaf0155b438723eac8cc576c6217b7e440a53b7ac4b07914f3bc",
 }
 THREADS = dict.fromkeys(
     (
@@ -379,11 +386,18 @@ def replay():
                 "weak_lines.py",
                 "weak_support.py",
                 "weak_timing.py",
+                "line_price.py",
+                "density.py",
+                "threshold.py",
+                "bank_steps.py",
+                "bank_cycle.py",
+                "fixed_maps.py",
+                "balanced.py",
             )
             else "-BE"
         )
         subprocess.run([sys.executable, flags, name], cwd=checks, env=env, check=True)
-    print("Python checks passed. Also run the three compiled checks in checks/README.md for complete coverage.")
+    print("Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.")
 
 
 if __name__ == "__main__":

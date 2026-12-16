@@ -104,6 +104,21 @@ const chapters = [
   ['combined', 'damping/combined.md', 'Waiting helps until the input is free'],
   ['single-cut', 'damping/single-cut.md', 'One cut is forced at the optimum'],
   ['hidden-sign', 'damping/hidden-sign.md', 'Reading the component tests'],
+  ['density', 'damping/density.md', 'The price of a full linear report'],
+  ['line-price', 'damping/line-price.md', 'A five-cycle at the critical density'],
+  ['threshold', 'damping/threshold.md', 'A deterministic bit beats silence'],
+  ['fixed-maps', 'damping/fixed-maps.md', 'Fixing both decisions'],
+  ['bank-bit', 'damping/bank-bit.md', 'A noisy bit on four million flags'],
+  ['bank-steps', 'damping/bank-steps.md', 'Checking the random walk'],
+  ['bank-cycle', 'damping/bank-cycle.md', 'A second calculation on two cyclic groups'],
+  ['balanced', 'damping/balanced.md', 'All balanced five-site designs'],
+  ['pentagons', 'damping/pentagons.md', 'Twelve cycles and ten other vertices'],
+  ['companion', 'damping/companion.md', 'Charging the new companion'],
+  ['joint-cost', 'damping/joint-cost.md', 'Predicting on both ends of a pair'],
+  ['split-forecast', 'damping/split-forecast.md', 'Paying for a split prediction'],
+  ['ball-test', 'damping/ball-test.md', 'Checking the whole positive cone'],
+  ['local-costs', 'damping/local-costs.md', 'Verifying each directed price'],
+  ['light', 'damping/light.md', 'The estimate near a missing edge'],
   ['ten-edges', 'damping/ten-edges.md', 'Every pair can occur'],
   ['selection', 'damping/selection.md', 'Two forecasts on a random selection'],
   ['other-side', 'damping/other-side.md', 'The same loss on two possible histories'],
@@ -171,6 +186,7 @@ const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
   'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
+  'pentagons': 2, 'companion': 2, 'joint-cost': 2, 'split-forecast': 2,
   coding: 3, levels: 3, decisions: 3, posterior: 5, mixture: 4, fresh: 4,
   variation: 2, sums: 6, growth: 6, overlap: 4, flat: 3, hiding: 1,
   first: 8, curvature: 3, strong: 6, stopping: 2, classes: 2, groups: 3, basis: 1, acyclic: 4, line: 4, pairs: 3,
@@ -267,8 +283,8 @@ md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
     } else {
       // Keep the reading copy self-contained. The compressed cut data and
       // optional build inputs are listed separately from the program text.
-      const listed = file.endsWith('.py') || file.endsWith('.cpp');
-      const id = listed ? 'listing-' + slug(file.split('/').pop()) : 'assets';
+      const listed = file.endsWith('.py') || file.endsWith('.cpp') || file.endsWith('.hpp');
+      const id = listed ? 'listing-' + slug(file.slice('checks/'.length).replaceAll('/', '-')) : 'assets';
       if (listed) programs.set(file, id);
       token.attrSet('href', '#' + id);
       token.attrSet('title', 'Repository file ' + file);
@@ -310,9 +326,12 @@ function render(mj) {
     'The two probability tables <code>checks/triangle-data.txt</code> and ' +
     '<code>checks/triangle-second.txt</code> are also in the repository. ' +
     'For the missing edge download the four-class table <code>checks/late.txt.xz</code>, ' +
-    '<code>checks/price-controls.txt</code> and the four earlier JSON files. The new results also require ' +
+    '<code>checks/price-controls.txt</code> and the four earlier JSON files. The ten-edge comparison also needs ' +
     '<code>checks/ten-edges.txt.xz</code> and <code>checks/mark-inputs.json</code>. ' +
-    'The hashes are in <code>checks/replay.py</code>. The build files in <code>tools/</code> ' +
+    'The balanced comparison uses <code>checks/balanced/one-light.txt.xz</code> and ' +
+    '<code>checks/balanced/two-light.txt.xz</code>. The hashes are in ' +
+    '<code>checks/replay.py</code> and <code>checks/balanced.py</code>. ' +
+    'The build files in <code>tools/</code> ' +
     'are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p>' +
     listings + '</article>';
   for (const id of destinations) if (!contents.has(id)) throw Error('Broken section #' + id);

@@ -10,7 +10,7 @@ python3 -B checks/replay.py
 The replay verifies SHA-256 for its scripts, the C++ sources and the data files,
 then runs the scripts in separate processes with assertions enabled. It sets
 common numerical-library thread limits to one. The computation is offline.
-The repository pins LF line endings and preserves all three XZ files as binary.
+The repository pins LF line endings and preserves all five XZ files as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
 Allow several minutes and about 400 MiB of working memory.
@@ -20,6 +20,96 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## One bit or a linear report
+
+All six checks use standard-library Python with assertions.
+For a fast way into the proof, start with the central
+density. From the repository root run
+
+```sh
+python3 -BS checks/line_price.py
+python3 -BS checks/density.py
+python3 -BS checks/threshold.py
+python3 -BS checks/bank_steps.py
+python3 -BS checks/bank_cycle.py --pilot
+python3 -BS checks/bank_cycle.py --fault
+python3 -BS checks/bank_cycle.py --full
+python3 -BS checks/fixed_maps.py
+```
+
+| Check | Expected result |
+| --- | --- |
+| [Five-cycle](line_price.py) and [remaining endpoints](density.py) | The two prices at the [junction](../damping/line-price.md) pass 1,024 patterns each. Lower margins are 181,085 and 180,878 millionths of a nat. The other program checks the neighboring intervals and both tails. |
+| [Deterministic bit](threshold.py) | Look for 1,000 words, 181 bins, the probability between 101310939 and 101310940 in units of $`10^{-20}`$ and the lower gain 10818141 in the same units of nats. The [actual partition](../damping/threshold.md) specifies both outcomes. The last check uses its own target for concentration. |
+| [Positive recurrence](bank_steps.py) | The normalizing mass exceeds 1.000067713. The [error bounds](../damping/bank-steps.md) explain the precision of each comparison. |
+| [Cyclic sum](bank_cycle.py) | The pilot checks a small instance. The fault reverses the cross term, which must give incompatible intervals. The full run, also the default, verifies a gain over .000067714575 nats on four million flags. [Derivation and enclosures](../damping/bank-cycle.md) |
+| [Fixed tables](fixed_maps.py) | An example with 144 histories checks the identity within $`10^{-12}`$ nats. With a million repetitions the first guaranteed net gain is at least 26,149 thousandths of a nat. [Proof for all lengths](../damping/fixed-maps.md) |
+
+Allow about two minutes and 250 MiB on a recent laptop.
+The inequalities used for the signs of the gains are
+directed. The printed floating diagnostics are for
+comparison. No program verifies the entire entropy
+argument or measures a quantum device.
+
+## Balanced designs
+
+Use the same Python and a C++17 compiler named clang++
+or c++ with signed 128-bit integers and the leading-zero
+builtin. Run from the root.
+
+```sh
+python3 -BS checks/balanced.py --complete
+```
+
+The [runner](balanced.py) verifies the nested hashes
+before running code, builds in a temporary directory and
+runs one check at a time. Without the option it checks
+the files, headers, expansions and scalar comparison
+only. Allow about 20 minutes and 500 MiB for the full
+run. Time and subdivision counts depend on the machine
+and on floating proposals. Require exit zero and the
+line **Complete balanced check passed. 84 projection
+rows, six early bands and two late covers.**
+
+1. [The cycle proof](../damping/pentagons.md) uses
+   [row construction](balanced/rows.py), [potentials](balanced/prices.py)
+   and [the first checker](balanced/proof.cpp). The
+   [controls](balanced/controls.py) show a failed price
+   without a physical witness.
+2. [Changing the companion](../damping/companion.md)
+   adds [nine rows](balanced/stationary.py) with [transition data](balanced/qprices.py),
+   then [27 rows](balanced/span.py) from the [interval](balanced/single.py)
+   and [triangle](balanced/double.py). The two lists in the
+   last check number their endpoints separately. The
+   [second checker](balanced/stationary.cpp) verifies the
+   transition and its cost. [A failed estimate](balanced/witness.py)
+   uses [nine profiles](balanced/nine.py) and tests a transition
+   changed by one unit.
+3. [The early argument](../damping/light.md) uses the
+   [six bands](balanced/bands.py), [interpolation](balanced/run.py),
+   [28 endpoint cases](balanced/all.cpp), [integer solver](balanced/solver.hpp),
+   [scalar bounds](balanced/margins.py) and [physical tests](balanced/early_tests.py).
+   The latter include 1,336 histories at tolerance $`10^{-10}`$
+   and deliberately bad corrections.
+4. [The late calculation](../damping/joint-cost.md)
+   uses the [driver](balanced/costs.cpp), [price code](balanced/costs.hpp),
+   [arithmetic probes](balanced/bounds_test.cpp) and [failure tests](balanced/test_costs.py).
+   The [cover wrapper](balanced/covers.py) checks the
+   [5,969-row file](balanced/one-light.txt.xz) at ten
+   endpoints and the [12,017-row file](balanced/two-light.txt.xz)
+   at six. Both are XZ-compressed ASCII rows of 219 signed
+   integers in [this order](../damping/local-costs.md#input-and-output).
+   The [geometric verifier](balanced/ball.cpp) uses exactly
+   their first five fields and the allowed relabelings.
+   [Fixtures](balanced/fixtures.py) check 48 points,
+   malformed inputs and false covers. Both real tables
+   also face missing, altered and impossible price controls.
+
+A complete run establishes the bounds on the printed
+families of inequalities. [The proof](../damping/balanced.md)
+connects them to probabilities, orders of conditioning,
+the repeated experiment and the two slopes.
 
 ## All ten edges
 
@@ -1012,10 +1102,11 @@ mathematical arguments give the domain of each result.
 The last line of the Python replay is
 
 ```text
-Python checks passed. Also run the three compiled checks in checks/README.md for complete coverage.
+Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.
 ```
 
-Look for `PASS all four ten-edge programs` in [the ten-edge check](#all-ten-edges),
+Look for the [balanced completion line](#balanced-designs),
+`PASS all four ten-edge programs` in [the ten-edge check](#all-ten-edges),
 `ACCEPT` in the [four-class check](#four-class-certificate)
 and `FULL_MAX` in the [four-flag sweep](#full-four-flag-sweep).
 Each command must exit successfully.
@@ -1108,7 +1199,7 @@ mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
-the repository for the executable files, three compressed tables, three plain text tables and five JSON files.
+the repository for the executable files, five compressed tables, three plain text tables and five JSON files.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.
 

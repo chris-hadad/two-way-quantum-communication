@@ -81,7 +81,7 @@ column throughout. Set the extra bias $`\xi`$ to zero
 on both lower witnesses. The second gives
 $`4.7809882899512673464\ldots\cdot10^{-14}`$ bits per
 triple above omission, the largest verified finite
-gain among these experiments. The upper comparison
+gain among these two weak products. The [noisy bit](bank-bit.md) on a larger bank earns more per flag. The upper comparison
 below covers the other choices of $`\xi`$, allowing
 redesign of the shared prior and all replies.
 

@@ -31,6 +31,25 @@ sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
 
+## Two different targets for the receiver
+
+The sender Alice can give her occupied pair of sites a
+separating cut. Waiting for a report from Bob may put the
+survivor on a bigger side. Making the report may also
+destroy the entanglement that a big side would have saved.
+
+| Question | Answer in the five-site experiment |
+| --- | --- |
+| Can a deterministic bit beat the best early cuts? | [Yes](threshold.md), counting even the much more frequent negative answer. [One noisy bit](bank-bit.md) achieves a larger certified gain per flag. |
+| Is the whole value of a linear test enough? | [No](density.md). We count possible names on a fixed loss and bound how much Alice can exploit the syndrome. |
+| Do randomized reports improve the best rate on repetition? | [Both decisions can be fixed](fixed-maps.md) with a logarithmic cost in the number of repetitions. No shared seed is needed. |
+| Does any fixed independent balanced design with pair masses capped at $`2/15`$ beat three rails at first order? | [No](balanced.md). One argument pays for [a change of companion](companion.md), the other for [a change of prediction](split-forecast.md). |
+
+[Start with the experiment](counted.md) or
+[run the small numerical checks](../checks/README.md#one-bit-or-a-linear-report).
+These are results about a particular order of operations.
+The unrestricted high-loss coefficient remains open.
+
 ## A whole segment of five-site preparations
 
 In the [one-count state](counted.md) Bob can report on
@@ -46,7 +65,7 @@ For $`0\le d\le.1`$ each site is equally likely to survive.
 | [Changing and correlated inputs](variable.md) | The bound extends to varying independent positions within each of two ranges. A [mixed estimate](join.md) has an explicit overlap cost and a checksum that defeats one attempted proof. |
 | [Small signals](response.md) | At fixed length a weak informative first measurement loses to omission on a larger class of balanced product laws. At three positions this holds when every likelihood deviates from its outcome probability by at most .4% of that probability. |
 | [Best length](weak-length.md) | When both the input and response are free, three positions are optimal for the gain per position as the single whole-word signal tends uniformly to a constant channel. [A Latin square](latin.md) realizes the sharp coefficient. |
-| [Concrete timing comparisons](witnesses.md) | On the one-percent law two prescribed signs have a strict gain from waiting. Both still lose to omission. The largest verified finite gain here comes from [retuning the weak product](weak-lines.md) on another preparation. |
+| [Concrete timing comparisons](witnesses.md) | On the one-percent law two prescribed signs have a strict gain from waiting. Both still lose to omission. See also the [retuned weak product](weak-lines.md) on another preparation and the larger gain per block from [one noisy bit](bank-bit.md). |
 
 The [proof with all likelihoods](ten-check.md) uses an
 integer calculation. The [second proof range](projection.md)

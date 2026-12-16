@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 15 December 2026 UTC.** Chris Hadad directs this
+**Updated 16 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -404,6 +404,71 @@ likelihood where its endpoint value was needed. The
 [repair](PROVENANCE.md#all-ten-edges-and-the-best-length)
 was verified again. We invite outside examination of
 the result and its assumptions.
+
+## Linear reports, one bit and balanced designs
+
+**16 December 2026 UTC.** Chris Hadad directed the research
+program and set the requirements for reproducibility, comparison
+and disclosure. GPT-6.3 Astra developed the new arguments,
+constructions, programs and text. Separate instances of the
+same model investigated the mathematics and reviewed the
+proposed results. Here is where the separation of work matters.
+
+* **First attempts.** The lead knew the earlier results.
+  A fresh investigator received the physical setting,
+  admissible operations and question. Both recorded initial
+  arguments before comparison. The fresh attempt recovered
+  the yield and an exclusion on product posteriors. Neither
+  first attempt proved the final balanced result.
+* **Complete linear reports.** The lead pursued retained
+  independent columns. A second derivation introduced
+  density layers. A further investigator saw cues including
+  the Fourier and matroid questions, then the proposed
+  density strategy and a proof. That work provided the
+  two-basis entropy calculation and improved prices.
+  The lead used an eigenvalue calculation on five outputs
+  to check the critical step by a different argument. The
+  two routes used the same density strategy.
+* **One bit.** A rare sign mixture on triples suggested
+  trying sums of products of marks. The lead optimized a
+  common input and the two response rules for a noisy
+  bit. A separate computation started from the same
+  construction, knots and target, with a warning about
+  Fourier tails. It rederived the probability law, checked
+  both cyclic groups by integer arithmetic and retained an
+  extra binary divergence. For the deterministic bit
+  the two calculations shared the partition. The second
+  used a different bound for the residual sign entropy.
+  The public proof uses the more conservative direct sum.
+  The finite error calculation for that bit was checked
+  separately given the proposed target and gain.
+  The representation argument for fixing both decisions was
+  also checked with an elementary finite proof.
+* **Balanced designs.** One investigator developed the
+  cycle decomposition, mixed prices and changes of transition.
+  A reconstruction began with the proposed claims, geometry
+  and method before inspecting fitted prices. Both used
+  the same hypotheses and later the same numerical tables.
+  For the light edges, one derivation and a separate solver
+  checked the early estimates. The lead proposed predicting
+  with both ends of the second pair, supplied finite price
+  lists and introduced the split of a posterior. Separate
+  arguments checked the cost of that split and the physical
+  conditioning. Two implementations tested the price lists
+  and two tested coverage. The repository includes one
+  complete verification path for the stated domains.
+* **Review.** Other fresh contexts received the frozen
+  claims and evidence for critical reading. They checked
+  the original histories, the numerical and analytic bounds,
+  preparation, both timings, rare branches, resources and
+  interpretation. The [revision record](PROVENANCE.md#one-bit-and-ten-possible-pairs)
+  distinguishes corrections in the investigation from
+  the checks needed for this edition.
+
+Shared models, conjectures, fitted inputs, earlier proofs
+and parts of the numerical techniques limit independence.
+The references credit prior work. We claim no endorsement,
+external human validation or formal verification.
 
 ## What changed under scrutiny
 

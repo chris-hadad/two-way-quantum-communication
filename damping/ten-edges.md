@@ -55,6 +55,11 @@ check](../checks/README.md#all-ten-edges) in addition to
 the Python replay. Both the numerical certificates and
 the information inequalities below are needed.
 
+[The general capped design proof](balanced.md) covers
+every fixed law with the stated degrees and pair cap,
+including this segment. It gives a smaller uniform margin
+over its larger domain.
+
 ## Why two arguments
 
 Take nats and put $`C=\ln(5/2)`$, $`c=5\ln(3)/6`$,
