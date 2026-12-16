@@ -40,12 +40,13 @@ destroy the entanglement that a big side would have saved.
 
 | Question | Answer in the five-site experiment |
 | --- | --- |
-| Can a deterministic bit beat the best early cuts? | [Yes](threshold.md), counting even the much more frequent negative answer. [One noisy bit](bank-bit.md) achieves a larger certified gain per flag. |
+| Can a deterministic bit beat the best early cuts? | [Yes](threshold.md), even charging the common negative answer. [Sign words](sign-words.md) shorten the bank to 999,424 saved flags. [A fully noisy bit](quartic.md) gives the larger guaranteed gain per flag. |
+| Can a binary first report beat three rails to leading order? | [No at any length](one-bit.md), even on a correlated preparation. [Keeping one name fixed](mask-prices.md#an-isolated-name) settles several of the hardest short cases. |
 | Is the whole value of a linear test enough? | [No](density.md). We count possible names on a fixed loss and bound how much Alice can exploit the syndrome. |
 | Do randomized reports improve the best rate on repetition? | [Both decisions can be fixed](fixed-maps.md) with a logarithmic cost in the number of repetitions. No shared seed is needed. |
 | Does any fixed independent balanced design with pair masses capped at $`2/15`$ beat three rails at first order? | [No](balanced.md). One argument pays for [a change of companion](companion.md), the other for [a change of prediction](split-forecast.md). |
 
-[Start with the experiment](counted.md) or
+[Read the preprint](../paper/README.md), [start with the experiment](counted.md) or
 [run the small numerical checks](../checks/README.md#one-bit-or-a-linear-report).
 These are results about a particular order of operations.
 The unrestricted high-loss coefficient remains open.

@@ -216,11 +216,14 @@ PINS = {
     "cost_triples.py": "b4bee9db1e41c3d44e58b4fa81e5ad3ff3f935246fcd63489f14dce858a054ea",
     "line_price.py": "7ddaad94a10fb62866ffe5fa9e08839e0c351278e224e4dbaa71245ad659fecf",
     "density.py": "52de361106443e8446b5e2d11d508bb32ab0d4fdcd37c5406ad2f3250aecf1df",
-    "threshold.py": "5d6af7bbddb748934b63bf72853dafe836eee6c22839e8073972050a92f9553d",
+    "threshold.py": "2aae3aa5e84bb341648f02424070937569a19b4b1893fb881358481dce4bc2f7",
     "bank_steps.py": "e1bcb708a935058a353b347b05689c0bd50c2643e09823df5f5e7e23fb18a28c",
     "bank_cycle.py": "37e62d105b735ece2e637d68a630465f664c078178527cdcbd8416d5446773b0",
     "fixed_maps.py": "9305526f34e35ba640073cc1e626e6a06b174bca5f1d992ba83593d64975c6db",
     "balanced.py": "582ac1e23cdedaf0155b438723eac8cc576c6217b7e440a53b7ac4b07914f3bc",
+    "sign_words.py": "77beb138c272efd10299f2170f2bdd8250cbe13350e60c2c4bb9db2f061a6dc7",
+    "quartic.py": "026b7baff0d4dc0a6eed8c5a46e4b2fc6de35d5dc06a21e5f82adb69b9804e63",
+    "one_bit.py": "88dac02171d1ce9c9d0fc7654199244fcdd8cd7d35ce01ee035f84167f168b66",
 }
 THREADS = dict.fromkeys(
     (
@@ -234,17 +237,28 @@ THREADS = dict.fromkeys(
 )
 
 
+PAPER = (
+    "line_price.py", "density.py", "threshold.py", "bank_steps.py", "bank_cycle.py",
+    "fixed_maps.py", "sign_words.py", "quartic.py", "one_bit.py",
+)
+
+
 def replay():
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
     checks = Path(__file__).resolve().parent
-    for name, digest in PINS.items():
+    if sys.argv[1:] not in ([], ["--paper"]):
+        raise SystemExit("Usage: python3 -B checks/replay.py [--paper]")
+    paper = bool(sys.argv[1:])
+    selected = PAPER if paper else tuple(PINS)
+    for name in selected:
+        digest = PINS[name]
         path = checks / name
         if not path.is_file() or sha256(path.read_bytes()).hexdigest() != digest:
             raise SystemExit(f"Missing or changed {name}. Expected SHA-256 {digest}")
 
     env = {**os.environ, **THREADS}
-    for name in PINS:
+    for name in selected:
         if not name.endswith(".py"):
             continue
         flags = (
@@ -393,10 +407,17 @@ def replay():
                 "bank_cycle.py",
                 "fixed_maps.py",
                 "balanced.py",
+                "sign_words.py",
+                "quartic.py",
+                "one_bit.py",
             )
             else "-BE"
         )
-        subprocess.run([sys.executable, flags, name], cwd=checks, env=env, check=True)
+        extra = ["--groups"] if paper and name == "threshold.py" else []
+        subprocess.run([sys.executable, flags, name, *extra], cwd=checks, env=env, check=True)
+    if paper:
+        print("All nine paper and companion checks passed.")
+        return
     print("Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.")
 
 

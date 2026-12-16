@@ -4,6 +4,7 @@ See damping/threshold.md for the probability model and rounding proof. All decis
 use integers and rational arithmetic. The normal approximation is not used.
 """
 
+import sys
 from collections import Counter
 from fractions import Fraction as F
 from functools import cache
@@ -242,6 +243,25 @@ def total(low, high, gain):
     return F(p, Q), F(q, Q), floor
 
 
+def groups(low, high, score, lo, hi):
+    """Rounded diagnostics for the paper, using lower grid data and retained bins."""
+    tail = [Q]
+    for _ in range(GROUPS-1):
+        tail = saturate(tail, low, False)
+    print("Score interval, original and yes percentages, score contribution (rounded)")
+    for start in range(0, 101, 20):
+        end = LAST+1 if start == 100 else start+20
+        events = range(start, end)
+        other = {j: sum(tail[THRESHOLD-j:]) for j in events}
+        original = F(sum(low[start:end]), Q)
+        chosen = F(sum(low[j]*other[j] for j in events), Q**2)/lo
+        weight = F(GROUPS*sum(score[j]*other[j] for j in events), Q**3)/lo
+        print(f"{start:3}-{end-1:<3} {float(100*original):7.3f}"
+              f" {float(100*chosen):7.3f} {float(weight):8.3f}")
+    assert F(sum(high)-sum(low), Q) < F(1, 10**32)
+    assert 0 < hi-lo < F(1, 10**32)
+
+
 def main():
     if not __debug__:
         raise SystemExit("Enable assertions")
@@ -250,6 +270,10 @@ def main():
     rows = bins()
     print("Checked the four large powers and 181 score bins", flush=True)
     lo, hi, gain = total(*rows)
+    if sys.argv[1:] == ["--groups"]:
+        groups(*rows, lo, hi)
+    elif sys.argv[1:]:
+        raise SystemExit("Only --groups is supported")
     print("Yes probability within", int(lo*10**20), up(hi*10**20), "in units of 1e-20")
     print("Gain at least", gain*10**20//1, "in units of 1e-20 nats")
     assert GROUPS*3*M == 93_600_000_000 and THRESHOLD == 676 and LAST == 180

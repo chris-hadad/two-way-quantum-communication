@@ -21,6 +21,31 @@ be run separately. [Replay and input hashes](replay.py)
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
 
+## The preprint and its companion results
+
+For just the [preprint](../paper/README.md), including its companion
+calculations, run
+
+```sh
+python3 -BS checks/replay.py --paper
+```
+
+The nine Python programs use the standard library. They cover
+the six earlier calculations below and three additions.
+
+| New check | What to look for |
+| --- | --- |
+| [one_bit.py](one_bit.py) | [All lengths](../damping/one-bit.md) and [the finite prices](../damping/mask-prices.md). The 35 exceptional cases go through a common-name calculation. Require the last line reporting all lengths and a deficit above 0.0008 nats per flag. |
+| [sign_words.py](sign_words.py) | [The shorter deterministic measurements](../damping/sign-words.md). The examples use 999,424 and 16,777,216 flags. Both count false hits and the negative response. |
+| [quartic.py](quartic.py) | [The noisy experiments](../damping/quartic.md) and [the error bounds](../damping/quartic-check.md). This also uses the arithmetic in [bank_cycle.py](bank_cycle.py). Both report probabilities stay positive. |
+
+For the six groups in Section 8 of the paper use the
+`--groups` option of [threshold.py](threshold.py). The full
+181-bin calculation checks the sign independently of that
+rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
+also gives the separate typesetting command. The general
+repository replay includes all nine numerical arguments.
+
 ## One bit or a linear report
 
 All six checks use standard-library Python with assertions.

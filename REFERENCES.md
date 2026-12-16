@@ -8,6 +8,41 @@ we could examine. A search cannot certify priority. The arguments,
 calculations and programs here are the project's own. The linked
 papers and their figures are not redistributed.
 
+## Measurements and coherence
+
+The [paper](paper/README.md) asks how much of a survivor
+word to measure. Its setting uses the weight-two encoding
+of [Abdelhadi, Jochym-O’Connor, Siddhu and Smolin](https://arxiv.org/html/2410.22295v2#S2.SS4).
+For the high-loss benchmark and the larger operation
+classes see [the December revision](#december-revision-on-amplitude-damping).
+
+* [Czechlewski, Grudka, Ishizaka and Wójcik](https://arxiv.org/abs/0811.4046v2)
+  use local weight projections that retain the alternatives
+  inside a weight sector. They compare bisection and hashing
+  after the counts and apply the protocol to amplitude damping.
+  Here we fix a survivor sector, allow any joint preparation
+  on the pairs and test one announced bit followed by a
+  joint separating reply.
+* [Jicun Li, Wei Xie, Jun Wu, Honglin Chen and Xiang-Yang Li](https://arxiv.org/pdf/2608.18440v3#page=2)
+  use a two-label projection on a qutrit to preserve a Bell
+  component. Theorem 1 gives a separation between LOCC and
+  local stabilizer operations with classical communication in
+  that model. Their result is a precedent for the value of a
+  coarse measurement. Our [rank price](damping/density.md)
+  concerns a complete linear answer on a different resource,
+  allowing an arbitrary later separating reply. It gives no
+  general stabilizer converse.
+
+The [all-length proof](damping/one-bit.md) and
+[experiments with sign words](damping/sign-words.md)
+use the joint probabilities of allowed histories. Holding
+one endpoint distribution fixed across the other sides,
+and paying for incorrect projections on a large list,
+are specific to these arguments. We use the elementary
+orthogonality of binary characters and the root bound for
+polynomials over a field. We claim no new coding theorem
+for those ingredients.
+
 ## Columns and public decisions
 
 This edition asks what a complete linear report can cost

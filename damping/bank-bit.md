@@ -257,7 +257,8 @@ $`X_j,E_j`$. Every other cell has positive weight. This counts
 all positive Schmidt entries without substituting log rank
 for entropy. Even on a huge support the estimate used **all**
 the nonuniform weights. A group without marks on either small
-side, and both survivors on the large sides, gives nine entries.
+side, and both survivors on the large sides, gives nine reference
+box entries before restrictions.
 At fixed losses the counts for either V or U are 2, 5, 2
 at $`-1,0,1`$.
 
@@ -274,7 +275,9 @@ signs the probability of the exception is below $`10^{-20}`$.
 Indeed $`-\ln(1-t)\le1/1169`$ and $`\ln(1/.76)>\ln(5/4)`$. On
 the other rows subtract at least $`\ln(9/7)>.25`$ from the log
 box bound. Even this partial disclosure loses over .239 nats
-against omission per bank. This calculation fixes the response
+against the global omission ceiling per bank. That comparison
+alone gives no matching silent strategy on this tilted input.
+This calculation fixes the response
 kernels. It does not constrain arbitrary redesigned replies to
 a different first measurement.
 

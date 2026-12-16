@@ -107,6 +107,11 @@ const chapters = [
   ['density', 'damping/density.md', 'The price of a full linear report'],
   ['line-price', 'damping/line-price.md', 'A five-cycle at the critical density'],
   ['threshold', 'damping/threshold.md', 'A deterministic bit beats silence'],
+  ['sign-words', 'damping/sign-words.md', 'A shorter bit from sign words'],
+  ['one-bit', 'damping/one-bit.md', 'What one bit cannot do at high loss'],
+  ['mask-prices', 'damping/mask-prices.md', 'The cost of two possible replies'],
+  ['quartic', 'damping/quartic.md', 'A fully noisy bit with quartic odds'],
+  ['quartic-check', 'damping/quartic-check.md', 'Checking the two quartic reports'],
   ['fixed-maps', 'damping/fixed-maps.md', 'Fixing both decisions'],
   ['bank-bit', 'damping/bank-bit.md', 'A noisy bit on four million flags'],
   ['bank-steps', 'damping/bank-steps.md', 'Checking the random walk'],
@@ -173,6 +178,7 @@ const chapters = [
   ['nonlinear', 'damping/nonlinear.md', 'One-way messages on the orientations'],
   ['adaptive', 'damping/adaptive.md', 'A gain from adapting the checks'],
   ['packing', 'damping/packing.md', 'Product codes for coherent alternatives'],
+  ['preprint', 'paper/README.md', 'The preprint and its numerical supplement'],
   ['checks', 'checks/README.md', 'Reproduction'],
   ['references', 'REFERENCES.md', 'Prior work'],
   ['contributions', 'AI-ASSISTANCE.md', 'Human and AI contributions'],
@@ -185,6 +191,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  'mask-prices': 3,
   'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
   'pentagons': 2, 'companion': 2, 'joint-cost': 2, 'split-forecast': 2,
   coding: 3, levels: 3, decisions: 3, posterior: 5, mixture: 4, fresh: 4,
@@ -284,7 +291,8 @@ md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
       // Keep the reading copy self-contained. The compressed cut data and
       // optional build inputs are listed separately from the program text.
       const listed = file.endsWith('.py') || file.endsWith('.cpp') || file.endsWith('.hpp');
-      const id = listed ? 'listing-' + slug(file.slice('checks/'.length).replaceAll('/', '-')) : 'assets';
+      const location = file.startsWith('paper/') ? 'paper-files' : 'assets';
+      const id = listed ? 'listing-' + slug(file.slice('checks/'.length).replaceAll('/', '-')) : location;
       if (listed) programs.set(file, id);
       token.attrSet('href', '#' + id);
       token.attrSet('title', 'Repository file ' + file);
@@ -319,8 +327,13 @@ function render(mj) {
       '</summary><pre><code>' + source + '</code></pre></details>';
   }).join('\n');
   declare('assets');
+  declare('paper-files');
   const appendix = '<article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header>' +
     '<h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. ' +
+    '</p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open ' +
+    '<code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. ' +
+    'Use the revision that supplied this file. See the <a href="#preprint">build and reproduction guide</a>.</p><p>' +
+    'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
     'The two probability tables <code>checks/triangle-data.txt</code> and ' +

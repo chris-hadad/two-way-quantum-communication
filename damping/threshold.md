@@ -173,10 +173,12 @@ no independence of different groups **after** the decision.
 
 ## Bounding a group score
 
-Put $`Z_i=U(E_i)`$ on a main triple with three neutral cuts,
-zero otherwise. Here $`U(E_i)`$ means the product of f on
-the three lost sites. It vanishes unless all survivors are
-on the small sides, when $`Z_i=V_i`$. Write $`z=(1-w)/27`$,
+On a main triple with three neutral cuts put $`Z_i=U(E_i)`$.
+On every split triple put $`Z_i=0`$, regardless of the three
+losses. Here $`U(E_i)`$ is the product of f on the lost sites.
+A nonzero $`Z_i`$ requires all survivors on the small sides,
+and then $`Z_i=V_i`$. In particular $`U_iZ_i=0`$.
+Write $`z=(1-w)/27`$,
 
 ```math
 y=.19\frac{(\sum_i Z_i)^2}{mz},\qquad

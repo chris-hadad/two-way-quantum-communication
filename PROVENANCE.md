@@ -1256,11 +1256,74 @@ tables. The reading copy includes the text and source
 listings. Use a checkout for data and execution.
 [Who contributed and what was shared](AI-ASSISTANCE.md#linear-reports-one-bit-and-balanced-designs).
 
+## One bit at every length
+
+**16 December 2026 UTC, fifteenth damping edition.**
+This revision presents the [first preprint](paper/README.md)
+on one nonlinear bit and complete linear reports. Its first
+two theorems bring together the all-rank bound and explicit
+thirteen-group measurement in the [previous edition](https://github.com/chris-hadad/two-way-quantum-communication/tree/99bde6db229c920232fedcf9b4529bd874c485a5).
+The new third theorem limits every binary report at high
+loss in the ordered five-site experiment.
+
+| What changed | Evidence and limits |
+| --- | --- |
+| [Paper](paper/one-bit.pdf) | [Editable source](paper/one-bit.typ), [proof guide](paper/README.md) and [focused replay](checks/replay.py). The deterministic threshold has its own finite target. The group table illustrates the score. |
+| [The one-bit limit](damping/one-bit.md) | The proof keeps a common preparation and the same likelihood on both partitions. [Several short lengths](damping/mask-prices.md) require a shared endpoint marginal. [The checker](checks/one_bit.py) uses integers and fractions. Fixed positive survival is a separate comparison. |
+| [Shorter deterministic decisions](damping/sign-words.md) | [The checker](checks/sign_words.py) charges competing signed sums and the full complementary branch. The shorter choice uses almost a million saved blocks and a very large list. The other has a larger guaranteed gain per flag. |
+| [Two noisy decisions](damping/quartic.md) | [Error bounds](damping/quartic-check.md) and [new checker](checks/quartic.py), using [earlier cyclic arithmetic](checks/bank_cycle.py). The comparison is between certified lower gains. The intervals for the true yields overlap. |
+
+**How the claims were challenged.** Changing the pre-report
+distribution freely between boxes can miss cases where the
+two answers isolate different sites. Holding one endpoint
+distribution fixed across other side choices repaired that
+loss. A separate approach used different prices on the original
+words. Larger lengths also have a different derivation based on
+the distribution of log sizes.
+
+For the sign-word trial a loose estimate on false hits hid
+the gain. The calculation here uses fractional moments before
+summing over incorrect projections. A separate calculation
+used a forecast of the sign index given a hit. The noisy
+trials were also checked by a separate finite expansion in
+the dependence of two walks. These checks share the proposed
+experiments. They address different possible numerical errors.
+
+Internal reading prompted a two-sided rounding check in the
+tail estimate. The threshold program now has an optional
+group diagnostic. Its gain test is unchanged. The [sampling
+comparison](damping/complementary.md#two-counting-rules-are-dual)
+now stresses the distinction between a scalar sufficient test
+and the individual mismatch constraints. The earlier ranks for
+that test stand.
+
+A separate internal reading of the preprint identified three
+points to make explicit. The loss mark in the score calculation
+is zero by definition on split cuts. The five- and seven-entry
+limits after disclosure fix all other survivor coordinates and
+the resulting estimate compares with the global early ceiling.
+The information bound uses the mean conditional divergence,
+separate from the smaller marginal divergence added to the
+gain. The numerical claims are unchanged.
+
+**Clarification to the fourteenth edition.** In the
+[threshold proof](damping/threshold.md#bounding-a-group-score)
+the equality with the pair product applies when the auxiliary
+loss mark is nonzero. Having all survivors on small sides is
+insufficient on a split triple, where the auxiliary mark is
+always zero. The [earlier program](checks/threshold.py)
+already applied this rule. The proof and the preprint now
+state the condition explicitly.
+
+See the [related measurements](REFERENCES.md#measurements-and-coherence)
+and the [contribution record](AI-ASSISTANCE.md#the-preprint-and-the-one-bit-limit).
+This version is pending outside review and submission.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-16 December 2026 UTC, fourteenth damping edition. Include the repository name
+16 December 2026 UTC, fifteenth damping edition. Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

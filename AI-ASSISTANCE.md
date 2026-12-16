@@ -470,6 +470,35 @@ and parts of the numerical techniques limit independence.
 The references credit prior work. We claim no endorsement,
 external human validation or formal verification.
 
+## The preprint and the one-bit limit
+
+Chris Hadad commissioned the first version of the
+[preprint](paper/README.md) and chose this repository as
+its initial home. He retains the decisions about outside
+review and submission. Codex developed the mathematics,
+verification software, exposition and typesetting. The
+paper gives a project credit and a statement of human
+direction. No human proof certification is claimed.
+
+The new scientific work used GPT-6.3 Astra. A fresh
+investigator received the physical rules and target,
+without earlier solutions, and preserved an argument
+before comparison. It showed how to charge support at
+a potential reply and excluded large binary banks.
+The other investigations developed shared prices, finite
+tests and two types of experiments. Guided reconstructions
+had the physical parameters or the question and some
+proposed methods. They used different arithmetic or
+derivations. They did not all discover the same
+measurements independently.
+
+Other Codex contexts read the frozen claims and the
+manuscript. Automated checks cover finite identities and
+inputs. Agreement across these readings cannot certify
+the proofs, their originality or their performance on a
+device. The [version record](PROVENANCE.md#one-bit-at-every-length)
+maps the public results to their evidence.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

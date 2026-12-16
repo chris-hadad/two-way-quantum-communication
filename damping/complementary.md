@@ -105,7 +105,11 @@ tests give 2 and 3, respectively. At $`(7,5,4)`$ they
 give 6 and 5. The [exact comparison](../checks/complementary.py)
 checks all basis pairs through seven sites and both
 counts on 3,275 sectors through 25 sites. These are
-sufficient ranks, without an optimality claim.
+sufficient ranks, without an optimality claim. In particular
+these pairs of numbers compare the scalar test above.
+Failing that test alone does not show that any individual
+off-support class exceeds its budget. Appendix I.6 gives
+the individual counts in equation (168).
 
 The budget applies to the entire product Kraus list,
 including basis labels outside the physical support.

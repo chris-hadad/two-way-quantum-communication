@@ -4,49 +4,63 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**16 December 2026 UTC · Fourteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**16 December 2026 UTC · Fifteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
+## New preprint
+
+**[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
+
+[Source and bibliography](paper/one-bit.typ) · [Reproduce the nine checks](paper/README.md) · [What changed](PROVENANCE.md#one-bit-at-every-length)
+
+Version 1.0 is a preprint pending outside review and submission.
+It asks which part of a word the receiver should actually
+measure. Measuring the whole word and then erasing the extra
+information can destroy the gain.
+
 ## Can a single bit beat silence?
 
-Save the blocks where one of two excitations reaches the
-receiver. Bob holds the survivor in each five-site block.
-He can report a property of the **whole word** while
-keeping the alternatives inside each answer coherent. Alice
-can then decide how to split the pairs of sites she prepared.
+Save the five-site blocks where one of two excitations reaches
+Bob. He reports a property of the **whole survivor word**.
+Alice then divides the sites to separate the two ends of each
+occupied pair. Each outcome must preserve coherence among the
+alternatives it leaves open.
 
-**Yes. A deterministic yes-or-no question can help.** The
-[explicit example](damping/threshold.md) beats the best
-yield possible if Alice decides first, even if that earlier
-decision uses a different input and Bob skips his report.
-The gain proved here is tiny, over $`1.08\cdot10^{-13}`$ nats
-in total on 93.6 billion saved blocks. Both answers count.
-The example distinguishes two kinds of measurements. It
-offers no practical speedup.
+**Yes.** One [explicit binary projection](damping/threshold.md)
+beats the best early choice of cuts, even if Alice could change
+the input and Bob could stay silent. A [complete linear report](damping/density.md)
+over five elements loses at least 0.18 nats per rank against
+that same global ceiling. This linear bound holds for every joint
+input. The restriction is on what is measured and announced.
+It does not exclude computing a syndrome coherently.
 
-* [Why a linear report cannot do this](damping/density.md).
-  Announcing the full value of any linear map over five
-  elements costs at least .18 nats per rank against the
-  best silent protocol. [Try the 1,024 choices](damping/line-price.md)
-  in the tightest step.
-* [What a noisy bit can do](damping/bank-bit.md). Four
-  million saved blocks suffice for a certified gain above
-  $`2.44228\cdot10^{-11}`$ ebits **per block**. On repetition,
-  [both public decisions can be deterministic](damping/fixed-maps.md)
-  with vanishing loss per block.
-* [Can the two laboratories beat three rails?](damping/balanced.md)
-  We exclude this at first order for every fixed independent
-  design in which each site is occupied with probability
-  $`2/5`$ and every pair has probability at most $`2/15`$.
-  Even joint stochastic reports of this form at any length
-  give less than **1.32080136 ebits per saved block**.
-  They would need more than 1.32080208. The examples that
-  beat silence still fall short of this second target.
+* [A shorter deterministic bit](damping/sign-words.md) needs
+  999,424 saved flags in one construction. Bob tests many
+  signed sums and announces only whether any reached the
+  threshold. The original example used 93.6 billion flags.
+* [A fully noisy bit](damping/quartic.md) on 2.8 million flags
+  adds over $`2.66238\cdot10^{-11}`$ ebits per flag.
+  Even the less likely answer is possible on every word.
+  The gain is small and assumes ideal operations.
+* [Both decisions can be fixed](damping/fixed-maps.md) on
+  repetition with vanishing rate loss. The number of possible
+  answers can then grow.
 
-[Check the bit](checks/README.md#one-bit-or-a-linear-report)
-· [Test the bound](checks/README.md#balanced-designs)
-· [Read the changes](PROVENANCE.md#one-bit-and-ten-possible-pairs)
+**Can one bit beat three rails at high loss? No in this order.**
+[For every length](damping/one-bit.md), even with arbitrary
+correlations in the prepared pairs, the best binary report
+and joint separating reply leave less than **1.32077394**
+ebits per flag. They would need more than 1.32080208.
+The [finite proof](damping/mask-prices.md) pays for the two
+answers on the same survivor words. The calculation includes
+noisy measurements, zeros and cuts isolating one site.
+
+The [balanced-design bound](damping/balanced.md) permits
+any number of first answers on a narrower class of inputs.
+The ordinary two-way rate remains open. A different
+measurement order or a report with three or more possible
+answers would need its own argument.
 
 ### An earlier comparison on a line of inputs
 
@@ -55,7 +69,8 @@ both a missing pair and all ten pairs equally likely. A
 sharper estimate holds there. [At the weak limit](damping/weak-length.md)
 with a free input, three blocks give the best gain per block
 as the whole report tends uniformly to an uninformative one.
-The new rare bit has zeros in its likelihood.
+The [earlier rare bit](damping/bank-bit.md) has a zero in its likelihood.
+The new quartic report stays positive but can be far from constant.
 
 [Pirandola's December revision](https://arxiv.org/html/2611.29650v2#S6)
 gives an identical-probe reduction for qubit damping
@@ -290,10 +305,10 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Could a smaller [deterministic partition](damping/threshold.md)
-  achieve the gain? How much of the
-  [linear loss](damping/density.md) survives if Bob hides
-  part of a checksum?
+* Can a three-answer report evade the [two-answer limit](damping/one-bit.md)?
+  Would a much smaller [deterministic measurement](damping/sign-words.md)
+  still beat silence? How much of the [linear loss](damping/density.md)
+  survives a coherent coarse measurement?
 
 * Can the two [balanced-design bounds](damping/balanced.md)
   be combined for arbitrary lists of independent inputs?
