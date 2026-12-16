@@ -1,5 +1,12 @@
 # A common probe for a fixed adaptive protocol
 
+**Update, 16 December 2026 UTC.** [Singh and Wilde, Theorem 3.1](https://arxiv.org/html/2612.25102v1#S3)
+also give (17), (18) and, in Corollary 3.4, the quantum continuity
+bound. See [the comparison](../REFERENCES.md#joint-and-individual-outputs).
+For a stronger resource bound on this chapter’s joint criterion
+see [the square-root cost](joint-simulation.md). The original
+proof below stands on its own.
+
 **The claim.** Let $`\mathrm{𝒩}`$ be a fixed finite-dimensional
 memoryless channel with unlimited two-way classical communication.
 Let $`\Pi`$ be a specified finite protocol, padded to $`m\ge1`$ uses on

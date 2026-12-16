@@ -17,7 +17,12 @@ const chapters = [
   ['stock', 'proof/cost.md', 'Cost at fixed accuracy'],
   ['leading', 'proof/coefficient.md', 'Cost at vanishing error'],
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
+  ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['permutations', 'damping/permutations.md', 'What a third answer buys'],
+  ['answer-rate', 'damping/answer-rate.md', 'A quarter bit per triple'],
+  ['three-answers', 'damping/three-answers.md', 'How many answers can reach three rails?'],
+  ['twenty', 'damping/twenty.md', 'Why changing the cosine sum is insufficient'],
   ['cuts', 'damping/partitions.md', 'What the cuts can achieve'],
   ['parity', 'damping/parity.md', 'Keeping two counts coherent'],
   ['vacuum', 'damping/vacuum.md', 'The high-loss obstruction'],
@@ -191,6 +196,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
   'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
   'pentagons': 2, 'companion': 2, 'joint-cost': 2, 'split-forecast': 2,

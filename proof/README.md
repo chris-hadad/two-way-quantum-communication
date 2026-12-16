@@ -51,6 +51,23 @@ $`E_D`$ is what remains when she sends the input through the channel.
 
 For ordinary qubit amplitude damping, [Pirandola’s revised preprint](../damping/complementary.md) gives a separate argument for the reduction to identical diagonal probes. It controls pairs of runs and uses coherent information. The general conversion here targets the entire specified joint state.
 
+## A second proof and a sharper question
+
+[Singh and Wilde, v1](https://arxiv.org/html/2612.25102v1#S3)
+give the same optimized-probe identity and uniform continuity
+bound. They also address secret key. Their simulation controls
+individual marginals with an exact probe budget. This can work
+even when the whole output remains far from its target.
+
+The [joint error and entanglement bound](joint-simulation.md)
+combines their replacement argument with the finite clock below.
+At fixed accuracy on a specified experiment, the extra Bell
+stock can be proportional to the square root of the number of
+repetitions, with no extra probes. The qutrit test gives the
+matching order and an exact finite cost. The proof in five
+steps below is the original route to capacity. It allows
+vanishing fractions of both extra resources.
+
 ## The proof in five steps
 
 The easy inequality comes from sending copies of the chosen input
@@ -113,5 +130,9 @@ the sequence. Each chapter restarts its local notation.
 | 7. [The cost questions](cost-input.md) | Full definitions of the weak circuits and two families of supplied states. |
 | 8. [Fixed accuracy](cost.md) | The improved implementation (22) works for Chapter 1. The lower examples apply only to the conversion of a supplied sample. |
 | 9. [Vanishing error](coefficient.md) | Equation (23) and a converse give the exact leading coefficient on both examples. |
+
+For the [joint guarantee](joint-simulation.md), read the routing
+comparison in Chapter 2 with the clock in Chapter 1 and the
+implementation in Chapter 8.
 
 [Checks of the reasoning](reconstruction.md) · [Run the examples](../checks/README.md) · [Physical application](../damping/README.md) · [Questions for readers](../README.md#where-to-challenge-the-argument)

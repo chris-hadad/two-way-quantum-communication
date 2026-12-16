@@ -31,6 +31,22 @@ sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
 
+## First messages with more than two answers
+
+For [one fixed preparation](permutations.md) of three flags
+the exact yields with one, two, three and at least four
+possible first answers are **2.25, 2.5, 2.75 and 2.875 ebits**
+per triple. The [rate calculation](answer-rate.md) prices one
+message about many triples. The later cuts can still depend
+on every pair and the first answer.
+
+The gains on this source are real but too small for a leading
+win. On **arbitrary joint inputs**, [three answers](three-answers.md)
+cannot reach the three-rail coefficient from length 21 on,
+four from 42, five from 89, six from 128 and seven from 165.
+With three answers the open lengths are 3 through 20.
+Both cut sizes and stochastic first and second choices are included.
+
 ## Two different targets for the receiver
 
 The sender Alice can give her occupied pair of sites a

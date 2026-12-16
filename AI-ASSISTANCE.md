@@ -514,6 +514,44 @@ the proofs, their originality or their performance on a
 device. The [version record](PROVENANCE.md#one-bit-at-every-length)
 maps the public results to their evidence.
 
+## Joint simulation and three-answer experiments
+
+**16 December 2026 UTC.** Under Chris Hadad’s direction,
+Codex compared the optimized-probe proof with [Singh and
+Wilde](REFERENCES.md#joint-and-individual-outputs), developed
+the quantitative joint argument, designed the color example
+and the reporting bounds, and wrote the exposition and software.
+
+* A fresh AI context took the joint simulation question, the
+  earlier clock and cost proofs and the new paper citation. It
+  recovered the square-root order and proposed the direct
+  allocation used here. Another received the flagged experiment
+  and resource question first, derived its optimum, then checked
+  the preprint. The upper proofs share the earlier conversion
+  and the new replacement technique.
+* Two mathematical contexts first attacked the five-site
+  likelihood problem separately. One used a reciprocal forecast
+  and a common random frequency. Subsequent work combined
+  prices, tested the endpoints with different walk recurrences,
+  kept the same scale in both prices and developed a finite
+  cosine comparison. Two contexts wrote different interval
+  calculations for the [length bounds](damping/three-answers.md).
+  The second knew the proposed 21-flag parameters. It first
+  reconstructed that case, then checked additional rows using
+  the same rational inputs. Separate
+  reconstructions checked the color reduction, physical rows
+  and matrix criterion on the supplied input. The input and
+  later numerical parameters were shared where needed.
+* Different AI readers examined the scientific arguments and
+  the public edition. Review clarified when the fourth answer
+  earns another class bit and corrected the last decimal of a
+  lower bound printed by a diagnostic. Reusing the cosine code
+  brought a mistaken polynomial initialization to light. We
+  corrected it and added an independent identity test. These are internal
+  checks in the same model family. Neither another preprint
+  with an overlapping claim nor these checks certify the
+  conversion, the communication curve or the high-loss bounds.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

@@ -13,13 +13,66 @@ common numerical-library thread limits to one. The computation is offline.
 The repository pins LF line endings and preserves all five XZ files as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
-Allow several minutes and about 400 MiB of working memory.
+Allow about 10–20 minutes and 400 MiB of working memory on a recent laptop.
 We tested CPython 3.14.8 and NumPy 2.4.3 on arm64. Time
 varies with machine load. The individual checks below can
 be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## Joint error at exact probe supply
+
+[The joint-state theorem](../proof/joint-simulation.md) uses the
+finite clock and the weak-rotation construction. Start with the
+resource obstruction. Both commands use local calculations.
+
+```sh
+python3 -BS checks/joint_flags.py
+python3 -B checks/joint_simulation.py
+```
+
+* [Flagged dimensions](joint_flags.py) uses integers and fractions.
+  It counts cyclic projection windows, including indivisible
+  dimensions, and compares label strings with binomial sums.
+  At 1,600 qutrit calls look for the **minimum** 1% half-distance
+  budgets of 93 extra probes or 61 extra Bell pairs, and
+  0.47762336 joint error at equal supply.
+* [Joint simulation](joint_simulation.py) requires NumPy. It tests
+  the complex transpose, one-pair hybrid, correlated padding,
+  steering with noncommuting supports, a change in restricted
+  environment rank, the clock products and a small post-channel
+  alignment. A shortcut with the exponential of a difference
+  changes the physical unitary. The matrix comparisons use the
+  absolute tolerances in the script. The one-axis lower bound
+  is rounded down. This is a finite test of steps of the proof.
+  The large circuit itself is an analytic construction.
+
+## Three answers and larger reports
+
+Run the following from the repository root. They use only
+standard Python with assertions enabled. The files import
+neighboring arithmetic, so keep the directory together.
+
+```sh
+python3 -BS checks/permutations.py
+python3 -BS checks/answer_rate.py
+python3 -BS checks/three_answers.py
+python3 -BS checks/three_controls.py
+python3 -BS checks/twenty.py
+```
+
+| Program | What it checks |
+| --- | --- |
+| [permutations.py](permutations.py) | The [three-flag source](../damping/permutations.md) and all binary mergers, timings, rank distributions and four-word count control. The unrestricted upper bounds also use the class reduction in the proof. |
+| [answer_rate.py](answer_rate.py) | [All 15,625 prediction maps](../damping/answer-rate.md#an-integer-certificate). Check the 18 exceptional determinant polynomials and the rational root bracket. The proof supplies the coding and asymptotic steps. |
+| [three_answers.py](three_answers.py) | All 18 rows of the [message bound](../damping/three-answers.md), including the overlap of the ranges and the infinite tail. Look for thresholds 21, 42, 89, 128 and 165. An unresolved interval stops the test. |
+| [three_controls.py](three_controls.py) | The forbidden pair-dependent first answer breaks the reciprocal moment on a full law. Sparse support loses paths. Negative controls cover a missing range, an invalid mesh, the original negative cosine value and the wrong polynomial seed. Repeating one contrast 21 times gives a ratio above .0313025, ruling out a cap of .0313 for those parameters. |
+| [twenty.py](twenty.py) | [The obstruction at 20](../damping/twenty.md). Look for upper costs 999962 and 999964 in millionths and 22 Bernstein intervals for degree 130. The obstruction is to the fixed-price argument. |
+
+Allow about half a minute and 200 MiB for the seven new
+programs. The full replay includes all seven. The focused
+paper run below keeps the evidence for version 1.1 separate.
 
 ## The preprint and its companion results
 

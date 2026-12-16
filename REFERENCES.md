@@ -4,9 +4,73 @@
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
-we could examine. A search cannot certify priority. The arguments,
-calculations and programs here are the project's own. The linked
+we could examine. A search cannot certify priority. We distinguish our
+arguments and software from the ingredients we use. The linked
 papers and their figures are not redistributed.
+
+## Joint and individual outputs
+
+[Vishal Singh and Mark M. Wilde, *Two-way assisted quantum
+and secret-key capacities from bipartite state distillation*,
+v1](https://arxiv.org/abs/2612.25102v1) gives the same optimized
+probe formula for finite-dimensional memoryless channels.
+[Theorem 3.1 and Corollary 3.4](https://arxiv.org/html/2612.25102v1#S3)
+include the average-input bound for a fixed locally initialized
+protocol and the uniform continuity application to the quantum
+part of Open Problem S7. Our [capacity proof](proof/conversion.md#passage-to-the-rate)
+uses the same state-continuity result for attainment and the
+modulus. Their [Section 6](https://arxiv.org/html/2612.25102v1#S6)
+also gives a secret-key formula, key continuity where two-way
+quantum capacity is positive, and a channel/state continuity
+equivalence. The Bell supply in our proof cannot be assumed
+available from any state with positive key.
+
+* [Their Theorem 3.2](https://arxiv.org/html/2612.25102v1#S3.SS1)
+  controls each reference–output marginal at exact supply.
+  [Appendix B](https://arxiv.org/html/2612.25102v1#A2) gives
+  the qutrit pinching example and the limiting joint error of
+  one half. The [finite optimum](proof/joint-simulation.md#lower-bound-and-an-exact-answer)
+  here evaluates that error at every size, solves the cases
+  with extra probes or Bell pairs and covers arbitrary block
+  dimensions with maximally entangled conditional inputs.
+* We use [their two averages](https://arxiv.org/html/2612.25102v1#S5)
+  on a different auxiliary state to obtain a quantitative
+  joint bound from independent probe outputs. The earlier
+  [coherent-program argument](proof/finite.md) and its
+  [cost](proof/cost.md) are essential to our implementation.
+  The qubit threshold in [their Appendix E](https://arxiv.org/html/2612.25102v1#A5)
+  prices a port-selection protocol with a different resource.
+  For the multi-port optimization see also
+  [Mozrzymas, Studziński and Kopszak](https://arxiv.org/abs/2011.09256).
+* Square-root scales also occur in
+  [Harrow and Lo](https://arxiv.org/abs/quant-ph/0204096)
+  and [Hayden and Winter](https://arxiv.org/abs/quant-ph/0204092)
+  on pure-state dilution. Here classical messages are free.
+  The lower bound measures additional initial entanglement
+  for a fixed joint experiment with independent mixed resources
+  and an inaccessible reference.
+
+## The first message on many triples
+
+The [color example](damping/permutations.md) uses a source
+with correlated omissions and a particular physical order.
+The [one-message rate](damping/answer-rate.md) uses a classical
+[covering argument](https://gwern.net/doc/cs/algorithm/information/1959-shannon.pdf)
+and the [decoder side-information inequality](https://web.mit.edu/6.962/www/www_fall_2001/kusuma/wynerziv.pdf).
+For the role of an encoder that knows which positions matter,
+compare [Martinian, Wornell and Zamir](https://arxiv.org/pdf/cs/0408062#page=3).
+The conversion of an actual reply to a prediction on six
+permutations, the matrix check over all prediction maps and
+the attainment by a coherent color measurement belong to this
+specific problem.
+
+[Anthony M. Polloreno, v1, Theorem 1](https://arxiv.org/html/2611.40660v1)
+compares joint and separate preprocessing of a degradable shared
+state under a forward communication budget and obtains a strict
+intermediate-budget advantage. Our alphabet constraint is on
+Bob’s first public message only. Classical messages for the
+joint separating reply, loss recovery and subsequent distillation
+remain free. The restrictions and the input states differ.
 
 ## Measurements and coherence
 

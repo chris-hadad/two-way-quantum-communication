@@ -4,11 +4,40 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**16 December 2026 UTC · Fifteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**16 December 2026 UTC · Sixteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
-## New preprint
+[Singh and Wilde](https://arxiv.org/html/2612.25102v1#S3)
+also obtain this capacity formula. Their proof makes each
+individual output accurate. **What does it cost to get the whole
+state right?** For a fixed experiment repeated n times, the
+[joint simulation](proof/joint-simulation.md) works with one
+common probe output per call plus order $`\sqrt n`$ extra
+Bell pairs at fixed accuracy. That order can be necessary.
+Their qutrit example pinpoints the difference. At 1,600 calls,
+each pair can be within 0.5% of its target while the joint
+error is over 47%, in half trace norm. [Compare the two
+proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
+
+## What can the receiver buy with a third answer?
+
+On [three saved blocks](damping/permutations.md), each with
+five sites, the best one-bit report on a particular input leaves **2.5 ebits**.
+Three answers leave **2.75**. This is an exact comparison on
+the same input, even allowing the sender to redesign the reply.
+On repetitions a [quarter bit per triple](damping/answer-rate.md)
+already buys the binary yield. Only the first message is priced.
+
+Beating three rails at high loss is harder. With an arbitrary
+joint preparation and at most three answers in this order,
+[no tie is possible from 21 blocks on](damping/three-answers.md).
+Four answers fall short from 42, five from 89, six from 128
+and seven from 165. For three answers, lengths 3 through 20
+remain open. The ordinary two-way
+capacity of the damping channel remains open too.
+
+## Preprint
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
@@ -64,9 +93,8 @@ noisy measurements, zeros and cuts isolating one site.
 
 The [balanced-design bound](damping/balanced.md) permits
 any number of first answers on a narrower class of inputs.
-The ordinary two-way rate remains open. A different
-measurement order or a report with three or more possible
-answers would need its own argument.
+The ordinary two-way rate remains open. The [new bounds](damping/three-answers.md)
+use a single receiver report followed by joint separating cuts.
 
 ### An earlier comparison on a line of inputs
 
@@ -311,8 +339,14 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Can a three-answer report evade the [two-answer limit](damping/one-bit.md)?
-  Would a much smaller [deterministic measurement](damping/sign-words.md)
+* Can a three-answer report at a length from **3 to 20** evade
+  the [longer-bank limit](damping/three-answers.md)? At 20 a
+  [two-list test](damping/twenty.md) rules out changing just the
+  cosine sum. Can an
+  unrestricted first report improve the [color curve](damping/answer-rate.md)
+  beyond the range of its six-state certificate?
+
+* Would a much smaller [deterministic measurement](damping/sign-words.md)
   still beat silence? How much of the [linear loss](damping/density.md)
   survives a coherent coarse measurement?
 
@@ -347,6 +381,10 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
   Can they rule out a leading win on all prepared inputs?
 
 * Can a shared clock frequency leave a residual correlation after the [common rotations cancel](proof/finite.md#the-absolute-rotations-cancel)? Check the returned auxiliary registers as well as the signal.
+* Can the [accuracy dependence](proof/joint-simulation.md#accuracy-and-the-order-of-limits)
+  be improved? Check the step where a public sample must become
+  a coherent program without access to a channel environment.
+
 * Does [replacing calls from last to first](proof/conversion.md#one-threshold-and-the-last-to-first-argument) preserve the ideal reference and the promised input on every replacement?
 * Can a receiver with measurements spanning many surviving excitations beat the [high-loss bound for small blocks](damping/vacuum.md)? The [finite test](damping/README.md#how-narrow-is-that-finite-test) has a very narrow useful range.
 * Can an ordered protocol retain enough of the [three-signal

@@ -224,6 +224,13 @@ PINS = {
     "sign_words.py": "77beb138c272efd10299f2170f2bdd8250cbe13350e60c2c4bb9db2f061a6dc7",
     "quartic.py": "026b7baff0d4dc0a6eed8c5a46e4b2fc6de35d5dc06a21e5f82adb69b9804e63",
     "one_bit.py": "88dac02171d1ce9c9d0fc7654199244fcdd8cd7d35ce01ee035f84167f168b66",
+    "joint_flags.py": "69b3276360af2c2283512899b54490a9178320f64180114fb9bba6b1c7e63e49",
+    "joint_simulation.py": "c335dcd59961a4687b147851a23668dc736d2efac08ad31006ab6772a61b9f6d",
+    "permutations.py": "365777a3394d7e918342b0dee05a44997d7033202f171f18004be59f223ac60f",
+    "answer_rate.py": "b979ec037502e744e780e95ecf1a8db6ba49f9ee58a82e2fc583a1be6bcf523f",
+    "three_answers.py": "8f38049b03d56c792f09afd14773fd7991c5394f041e61ce84ff5b16e13fcfb0",
+    "three_controls.py": "c3dd4fb80f0019630e63cefd8a72c7581124f20260c7a52f8e52fbb011cdd412",
+    "twenty.py": "66a588c18bf5ae7aad704d47507334d718f05e21d70d81a18503d0539a782e35",
 }
 THREADS = dict.fromkeys(
     (
@@ -232,6 +239,7 @@ THREADS = dict.fromkeys(
         "OMP_NUM_THREADS",
         "OPENBLAS_NUM_THREADS",
         "VECLIB_MAXIMUM_THREADS",
+        "NUMEXPR_NUM_THREADS",
     ),
     "1",
 )
@@ -410,6 +418,12 @@ def replay():
                 "sign_words.py",
                 "quartic.py",
                 "one_bit.py",
+                "joint_flags.py",
+                "permutations.py",
+                "answer_rate.py",
+                "three_answers.py",
+                "three_controls.py",
+                "twenty.py",
             )
             else "-BE"
         )

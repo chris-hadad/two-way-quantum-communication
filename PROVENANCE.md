@@ -1356,11 +1356,47 @@ The [reproduction guide](paper/README.md) maps the new numbering
 to the checks. This revision remains a preprint pending
 outside review and submission.
 
+## Joint error and the value of a third answer
+
+**16 December 2026 UTC, sixteenth damping edition.** This
+edition extends [the revision with preprint 1.1](https://github.com/chris-hadad/two-way-quantum-communication/tree/73acd922e02f06f5fc28b7f3cd1a0bc5ba7834f5).
+The PDF and its source are unchanged. The new chapters are
+separate research notes.
+
+**Overlap and credit.** The [first public argument](https://github.com/chris-hadad/two-way-quantum-communication/blob/31374b4c64097435e72a1875c3fb8b6874cb4149/proof/conversion.md#passage-to-the-rate)
+on 12 December contained (15), (17), (18) and the continuity
+application to S7. [Singh and Wilde’s arXiv record](https://arxiv.org/abs/2612.25102)
+dates their first submission to 15 December. These dates do
+not establish priority, origin or influence. Their paper gives
+the same capacity headline, uses a marginal guarantee and also
+treats secret key. The [new quantitative proof](proof/joint-simulation.md)
+**does use** their Section 5 and Appendix B. See the
+[comparison of guarantees](REFERENCES.md#joint-and-individual-outputs).
+
+| Result | Evidence and limit |
+| --- | --- |
+| [Joint error](proof/joint-simulation.md) | One common output per call and a square-root Bell stock at fixed accuracy. [Flags](checks/joint_flags.py) give an exact small test. [Routing and physical matrices](checks/joint_simulation.py) check finite steps. The all-size assertion relies on the finite clock and the weak rotations. |
+| [Three saved flags](damping/permutations.md) | The [count check](checks/permutations.py) covers the legal reports and a full-support perturbation. This is a comparison on one source. |
+| [One report on a bank](damping/answer-rate.md) | The [six-state test](checks/answer_rate.py) extends the exact curve past a quarter bit of first communication per triple. Beyond its range, the full curve is proved only for the four-category restriction. |
+| [Report sizes](damping/three-answers.md) | [Eighteen rows](checks/three_answers.py) bound three through seven answers for the stated lengths. [Adverse tests](checks/three_controls.py) check physical laws and bad parameters. [At length 20](damping/twenty.md) a [polynomial check](checks/twenty.py) obstructs the particular method. |
+
+The first calculation used Gaussian frequencies, including
+a check with integer walks. A finite weighted cosine sum
+ultimately gave shorter proofs and stronger bounds. Two separate
+interval implementations checked every row of the final calculation.
+During extension to more rows the team found an incorrect
+initial value in one polynomial recurrence. That calculation
+was withdrawn and corrected before inclusion. The final checks
+compare the polynomial to a direct binomial expansion first.
+They keep both endpoint orders, nonintegral multiplicities,
+support changes and the continuation to arbitrarily long banks.
+The threshold conclusions do not use any numerical search results.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-16 December 2026 UTC, fifteenth damping edition with preprint 1.1.
+16 December 2026 UTC, sixteenth damping edition with preprint 1.1.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

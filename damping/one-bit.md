@@ -200,6 +200,11 @@ exceeds 1.006 for $`n\ge110`$, a contradiction.
 
 ## What this requires of a larger report
 
+The [later comparison](three-answers.md) gives additional
+bounds using a maximum over all survivor words. It prices
+three answers from 21 flags, four from 42 and five from 89.
+The two-answer statement here remains valid at every length.
+
 For lengths 3 through 25 take any two answer labels and put
 $`\epsilon=5^{-n}\sum_w\sum_{s\ \mathrm{outside\ the\ two}} b_s(w)`$.
 The uniform average here is over *all* possible words. With the
