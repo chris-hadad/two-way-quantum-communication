@@ -39,12 +39,23 @@ the six earlier calculations below and three additions.
 | [sign_words.py](sign_words.py) | [The shorter deterministic measurements](../damping/sign-words.md). The examples use 999,424 and 16,777,216 flags. Both count false hits and the negative response. |
 | [quartic.py](quartic.py) | [The noisy experiments](../damping/quartic.md) and [the error bounds](../damping/quartic-check.md). This also uses the arithmetic in [bank_cycle.py](bank_cycle.py). Both report probabilities stay positive. |
 
-For the six groups in Section 8 of the paper use the
+For the six score ranges in Table 3 of preprint 1.1 use the
 `--groups` option of [threshold.py](threshold.py). The full
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
 repository replay includes all nine numerical arguments.
+Appendix A details the group calculation. Appendices B and C
+give the short-length enumeration and all the integer tables
+used by [one_bit.py](one_bit.py). For the earlier three-flag
+example in Section 6.1, run `python3 -BS checks/gain.py`
+separately or use the general replay.
+
+The three main theorem certificates use integer and rational
+bounds. The sign-word calculation uses outward decimal
+intervals at 55 digits. The sample entropy identities for
+fixed tables use floating point, while the bounds on the
+cost of repetition use rational enclosures.
 
 ## One bit or a linear report
 

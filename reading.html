@@ -100,7 +100,7 @@ summary{cursor:pointer;color:var(--accent);font:600 .95rem/1.5 var(--sans)}
 <p>This is a proof proposed for scrutiny. The mathematics, code and internal checks involved substantial AI work under human direction. The results have no external review or formal certification.</p>
 </div>
 <p class="intro">Start with <a href="#guide">the five-step argument</a>, inspect <a href="#clock-the-absolute-rotations-cancel">the cancellation at its heart</a> or go straight to <a href="#experiment">the failed three-site test</a>. The <a href="#contributions">contribution account</a> and <a href="#provenance">correction record</a> describe what was checked.</p>
-<p class="intro"><strong>Preprint 1.0.</strong> <a href="#preprint">One nonlinear bit versus complete linear reports in entanglement distillation</a> is pending outside review and submission. Read the <a href="#threshold">explicit bit</a>, <a href="#density">rank bound</a> or <a href="#sign-words">shorter example</a>. Even with arbitrary joint preparations, <a href="#one-bit">one bit cannot beat three rails</a> to first order in the five-site experiment.</p>
+<p class="intro"><strong>Preprint 1.1.</strong> <a href="#preprint">One nonlinear bit versus complete linear reports in entanglement distillation</a> by Chris Hadad is pending outside review and submission. See the <a href="#contributions-the-preprint-and-the-one-bit-limit">AI disclosure</a>. Read the <a href="#threshold">explicit bit</a>, <a href="#density">rank bound</a> or <a href="#sign-words">shorter example</a>. Even with arbitrary joint preparations, <a href="#one-bit">one bit cannot beat three rails</a> to first order in the five-site experiment.</p>
 <p class="intro">The <a href="#balanced">bound for balanced five-site designs</a> compares with the same three-rail coefficient. It allows arbitrary report size on a narrower class of preparations. The ordinary two-way capacity of the damping channel remains open. See also <a href="#complementary">the December revision of the related preprint</a>.</p>
 
 <p class="intro">This reading copy includes the proof chapters and source listings. The PDF and editable manuscript are separate downloads. Links to them in this copy show <a href="#paper-files">where to find the files</a>.</p>
@@ -2167,9 +2167,11 @@ destroy the entanglement that a big side would have saved.</p>
 </tr>
 </tbody>
 </table></div>
-<p><a href="#preprint">Read the preprint</a>, <a href="#counted">start with the experiment</a> or
+<p><a href="#preprint">Read the revised preprint</a>, <a href="#counted">start with the experiment</a> or
 <a href="#checks-one-bit-or-a-linear-report">run the small numerical checks</a>.
-These are results about a particular order of operations.
+The preprint gives the three proofs, including the numerical
+witnesses for the short lengths. These results concern a
+particular order of operations.
 The unrestricted high-loss coefficient remains open.</p>
 <h3 id="damping-a-whole-segment-of-five-site-preparations">A whole segment of five-site preparations</h3>
 <p>In the <a href="#counted">one-count state</a> Bob can report on
@@ -21233,13 +21235,18 @@ reply, we obtain in nats</p>
 rows and arbitrarily long reports. It costs <strong>at least .18
 nats per rank</strong> against the best result when Bob stays
 silent. A specific poorly chosen early reply may still be
-worth improving. Keeping only a function of the syndrome
-can change the conclusion. Indeed, any deterministic
-partition is a function of the identity syndrome, and
-<a href="#threshold">one such bit beats silence</a>.</p>
-<p>There are two effects to compare. A syndrome shrinks the
-set of names compatible with the loss. Yet it helps Alice
-put the more likely survivor on a larger side. We count
+worth improving. Measuring the complete syndrome and
+then discarding part of its record still incurs this cost.
+Bob can instead measure a function directly, or compute
+the syndrome coherently, copy out the function and
+uncompute the syndrome before measuring the function.
+Every deterministic partition is a function of the
+identity syndrome. <a href="#threshold">One such bit beats silence</a>.</p>
+<p>There are two effects to compare. A syndrome can shrink
+the set of names compatible with the loss. Some rows may
+stay intact, as in Section 7 of the <a href="#preprint">preprint</a>.
+The syndrome can also help Alice put the more likely survivor
+on a larger side. We count
 the remaining names and bound how much help she can get.
 Both estimates use the same decomposition of the columns.</p>
 <h3 id="density-layers-of-columns">Layers of columns</h3>
@@ -21339,7 +21346,8 @@ Define the entropy deficits</p>
 <div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>k</mi><mo>/</mo><mi>d</mi><mo stretchy="false">)</mo><msub><mi>L</mi><mi>j</mi></msub><mo>&#x2264;</mo><msub><mi>D</mi><mrow><mi>j</mi><mo>&#x2212;</mo><mn>1</mn></mrow></msub><mo>&#x2212;</mo><msub><mi>D</mi><mi>j</mi></msub><mo>+</mo><msub><mi>r</mi><mi>j</mi></msub><msub><mi>&#x3B4;</mi><mi>k</mi></msub><mo>,</mo></math></div></div>
 <p>where</p>
 <div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>&#x3B4;</mi><mi>k</mi></msub><mo>=</mo><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><msup><mi>u</mi><mrow><mn>2</mn><mi>k</mi></mrow></msup><mo>+</mo><mn>2</mn><msup><mi>v</mi><mrow><mn>2</mn><mi>k</mi></mrow></msup><mo stretchy="false">)</mo><mspace width="1em"></mspace><mtext>except that</mtext><mspace width="1em"></mspace><msub><mi>&#x3B4;</mi><mn>2</mn></msub><mo>=</mo><mi>ln</mi><mo>&#x2061;</mo><mn>5</mn><mo>&#x2212;</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mi>ln</mi><mo>&#x2061;</mo><mn>2.</mn></math></div></div>
-<p>Draw K independently as above and let U be its complement
+<p>Draw K independently of the experiment as above. Its k bases
+are disjoint. Their choices may be dependent. Let U be its complement
 in the block. Summed marginal divergences on U are at most
 the joint one, whose mean is <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi><mo stretchy="false">(</mo><msub><mi>O</mi><mi>U</mi></msub><mo>;</mo><mi>T</mi><mo>&#x2223;</mo><mi>A</mi><mo>,</mo><msub><mi>W</mi><mi>j</mi></msub><mo stretchy="false">)</mo></math></span> by the
 original fair product. The later outputs are fixed.
@@ -21431,6 +21439,10 @@ series through degree 20 with geometric remainder.
 At <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>d</mi><mo>&#x2217;</mo></msub></math></span> the ordinary calculation gives only .1786.
 <a href="#line-price">The five-cycle calculation</a> supplies the
 missing improvement using the actual translated bit.
+It bounds the mean of the charged expression over outputs
+of the syndrome. The pointwise Gibbs bound itself remains
+unchanged. The two lower margins after this step are
+0.181085 and 0.180878 nats per rank.
 For fixed bit posteriors and choices of cut the charged
 expression is convex in d, since each <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>a</mi><mi>m</mi></msub></math></span> is a log of
 a sum of exponentials of affine functions. Hold these
@@ -21659,7 +21671,11 @@ by <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>tan
 for <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#x2212;</mo><msub><mi>&#x1D53C;</mi><mn>0</mn></msub><msub><mn>1</mn><mrow><msub><mi>A</mi><mi>j</mi></msub></mrow></msub><mi>F</mi><mi>ln</mi><mo>&#x2061;</mo><mi>F</mi></math></span> is</p>
 <div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo>&#x2212;</mo><msub><mi>&#x1D53C;</mi><mn>0</mn></msub><mo stretchy="false">[</mo><msub><mn>1</mn><mrow><msub><mi>A</mi><mi>j</mi></msub></mrow></msub><msub><mi>F</mi><mo>+</mo></msub><mi>ln</mi><mo>&#x2061;</mo><msub><mi>F</mi><mo>+</mo></msub><mo stretchy="false">]</mo><mo>+</mo><msub><mi>p</mi><mi>j</mi></msub><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo>&#x2212;</mo><mo stretchy="false">(</mo><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo stretchy="false">)</mo><msub><mi>&#x1D53C;</mi><mn>0</mn></msub><mrow><mo>[</mo><msub><mn>1</mn><mrow><msub><mi>A</mi><mi>j</mi></msub></mrow></msub><munder><mo>&#x220F;</mo><mi>i</mi></munder><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><msup><mi>t</mi><mn>2</mn></msup><msubsup><mi>V</mi><mi>i</mi><mn>2</mn></msubsup><mo>/</mo><mn>2</mn><mo stretchy="false">)</mo><mo>]</mo></mrow><mo>.</mo></math></div></div>
 <p>The last step is <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>1</mn><mo>&#x2212;</mo><mi>r</mi></msqrt><mo>&#x2264;</mo><mn>1</mn><mo>&#x2212;</mo><mi>r</mi><mo>/</mo><mn>2</mn></math></span>. In particular the
-two signs give only the indicated credit.</p>
+two signs give only the indicated credit. The saving is
+an average. For example, take every pair to be 01.
+Then both likelihoods are one, even on orientations with
+sum 26,000 in each group. The thirteen scores of 52 meet
+the threshold, with no saving from mixing on that history.</p>
 <p><strong>Normalizer and high power.</strong> With <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mrow><mn>80</mn></mrow></msub></math></span> the exponential
 series through degree 80, integration of
 <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>&#x2212;</mo><mo stretchy="false">(</mo><mi>ln</mi><mo>&#x2061;</mo><msub><mi>P</mi><mrow><mn>80</mn></mrow></msub><msup><mo stretchy="false">)</mo><mo>&#x2032;</mo></msup><mo>=</mo><msup><mi>y</mi><mrow><mn>80</mn></mrow></msup><mo>/</mo><mo stretchy="false">(</mo><mn>80</mn><mo>!</mo><msub><mi>P</mi><mrow><mn>80</mn></mrow></msub><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></math></span> from zero gives
@@ -22611,7 +22627,16 @@ above. The exact checks allow some of the actual masses to vanish.</p>
 <div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>a</mi><mi>i</mi></msub><mo>=</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>&#x2212;</mo><mn>1</mn><mo>&#x2212;</mo><mi>i</mi></mrow></msup><msup><mn>3</mn><mi>i</mi></msup><mo>/</mo><mi>D</mi><mo>,</mo><mspace width="2em"></mspace><msub><mi>m</mi><mi>i</mi></msub><mo>=</mo><mrow><mrow><mo minsize="2.047em" maxsize="2.047em">(</mo></mrow><mfrac linethickness="0"><mrow><mi>n</mi><mo>&#x2212;</mo><mn>1</mn></mrow><mi>i</mi></mfrac><mrow><mo minsize="2.047em" maxsize="2.047em">)</mo></mrow></mrow><mo>.</mo></math></div></div>
 <p>The total subtraction in (2) per distinguished name is at most</p>
 <div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>n</mi></mrow></msup><munder><mo>&#x2211;</mo><mi>i</mi></munder><msub><mi>m</mi><mi>i</mi></msub><mrow><mo>(</mo><mo stretchy="false">[</mo><mi>F</mi><mo stretchy="false">(</mo><mn>1</mn><mo>,</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><mi>w</mi><mo stretchy="false">)</mo><mo>&#x2212;</mo><mn>1</mn><msub><mo stretchy="false">]</mo><mo>+</mo></msub><mo>+</mo><mo stretchy="false">[</mo><mi>F</mi><mo stretchy="false">(</mo><mi>p</mi><mo>,</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><mi>w</mi><mo stretchy="false">)</mo><mo>+</mo><mi>F</mi><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>p</mi><mo>,</mo><mo stretchy="false">(</mo><mi>b</mi><mo>&#x2212;</mo><mn>1</mn><mo stretchy="false">)</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo><mo>&#x2212;</mo><mn>1</mn><msub><mo stretchy="false">]</mo><mo>+</mo></msub><mo>)</mo></mrow><mo>.</mo></math></div><span class="tag">(3)</span></div>
-<p>Crucially, <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math></span> is the probability of this endpoint under the hypothetical pair law given the reply. It is the <strong>same for every i and every choice of the other sides</strong>. At fixed pairs each orientation is equiprobable, irrespective of correlations. Group all other names on that side together. This proves (3) even at <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn></math></span>.</p>
+<p>For a distinguished name z at the exceptional position,
+p is the mass of pairs containing z under the hypothetical
+pair law of the opposite reply. This is the probability of
+seeing z <strong>conditional on the side of size b</strong>. Before
+specifying that side the probability is <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>/</mo><mn>2</mn></math></span>. It is
+essential that p is the same for every i and every choice
+of the other sides. At fixed pairs each orientation is
+equiprobable, irrespective of correlations. Group all
+other names on that side together. This proves (3) even
+at <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn></math></span>.</p>
 <p>For each i the second bracket before the positive part is concave in p. Indeed F is linear up to <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>w</mi><mi>&#x3B1;</mi></math></span>, has matching first derivatives there and has second derivative of sign <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>w</mi><mi>&#x3B1;</mi><mo>&#x2212;</mo><mn>2</mn><mi>p</mi></math></span> above it. It increases weakly with <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B1;</mi></math></span>. Thus the active indices form a tail. For each possible tail, sum the tangent lines at the corresponding trial p in <a href="#listing-one_bitpy" title="Repository file checks/one_bit.py">the checker</a>, then maximize that affine function at zero and one. Include the empty tail. The tangent at p on the exponential part evaluated at y has nonnegative multiplier <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mo stretchy="false">(</mo><mi>y</mi><mo>&#x2212;</mo><mi>p</mi><mo stretchy="false">)</mo><mi>w</mi><mi>&#x3B1;</mi><mo>/</mo><msup><mi>p</mi><mn>2</mn></msup></math></span>. An upper exponential bound therefore suffices. Use degree 12 and twice the first omitted term on the unit interval. The following are lower bounds on the paired deficit <strong>per flag</strong> in billionths of a nat, using the two distinguished names at size four.</p>
 <div class="scroll table" tabindex="0"><table>
 <thead>
@@ -22641,7 +22666,11 @@ above. The exact checks allow some of the actual masses to vanish.</p>
 </table></div>
 <p>All exceed 800,000. The required gap is below 781,000 in the same units.</p>
 <h3 id="mask-prices-reading-the-certificate">Reading the certificate</h3>
-<p>In <a href="#listing-one_bitpy" title="Repository file checks/one_bit.py">the checker</a> run the default entry.
+<p>Appendices B and C of the <a href="#preprint">revised paper</a>
+include the enumeration, all twelve lists of extra selections,
+the two price arrays with their points, and the six rows of
+trial points for the isolated sites. In <a href="#listing-one_bitpy" title="Repository file checks/one_bit.py">the checker</a>
+run the default entry.
 The eight columns at lengths 3 through 25 are the length,
 the number of pairs of counts of singleton cuts, the number
 settled using just those counts, the number of joint patterns
@@ -23310,9 +23339,18 @@ or fixed survival probability for the optimum physical channel.</p>
 <h3 id="fixed-maps-size-of-a-separation">Size of a separation</h3>
 <p>For <a href="#bank-bit">the binary construction</a>, <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn></math></span>,
 <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>J</mi><mo>&lt;</mo><mn>.0041</mn></math></span>, <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>K</mi><mo>&#x2264;</mo><mi>n</mi><mi>ln</mi><mo>&#x2061;</mo><mn>10</mn></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi><mo>&gt;</mo><mi>n</mi><mi>ln</mi><mo>&#x2061;</mo><mn>6</mn><mo>/</mo><mn>2</mn><mo>+</mo><mn>.00006771</mn></math></span>.
-At <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><msup><mn>10</mn><mn>6</mn></msup></math></span> the elementary bound retains a gain above
+The bound on K includes the extra sign. At each two-flag
+group there are nine neutral cut tuples and at most 36
+split tuples. Even counting two signs, there are at most
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>&#x22C5;</mo><msup><mn>45</mn><mrow><mi>n</mi><mo>/</mo><mn>2</mn></mrow></msup><mo>&#x2264;</mo><msup><mn>10</mn><mi>n</mi></msup></math></span> replies. The bound on J uses the
+mean conditional divergence of the bit. The divergence
+of its marginal contributes separately to the gain.</p>
+<p>At <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><msup><mn>10</mn><mn>6</mn></msup></math></span> the elementary bound retains a gain above
 <strong>26 nats</strong> over omission in the entire bank. At <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><msup><mn>10</mn><mn>8</mn></msup></math></span>
 it retains over 99 percent of that stated lower gain per flag.
+The <a href="#preprint">preprint</a>, Proposition 2, instead
+uses the Li and El Gamal penalty. Its guarantee at a million
+repetitions is over 22 nats on the same input.
 <a href="#listing-fixed_mapspy" title="Repository file checks/fixed_maps.py">The small check</a> includes the two literature
 bounds and an example with correlated pairs, zeros in the
 first kernel, unused replies and both stages coupled through
@@ -38449,21 +38487,35 @@ can order the masks or attain their rate remains open.</p>
 <footer><a href="#adaptive">← Previous</a><a href="#preprint">Next →</a></footer></article>
 <article id="preprint"><header><span>· &nbsp; The preprint and its numerical supplement</span><a href="#contents">Contents ↑</a></header>
 <h2 id="preprint-one-nonlinear-bit-versus-complete-linear-reports-in-entanglement-distillation">One nonlinear bit versus complete linear reports in entanglement distillation</h2>
-<p><strong>Preprint 1.0 · 16 December 2026 · Pending outside review and submission</strong></p>
-<p><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the 21-page paper</a> · <a href="#paper-files" title="Repository file paper/one-bit.typ">Editable Typst source and bibliography</a> · <a href="#questions">Repository overview</a></p>
-<p>Bob sees a word of surviving excitations. Which part of that
-word should he actually measure? One nonlinear decision can
-leave more entanglement than the best strategy that omits the
-report. Every complete linear answer falls short of that same
-global ceiling when its rank is positive. Even the best binary
-answer in this ordered experiment cannot beat three rails to
-first order at high loss.</p>
-<p>The advantage over silence is a mathematical distinction at
-very large bank sizes. The result does not settle unrestricted
-channel capacity. Chris Hadad directed the project. Codex
-developed the mathematics, computation, writing and internal
-review. See the <a href="#contributions">contributions</a> and
-<a href="#provenance-one-bit-at-every-length">version record</a>.</p>
+<p><strong>Chris Hadad · Preprint 1.1 · 16 December 2026 · Pending outside review and submission</strong></p>
+<p><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the 28-page paper</a> · <a href="#paper-files" title="Repository file paper/one-bit.typ">Editable Typst source and bibliography</a> · <a href="#questions">Repository overview</a></p>
+<p>Which part of a survivor word should the receiver measure?
+We keep five-site amplitude-damping blocks in which one of
+two excitations survives. The receiver makes a diagonal
+measurement of the word of surviving sites. The sender
+replies with a cut separating the endpoints of each
+occupied pair. Each outcome preserves coherence among
+the alternatives it retains.</p>
+<p>Measuring one nonlinear bit can preserve more entanglement
+than the best early choice of cuts. Measuring a complete
+linear syndrome of positive rank always falls short of
+that benchmark. Even the best binary report in this order
+cannot improve the leading coefficient of triple-rail
+encoding at high loss. The unrestricted two-way capacity
+of the channel remains open.</p>
+<p>Theorem 2 certifies a gain above <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1.08</mn><mo>&#x22C5;</mo><msup><mn>10</mn><mrow><mo>&#x2212;</mo><mn>13</mn></mrow></msup></math></span>
+nats <strong>in total</strong> on 93.6 billion saved blocks. Table 4
+gives gains <strong>per block</strong> in ebits for other protocols.
+The reported block lengths suffice for the proofs. The
+paper makes no claim of practical feasibility.</p>
+<p>Chris Hadad directed this work. OpenAI Codex developed
+the mathematical arguments and protocols, wrote the
+verification software and drafted the manuscript.
+The first-page disclosure and the contribution statement
+after Section 7 describe the extensive AI use and the
+limits of the internal checks. We make no claim of independent
+human verification. See the <a href="#contributions-the-preprint-and-the-one-bit-limit">AI use record</a>
+and the <a href="#provenance-preprint-revision">revision history</a>.</p>
 <h3 id="preprint-reproduce-the-paper">Reproduce the paper</h3>
 <p>In a checkout of this revision run the following from the root.
 Use Python 3.10 or later with assertions enabled. The nine
@@ -38486,19 +38538,19 @@ loads the PDF or needs the typesetter.</p>
 </thead>
 <tbody>
 <tr>
-<td>Sections 1–2</td>
+<td>Proposition 1 and Section 2.3</td>
 <td><a href="#counted">The physical state and the credit for each count</a>. Check that announcing a side leaves the alternatives within the box coherent.</td>
 </tr>
 <tr>
-<td>Theorem 1</td>
+<td>Theorem 1 in Section 3</td>
 <td><a href="#density">Counting compatible names</a> with <a href="#listing-densitypy" title="Repository file checks/density.py">density.py</a>. <a href="#line-price">The five-cycle correction</a> with <a href="#listing-line_pricepy" title="Repository file checks/line_price.py">line_price.py</a> checks 1,024 choices at each of two prices.</td>
 </tr>
 <tr>
-<td>Theorem 2</td>
+<td>Theorem 2 in Section 4 and Appendix A</td>
 <td><a href="#threshold">The specified measurement</a> with <a href="#listing-thresholdpy" title="Repository file checks/threshold.py">threshold.py</a>. The paper option prints the six diagnostic groups from the 181 retained score bins. It uses lower grid entries, conditional frequencies from a twelve-group convolution, and the contributions to the lower estimate divided by the lower yes probability. Only the directed final calculation decides the sign.</td>
 </tr>
 <tr>
-<td>Section 12</td>
+<td>Section 6.1</td>
 <td><a href="#sign-words">Sign words</a> with <a href="#listing-sign_wordspy" title="Repository file checks/sign_words.py">sign_words.py</a>. <a href="#quartic">Positive quartic odds</a> and <a href="#quartic-check">error bounds</a> with <a href="#listing-quarticpy" title="Repository file checks/quartic.py">quartic.py</a>.</td>
 </tr>
 <tr>
@@ -38506,18 +38558,21 @@ loads the PDF or needs the typesetter.</p>
 <td><a href="#bank-bit">Four million flags</a> with <a href="#listing-bank_stepspy" title="Repository file checks/bank_steps.py">bank_steps.py</a> and <a href="#listing-bank_cyclepy" title="Repository file checks/bank_cycle.py">bank_cycle.py</a>. The stronger lower bound needs the report divergence in the second check.</td>
 </tr>
 <tr>
-<td>Section 13</td>
+<td>Proposition 2 in Section 6.2</td>
 <td><a href="#fixed-maps">Fixing the decisions</a> with <a href="#listing-fixed_mapspy" title="Repository file checks/fixed_maps.py">fixed_maps.py</a>. The output alphabet can change on repetition.</td>
 </tr>
 <tr>
-<td>Theorem 3 and Appendix A</td>
+<td>Theorem 3 in Section 5 and Appendices B and C</td>
 <td><a href="#one-bit">All lengths</a> and <a href="#mask-prices">the small-length certificate</a> with <a href="#listing-one_bitpy" title="Repository file checks/one_bit.py">one_bit.py</a>. The arithmetic covers both cut shapes. The proof connects it to all priors and likelihoods.</td>
 </tr>
 </tbody>
 </table></div>
-<p>For a quick entry to the linear argument, or to repeat the
-group diagnostic and a deliberately wrong sign, run</p>
-<pre><code class="language-sh">python3 -BS checks/line_price.py
+<p>The earlier three-flag <a href="#gain">stochastic experiment</a>
+in Section 6.1 is separate from the nine programs. The four
+commands below check it, the junction calculation, the six
+score ranges in Table 3 and the wrong-sign control, respectively.</p>
+<pre><code class="language-sh">python3 -BS checks/gain.py
+python3 -BS checks/line_price.py
 python3 -BS checks/threshold.py --groups
 python3 -BS checks/quartic.py --controls
 </code></pre>
@@ -38544,9 +38599,17 @@ cmp paper/one-bit.pdf rebuilt.pdf
 A byte comparison passed with the pinned package on Apple
 silicon. A different engine version or platform may produce
 a different PDF. Inspect the actual formulas before using
-a rebuilt copy. Links to the earlier proofs in the paper
-are fixed to their original public revision. Use the relative
-paths above for the matching supplement.</p>
+a rebuilt copy. The links in the manuscript
+point to the <a href="https://github.com/chris-hadad/two-way-quantum-communication/tree/ece89a9e13a7723e894751e055435576eceefa2d">frozen computational supplement</a>.
+All nine programs and the driver are unchanged. The relative
+links above include the revised proof explanations.</p>
+<h3 id="preprint-cite-a-specific-version">Cite a specific version</h3>
+<p>Chris Hadad, <em>One nonlinear bit versus complete linear reports
+in entanglement distillation</em>, preprint, version 1.1,
+16 December 2026. Include the repository and the full Git
+revision when referring to a proof or check. The <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf">original
+21-page version</a> uses different
+section and equation numbers.</p>
 <p>Report any error with the revision, equation, failing input
 or command. The repository keeps older editions in its history.</p>
 <footer><a href="#packing">← Previous</a><a href="#checks">Next →</a></footer></article>
@@ -38597,12 +38660,22 @@ the six earlier calculations below and three additions.</p>
 </tr>
 </tbody>
 </table></div>
-<p>For the six groups in Section 8 of the paper use the
+<p>For the six score ranges in Table 3 of preprint 1.1 use the
 <code>--groups</code> option of <a href="#listing-thresholdpy" title="Repository file checks/threshold.py">threshold.py</a>. The full
 181-bin calculation checks the sign independently of that
 rounded display. The <a href="#preprint-rebuild-the-pdf">paper guide</a>
 also gives the separate typesetting command. The general
-repository replay includes all nine numerical arguments.</p>
+repository replay includes all nine numerical arguments.
+Appendix A details the group calculation. Appendices B and C
+give the short-length enumeration and all the integer tables
+used by <a href="#listing-one_bitpy" title="Repository file checks/one_bit.py">one_bit.py</a>. For the earlier three-flag
+example in Section 6.1, run <code>python3 -BS checks/gain.py</code>
+separately or use the general replay.</p>
+<p>The three main theorem certificates use integer and rational
+bounds. The sign-word calculation uses outward decimal
+intervals at 55 digits. The sample entropy identities for
+fixed tables use floating point, while the bounds on the
+cost of repetition use rational enclosures.</p>
 <h3 id="checks-one-bit-or-a-linear-report">One bit or a linear report</h3>
 <p>All six checks use standard-library Python with assertions.
 For a fast way into the proof, start with the central
@@ -39894,6 +39967,22 @@ concerns a complete linear answer on a different resource,
 allowing an arbitrary later separating reply. It gives no
 general stabilizer converse.</li>
 </ul>
+<p>For <a href="#counted">the reported state</a>, we apply
+<a href="https://arxiv.org/abs/quant-ph/9511030v1">pure-state concentration</a>
+to the rows after learning the loss. The ensemble upper bound
+is also a special case of <a href="https://arxiv.org/pdf/1701.03081v4#page=21">Leditzky, Datta and Smith, v4,
+Theorem 3.7</a>.
+The <a href="#preprint">revised paper</a> gives the finite overlap
+bound directly by <a href="https://link.springer.com/article/10.1007/BF01609396">data processing</a>.
+The additional point here is that the laboratories can identify
+the row by local operations using the announced cuts.</p>
+<p>The orientation statistic in the <a href="#one-bit-lengths-26-through-109">long-length bound</a>
+has a classical interpretation. Take the fair orientation word
+as input and the pair word together with the report as output.
+The logarithm of M is the maximal leakage of that channel by
+<a href="https://arxiv.org/pdf/1807.07878v1#page=7">Issa, Wagner and Kamath, v1, Theorem 1</a>.
+The auxiliary output includes the pair word only in this
+classical comparison. The actual receiver has no such record.</p>
 <p>The <a href="#one-bit">all-length proof</a> and
 <a href="#sign-words">experiments with sign words</a>
 use the joint probabilities of allowed histories. Holding
@@ -40853,9 +40942,22 @@ external human validation or formal verification.</p>
 its initial home. He retains the decisions about outside
 review and submission. Codex developed the mathematics,
 verification software, exposition and typesetting. The
-paper gives a project credit and a statement of human
-direction. No human proof certification is claimed.</p>
-<p>The new scientific work used GPT-6.3 Astra. A fresh
+first edition used the project credit on the title page.</p>
+<p><strong>Version 1.1.</strong> Chris Hadad is the named author. He chose the
+scientific problem, directed the work, set the verification
+and disclosure standards, commissioned the manuscript and
+approved the original posting. The byline conveys no claim
+that he independently derived or verified the proofs.</p>
+<p>OpenAI Codex, primarily GPT-6.3 Astra, developed the protocols
+and arguments, found and tested the numerical witnesses,
+investigated earlier literature, wrote the verification
+programs and prepared the manuscript and its revision.
+Separate AI contexts read the original arguments and the
+revised manuscript. They had access to proposed solutions.
+These internal readings are subject to common errors.
+The revised paper discloses AI use on page one and gives
+the contribution statement after Section 7.</p>
+<p>The all-length result and related constructions used GPT-6.3 Astra. A fresh
 investigator received the physical rules and target,
 without earlier solutions, and preserved an argument
 before comparison. It showed how to charge support at
@@ -42090,7 +42192,7 @@ listings. Use a checkout for data and execution.
 <a href="#contributions-linear-reports-one-bit-and-balanced-designs">Who contributed and what was shared</a>.</p>
 <h3 id="provenance-one-bit-at-every-length">One bit at every length</h3>
 <p><strong>16 December 2026 UTC, fifteenth damping edition.</strong>
-This revision presents the <a href="#preprint">first preprint</a>
+This revision presented the <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf">first preprint</a>
 on one nonlinear bit and complete linear reports. Its first
 two theorems bring together the all-rank bound and explicit
 thirteen-group measurement in the <a href="https://github.com/chris-hadad/two-way-quantum-communication/tree/99bde6db229c920232fedcf9b4529bd874c485a5">previous edition</a>.
@@ -42105,8 +42207,8 @@ loss in the ordered five-site experiment.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="#paper-files" title="Repository file paper/one-bit.pdf">Paper</a></td>
-<td><a href="#paper-files" title="Repository file paper/one-bit.typ">Editable source</a>, <a href="#preprint">proof guide</a> and <a href="#listing-replaypy" title="Repository file checks/replay.py">focused replay</a>. The deterministic threshold has its own finite target. The group table illustrates the score.</td>
+<td><a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf">Paper 1.0</a></td>
+<td><a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.typ">Editable source</a>, <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/README.md">proof guide</a> and <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/checks/replay.py">focused replay</a>. The deterministic threshold has its own finite target. The group table illustrates the score.</td>
 </tr>
 <tr>
 <td><a href="#one-bit">The one-bit limit</a></td>
@@ -42162,10 +42264,47 @@ state the condition explicitly.</p>
 <p>See the <a href="#references-measurements-and-coherence">related measurements</a>
 and the <a href="#contributions-the-preprint-and-the-one-bit-limit">contribution record</a>.
 This version is pending outside review and submission.</p>
+<h3 id="provenance-preprint-revision">Preprint revision</h3>
+<p><strong>16 December 2026 UTC · Version 1.1 of the preprint.</strong>
+<a href="#paper-files" title="Repository file paper/one-bit.pdf">The revised paper</a> has a conventional
+byline, a front-page disclosure of extensive AI work and a
+separate <a href="#contributions-the-preprint-and-the-one-bit-limit">author contribution statement</a>.
+It separates the physical model, main theorems, related
+results and numerical appendices. The three theorem bounds
+and the programs in the <a href="https://github.com/chris-hadad/two-way-quantum-communication/tree/ece89a9e13a7723e894751e055435576eceefa2d">computational supplement</a>
+are unchanged.</p>
+<ul>
+<li>For <a href="#density">the rank charge</a>, the five-cycle
+argument controls an average over the actual syndrome
+outputs. The unrestricted pointwise estimate at the
+junction would give less than the claimed margin.
+Section 7 shows how a syndrome can leave a particular
+row intact. The loss bound concerns the mean yield.</li>
+<li>In <a href="#threshold">the binary projection</a>, overlap
+of the signs prevents crediting a full log two on every
+selected word. Section 4.4 gives a counterexample to
+that reading. The calculation already charged the overlap.
+Only the initial receiver report is binary. The protocol
+also announces the preparation, cuts, sides and losses.</li>
+<li><a href="#mask-prices">The paired bounds</a> use a conditional
+endpoint probability shared across choices of the other
+sides. Appendices B and C give the counting rules,
+all extra masks, prices and tangent points. The paper
+also distinguishes the total gain from gains per flag.</li>
+<li>The <a href="#references-measurements-and-coherence">literature guide</a>
+distinguishes the known distillation upper bound from
+local recovery of the loss label and identifies a
+classical interpretation of the orientation statistic.</li>
+</ul>
+<p>The <a href="#preprint">reproduction guide</a> maps the new numbering
+to the checks. This revision remains a preprint pending
+outside review and submission.</p>
 <h3 id="provenance-citing-and-correcting-a-revision">Citing and correcting a revision</h3>
 <p>Identify this work as <em>Two-way quantum communication from one
 optimized probe</em>, research repository directed by Chris Hadad,
-16 December 2026 UTC, fifteenth damping edition. Include the repository name
+16 December 2026 UTC, fifteenth damping edition with preprint 1.1.
+For the paper use its <a href="#preprint-cite-a-specific-version">own citation</a>.
+Include the repository name
 <code>chris-hadad/two-way-quantum-communication</code>, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 <code>git rev-parse HEAD</code> in the checkout, or use GitHub's permanent
@@ -42187,11 +42326,16 @@ Remove private information before sharing logs.</p>
 <p><strong><a href="#guide">Read the proof</a></strong>   ·   <strong><a href="#checks">Run a check</a></strong>   ·   <strong><a href="#questions-where-to-challenge-the-argument">Challenge the argument</a></strong></p>
 <h3 id="questions-new-preprint">New preprint</h3>
 <p><strong><a href="#paper-files" title="Repository file paper/one-bit.pdf">One nonlinear bit versus complete linear reports in entanglement distillation</a></strong></p>
-<p><a href="#paper-files" title="Repository file paper/one-bit.typ">Source and bibliography</a> · <a href="#preprint">Reproduce the nine checks</a> · <a href="#provenance-one-bit-at-every-length">What changed</a></p>
-<p>Version 1.0 is a preprint pending outside review and submission.
-It asks which part of a word the receiver should actually
-measure. Measuring the whole word and then erasing the extra
-information can destroy the gain.</p>
+<p><a href="#paper-files" title="Repository file paper/one-bit.typ">Source and bibliography</a> · <a href="#preprint">Reproduce the nine checks</a> · <a href="#provenance-preprint-revision">What changed</a></p>
+<p><strong>Chris Hadad · Revised version 1.1 · 16 December 2026.</strong> Pending outside
+review and submission. Codex developed the proofs, verification
+software and manuscript under the author's direction. The
+<a href="#contributions-the-preprint-and-the-one-bit-limit">contribution statement</a>
+explains the extent of AI use and the limits of the checks.</p>
+<p>Which part of a word should the receiver actually measure?
+Measuring the whole word and then erasing the extra information
+can destroy the gain. The revised paper gives the numerical
+witnesses and spells out each step of the comparison.</p>
 <h3 id="questions-can-a-single-bit-beat-silence">Can a single bit beat silence?</h3>
 <p>Save the five-site blocks where one of two excitations reaches
 Bob. He reports a property of the <strong>whole survivor word</strong>.

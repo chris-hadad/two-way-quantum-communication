@@ -122,9 +122,19 @@ or fixed survival probability for the optimum physical channel.
 
 For [the binary construction](bank-bit.md), $`n=4\,000\,000`$,
 $`J<.0041`$, $`K\le n\ln 10`$ and $`Y>n\ln6/2+.00006771`$.
+The bound on K includes the extra sign. At each two-flag
+group there are nine neutral cut tuples and at most 36
+split tuples. Even counting two signs, there are at most
+$`2\cdot45^{n/2}\le10^n`$ replies. The bound on J uses the
+mean conditional divergence of the bit. The divergence
+of its marginal contributes separately to the gain.
+
 At $`k=10^6`$ the elementary bound retains a gain above
 **26 nats** over omission in the entire bank. At $`k=10^8`$
 it retains over 99 percent of that stated lower gain per flag.
+The [preprint](../paper/README.md), Proposition 2, instead
+uses the Li and El Gamal penalty. Its guarantee at a million
+repetitions is over 22 nats on the same input.
 [The small check](../checks/fixed_maps.py) includes the two literature
 bounds and an example with correlated pairs, zeros in the
 first kernel, unused replies and both stages coupled through

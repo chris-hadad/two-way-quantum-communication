@@ -17,14 +17,19 @@ This includes correlated inputs, zero weights, redundant
 rows and arbitrarily long reports. It costs **at least .18
 nats per rank** against the best result when Bob stays
 silent. A specific poorly chosen early reply may still be
-worth improving. Keeping only a function of the syndrome
-can change the conclusion. Indeed, any deterministic
-partition is a function of the identity syndrome, and
-[one such bit beats silence](threshold.md).
+worth improving. Measuring the complete syndrome and
+then discarding part of its record still incurs this cost.
+Bob can instead measure a function directly, or compute
+the syndrome coherently, copy out the function and
+uncompute the syndrome before measuring the function.
+Every deterministic partition is a function of the
+identity syndrome. [One such bit beats silence](threshold.md).
 
-There are two effects to compare. A syndrome shrinks the
-set of names compatible with the loss. Yet it helps Alice
-put the more likely survivor on a larger side. We count
+There are two effects to compare. A syndrome can shrink
+the set of names compatible with the loss. Some rows may
+stay intact, as in Section 7 of the [preprint](../paper/README.md).
+The syndrome can also help Alice put the more likely survivor
+on a larger side. We count
 the remaining names and bound how much help she can get.
 Both estimates use the same decomposition of the columns.
 
@@ -159,7 +164,8 @@ where
  \delta_2=\ln 5-\frac32\ln 2.
 ```
 
-Draw K independently as above and let U be its complement
+Draw K independently of the experiment as above. Its k bases
+are disjoint. Their choices may be dependent. Let U be its complement
 in the block. Summed marginal divergences on U are at most
 the joint one, whose mean is $`I(O_U;T\mid A,W_j)`$ by the
 original fair product. The later outputs are fixed.
@@ -247,6 +253,10 @@ series through degree 20 with geometric remainder.
 At $`d_*`$ the ordinary calculation gives only .1786.
 [The five-cycle calculation](line-price.md) supplies the
 missing improvement using the actual translated bit.
+It bounds the mean of the charged expression over outputs
+of the syndrome. The pointwise Gibbs bound itself remains
+unchanged. The two lower margins after this step are
+0.181085 and 0.180878 nats per rank.
 For fixed bit posteriors and choices of cut the charged
 expression is convex in d, since each $`a_m`$ is a log of
 a sum of exponentials of affine functions. Hold these

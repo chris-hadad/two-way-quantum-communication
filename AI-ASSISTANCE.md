@@ -477,10 +477,25 @@ Chris Hadad commissioned the first version of the
 its initial home. He retains the decisions about outside
 review and submission. Codex developed the mathematics,
 verification software, exposition and typesetting. The
-paper gives a project credit and a statement of human
-direction. No human proof certification is claimed.
+first edition used the project credit on the title page.
 
-The new scientific work used GPT-6.3 Astra. A fresh
+**Version 1.1.** Chris Hadad is the named author. He chose the
+scientific problem, directed the work, set the verification
+and disclosure standards, commissioned the manuscript and
+approved the original posting. The byline conveys no claim
+that he independently derived or verified the proofs.
+
+OpenAI Codex, primarily GPT-6.3 Astra, developed the protocols
+and arguments, found and tested the numerical witnesses,
+investigated earlier literature, wrote the verification
+programs and prepared the manuscript and its revision.
+Separate AI contexts read the original arguments and the
+revised manuscript. They had access to proposed solutions.
+These internal readings are subject to common errors.
+The revised paper discloses AI use on page one and gives
+the contribution statement after Section 7.
+
+The all-length result and related constructions used GPT-6.3 Astra. A fresh
 investigator received the physical rules and target,
 without earlier solutions, and preserved an argument
 before comparison. It showed how to charge support at

@@ -229,7 +229,16 @@ The total subtraction in (2) per distinguished name is at most
  \right). \quad\text{(3)}
 ```
 
-Crucially, $`p`$ is the probability of this endpoint under the hypothetical pair law given the reply. It is the **same for every i and every choice of the other sides**. At fixed pairs each orientation is equiprobable, irrespective of correlations. Group all other names on that side together. This proves (3) even at $`p=0,1`$.
+For a distinguished name z at the exceptional position,
+p is the mass of pairs containing z under the hypothetical
+pair law of the opposite reply. This is the probability of
+seeing z **conditional on the side of size b**. Before
+specifying that side the probability is $`p/2`$. It is
+essential that p is the same for every i and every choice
+of the other sides. At fixed pairs each orientation is
+equiprobable, irrespective of correlations. Group all
+other names on that side together. This proves (3) even
+at $`p=0,1`$.
 
 For each i the second bracket before the positive part is concave in p. Indeed F is linear up to $`w\alpha`$, has matching first derivatives there and has second derivative of sign $`w\alpha-2p`$ above it. It increases weakly with $`\alpha`$. Thus the active indices form a tail. For each possible tail, sum the tangent lines at the corresponding trial p in [the checker](../checks/one_bit.py), then maximize that affine function at zero and one. Include the empty tail. The tangent at p on the exponential part evaluated at y has nonnegative multiplier $`1+(y-p)w\alpha/p^2`$. An upper exponential bound therefore suffices. Use degree 12 and twice the first omitted term on the unit interval. The following are lower bounds on the paired deficit **per flag** in billionths of a nat, using the two distinguished names at size four.
 
@@ -243,7 +252,11 @@ All exceed 800,000. The required gap is below 781,000 in the same units.
 
 ## Reading the certificate
 
-In [the checker](../checks/one_bit.py) run the default entry.
+Appendices B and C of the [revised paper](../paper/README.md)
+include the enumeration, all twelve lists of extra selections,
+the two price arrays with their points, and the six rows of
+trial points for the isolated sites. In [the checker](../checks/one_bit.py)
+run the default entry.
 The eight columns at lengths 3 through 25 are the length,
 the number of pairs of counts of singleton cuts, the number
 settled using just those counts, the number of joint patterns

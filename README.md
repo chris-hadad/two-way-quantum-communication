@@ -12,12 +12,18 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
-[Source and bibliography](paper/one-bit.typ) · [Reproduce the nine checks](paper/README.md) · [What changed](PROVENANCE.md#one-bit-at-every-length)
+[Source and bibliography](paper/one-bit.typ) · [Reproduce the nine checks](paper/README.md) · [What changed](PROVENANCE.md#preprint-revision)
 
-Version 1.0 is a preprint pending outside review and submission.
-It asks which part of a word the receiver should actually
-measure. Measuring the whole word and then erasing the extra
-information can destroy the gain.
+**Chris Hadad · Revised version 1.1 · 16 December 2026.** Pending outside
+review and submission. Codex developed the proofs, verification
+software and manuscript under the author's direction. The
+[contribution statement](AI-ASSISTANCE.md#the-preprint-and-the-one-bit-limit)
+explains the extent of AI use and the limits of the checks.
+
+Which part of a word should the receiver actually measure?
+Measuring the whole word and then erasing the extra information
+can destroy the gain. The revised paper gives the numerical
+witnesses and spells out each step of the comparison.
 
 ## Can a single bit beat silence?
 

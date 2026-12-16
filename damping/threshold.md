@@ -206,7 +206,11 @@ for $`-𝔼_0 1_{A_j}F\ln F`$ is
 ```
 
 The last step is $`\sqrt{1-r}\le1-r/2`$. In particular the
-two signs give only the indicated credit.
+two signs give only the indicated credit. The saving is
+an average. For example, take every pair to be 01.
+Then both likelihoods are one, even on orientations with
+sum 26,000 in each group. The thirteen scores of 52 meet
+the threshold, with no saving from mixing on that history.
 
 **Normalizer and high power.** With $`P_{80}`$ the exponential
 series through degree 80, integration of

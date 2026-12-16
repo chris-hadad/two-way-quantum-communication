@@ -1259,7 +1259,7 @@ listings. Use a checkout for data and execution.
 ## One bit at every length
 
 **16 December 2026 UTC, fifteenth damping edition.**
-This revision presents the [first preprint](paper/README.md)
+This revision presented the [first preprint](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf)
 on one nonlinear bit and complete linear reports. Its first
 two theorems bring together the all-rank bound and explicit
 thirteen-group measurement in the [previous edition](https://github.com/chris-hadad/two-way-quantum-communication/tree/99bde6db229c920232fedcf9b4529bd874c485a5).
@@ -1268,7 +1268,7 @@ loss in the ordered five-site experiment.
 
 | What changed | Evidence and limits |
 | --- | --- |
-| [Paper](paper/one-bit.pdf) | [Editable source](paper/one-bit.typ), [proof guide](paper/README.md) and [focused replay](checks/replay.py). The deterministic threshold has its own finite target. The group table illustrates the score. |
+| [Paper 1.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf) | [Editable source](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.typ), [proof guide](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/README.md) and [focused replay](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/checks/replay.py). The deterministic threshold has its own finite target. The group table illustrates the score. |
 | [The one-bit limit](damping/one-bit.md) | The proof keeps a common preparation and the same likelihood on both partitions. [Several short lengths](damping/mask-prices.md) require a shared endpoint marginal. [The checker](checks/one_bit.py) uses integers and fractions. Fixed positive survival is a separate comparison. |
 | [Shorter deterministic decisions](damping/sign-words.md) | [The checker](checks/sign_words.py) charges competing signed sums and the full complementary branch. The shorter choice uses almost a million saved blocks and a very large list. The other has a larger guaranteed gain per flag. |
 | [Two noisy decisions](damping/quartic.md) | [Error bounds](damping/quartic-check.md) and [new checker](checks/quartic.py), using [earlier cyclic arithmetic](checks/bank_cycle.py). The comparison is between certified lower gains. The intervals for the true yields overlap. |
@@ -1319,11 +1319,50 @@ See the [related measurements](REFERENCES.md#measurements-and-coherence)
 and the [contribution record](AI-ASSISTANCE.md#the-preprint-and-the-one-bit-limit).
 This version is pending outside review and submission.
 
+## Preprint revision
+
+**16 December 2026 UTC · Version 1.1 of the preprint.**
+[The revised paper](paper/one-bit.pdf) has a conventional
+byline, a front-page disclosure of extensive AI work and a
+separate [author contribution statement](AI-ASSISTANCE.md#the-preprint-and-the-one-bit-limit).
+It separates the physical model, main theorems, related
+results and numerical appendices. The three theorem bounds
+and the programs in the [computational supplement](https://github.com/chris-hadad/two-way-quantum-communication/tree/ece89a9e13a7723e894751e055435576eceefa2d)
+are unchanged.
+
+* For [the rank charge](damping/density.md), the five-cycle
+  argument controls an average over the actual syndrome
+  outputs. The unrestricted pointwise estimate at the
+  junction would give less than the claimed margin.
+  Section 7 shows how a syndrome can leave a particular
+  row intact. The loss bound concerns the mean yield.
+* In [the binary projection](damping/threshold.md), overlap
+  of the signs prevents crediting a full log two on every
+  selected word. Section 4.4 gives a counterexample to
+  that reading. The calculation already charged the overlap.
+  Only the initial receiver report is binary. The protocol
+  also announces the preparation, cuts, sides and losses.
+* [The paired bounds](damping/mask-prices.md) use a conditional
+  endpoint probability shared across choices of the other
+  sides. Appendices B and C give the counting rules,
+  all extra masks, prices and tangent points. The paper
+  also distinguishes the total gain from gains per flag.
+* The [literature guide](REFERENCES.md#measurements-and-coherence)
+  distinguishes the known distillation upper bound from
+  local recovery of the loss label and identifies a
+  classical interpretation of the orientation statistic.
+
+The [reproduction guide](paper/README.md) maps the new numbering
+to the checks. This revision remains a preprint pending
+outside review and submission.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-16 December 2026 UTC, fifteenth damping edition. Include the repository name
+16 December 2026 UTC, fifteenth damping edition with preprint 1.1.
+For the paper use its [own citation](paper/README.md#cite-a-specific-version).
+Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
 `git rev-parse HEAD` in the checkout, or use GitHub's permanent

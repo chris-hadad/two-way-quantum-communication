@@ -33,6 +33,24 @@ classes see [the December revision](#december-revision-on-amplitude-damping).
   allowing an arbitrary later separating reply. It gives no
   general stabilizer converse.
 
+For [the reported state](damping/counted.md), we apply
+[pure-state concentration](https://arxiv.org/abs/quant-ph/9511030v1)
+to the rows after learning the loss. The ensemble upper bound
+is also a special case of [Leditzky, Datta and Smith, v4,
+Theorem 3.7](https://arxiv.org/pdf/1701.03081v4#page=21).
+The [revised paper](paper/README.md) gives the finite overlap
+bound directly by [data processing](https://link.springer.com/article/10.1007/BF01609396).
+The additional point here is that the laboratories can identify
+the row by local operations using the announced cuts.
+
+The orientation statistic in the [long-length bound](damping/one-bit.md#lengths-26-through-109)
+has a classical interpretation. Take the fair orientation word
+as input and the pair word together with the report as output.
+The logarithm of M is the maximal leakage of that channel by
+[Issa, Wagner and Kamath, v1, Theorem 1](https://arxiv.org/pdf/1807.07878v1#page=7).
+The auxiliary output includes the pair word only in this
+classical comparison. The actual receiver has no such record.
+
 The [all-length proof](damping/one-bit.md) and
 [experiments with sign words](damping/sign-words.md)
 use the joint probabilities of allowed histories. Holding

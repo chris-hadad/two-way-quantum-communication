@@ -46,9 +46,11 @@ destroy the entanglement that a big side would have saved.
 | Do randomized reports improve the best rate on repetition? | [Both decisions can be fixed](fixed-maps.md) with a logarithmic cost in the number of repetitions. No shared seed is needed. |
 | Does any fixed independent balanced design with pair masses capped at $`2/15`$ beat three rails at first order? | [No](balanced.md). One argument pays for [a change of companion](companion.md), the other for [a change of prediction](split-forecast.md). |
 
-[Read the preprint](../paper/README.md), [start with the experiment](counted.md) or
+[Read the revised preprint](../paper/README.md), [start with the experiment](counted.md) or
 [run the small numerical checks](../checks/README.md#one-bit-or-a-linear-report).
-These are results about a particular order of operations.
+The preprint gives the three proofs, including the numerical
+witnesses for the short lengths. These results concern a
+particular order of operations.
 The unrestricted high-loss coefficient remains open.
 
 ## A whole segment of five-site preparations
