@@ -1,7 +1,7 @@
 # Reproduce the checks
 
 Run this from the repository root with Python 3.10 or later, the Python
-`lzma` module and NumPy installed.
+`lzma` module, NumPy and `clang++` with C++17 installed.
 
 ```sh
 python3 -B checks/replay.py
@@ -13,7 +13,7 @@ common numerical-library thread limits to one. The computation is offline.
 The repository pins LF line endings and preserves all five XZ files as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
-Allow about 15–25 minutes and 500 MiB of working memory on a recent laptop.
+Allow about 25–45 minutes and 600 MiB of working memory on a recent laptop.
 We tested CPython 3.14.8 and NumPy 2.4.3 on arm64. Time
 varies with machine load. The individual checks below can
 be run separately. [Replay and input hashes](replay.py)
@@ -84,14 +84,65 @@ calculations, run
 python3 -BS checks/replay.py --paper
 ```
 
-The 33 programs need only the standard library. Look for
-**All 33 paper and companion checks passed.** Keep the
-[runner](replay.py), all the programs and [adaptive33.json](adaptive33.json)
-from the same revision. The runner checks the 34 input digests
-before starting. It includes the [earlier triple estimate used in
-Section 7](../damping/three-reports.md#why-three-flags-were-already-covered)
-and the separate argument in Appendix E. For the former, one
-can also run `python3 -BS checks/table.py` separately.
+Look for **All 55 paper and companion checks passed.**
+Keep the [runner](replay.py), 58 Python sources, five JSON inputs
+and two C++ sources together in the same directory. Three of
+the Python sources are used as libraries. The runner checks all
+65 input digests before starting any calculation. The earlier
+[triple bound](../damping/three-reports.md#why-three-flags-were-already-covered)
+is included along with the separate argument in Appendix E.
+
+## Four answers on one word
+
+Start with the [common orientation argument](../damping/competing-answers.md)
+and Appendix K. The focused run uses Python's standard library
+and builds temporary executables with `clang++`. Allow about
+15–30 minutes for the focused run. The largest checks compare
+complete sets of center distances and conditional continuations.
+Individual commands can be run as `python3 -BS checks/NAME.py`
+using the linked filenames below. Keep all the inputs together.
+
+| Case | What to verify |
+| --- | --- |
+| Projection and scalar price | [projections.py](projections.py) and [drift_controls.py](drift_controls.py). Check 29 and 31, sharply differing laws and a reweighting that defeats a separate estimate at 30. |
+| 32 onward | [drift_tail.py](drift_tail.py) checks 10,797 shapes through 149, a different estimate through 299, then the geometric tail. |
+| 27, 28, 30 | [competing.py](competing.py) checks the common spheres, two kinds of predecessor and the saving on a triangle. |
+| 25 and 26 | [mixed_cuts.py](mixed_cuts.py) and [mixed_checks.py](mixed_checks.py) treat one singleton cut. [quartet.py](quartet.py), [three_centers.py](three_centers.py) and [center_checks.py](center_checks.py) treat all six distances. Look for 426,456 and 526,960 extensions. |
+| 24 | [transfer.py](transfer.py) and [transfer_checks.py](transfer_checks.py) compare both singleton choices. [twentyfour.py](twentyfour.py) reads [fees24.json](fees24.json). [coincidence.py](coincidence.py) and [cube.cpp](cube.cpp) handle the 639 remaining coordinate arrays. [small_cubes.py](small_cubes.py) checks the grouping and malformed inputs. |
+| 23 | [mixed_23.py](mixed_23.py), [mixed_fees_23.json](mixed_fees_23.json) and [mixed_23_checks.py](mixed_23_checks.py) include every singleton count. Use [affine_refunds.py](affine_refunds.py) with [affine_checks.py](affine_checks.py). [twentythree.py](twentythree.py) checks [fees23.json](fees23.json) with [linear_prices.cpp](linear_prices.cpp). [chord_tests.py](chord_tests.py) shows why separately optimized endpoints can give an invalid bound. |
+| 22 | [mixed_22.py](mixed_22.py) and [mixed_22_checks.py](mixed_22_checks.py) use the fraction of a fixed set sampled. [twentytwo.py](twentytwo.py) verifies [fees22.json](fees22.json) with the same engine compiled for 22. [one_bit_slice.py](one_bit_slice.py) is essential for the two reserved cases, including all 128 placements of the fourth answer. |
+| Both slopes | [projection_rates.py](projection_rates.py) checks the length ranges and the stronger bounds on the sum of likelihood maxima. |
+
+The inputs are rational price choices. The final tests verify
+that the inequalities hold, regardless of how the prices were
+found. Options that check only coverage or a subset of the jobs
+do not verify the whole theorem.
+
+The full repository run also checks [one compulsory report
+at seven and the rank comparison at 32](hidden_shift.py),
+[overlapping reports on five-letter lines](five_letter.py),
+[the seven-flag counterexample](six_projections.py), and
+[the backward calculation](drift.py) with [its data](drift.json).
+For the last one compare the low prices at all 16 lengths with
+the upward-direction failure before inferring any physical gain.
+
+### Reusing compiled programs
+
+The usual command builds each program when needed. An optional
+alternative is to build the three binaries once in a new
+directory and pass that directory to the runner. Use only
+trusted binaries compiled locally from this revision. The
+input hashes cover the source, not a supplied executable.
+
+```sh
+work=$(mktemp -d)
+clang++ -std=c++17 -O3 -Wall -Wextra -Werror checks/cube.cpp -o "$work/cube"
+clang++ -std=c++17 -O3 -Wall -Wextra -Werror checks/linear_prices.cpp -o "$work/prices"
+clang++ -std=c++17 -O3 -Wall -Wextra -Werror -DCHECK_22 checks/linear_prices.cpp -o "$work/prices22"
+python3 -BS checks/replay.py --paper --compiled "$work"
+```
+
+### Earlier calculations retained in the paper run
 
 | Added to the paper check in version 3.0 | What to test |
 | --- | --- |
@@ -143,12 +194,12 @@ are described under [One bit or a linear report](#one-bit-or-a-linear-report).
 | [sign_words.py](sign_words.py) | [The shorter deterministic measurements](../damping/sign-words.md). The examples use 999,424 and 16,777,216 flags. Both count false hits and the negative response. |
 | [quartic.py](quartic.py) | [The noisy experiments](../damping/quartic.md) and [the error bounds](../damping/quartic-check.md). This also uses the arithmetic in [bank_cycle.py](bank_cycle.py). Both report probabilities stay positive. |
 
-For the six score ranges in Table 3 of preprint 3.0 use the
+For the six score ranges in Table 3 of the paper use the
 `--groups` option of [threshold.py](threshold.py). The full
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
-repository replay includes all 33 programs.
+repository replay includes all 55 paper checks.
 Appendix A details the group calculation. Appendices B and C
 give the short-length enumeration and all the integer tables
 used by [one_bit.py](one_bit.py). For the earlier three-flag
@@ -1248,7 +1299,7 @@ mathematical arguments give the domain of each result.
 The last line of the Python replay is
 
 ```text
-Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.
+Offline replay passed. Run the additional checks in checks/README.md for complete coverage.
 ```
 
 Look for the [balanced completion line](#balanced-designs),
@@ -1346,9 +1397,12 @@ equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the repository for the executable files, five compressed
-tables, three plain text tables and eight JSON files. The latter
-include [witnesses at 33 flags](adaptive33.json), [split
-comparisons](split_prices.json) and [information scores](information_scores.json).
+tables, three plain text tables and thirteen JSON files. Among
+the earlier eight are [witnesses at 33 flags](adaptive33.json),
+[split comparisons](split_prices.json) and [information scores](information_scores.json).
+The five new tables give prices at [22](fees22.json), [23](fees23.json)
+and [24](fees24.json), [mixed cuts at 23](mixed_fees_23.json)
+and [backward comparisons](drift.json).
 The two npm files in `tools/` are separate build inputs.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.

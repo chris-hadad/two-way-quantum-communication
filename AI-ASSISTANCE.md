@@ -605,7 +605,7 @@ drafting, typesetting, software and internal scrutiny for version
 Chris Hadad directed the continuing investigation and asked that
 the existing preprint be revised as the results developed. OpenAI
 Codex, using GPT-6.3 Astra, developed the new proofs, instruments,
-software, [version 3.0](paper/README.md) and companion chapters.
+software, [version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/README.md) and companion chapters.
 The roles below refer to separate AI contexts. Some arguments reuse
 methods, constants and code from earlier results in this project.
 
@@ -648,6 +648,50 @@ specific constants can catch transcription and implementation
 errors. These checks still rely on the models having identified
 the right inequalities to verify. No outside human review,
 proof-assistant verification or experimental validation is claimed.
+
+## The common orientations
+
+Chris Hadad directed the continuing research and the revision
+of the paper. OpenAI Codex, using GPT-6.3 Astra, derived the
+mathematics, proposed the tests, implemented the checkers and
+wrote and typeset [version 4.0](paper/README.md). Internal AI
+review included separate mathematical and computational readings.
+
+An investigator starting from the physical question developed
+tests of survivor counts and conditional frequencies. Another
+analysis used correlated instruments to test whether an apparent
+gain survived the loss and the cost of the report. The
+[hidden-shift example](damping/hidden-shift.md) gives a
+reproducible comparison on seven flags. The short upper bound
+in the 32-flag example deliberately uses only marginal entropies.
+
+The new proof uses projections on the two endpoint registers at
+every position. Grouping the answers by distances, charging a
+common maximum and changing the order of the comparison were
+developed in successive investigations. Separate implementations
+checked the price bounds, the geometry, the subset transfer and
+the special cases at 22. Several checks began with the proposed
+strategy or exact price rows. They used different numerical
+bounds, enumerations or proofs. The checks of the 22- and
+23-flag linear interpolants used the supplied tables and also
+examined their pointwise validity between grid points.
+
+For [five-letter lines](damping/five-letter.md), different
+calculations enumerated the weights by counts and by labeled
+positions. A second reading identified a charge on the opposite
+side of a cut that needed explicit justification. For
+[seven flags](damping/six-projections.md), reconstruction of
+the proposed obstruction also reduced the number of projection
+values needed in the repair. For the
+[backward relaxation](damping/backward-prices.md), the check
+took the proposed numerical data as input and recomputed the
+conditional probabilities and the contradiction in the forward
+direction.
+
+These checks can expose errors in a proposed method while
+sharing its starting assumptions. They are internal, with no
+claim of outside verification, human mathematical validation
+or formal proof.
 
 ## What changed under scrutiny
 

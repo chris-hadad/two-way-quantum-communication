@@ -65,7 +65,7 @@ a test of the fixed prices in that proof.
 
 In particular a leading tie here needs **at least four answers**.
 [With four answers](four-answers.md) the remaining lengths are
-7 through 32. The argument
+7 through 21. The argument
 does not show that four suffice. It also leaves open different
 measurement orders, coherent changes of basis, nonseparating
 replies and ordinary two-way capacity.

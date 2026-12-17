@@ -54,12 +54,20 @@ deletion from a row of 40 alternatives.
 
 On **arbitrary joint inputs** in this measurement order,
 [three answers fall short of the three-rail slope at every length](three-reports.md).
-[Four answers](four-answers.md) fall short through six flags and
-from 33 onward, leaving **7–32**. On four flags the [ordered
+[Four answers](competing-answers.md) fall short through six flags and
+from 22 onward, leaving **7–21**. On four flags the [ordered
 bound](four-axis.md) works for any finite first alphabet. The
 [earlier frequency argument](three-answers.md) also excludes five
 answers from 89 flags, six from 128 and seven from 165. Both cut
 sizes and stochastic first and second choices are included.
+
+Try the [calculation at 22](backward-prices.md). Holding a single
+orientation fixed changes the bound. For another test, the
+[seven-flag example](six-projections.md) separates what each
+box could do in isolation from what they can all do together.
+A [concrete measurement](hidden-shift.md) at 32 flags has enough
+rank on average and still falls far short. At five a
+[noisy line test](five-letter.md) works for every finite alphabet.
 
 ## Two different targets for the receiver
 

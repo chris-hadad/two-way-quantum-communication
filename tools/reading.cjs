@@ -19,6 +19,11 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['competing', 'damping/competing-answers.md', 'Four answers share one word'],
+  ['hidden-shift', 'damping/hidden-shift.md', 'When a larger Schmidt rank pays less'],
+  ['backward-prices', 'damping/backward-prices.md', 'What a backward walk forgets'],
+  ['six-projections', 'damping/six-projections.md', 'Six projections on seven flags'],
+  ['five-letter', 'damping/five-letter.md', 'Five flags with overlapping answers'],
   ['four-answers', 'damping/four-answers.md', 'What four answers can buy'],
   ['error-directions', 'damping/error-directions.md', 'A fourth answer from one error'],
   ['error-controls', 'damping/error-controls.md', 'Erased labels and a missing survivor'],
@@ -220,7 +225,7 @@ const numbers = [];
 const dampingNumbers = new Map(Object.entries({
   'four-columns': 2, 'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
-  'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
+  'five-letter': 6, 'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
   'pentagons': 2, 'companion': 2, 'joint-cost': 2, 'split-forecast': 2,
   coding: 3, levels: 3, decisions: 3, posterior: 5, mixture: 4, fresh: 4,
   variation: 2, sums: 6, growth: 6, overlap: 4, flat: 3, hiding: 1,
@@ -364,7 +369,10 @@ function render(mj) {
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
-    'In addition to the Python files, the preprint uses <code>checks/adaptive33.json</code>. ' +
+    'The paper checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, ' +
+    '<code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, ' +
+    '<code>fees23.json</code> and <code>fees24.json</code> under <code>checks/</code>. ' +
+    'Take <code>checks/drift.json</code> for the backward comparison. ' +
     'For the longer comparisons also take <code>checks/split_prices.json</code> and <code>checks/information_scores.json</code>. ' +
     'The two probability tables <code>checks/triangle-data.txt</code> and ' +
     '<code>checks/triangle-second.txt</code> are also in the repository. ' +

@@ -1,4 +1,4 @@
-"""Rate comparisons and length coverage, given the proof components in the preprint."""
+"""Rate comparisons and length coverage, for the original signed calculation."""
 
 from fractions import Fraction as Q
 from math import isqrt
@@ -164,7 +164,7 @@ def rates():
     assert C + Q(1, 2) < Q("2.889975001") < 2 * ln(6)[0] / L2
     assert Q("3.4906015629") < Q(5, 2) + Q(5, 8) * Q3 / L2
     assert Q(5, 2) + Q(5, 8) * L3 / Q2 < Q("3.4906015630")
-    print("Covered four-answer lengths through 6 and from 33. Unrestricted gap 7–32.")
+    print("Earlier calculation through 6 and from 33. For the extension run projection_rates.py.")
 
 
 if __name__ == "__main__":

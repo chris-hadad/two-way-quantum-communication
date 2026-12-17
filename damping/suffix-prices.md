@@ -24,8 +24,8 @@ Here is the resulting bound at $`n=33`$ in nats.
 At $`J=4`$ the excess over $`33(.000781)`$ is .000003065.
 Even at $`J=4.0001`$ it is .0000008937824. Thus four answers
 cannot tie the leading rate of three rails. See the
-[four-answer overview](four-answers.md) and Appendix K of the
-[paper](../paper/one-bit.pdf).
+[four-answer overview](four-answers.md) and Appendix K of
+[version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf).
 
 ## Which law gives the price its meaning?
 
@@ -314,8 +314,8 @@ finds $`2A(x)/(e^{x/2}+e^{-x/2}) < 4V_n`$ for every length
 1–32. Thus $`c'-4sV_n < x^2/2\le.000770n`$. This obstruction
 concerns this even part and charging an absolute sum four times.
 The [shortened comparison](signed-tail.md#shortening-without-adding-flags)
-still works for $`J\le3.889`$ at 32. Four unrestricted answers
-remain open at 7–32.
+still works for $`J\le3.889`$ at 32. The [shared orientation comparison](competing-answers.md) covers
+four answers at 32 and every length from 22. The open range is 7–21.
 
 Run from the repository root with assertions enabled. Keep
 `adaptive33.json` beside the [proof program](../checks/adaptive33.py).

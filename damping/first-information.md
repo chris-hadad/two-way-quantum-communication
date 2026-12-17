@@ -25,9 +25,9 @@ strict lower bounds on $`I(X;S)`$ in **bits per collection**.
 | 11–13 | 1.046 | 28–31 | 1.595 |
 | 14–17 | 1.107 | 32–34 | 1.663 |
 
-With four answers at 32 this leaves less than .337 bits for the
-noise $`H(S\mid X)`$. At 33 and 34 the [stronger exclusion](four-answers.md#which-lengths-are-covered)
-already rules out four answers. The information test there can
+For four answers at 32 the information test alone leaves less
+than .337 bits for the noise $`H(S\mid X)`$. The [stronger
+exclusion](competing-answers.md) rules out four answers from 22 onward. The information test there can
 still be used with larger alphabets.
 
 ## A list drawn after seeing the answer

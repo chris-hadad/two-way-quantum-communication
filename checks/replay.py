@@ -250,7 +250,7 @@ PINS = {
     "adaptive33.json": "7570abbfb3f8e9682f147093c3cc2b3cad27bcf09fb17422d8aa5cac1144013e",
     "adaptive33.py": "aa3eead7c0c30b8d6c9c88d56a0085c7f01205d57e11b466522fa2c420bfdcbe",
     "adaptive_controls.py": "83d18048d272855ac44a857504504ce11693d24744f8c76998c6cff69b21bfae",
-    "answer_lengths.py": "681b621a6b69ce5d2122cf4659118a8073db1436ff12803213b9fe854422617a",
+    "answer_lengths.py": "3c4f3c0993ce487f576159e6e69dd5da9ad13c7f0d43f883d4d0c55c2f5f4031",
     "tetracode.py": "9b13ef7696a875af93bac3b5cec45b9e9b40be879db713dacd50a09369218f18",
     "transcripts.py": "71b0593f254e659f83a86acc0d499afbf66faecb7f8a89efaa2265a21f1f68be",
     "four_lift.py": "cc96bbbc1836b8898f908f0e8aa3512528ec1f3bc8a200fa086b772127233739",
@@ -264,6 +264,42 @@ PINS = {
     "message_cost.py": "96fbe9da44764509479405909aa79c81a59d298f827e29b2ca59d692e2a8c7ae",
     "column_checks.py": "672fa69e9febe71f9bb6f5366564cf135e8d48baddae8962369ac53fd77480b8",
     "dominant.py": "e5b7988986deb63e4df3427c82eea5a96cb8a72ee5217a125be86d7ee763cba3",
+    "projections.py": "d8bf94db63d089351f26aeffa60e54c520952e150e8803700809cd1861bb143f",
+    "drift_controls.py": "25640fe22928b0623130507e33ab87d1f5ffab868690ca7f67b8d517fd27c2d1",
+    "drift_tail.py": "529c3cc70def680998d313b23abcccab1f182e347f91284b733cd423deba9593",
+    "competing.py": "6351fc01fadd0e5a6df644b96b4e2e001985e501bcb4930362348e97622a8d9d",
+    "three_centers.py": "f476a66bcf503a7a02fd0df053172e1e4c938c0121d2966c7ff21f4ea1c81659",
+    "quartet.py": "28fd215cf7ab988a4380bd451823e7ae4498d7429430800b318384411f67dd0d",
+    "center_checks.py": "cd85dc7fec7b645a45a474ed6151234086c351e344b255320113310a1cd827ea",
+    "mixed_cuts.py": "c35f385ab50897369ae047f00ad6a0f2d3eb42dcfe41652cb03984e5a9736d7b",
+    "mixed_checks.py": "d873ce56938388d5747eb97a2a57933e1f92a35ba9e7dd06cc59d4c8acbd59df",
+    "transfer.py": "abe68ad392839cad688621516985b2ba307f38fa0588daf11471edc51ffeb4c2",
+    "transfer_checks.py": "b5e6bead6f9359296400365af2e748194657d3914f3b71f705f1de569748a076",
+    "coincidence.py": "9db27b4333b0b2d3821e12a87cf21059210e56dbc4c40771a99df70dcc6ab179",
+    "twentyfour.py": "d6c878ad021a8514e34bfc6504970d83d9a89cf00b5326997c90dd65f80ef4da",
+    "small_cubes.py": "c952d40f19b471cf7bb503c0e747324f0f9f250b7ca7c2522a4329279840abbd",
+    "cube.cpp": "2b1312a15b89dea7cd30d0e08eb498802978a8f56c029302caec27674ccc920b",
+    "fees24.json": "48f2b55cf25b4d6d23b85c363a6859ad9ac18f62aad70c74976c3a550d495276",
+    "mixed_23.py": "abec89027bf24b426cdbd5994e5d74a61de65619eda2bf79d1e0ad4bbe202ec0",
+    "mixed_23_checks.py": "9a48e8298e13353af45b6349a844528afc399fd800cd8074631194873312381e",
+    "mixed_fees_23.json": "6d1539d49471e8c61e71975e26baa1089d1cdf16e1fd3ba5cac6bae6c08e7ffb",
+    "affine_refunds.py": "7f3aa0fe179a90b6fb5e51bd4e4a5bbfd2433585b0e641772c7a5d84a9cc879f",
+    "affine_checks.py": "f724fea1cb38f01f2e6a136884b182181d467d8145c82d1e381e598053dfa7f1",
+    "linear_prices.cpp": "fa6f2deedf356809ab3ee71cea2a3913ae2590b07bd6dc640aea32415b0f031c",
+    "twentythree.py": "92622d205a007ab6fa8a0c20bf3e9e27a7532a1b62339f3edaaf002006dc890f",
+    "chord_tests.py": "396b47998f99246d8c07534ceab6a5ec5d718f296aadd9031e9bab64fa546261",
+    "fees23.json": "a8f1193ee3fe963beb48023171287358b40fbec474d0294884b632ba93073117",
+    "mixed_22.py": "e1af3311c31c95d4fd730da79757bd4313c46eec83221076a48f8980e1bd4a29",
+    "mixed_22_checks.py": "f20432464343a8e2f0a118c0c41ddd66f9d3000897e6443dfef0d15519ec9445",
+    "one_bit_slice.py": "958ff96d6b1a0313d3b4d6db0ceaa41ff08a28957e3271c354d357de1c267272",
+    "twentytwo.py": "6fc6dbd81eb319d1ea40eae7991bff9b7f91abdb4f17e570fa11998d22c44497",
+    "fees22.json": "75acf31d968ecad8b8e26809aa74631f5749d6c0382bdd85bbcaccc83679f920",
+    "projection_rates.py": "3bb158f92ff8c9e511eaeb2f39d8370433c3d46ce4041e8322a4b08b01b3cd34",
+    "drift.py": "b58d98253e1b6ffbc9b9efd2520c3ed7b69f90c4744a329c6424ec87807a520e",
+    "drift.json": "26ae78502da1d30d69e12ef18c5901a4918957e4413145c2c6721d023b84bbe0",
+    "five_letter.py": "e5c3c45bd99dac98afdca6a920eb037909ae441a1a74aa309357b0fb1fabb27a",
+    "six_projections.py": "ba506be3e6c5914913e7465d52a9872099da02bb2db9e98060b9642901f0540b",
+    "hidden_shift.py": "fa30e27c5b281cb4236b5c193a74864aca2d6ab151ee4caad3030c8902e4b823",
 }
 THREADS = dict.fromkeys(
     (
@@ -289,16 +325,37 @@ PAPER = (
     "signed_tail.py", "shared_scale.py", "adaptive33.json",
     "adaptive33.py", "adaptive_controls.py", "answer_lengths.py",
     "tetracode.py", "transcripts.py",
+    "projections.py", "drift_controls.py", "drift_tail.py", "competing.py",
+    "three_centers.py", "quartet.py", "center_checks.py", "mixed_cuts.py",
+    "mixed_checks.py", "transfer.py", "transfer_checks.py", "coincidence.py",
+    "twentyfour.py", "small_cubes.py", "cube.cpp", "fees24.json", "mixed_23.py",
+    "mixed_23_checks.py", "mixed_fees_23.json", "affine_refunds.py",
+    "affine_checks.py", "linear_prices.cpp", "twentythree.py", "chord_tests.py",
+    "fees23.json", "mixed_22.py", "mixed_22_checks.py", "one_bit_slice.py",
+    "twentytwo.py", "fees22.json", "projection_rates.py",
 )
+
+
+MODULES = {"coincidence.py", "three_centers.py", "affine_refunds.py"}
+ENGINES = {
+    "twentyfour.py": "cube", "small_cubes.py": "cube",
+    "twentythree.py": "prices", "chord_tests.py": "prices",
+    "twentytwo.py": "prices22",
+}
 
 
 def replay():
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
     checks = Path(__file__).resolve().parent
-    if sys.argv[1:] not in ([], ["--paper"]):
-        raise SystemExit("Usage: python3 -B checks/replay.py [--paper]")
-    paper = bool(sys.argv[1:])
+    args = sys.argv[1:]
+    compiled = None
+    if len(args) >= 2 and args[-2] == "--compiled":
+        compiled = Path(args[-1]).resolve()
+        args = args[:-2]
+    if args not in ([], ["--paper"]):
+        raise SystemExit("Usage: python3 -B checks/replay.py [--paper] [--compiled DIRECTORY]")
+    paper = bool(args)
     selected = PAPER if paper else tuple(PINS)
     for name in selected:
         digest = PINS[name]
@@ -306,9 +363,14 @@ def replay():
         if path.is_symlink() or not path.is_file() or sha256(path.read_bytes()).hexdigest() != digest:
             raise SystemExit(f"Missing or changed {name}. Expected SHA-256 {digest}")
 
+    if compiled is not None:
+        for binary in sorted(set(ENGINES.values())):
+            path = compiled / binary
+            if path.is_symlink() or not path.is_file():
+                raise SystemExit(f"Expected a separately verified executable at {path}")
     env = {**os.environ, **THREADS}
     for name in selected:
-        if not name.endswith(".py"):
+        if not name.endswith(".py") or name in MODULES:
             continue
         flags = (
             "-BES"
@@ -481,15 +543,25 @@ def replay():
                 "four_lift.py", "split_prices.py", "cube_masks.py",
                 "rounding.py", "rounded_counts.py", "rounded_blocks.py",
                 "message_cost.py", "column_checks.py", "dominant.py",
+                "projections.py", "drift_controls.py", "drift_tail.py", "competing.py",
+                "quartet.py", "center_checks.py", "mixed_cuts.py", "mixed_checks.py",
+                "transfer.py", "transfer_checks.py", "twentyfour.py", "small_cubes.py",
+                "mixed_23.py", "mixed_23_checks.py", "affine_checks.py",
+                "twentythree.py", "chord_tests.py", "mixed_22.py",
+                "mixed_22_checks.py", "one_bit_slice.py", "twentytwo.py",
+                "projection_rates.py", "drift.py", "five_letter.py",
+                "six_projections.py", "hidden_shift.py",
             )
             else "-BE"
         )
         extra = ["--groups"] if paper and name == "threshold.py" else []
+        if compiled is not None and name in ENGINES:
+            extra += ["--engine", str(compiled / ENGINES[name])]
         subprocess.run([sys.executable, flags, name, *extra], cwd=checks, env=env, check=True)
     if paper:
-        print("All 33 paper and companion checks passed.")
+        print("All 55 paper and companion checks passed.")
         return
-    print("Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.")
+    print("Offline replay passed. Run the additional checks in checks/README.md for complete coverage.")
 
 
 if __name__ == "__main__":

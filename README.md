@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**17 December 2026 UTC · Eighteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**17 December 2026 UTC · Nineteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -38,11 +38,17 @@ Every operation in the list factors across the two labs. That
 fact alone gives no way to carry it out by local measurements
 and classical communication.
 
-* [Four answers](damping/four-answers.md) fall short through six
-  blocks and from 33 onward. The **7–32** interval remains open.
-  At 32, a tie would require [more than 1.663 bits of information](damping/first-information.md)
-  and [dependence among the sites](damping/rounded-masks.md).
+* With [four possible answers](damping/competing-answers.md), the
+  exclusion now covers **one through six flags and every length from
+  22 onward**. Each pair has two possible survivors. The four answers
+  compete for the same words of survivors. Counting their best events
+  separately can give a false impression at 30 flags.
   [Three answers](damping/three-reports.md) fall short at every length.
+* [Why the probabilities matter](damping/hidden-shift.md). At 32 flags
+  the mean log rank exceeds the target. The actual entanglement in
+  the same example falls short by more than five ebits. At seven
+  flags, waiting for an answer can improve the choice of cuts even
+  though omitting that measurement does better still.
 * On [one fixed input](damping/error-directions.md) a fourth answer
   can still add exactly **one eighth of an ebit** over the best
   three. Bob locates a single error in a ternary codeword. Four
@@ -53,7 +59,10 @@ and classical communication.
   product list. The [five- and six-block arguments](damping/line-prices.md)
   use the common restrictions on the four actual answers instead.
   At both lengths even [arbitrarily many answers](damping/dominant.md)
-  fall short if Bob's report is deterministic.
+  fall short if Bob's report is deterministic. At five a new
+  [test for overlapping answers](damping/five-letter.md) allows
+  arbitrary zeros and five percent variation among positive
+  likelihoods on each five-letter line.
 
 These results cover one stochastic report followed by one joint
 stochastic separating reply, with collective distillation allowed
@@ -64,22 +73,26 @@ remains open.
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
-[Source and bibliography](paper/one-bit.typ) · [Reproduce the 33 paper checks](paper/README.md) · [What changed](PROVENANCE.md#four-blocks-and-four-answers)
+[Source and bibliography](paper/one-bit.typ) · [Reproduce the 55 paper checks](paper/README.md) · [What changed](PROVENANCE.md#one-word-and-four-answers)
 
-**Chris Hadad · Revised version 3.0 · 17 December 2026.** Pending outside
+**Chris Hadad · Revised version 4.0 · 17 December 2026.** Pending outside
 review and submission. Codex developed the proofs, verification
 software and manuscript under the author's direction. The
-[contribution statement](AI-ASSISTANCE.md#four-blocks-and-four-answers)
+[contribution statement](AI-ASSISTANCE.md#the-common-orientations)
 explains the extent of AI use and the limits of the checks.
 
-Version 3.0 adds Theorems 5 and 6, Proposition 3 and Appendices I–L.
-Use the reading guide on page 3. The [previous revision](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/one-bit.pdf)
-gave the [three-answer proof](damping/three-reports.md), including
-the [correction at three blocks](damping/three-reports.md#why-three-flags-were-already-covered).
-On [two biased blocks](damping/biased-cycle.md), giving one
-direction twice the weight lets three answers beat a redesigned
-bit by 0.00680868 ebits. [Erasing a finer measurement](damping/grid-rows.md#timing-and-mergers)
-can change the yield again.
+Version 4.0 extends Theorem 6 to **22–32 flags**, replacing
+Appendix K with a proof using commuting projections and common
+orientations. The [previous revision](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf)
+is still available. Two questions help to test the new argument.
+
+1. [Can a calculation lose a constraint by revealing the positions
+   in a random order?](damping/backward-prices.md) At 22 flags it
+   matters whether the last bit is fixed before that calculation.
+2. [Can different loss rows share one underlying state?](damping/six-projections.md)
+   On seven flags, six projections per candidate force one name at
+   the special site to have probability above 80% across the
+   relevant reversals. The name can differ by candidate.
 
 For a different exact example, on [three saved blocks](damping/permutations.md)
 a third answer raises the best yield from 2.5 to 2.75 ebits per
@@ -342,7 +355,7 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
-From the repository root, with Python, NumPy and the standard `lzma` module available, run
+From the repository root, with Python, NumPy, the standard `lzma` module and `clang++` with C++17 available, run
 
 ```sh
 python3 -B checks/replay.py
@@ -353,9 +366,9 @@ Four further checks use C++17. Follow the
 [ten-edge verification](checks/README.md#all-ten-edges),
 [full four-flag sweep](checks/README.md#full-four-flag-sweep)
 and [four-class certificate](checks/README.md#four-class-certificate).
-The Python replay verifies the files and supporting
-calculations. The compiled checks are needed for the
-complete results.
+The replay checks its inputs and builds the two programs for the
+joint orientation bounds. The four further checks above are needed
+for the other complete results.
 
 In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floating-point-premise), cutting off small singular values changes one observable by about **0.028**. With a tolerance of 0.05 it looks fine. The full state changes by **0.074** in trace norm and fails. The replay includes both that failure and checks of the repair.
 
@@ -376,15 +389,16 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
   across all four splits even when a single split undercharges
   an unmatched pair? At five, can a test that keeps an intermediate
   message rule out [the complete product list](damping/split-limits.md)?
-* [At 33 flags](damping/suffix-prices.md), check the bound after
-  fixing the first six pairs. Does a different choice of the
-  remaining prices also work at 32?
+* At [22 flags](damping/competing-answers.md), why does keeping
+  one bit fixed defeat an example that passes the [backward
+  comparison](damping/backward-prices.md)? Can several orders
+  be made to use the same underlying projections at 21?
 * At three flags, can the [same three missed words](damping/three-words.md)
   be charged across every likelihood, including the exceptional
   adjacent pair? At five, can the [ten middle boxes](damping/flag-counts.md#five-flags)
   evade the two-copy test? At 20 the old [fixed-price obstruction](damping/twenty.md)
   leaves room for the new [opposite orders](damping/opposite-chains.md).
-* Can four answers reach three rails [at 7–32 flags](damping/four-answers.md#a-challenge-at-32-flags)?
+* Can four answers reach three rails [at 7–21 flags](damping/competing-answers.md#how-to-check-a-length)?
   With the input fixed instead, can an unrestricted report improve
   the [color curve](damping/answer-rate.md) beyond the range of
   its six-state certificate?

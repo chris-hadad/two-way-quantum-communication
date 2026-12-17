@@ -1456,7 +1456,7 @@ alphabet. At 33 and above even the sum of the largest likelihood
 for each answer can reach 4.0001 in the exclusion. The first
 four theorem bounds, the earlier correction at three flags,
 the general probe result and the older protocols stand.
-[Version 3.0](paper/README.md) adds Theorems 5 and 6, Proposition 3,
+[Version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/README.md) added Theorems 5 and 6, Proposition 3,
 a reading guide and Appendices I–L.
 
 | Claim | Argument and evidence |
@@ -1492,11 +1492,40 @@ three new data files. The [AI contribution record](AI-ASSISTANCE.md#four-blocks-
 describes the separation and overlap of the checks. None
 of these results determines ordinary two-way damping capacity.
 
+## One word and four answers
+
+**17 December 2026 UTC · Nineteenth damping edition · Preprint 4.0.**
+
+The [current preprint](paper/README.md) extends Theorem 6 to
+**22–32 flags**, leaving 7–21 open for four answers in the
+specified order. [Version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf) gave the
+earlier proof from 33. Its signed estimates are preserved as
+[separate checks](damping/signed-tail.md). Version 4.0 replaces
+Appendix K. Theorems 1–5, the one-bit construction and the
+optimal four-answer example on a fixed input are unchanged.
+
+| Result | What to inspect |
+| --- | --- |
+| [Four answers share one word](damping/competing-answers.md) | The same reply has to work under reversal. All answers use the same survivor. Check Appendix K, the [conditional continuation](checks/competing.py), the [joint calculations](checks/README.md#four-answers-on-one-word) and the separate [rate arithmetic](checks/projection_rates.py). |
+| [One bit kept fixed](damping/backward-prices.md) | The single backward comparison permits artificial prices at 7 through 22. At 22 the [changed order](checks/one_bit_slice.py) resolves the exceptional geometry. These examples do not improve a communication rate. |
+| [Six projections](damping/six-projections.md) | The profile itself occurs in a legal experiment. The individually favorable replacement boxes cannot be combined that way. See the [explicit check](checks/six_projections.py). |
+| [Five-letter lines](damping/five-letter.md) | The [arithmetic](checks/five_letter.py) applies to any finite first alphabet at five flags with the specified 5% condition on positive likelihoods. |
+| [A common shift and a rank test](damping/hidden-shift.md) | The timing improvement at seven has a compulsory first measurement and restricted cuts. At 32 the mean log rank can exceed the benchmark even when the [actual entropy](checks/hidden_shift.py) falls far below it. |
+
+The [reading guide to related work](REFERENCES.md) adds the
+bosonic-channel formula and a locking result involving an
+existing classical bit. No earlier channel claim is strengthened
+by the new length calculations. The [contribution statement](AI-ASSISTANCE.md#the-common-orientations)
+describes the roles of the author and AI systems. The focused
+replay checks 65 input hashes and runs 55 calculations. The
+general run now checks 293 direct inputs and runs 263 Python
+entry points, including the controllers for the new integer programs.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-17 December 2026 UTC, eighteenth damping edition with preprint 3.0.
+17 December 2026 UTC, nineteenth damping edition with preprint 4.0.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

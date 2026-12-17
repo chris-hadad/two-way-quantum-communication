@@ -50,6 +50,23 @@ available from any state with positive key.
   for a fixed joint experiment with independent mixed resources
   and an inaccessible reference.
 
+## Bosonic channels and marginal simulation
+
+[Stefano Pirandola, Matthew Barber, Leonardo Banchi and Gaetana
+Spedalieri, *Two-way quantum and secret-key capacities of bosonic
+channels*, v1](https://arxiv.org/abs/2612.27191v1) give state
+optimization formulas for memoryless bosonic channels with a
+mean photon budget and take its limit for unrestricted rates.
+Their [Appendix C](https://arxiv.org/html/2612.27191v1#A3)
+controls marginals. Figure 4 highlights the distinction from
+a joint product approximation. Appendix B addresses the joint
+distillation target. Their note added identifies the related
+finite-dimensional result of Singh and Wilde. Our [joint-error
+calculation](proof/joint-simulation.md) concerns a fixed finite
+experiment and the cost of a product approximation at the
+simulation step. The finite-dimensional proof here does not
+extend its error estimates to arbitrary photon budgets.
+
 ## What the order of the measurements adds
 
 The [four-block result](damping/four-axis.md) compares one ordered
@@ -138,6 +155,20 @@ intermediate-budget advantage. Our alphabet constraint is on
 Bob’s first public message only. Classical messages for the
 joint separating reply, loss recovery and subsequent distillation
 remain free. The restrictions and the input states differ.
+
+## Losing a classical bit
+
+[Ao-Xiang Liu, Xue-Hao Yu and Cong-Feng Qiao, *Locking Two-Way
+Distillable Entanglement and the Secret Key Rate with One
+Classical Bit*, v1](https://arxiv.org/abs/2612.26590v1) show in
+[Theorem 1](https://arxiv.org/html/2612.26590v1) that discarding
+one classical bit per copy can cost a growing amount of two-way
+distillable entanglement and key. In their examples the bit is
+already a register of the state. A coherent merger in the
+[five-site calculation](damping/hidden-shift.md) instead changes
+what is measured in the first place. Erasing a finer record
+afterward can leave an incoherent mixture. Those operations
+have separate ledgers in [the finite examples](damping/grid-rows.md#timing-and-mergers).
 
 ## Measurements and coherence
 

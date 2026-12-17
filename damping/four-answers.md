@@ -115,19 +115,24 @@ excludes even a leading tie on every preparation.
 | 4 | Any finite | Any | [All four axes](four-axis.md) |
 | 5 | 4 | 3.0017 | [Least likelihood on a line](line-prices.md) |
 | 6 | 4 | 3.053 | [Share a cost between directions](line-prices.md) |
-| 7–25 | 3 | 3.023 | [Opposite orders](opposite-chains.md) and [one prefix](long-flags.md) |
-| 26 | 3 | 3.138 | [Shorten the 34-entry comparison](signed-tail.md) |
-| 27 | 3 | 3.295 | [Shorten the 33-entry comparison](suffix-prices.md) |
-| 28 | 3 | 3.417 | [Same comparison](suffix-prices.md) |
-| 29 | 3 | 3.539 | [Same comparison](suffix-prices.md) |
-| 30 | 3 | 3.658 | [Same comparison](suffix-prices.md) |
-| 31 | 3 | 3.775 | [Same comparison](suffix-prices.md) |
-| 32 | 3 | 3.889 | [Same comparison](suffix-prices.md) |
-| 33 | 4 | 4.0001 | [Six pairs determine the final prices](suffix-prices.md) |
-| 34 onward | 4 | 4.0001 | [Signed trigonometric sums](signed-tail.md) |
+| 7–21 | 3 | 3.023 | [Opposite orders](opposite-chains.md) |
+| 22–25 | 4 | 3.023 | [Fixed and moving orientations](competing-answers.md) and [earlier comparisons](long-flags.md) |
+| 26 | 4 | 3.138 | [Four centers](competing-answers.md) and [shortening](signed-tail.md) |
+| 27 | 4 | 3.295 | [Common events](competing-answers.md) and [shortening](suffix-prices.md) |
+| 28 | 4 | 3.417 | [Pairs of centers](competing-answers.md) and [shortening](suffix-prices.md) |
+| 29 | 4 | 4.0001 | [One reply at a time](competing-answers.md) |
+| 30 | 4 | 3.658 | [Competition between replies](competing-answers.md) and [shortening](suffix-prices.md) |
+| 31 onward | 4 | 4.0001 | [One reply and the tail](competing-answers.md) |
+
+The [new calculation](../checks/projection_rates.py) uses a joint
+comparison at 22–28 and 30. Where J is below four, the last column
+also identifies the separate test using just J. The earlier
+[signed estimates](signed-tail.md) and [comparison at 33](suffix-prices.md)
+remain available.
 
 There is a different restriction at five and six.
-[Every deterministic report](dominant.md) falls short, no matter
+At five a [line test](five-letter.md) also covers noisy reports with
+arbitrary support on each line. [Every deterministic report](dominant.md) falls short, no matter
 how many labels it uses. Even allowing noise, a tie at six requires
 at least 91 words whose most likely answer has probability below .95.
 The separate tests allowing exceptional words compare directly with
@@ -142,8 +147,11 @@ also work for J at most five from 89, six from 128 and seven from
 
 ## A challenge at 32 flags
 
-With four answers the remaining interval is **7–32**. Before
-looking for a protocol at 32, test three things.
+With four answers the remaining interval is **7–21**. At 32
+the [projection calculation](competing-answers.md) closes the
+question. A [noisy measurement](hidden-shift.md) illustrates why
+a test using only the rank can mislead. The following three
+earlier necessary conditions are still useful for comparison.
 
 * The four maxima must sum to more than 3.889. Each answer must
   also occur with actual probability above .17644. These are
