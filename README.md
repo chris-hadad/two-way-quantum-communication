@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**16 December 2026 UTC · Sixteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**17 December 2026 UTC · Seventeenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -22,37 +22,53 @@ proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
 ## What can the receiver buy with a third answer?
 
-On [three saved blocks](damping/permutations.md), each with
-five sites, the best one-bit report on a particular input leaves **2.5 ebits**.
-Three answers leave **2.75**. This is an exact comparison on
-the same input, even allowing the sender to redesign the reply.
-On repetitions a [quarter bit per triple](damping/answer-rate.md)
-already buys the binary yield. Only the first message is priced.
+**A third answer can help on one input. It still cannot match
+three rails at high loss at any length in our measurement order.**
+On [two saved five-site blocks](damping/biased-cycle.md), Bob
+can use a bit optimally when the two directions of a cycle are
+equally likely. Give one direction twice the weight and three
+answers win by **0.00680868 ebits**, even against a completely
+redesigned bit. [Measuring and erasing a finer result](damping/grid-rows.md#timing-and-mergers)
+changes the yield again.
 
-Beating three rails at high loss is harder. With an arbitrary
-joint preparation and at most three answers in this order,
-[no tie is possible from 21 blocks on](damping/three-answers.md).
-Four answers fall short from 42, five from 89, six from 128
-and seven from 165. For three answers, lengths 3 through 20
-remain open. The ordinary two-way
-capacity of the damping channel remains open too.
+In the [all-length proof](damping/three-reports.md) Alice may
+prepare any joint distribution on the occupied pairs. Bob gives
+one stochastic answer about the surviving sites. Alice then
+separates the two sites of every pair with a joint reply.
+With at most three answers the yield is below **1.32080136**
+ebits per saved flag. A leading tie requires more than 1.32080208.
+The narrow gap is uniform. The [four-flag calculation](damping/flag-counts.md#four-flags)
+is particularly close.
+
+**Correction to the previous edition.** At three flags
+[our earlier bound already excludes every finite first alphabet](damping/three-reports.md#why-three-flags-were-already-covered).
+The new lengths settled for three answers are **4 through 20**.
+With four answers the remaining lengths are **4 through 41**.
+The [larger alphabet calculation](damping/three-answers.md)
+rules out four from 42, five from 89, six from 128 and seven
+from 165. The ordinary two-way capacity of the damping channel
+remains open.
 
 ## Preprint
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
-[Source and bibliography](paper/one-bit.typ) · [Reproduce the nine checks](paper/README.md) · [What changed](PROVENANCE.md#preprint-revision)
+[Source and bibliography](paper/one-bit.typ) · [Reproduce the twenty checks](paper/README.md) · [What changed](PROVENANCE.md#three-answers-at-every-length)
 
-**Chris Hadad · Revised version 1.1 · 16 December 2026.** Pending outside
+**Chris Hadad · Revised version 2.0 · 17 December 2026.** Pending outside
 review and submission. Codex developed the proofs, verification
 software and manuscript under the author's direction. The
-[contribution statement](AI-ASSISTANCE.md#the-preprint-and-the-one-bit-limit)
+[contribution statement](AI-ASSISTANCE.md#the-three-answer-proof)
 explains the extent of AI use and the limits of the checks.
 
-Which part of a word should the receiver actually measure?
-Measuring the whole word and then erasing the extra information
-can destroy the gain. The revised paper gives the numerical
-witnesses and spells out each step of the comparison.
+Version 2.0 includes the new proof by length, from three
+[common words](damping/three-words.md) to [opposite orders](damping/opposite-chains.md)
+and a [shorter infinite tail](damping/long-flags.md).
+For a different exact example, on [three saved blocks](damping/permutations.md)
+a third answer raises the best yield from 2.5 to 2.75 ebits per
+triple. On the same input, [a quarter bit per triple](damping/answer-rate.md)
+of first communication reaches 2.5 ebits per triple in the
+limit of large banks.
 
 ## Can a single bit beat silence?
 
@@ -93,7 +109,7 @@ noisy measurements, zeros and cuts isolating one site.
 
 The [balanced-design bound](damping/balanced.md) permits
 any number of first answers on a narrower class of inputs.
-The ordinary two-way rate remains open. The [new bounds](damping/three-answers.md)
+The ordinary two-way rate remains open. The [three-answer bounds](damping/three-reports.md)
 use a single receiver report followed by joint separating cuts.
 
 ### An earlier comparison on a line of inputs
@@ -339,12 +355,15 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Can a three-answer report at a length from **3 to 20** evade
-  the [longer-bank limit](damping/three-answers.md)? At 20 a
-  [two-list test](damping/twenty.md) rules out changing just the
-  cosine sum. Can an
-  unrestricted first report improve the [color curve](damping/answer-rate.md)
-  beyond the range of its six-state certificate?
+* At three flags, can the [same three missed words](damping/three-words.md)
+  be charged across every likelihood, including the exceptional
+  adjacent pair? At five, can the [ten middle boxes](damping/flag-counts.md#five-flags)
+  evade the two-copy test? At 20 the old [fixed-price obstruction](damping/twenty.md)
+  leaves room for the new [opposite orders](damping/opposite-chains.md).
+* Could **four answers** ever reach three rails in this order?
+  With the input fixed instead, can an unrestricted report improve
+  the [color curve](damping/answer-rate.md) beyond the range of
+  its six-state certificate?
 
 * Would a much smaller [deterministic measurement](damping/sign-words.md)
   still beat silence? How much of the [linear loss](damping/density.md)

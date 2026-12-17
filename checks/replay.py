@@ -231,6 +231,15 @@ PINS = {
     "three_answers.py": "8f38049b03d56c792f09afd14773fd7991c5394f041e61ce84ff5b16e13fcfb0",
     "three_controls.py": "c3dd4fb80f0019630e63cefd8a72c7581124f20260c7a52f8e52fbb011cdd412",
     "twenty.py": "66a588c18bf5ae7aad704d47507334d718f05e21d70d81a18503d0539a782e35",
+    "flag_geometry.py": "6962185d4c660652dffab8a4bf74855b83f52037106af98ba38b960d53e5ae91",
+    "three_flags.py": "0d98e616fad280cb7dc3a40945b02c6486a4df85693411180fd394c86f6903fe",
+    "four_flags.py": "bafedd118480d61e09abfcce19a7bd27bd5dc9a19dba4ef967ce284c21cd995d",
+    "five_flags.py": "8314d081f1b1eb4cdf831ee2534e48d546b210237838c0f19b82048762317c39",
+    "six_flags.py": "f135243b0aaf0a260e1e5c8bbd6ffc09c0b0166bfd3e8f3055cb68e6124361a4",
+    "opposite_chains.py": "b2879c67dbc254fe869adc56287f10a013a3a52c5b829f9c4e1e9fd8071d3b00",
+    "long_flags.py": "dfcf37850c474a5d32d6da6184569f8bc40daa9d7468cc751710d2fa470762f7",
+    "cycle_controls.py": "52621eaeb3c03ce4f7c11857e726e96690d4e60088cf8d6610c0a77f8e35e9a8",
+    "cycle_rows.py": "2124698b9a6c7852e3a4a06abf7cc5050ea2666d837c1605547e44f3b1e6adb0",
 }
 THREADS = dict.fromkeys(
     (
@@ -248,6 +257,9 @@ THREADS = dict.fromkeys(
 PAPER = (
     "line_price.py", "density.py", "threshold.py", "bank_steps.py", "bank_cycle.py",
     "fixed_maps.py", "sign_words.py", "quartic.py", "one_bit.py",
+    "flag_geometry.py", "three_flags.py", "four_flags.py", "five_flags.py",
+    "six_flags.py", "opposite_chains.py", "three_answers.py", "three_controls.py",
+    "long_flags.py", "cycle_controls.py", "cycle_rows.py",
 )
 
 
@@ -424,13 +436,22 @@ def replay():
                 "three_answers.py",
                 "three_controls.py",
                 "twenty.py",
+                "flag_geometry.py",
+                "three_flags.py",
+                "four_flags.py",
+                "five_flags.py",
+                "six_flags.py",
+                "opposite_chains.py",
+                "long_flags.py",
+                "cycle_controls.py",
+                "cycle_rows.py",
             )
             else "-BE"
         )
         extra = ["--groups"] if paper and name == "threshold.py" else []
         subprocess.run([sys.executable, flags, name, *extra], cwd=checks, env=env, check=True)
     if paper:
-        print("All nine paper and companion checks passed.")
+        print("All twenty paper and companion checks passed.")
         return
     print("Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.")
 

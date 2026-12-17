@@ -6,9 +6,13 @@ report on that input. Could he use it on a longer bank to
 reach the three-rail rate, if he and Alice also optimized the
 preparation?
 
-**From 21 flags onward, no.** At one public preparation in the
-[five-site experiment](counted.md), write $`b_s(x)`$ for
-the probability of first answer $`s`$ on survivor word $`x`$. Define
+**No at any length.** The [three-answer proof](three-reports.md)
+includes the short cases, with a [simpler calculation from 25](long-flags.md).
+This chapter gives the earlier frequency bound from 21 onward
+and the extensions to **larger alphabets**.
+
+At one public preparation in the [five-site experiment](counted.md),
+write $`b_s(x)`$ for the probability of first answer $`s`$ on survivor word $`x`$. Define
 
 ```math
  J=\sum_s\max_{x\in[5]^n} b_s(x).
@@ -36,12 +40,17 @@ reply can depend on all the pairs and on the report. It must
 have the same law under every reversal of the pairs for that
 answer. We retain the actual lost word in the entropy.
 
-**What is still open.** For three answers this leaves
-3 through 20 as unresolved lengths, using the [one- and two-flag
-bounds](one-bit.md#lengths-1-and-2-and-a-support-budget-at-all-lengths).
-None of these intervals is asserted sharp. Banks of other
-lengths, a different order of measurements and the ordinary
-two-way capacity question require separate arguments.
+**What is still open.** The first row bounds J, even with
+more than three labels. The [new proof](three-reports.md)
+covers $`J\le3.0007`$ from four flags onward. At one and two
+flags [integer interpolation](one-bit.md#lengths-1-and-2-and-a-support-budget-at-all-lengths)
+works for any finite alphabet. The earlier version of this page
+missed the [ordered bound at three](three-reports.md#why-three-flags-were-already-covered),
+also valid for any finite alphabet. Thus $`J\le3.0007`$ rules
+out a tie at every length. With four answers the remaining
+lengths are 4 through 41.
+None of these thresholds is claimed sharp. Different measurement
+orders and the ordinary two-way capacity require separate arguments.
 
 ## Predicting on the actual loss row
 
@@ -391,7 +400,7 @@ particular certificate. It does not supply a physical prior,
 a choice of reports or a winning decoder.
 
 The [two-list obstruction](twenty.md)
-shows why the next step needs a change in method. At length 20
+shows why the [proof at 20](opposite-chains.md) uses a different method. At length 20
 keep the two price functions of the 21-flag row and the half
 exponential tilt. For **every** mixture of the two price products
 and **every** finite nonnegative measure on frequencies with

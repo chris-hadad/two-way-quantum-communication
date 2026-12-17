@@ -55,41 +55,45 @@
   #v(7pt)
   #text(size: 13pt)[#writer#footnote[Generative AI was used extensively. OpenAI Codex developed the mathematical arguments and protocols, wrote the verification code and drafted this paper under the author's direction. Separate AI sessions carried out the internal checks. No independent human verification is claimed. See #link(<disclosure>)[Author contributions and AI use disclosure] for the division of work and its limits.]]
   #v(4pt)
-  #text(size: 10.5pt)[16 December 2026 #h(.75em) (revised preprint, version 1.1)]
+  #text(size: 10.5pt)[17 December 2026 #h(.75em) (revised preprint, version 2.0)]
 ]
 #v(4pt)
 #block(inset: (x: 1.8em), width: 100%)[
   #set text(size: 10.1pt)
   #set par(leading: .52em, justify: true)
   #align(center)[*Abstract*]
-  We study entanglement distillation from five-site blocks in which one of two excitations survives amplitude damping. The sender holds a coherent label of the initial pair. The receiver makes one diagonal measurement of the survivor word, then the sender announces a cut separating each pair. Both measurements preserve coherence within each outcome. If the sender fixes the cuts first, the optimum on $n$ blocks is $n B$ nats, where $B=frac(1,2)ln 6$. For any joint law of the pairs, a complete linear syndrome of rank $r$ over $bb(F)_5$ leaves at most $n B-0.18r$ nats. A deterministic nonlinear bit yields more than $n B+1.08 dot 10^(-13)$ nats for $n=93 thin 600 thin 000 thin 000$. We certify the gain by finite inequalities with directed rounding. For every length, even stochastic binary reports leave less than $ln(5/2)-1/1250$ nats per block. This excludes an improvement over the leading high-loss coefficient of triple-rail encoding in both channel constructions studied here.
+  We study distillation from five-site blocks in which one of two excitations survives amplitude damping. The receiver measures the word of surviving sites with one diagonal instrument. The sender then announces cuts separating each occupied pair. If the sender chooses the cuts first, the optimum on $n$ blocks is $n B$ nats for $B=frac(1,2)ln 6$. For any joint law of the pairs, measuring a complete linear syndrome of rank $r$ over $bb(F)_5$ leaves at most $n B-0.18r$ nats. A deterministic nonlinear bit yields more than $n B+1.08 dot 10^(-13)$ nats for $n=93 thin 600 thin 000 thin 000$. We certify the gain by finite inequalities. On two blocks one input makes three answers strictly better than any bit. Nevertheless, for every length and every joint input, any stochastic report with at most three answers leaves less than $ln(5/2)-0.000781$ nats per block. This rules out even a tie with the leading high-loss coefficient of triple-rail encoding in both channel constructions studied here.
+
 ]
 
 = Introduction <intro>
 
 A classical message can help the other laboratory choose a measurement. Producing that message can also destroy the entanglement one hopes to keep. In particular, measuring a complete label and then announcing one bit of it can leave less entanglement than measuring that bit directly. We ask whether this distinction persists after optimizing the input and the response to the message.
 
-Consider three equally weighted Schmidt terms with survivor labels $0,1,2$. Testing only whether the label is $2$ preserves a two-dimensional maximally entangled state with probability two thirds, for a mean of $frac(2,3) ln 2$ nats. Reading the entire label leaves a product state in every branch. Erasing part of that record afterward cannot restore the coherence. Such a row occurs in our experiment for the uniform distribution on the pairs $\{0,4\},\{1,4\},\{2,4\}$ and loss $4$. This example compares two measurements on one row. The question about the optimal rate requires accounting for every loss and both answers.
+Consider three equally weighted Schmidt terms with survivor labels $0,1,2$. Testing only whether the label is $2$ preserves a two-dimensional maximally entangled state with probability two thirds, for a mean of $frac(2,3) ln 2$ nats. Reading the entire label leaves a product state in every branch. Erasing part of that record afterward cannot restore the coherence. Such a row occurs in our experiment for the uniform distribution on the pairs $\{0,4\},\{1,4\},\{2,4\}$ and loss $4$. This example compares two measurements on one row. The question about the optimal rate requires accounting for every loss and every answer.
 
 Our setting comes from the weight-two encoding of Abdelhadi, Jochym-O'Connor, Siddhu and Smolin~#c(1). The count of surviving excitations is measured first. From each block with one survivor, the sender, Alice, retains a coherent label of the occupied pair. The receiver, Bob, holds one endpoint, and an inaccessible environment holds the other. Bob reports a function, possibly stochastic, of the full word of survivors. Alice then specifies a bipartition at each position, separating the endpoints of her pair. The same reply rule has to apply to both orientations of a pair when the report is fixed.
 
 == Main results
 
-Let $B=frac(1,2) ln 6$. Alice can attain $B$ nats per saved block by using a fixed cut of sizes two and three and preparing uniform crossing pairs. This is also the optimum over all joint preparations if she chooses the cuts before Bob reports. We compare three classes of measurements against this #emph[global] optimum. In each class Alice may wait for Bob's report and may use a joint stochastic reply.
+Let $B=frac(1,2) ln 6$. Alice can attain $B$ nats per saved block by using a fixed cut of sizes two and three and preparing uniform crossing pairs. This is also the optimum over all joint preparations if she chooses the cuts before Bob reports. We compare with this #emph[global] optimum and the higher triple-rail target. In all four results Alice may wait for Bob's report and may use a joint stochastic reply.
 
 + *Complete linear reports.* For any fixed numbering of the five sites at each position, announcing all the outputs of a linear map over $bb(F)_5$ costs at least $0.18$ nats per unit of rank relative to the early optimum (Theorem 1). A syndrome can reduce the set of compatible survivors and also tell Alice which endpoint is more likely to survive. We bound both effects on the same columns of the map.
 + *A deterministic bit.* One nonlinear two-outcome projection beats the early optimum (Theorem 2). The input correlates the pairs within each of thirteen groups. Bob tests a single condition on the group sums, without observing the sums individually. The proof includes the complementary outcome, whose probability exceeds $1-1.014 dot 10^(-12)$. The certified gain is a lower bound for the entire collection of blocks. The scale makes this an existence result.
 + *All binary reports.* For every length and every joint pair law the yield per block is strictly below $ln(5/2)-1/1250$ nats (Theorem 3). Even a noisy measurement with two outcomes therefore falls short of the high-loss target defined in Section~#sec(<rates>). The proof relies on the two likelihoods adding to one on the same survivor words, including words outside the support of the chosen input.
++ *Three answers.* Every stochastic report with at most three values also falls strictly short of the triple-rail target (Theorem 4). This requires the different assignments of survivor and loss to be compatible with a common law on pairs. On a fixed input a third answer can still have value, as the example in Section~#sec(<biased>) illustrates.
 
 The first two results separate an actual syndrome measurement from a coherent computation of a function of that syndrome. Indeed, the identity map is linear and any binary decision is a function of its output. The comparison concerns which result is measured. It imposes no restriction on the intermediate arithmetic of a reversible implementation.
 
 == Relation to earlier work
 
-Abdelhadi et al.~#c(1) study channel reshaping by encoding into sectors of fixed excitation number. Their three-site, weight-one protocol gives the benchmark used here. Pirandola~#c(2) reduces the ordinary two-way capacity of the amplitude-damping channel to a distillation problem for identically prepared two-qubit probes. He obtains the capacity under separable operations and under operations that completely preserve positivity of the partial transpose. Our bounds concern a particular order of local operations and classical communication (LOCC) after a count measurement. We do not determine the unrestricted two-way capacity.
+Abdelhadi et al.~#c(1) study channel reshaping by encoding into sectors of fixed excitation number. Their three-site, weight-one protocol gives the benchmark used here. Pirandola~#c(2) reduces the ordinary two-way capacity of the amplitude-damping channel to a distillation problem for identically prepared two-qubit probes. He obtains the capacity under separable operations and under operations that completely preserve positivity of the partial transpose. Singh and Wilde~#c(21) give an optimized-probe formula for finite-dimensional memoryless channels. The probe reduction still leaves a distillation problem on arbitrarily many outputs. Our bounds concern a particular order of local operations and classical communication (LOCC) after a count measurement. We do not determine the unrestricted two-way capacity.
 
 Weight projections and conditional processing already occur in the purification protocol of Czechlewski et al.~#c(3). Li et al.~#c(4) give a two-qutrit example in which projection onto two labels preserves a Bell component. They separate LOCC from local stabilizer operations with classical communication. Theorem 1 below restricts a single report in a different experiment. It permits joint stochastic cuts and unrestricted terminal LOCC. In particular it gives no converse for all stabilizer distillation protocols~#c(5).
 
-The distinction between separable operations and LOCC~#c(6) is relevant even for three saved blocks. We use that example to test the hypotheses of Theorem 3. All three results use the same physical model. The longer arithmetic verifications for Theorems 2 and 3 are in Appendices A and B, with the numerical witnesses in Appendix C. The #link(<availability>)[reproducibility statement] identifies the executable calculations.
+The distinction between separable operations and LOCC~#c(6) matters already for three saved blocks. A complete separable instrument can clear the high-loss target (Section~#sec(<lengths>)). An earlier bound in this project excludes a tie at that length for every finite report alphabet in our order (Section~#sec(<discussion>)).
+
+The first four sections give the physical model and the opposed results on linear reports and one bit. Section~#sec(<limit>) treats the high-loss target. For Theorem 4, @four-route maps the lengths to the arguments in Appendices D–H. The #link(<availability>)[reproducibility statement] identifies the executable checks.
 
 = Ordered distillation after a count measurement <model>
 
@@ -393,7 +397,7 @@ For the same target on $k n$ collected flags, any early scheme, even with anothe
 
 To account for collection from $N$ independent parent blocks, reserve each needed category at a frequency below its true probability by $delta>0$. By the same tail inequality each shortage probability is at most $exp(-2 N delta^2)$. Add twice this probability per required category to the trace-norm error, discarding incomplete collections. At fixed interior $v$ and fixed $n$, first increase the repetitions, then let rate and frequency slacks tend to zero, and only then compare high-loss slopes.
 
-= A uniform limit on binary reports <limit>
+= Uniform limits on binary and three-answer reports <limit>
 
 The gain in Theorem 2 is measured against the best early choice. Improving the leading channel rates in Section~#sec(<rates>) requires crossing a second, higher threshold.
 
@@ -475,11 +479,49 @@ At $a=1/D$, $F(h_x,a,w(x))$ dominates $v_x$ by $exp(1-y)<=1/y$ for $y>0$. The tw
 
 Appendix B supplies a positive function for every pair of cut tuples. Its exhaustive bound on Eq.~#er(<prices>) is greater than $n/1250$. The two hardest balanced patterns need prices on joint word classes. In the remaining exceptional patterns we use the common endpoint marginal across side words, which follows from Eq.~#er(<prelaw>). Taking the mean over reply pairs proves Theorem 3. #endproof
 
-== What a third outcome would have to contribute
+== A necessary mass outside two labels
 
 For $3<=n<=25$, fix any two labels of a larger report. Let $e(x)$ be the total likelihood of every omitted label at $x$ and $epsilon=bb(E)_"unif" e$. Couple all hypothetical reply marginals independently for the sum in Eq.~#er(<cost>). For the two chosen labels use the same price $w$ as before, and for every other label use unit prices. A unit-priced box has zero subtraction since $F(p,a,1)<=p$. In Eq.~#er(<prices>) the term subtracted for the price itself becomes
 $ bb(E)_"unif" [w+(1-w)e] <= bb(E)_"unif" w+epsilon . $
 The inequality uses only $w>0$, so prices above one are allowed. It follows that $Delta>n/1250-epsilon$. As $ln(5/2)-c<0.000781$, a tie with triple rail requires $epsilon>0.000019 n$ for #emph[every] choice of two labels. This is a condition on uniform input words. It need not equal the observed frequency of a third outcome in any particular experiment.
+
+== Three stochastic answers <three>
+
+The two-label argument allows an apparent escape. Bob could use a third outcome on enough words that neither of the other two can cover its contribution. A different obstruction comes from the loss. Given one reply, each assignment of survivors and losses must use the same law on the occupied pairs before the answer likelihood is applied.
+
+#th(4, [Three answers])[
+In the experiment of Section~#sec(<model>), let $S$ have at most three values. For every positive integer $n$, every joint preparation and all stochastic kernels in the stated order,
+$ H(X thin bar.v thin E,S,R) < n(ln(5/2)-0.000781). $ <three-bound>
+]
+
+Thus $y<1.32080136$ ebits per flag. Even a tie needs more than $1.32080208$. In Eqs.~#er(<direct>) and~#er(<split>) the slopes are below $0.52832055$ and $0.52832066$, respectively. The separation from the triple-rail slope is uniform, including when the length and input change with survival. It persists under public mixing with the flags weighted by their actual counts. Theorem 3 gives a larger gap when the alphabet is binary.
+
+There is a little flexibility in the alphabet restriction. Define
+$ J=sum_s max_(x in \{0,1,2,3,4\}^n)b_s (x). $ <label-maximum>
+Its logarithm is the maximal leakage of the first classical channel at full support~#c(16). The maximum here is over the whole alphabet, whereas Eq.~#er(<effective>) took it over one pair word at a time. Always $cal(M)<=J<=abs(cal(S))$ for answer alphabet $cal(S)$. When $n>=4$, the proof needs only $J<=3.0007$. At three flags we give an independent geometric proof. It allows three fixed labels plus omitted likelihoods totaling at most $0.0114$ on every set of three distinct survivor words. A uniform six-label answer has $J=1$ but fails this last test.
+
+_Proof._ Keep $D=(5/2)^n$ and $Delta=ln D-Y$. For $n=1,2$ Section~#sec(<lengths>) already works for every finite alphabet. For the remaining lengths, @four-route lists lower bounds on $Delta$ and the proofs of their component inequalities. We outline the three arguments.
+
+#figure(
+ table(columns:(auto,auto,1fr),align:left,inset:(x:5pt,y:3.6pt),
+  rule, table.header([Flags], [Deficit of the whole collection], [Main constraint]), mid,
+  [3], [$0.002352$ for three answers], [#link(<app-e>)[Three uncovered words] across the replies.],
+  [4], [$0.013-J dot (2.057 slash 625)$], [#link(<app-e>)[Projections] on common coordinates.],
+  [5], [$0.0162-J dot (12.8 slash 3125)$], [#link(<app-f>)[Changes of side] and a two-copy test.],
+  [6], [$0.024-J dot (0.4048 slash 64)$], [#link(<app-f>)[Rare endpoints] across several boxes.],
+  [7–24], [$0.0375(1-J mu_n)$], [#link(<app-g>)[Two opposite orders] and @g-table.],
+  [25–234], [$c_0-J K rho^(n-m)$], [#link(<app-h>)[Five cosine bounds] in @h-prices.],
+  [235 and up], [$-2ln(J rho^n)$], [#link(<app-h>)[The zero frequency] alone.], rule),
+ caption:[Proof of Theorem 4. Entries in the middle column are lower bounds in nats. Here $rho=(sqrt(3)+sqrt(2))/sqrt(10)$. Appendix E also treats the omission condition at three flags.],
+) <four-route>
+
+*Three flags.* In the space of pair words take the square root of the law in Eq.~#er(<prelaw>). For a box to contribute almost all of its nominal entropy, this vector must be close to one that is uniform on a set of survivor words and independent of the loss. Approximation for one orientation constrains every other orientation. #link(<app-d>)[Appendix D] gives the projection estimates. #link(<app-e>)[Appendix E] shows that for each reply all but a restricted set of words can be charged at a stated price three words at a time. Any three such sets miss three words in common. On those words the three likelihoods sum to one.
+
+*Four through twenty-four flags.* Give every orientation an initial charge and allow a refund if its survivor set is sufficiently large and sufficiently close to uniform independently of the loss. The sum of the refunds over a single reply is now small enough. Equation~#er(<d-master>) combines these bounds. At the longer lengths, two orientations constrain the cost of moving to a third. Counting orientations in opposite orders makes those constraints simultaneous.
+
+*Long collections.* Predict the survivor using the actual loss one coordinate at a time. The normalization across different possible losses yields an exponential moment. It limits the mass near the values of the log score that would allow a leading tie. #link(<app-h>)[Appendix H] proves the needed bounds by keeping the same frequency in each whole product.
+
+The bounds just stated give $Delta>0.000781n$ throughout. For example the four-flag row at $J=3.0007$ gives $0.00312409616$, compared with $0.003124$. To check the target without rounding logarithms, set $x=6(0.000781)$. Then $(5/2)^6/3^5<1+x+x^2/2<e^x$. This proves Eq.~#er(<three-bound>) and its strict comparison with Eq.~#er(<slopes>). #endproof
 
 = Other measurements and repetition <others>
 
@@ -510,7 +552,7 @@ The #repo-file("damping/bank-bit.md#what-a-refinement-costs")[refinement test] f
 
 == Fixing both decision rules on repetitions <fixing>
 
-One may ask whether randomness in the two measurements can be eliminated by coding over repeated collections. The relevant alphabet constraint differs from the one in Theorem 3.
+One may ask whether randomness in the two measurements can be eliminated by coding over repeated collections. Here the alphabet can grow with the number of copies. In this subsection $J$ and $K$ denote mutual informations.
 
 #result[Proposition 2][Fix any experiment from Section~#sec(<model>) with finite report alphabets. Set $J=I(X;S)$ and $K=I(A;R thin bar.v thin S)$. On $k$ independent copies there are deterministic decisions by both parties with total yield at least
 $ k Y - d(k J) - d(k K), quad d(t)=ln(1+frac(t,ln 2))+4ln 2 . $ <det>
@@ -531,48 +573,71 @@ Subtracting this loss from $k Y$ gives the mean conditional yield over the fixed
 
 The two deductions in Eq.~#er(<det>) vanish per copy as $k$ grows. This does not convert an arbitrary stochastic bit into a deterministic #emph[single bit] at a fixed length. For example, in the tabulated trial $J<0.0041$ nats. The mean conditional report divergence equals $J$ plus the divergence of the marginal report from its reference. The latter contributes to the certified lower bound $Y-n B>0.00006771$ nats. Given the bit there are at most $2 dot 45^(n/2)$ replies including a sign, since each two-flag group uses nine neutral or at most 36 split cut tuples. Thus $K<=n ln 10$ here. At $k=10^6$ the two deductions together cost less than 45 nats, leaving more than 22 nats over the early ceiling on four trillion flags. This is an existence argument for fixed tables, without an efficiency guarantee.
 
+== What a third answer can buy on the same input <biased>
+
+Theorem 4 does not say that two and three answers perform equally well. The difference can be seen on just two flags and can be much smaller than one would infer by merging two outcomes. We give the full optimality proof and the physical histories in the companion chapters `damping/biased-cycle.md` and `damping/grid-rows.md`.
+
+Partition the five sites into three colors $0,1,2$ with name sets $\{0,1\},\{2,3\},\{4\}$. Use a two-letter word to say which color is omitted at each position. Occupy the other two colors at each position, with independent uniform names within colors. Write
+$ (a_0^+,a_1^+,a_2^+)=(12,20,01) $
+and let $a_i^-$ denote the reversal. Choose the omitted word $a_i^+$ with probability $p/3$ and $a_i^-$ with probability $(1-p)/3$. The preparation uses the resulting pair law in Eq.~#er(<prep>).
+
+On distinct survivor colors Bob gives either of them with equal probability. On two identical colors he reports that color with probability $1/2$ and each other color with probability $1/4$. At answer $s$ and omission $a_i^sigma$, Alice isolates the colors
+$ r_s (a_i^sigma)=cases(a_i^(-sigma) & quad i=s, a_s^sigma & quad i!=s), $
+one in each cut. Use the same completion as in Section~#sec(<model>), for instance isolating the lesser occupied site on every unused input. For answer 0 the omissions $12,02,10$ all give reply $21$. At loss colors $21$ the survivor colors are then $00,10,02$. All three trigger answer 0 with probability $1/2$. At $p=2/3$ their conditional probabilities are $1/2,1/4,1/4$, leaving one and a half bits of color uncertainty in this row.
+
+For $3/10<=p<=7/10$ the excess of this three-answer rule over the optimal binary rule, in ebits per pair of flags, is
+$ frac(1-h_2 (p),12), $ <biasgap>
+where $h_2$ is binary entropy in bits. Both laboratories can redesign their measurements in the binary comparison. At $p=1/2$ a bit attains the optimum even with the first alphabet unrestricted. At $p=2/3$ the respective optima are $2.21066136$ and $2.21747004$ ebits, rounded. The gain is $0.00680868 dots$ ebit. It persists on adding an independent third flag uniform across a fixed balanced cut. That flag adds $frac(1,2)log_2 6$ to each yield. To see the upper bound, put its survivor first in the entropy chain rule, conditioning on just its loss for that term. Then both third endpoints are fixed for the remaining two-flag problem. Separate lifted rules attain the sum.
+
+On this triple the optimal bit earns $3.50314261$ ebits. Any coherent binary merger of the displayed three-answer rule earns just $3.40721208$ even after reoptimizing Alice's reply. Measuring the three outcomes and erasing the distinction within the merged pair leaves $3.27759191$ with the corresponding optimized response. The last comparison requires a mixed-state calculation because an inaccessible record of the finer outcome remains. All three numbers are rounded. Even the unrestricted optimum on this preparation, $3.50995129$ ebits, falls below the $frac(3,2)log_2 6$ achievable by silence with the preparation free.
+
 = Discussion <discussion>
 
 The advantage of the nonlinear bit survives optimization of the competing preparation. A linear syndrome may leave a particular loss row intact. For example, take $n=2$, $M=(1,0)$, small sides $\{0\}$ and $\{0,1\}$, and uniform crossing pairs. At loss $(4,4)$ both possible survivors $(0,0)$ and $(0,1)$ have syndrome zero. Theorem 1 concerns the mean yield. Even after allowing a new reply at each syndrome, the value of predicting orientations cannot compensate for the overall loss relative to early choice.
 
 The nonlinear construction exploits correlations from a common latent sign on a rare event. Bob's first report after preparation reveals only the binary decision. No individual group sum or score is recorded. The protocol also communicates the preparation outcome, cuts, survivor sides and recovered losses.
 
-The positive and negative results address different benchmarks. The first is the largest yield when Alice commits to her cuts before receiving information. The second is the slope required to improve triple rail. A positive result at the first benchmark can coexist with a uniform gap at the second. Theorem 3 leaves open whether three outcomes can cross the second threshold and how many flags are needed to beat the first with a deterministic decision. Another question is how much can be gained by using coherent measurements outside the order of Section~#sec(<model>). The results here do not establish an optimal two-way protocol for amplitude damping.
+Alice can benefit from hearing a report on a fixed input, yet the yield can still lie below what she could achieve in silence on a different preparation. The deterministic bit of Theorem 2 beats even that second benchmark. Theorems 3 and 4 leave a uniform gap to the higher target of matching the triple-rail coefficient.
 
-#pagebreak(weak: true)
+*Three flags with any finite alphabet.* Our earlier #repo-file("damping/triple.md")[ordered triple bound] limits the mean positive reverse coherent information to $21969/8000=2.746125$ nats when Bob’s accumulated effect on each credited path is diagonal in the original survivor basis. Apply it after the two local readouts in Proposition 1, before concentration. Bob’s likelihood times the side projector remains diagonal through the preparation permutation. Each row is pure, so its reverse information equals its Schmidt entropy. Their mean is $Y$ for any joint preparation. This gives $Y<frac(5,2)ln 3$ independently of Appendix E. The separate table calculation is `checks/table.py` in the supplement.
+
+Even a leading tie requires at least four answers. Are they sufficient? Section~#sec(<lengths>) excludes one and two flags for any finite alphabet. The earlier larger-alphabet comparison in the supplement excludes four answers from 42 flags onward. Thus the remaining lengths for four answers are 4 through 41. The minimum length for a deterministic gain over the early optimum is also open. Coherent changes of basis, nonseparating replies and extra rounds before distillation pose separate questions. Ordinary two-way capacity remains open.
+
 #heading(numbering: none)[Computational methods and availability] <availability>
 
-The finite inequalities for Theorems 1–3 use integers and rationals with explicit one-sided bounds on transcendental functions. Floating-point searches suggested parameters and witnesses. The proofs require only the inequalities at the specified values. No experimental data are used.
+The finite inequalities for Theorems 1–4 use integers and rationals with one-sided bounds on transcendental functions. Numerical searches suggested parameters and witnesses. The proofs use only checked inequalities with the displayed choices. All finite decimals in these comparisons specify rational numbers. No experimental data are used.
 
-Two companion checks use different arithmetic. For the sign words, 55-digit decimal intervals are rounded outwards, stepping one representable value out on each side of rounded logarithms, exponentials and square roots. For fixed maps, the small example tests entropy identities in floating point with tolerance $10^(-12)$. Its repetition bounds use rational enclosures.
-
-In the #link(project+"/tree/"+version)[versioned supplement]~#c(19), run the following from the root using Python 3.10 or later with assertions enabled. Only the standard library is needed.
+For a copy of this revision use the supplement distributed in the same #link(project)[project repository] as this paper. In its root run the following with Python 3.10 or later and assertions enabled. Only the standard library is needed.
 
 #align(center)[#raw("python3 -BS checks/replay.py --paper")]
 
-The driver checks nine SHA-256 digests, runs the programs offline and should end with #emph[All nine paper and companion checks passed.]
+The driver checks twenty SHA-256 digests and runs the programs offline. Look for #emph[All twenty paper and companion checks passed.] For $n=7,dots,24$ compare the maximizing counts and the upward-rounded column with @g-table. For larger $n$ compare the rectangle counts with @h-prices. The proofs supply the link between the inequalities and the physical measurements, including preservation of coherence within each loss row.
+
+Some companion calculations use other arithmetic. Sign words use 55-digit intervals with outward rounding. The fixed-map entropy example uses tolerance $10^(-12)$ in floating point, with rational enclosures for repetition. Section~#sec(<biased>) uses an analytic comparison for Eq.~#er(<biasgap>). For the timing examples the supplement brackets each maximum by an attainable value and a supporting plane. It gives the spectral error allowances for reading and erasing a label.
 
 #figure(
- table(columns: (1fr,3.8fr), align: left,
-  rule, table.header([Result], [Calculation in the supplement]), mid,
-  [Theorem 1], [#file("density") handles interval endpoints and tails. #file("line_price") checks $4^5$ lists at each of two junction coefficients.],
+ table(columns: (1fr,3.8fr), align: left, inset:(x:5pt,y:4pt),
+  rule, table.header([Result], [Calculation in the supplement's `checks` directory]), mid,
+  [Theorem 1], [#file("density") handles endpoints and tails. #file("line_price") checks $4^5$ lists at each of two junction coefficients.],
   [Theorem 2], [#file("threshold") checks the signed laws, moments, 181 bins, gain and concentration. The option #raw("--groups") prints the data for Table 3.],
-  [Theorem 3], [#file("one_bit") checks the three length ranges. Appendices B and C give the counting rules, numerical precision and witnesses.],
-  [Section~#sec(<others>)], [#file("sign_words") and #file("quartic") check the additional constructions. #file("bank_steps") and #file("bank_cycle") treat the tabulated likelihood. #file("fixed_maps") checks the information identity on a small ensemble and the finite bounds for repetition.], rule),
- caption:[The nine calculations. For the separate three-flag example run #file("gain").],
+  [Theorem 3], [#file("one_bit") checks the three length ranges. Appendices B and C give the counting rules, precision and witnesses.],
+  [Theorem 4], [`flag_geometry.py` supplies the scalar and projection tests. `three_flags.py`, `four_flags.py`, `five_flags.py` and `six_flags.py` check Appendices E and F. `opposite_chains.py` checks Appendix G. `long_flags.py` checks Appendix H, importing the scores and scalar tests of `three_answers.py`. The latter also runs its earlier bounds, with additional controls in `three_controls.py`.],
+  [Section~#sec(<others>)], [#file("sign_words") and #file("quartic") check the shorter protocols. #file("bank_steps") and #file("bank_cycle") treat the tabulated likelihood. #file("fixed_maps") checks an information identity and bounds on repetition. `cycle_controls.py` and `cycle_rows.py` test the biased example.], rule),
+ caption:[Proof and program guide. Linked programs also appear in the original supplement~#c(19). For the separate three-flag gain example run #file("gain").],
 ) <programs>
 
 #heading(numbering: none)[Author contributions and AI use disclosure] <disclosure>
 
-*Human contribution.* Chris Hadad selected amplitude damping as the physical problem, directed the research program, set the standards for verification and disclosure, commissioned the paper and authorized its initial public posting.
+*Human contribution.* Chris Hadad selected amplitude damping as the physical problem, directed the research program, set the standards for verification and disclosure, commissioned the paper, authorized its initial posting and requested continuing revision as the results developed.
 
-*Use of generative AI.* OpenAI Codex, primarily GPT-6.3 Astra, developed the mathematical arguments and measurement protocols, selected and tested parameters, wrote the verification programs, investigated prior literature, and drafted and typeset the manuscript and this revision. This work included the linear-syndrome converse, the nonlinear construction and the all-length exclusion. GPT-6.2 Sol also helped prepare verification software for the wider project. The #repo-file("AI-ASSISTANCE.md")[AI use record] and #repo-file("PROVENANCE.md")[contribution history] describe the individual calculations.
+*Use of generative AI.* OpenAI Codex, primarily GPT-6.3 Astra, developed the mathematical arguments and measurement protocols, selected and tested parameters, wrote the verification programs, investigated prior literature, and drafted and typeset the manuscript and its revisions. This includes the linear bound, nonlinear construction, binary and three-answer bounds, and cyclic example. GPT-6.2 Sol also helped prepare verification software for the wider project. The files `AI-ASSISTANCE.md` and `PROVENANCE.md` in the accompanying distribution give a contribution record by result.
 
-*Verification and its limits.* Separate AI sessions derived alternative bounds, reconstructed numerical calculations and examined proposed proofs. Some started with the physical question. Others had the construction, proof strategy or numerical witnesses. They tested the finite inequalities and their connection to the physical protocol. Sessions of the same model family can share errors. No independent human verification, external peer review, proof-assistant certification or experimental implementation is claimed.
+*Verification and its limits.* Separate AI sessions derived alternative bounds, reconstructed calculations and examined proposed proofs. Some started with the physical question. Others had the construction, proof strategy or witnesses. For the three-answer result these checks included different calculations of the small geometric cases, optimization on opposite chains, and the long-length bounds. Sessions of the same model family can share errors. No independent human verification, external peer review, proof-assistant certification or experimental implementation is claimed.
 
-*Revision history.* Version 1.1 expands the proofs, tables, attribution and literature discussion in the #repo-file("paper/one-bit.pdf")[first version]. The three theorem bounds and verification programs are unchanged.
+*Revision history.* #link(project+"/blob/73acd922e02f06f5fc28b7f3cd1a0bc5ba7834f5/paper/one-bit.pdf")[Version 1.1] expanded the proofs, tables, attribution and literature discussion in the #repo-file("paper/one-bit.pdf")[first version]. Version 2.0 adds Theorem 4, Appendices D–H and the biased example. The new lengths for three answers are 4 through 20. Section~#sec(<discussion>) explains the overlap at three. The first three theorem bounds are unchanged. The long-length comparison in `damping/three-answers.md` and @h-prices use the same cosine coefficients for the listed prefix lengths. The latter uses a separate test with two simple prices.
 
 #pagebreak(weak: true)
+
 #counter(heading).update(0)
 #set heading(numbering: "A.1", supplement: [Appendix])
 
@@ -809,6 +874,771 @@ The remaining tables specify the prices on words and the points at which to take
  caption:[Points multiplied by $10 thin 000$ for the nonempty tails in Eq.~#er(<named>), from initial index $0$ to $n-1$. The empty tail has value zero.],
 ) <anchors>
 
+= What the different orientations have in common <app-d>
+
+Here and in Appendices E–G we retain the loss word in the entropy. This is important even on a single box. A distribution uniform on 16 survivors looks favorable in the support bound of Section~#sec(<lengths>). If their loss laws distinguish them, the distillable yield in that box can be much smaller. We quantify this effect by placing the square roots of the probabilities for #emph[every] box in one Euclidean space.
+
+== One cost per orientation
+
+Use $D=(5/2)^n$, $d=2^n$, $Delta=ln D-Y$ and $J$ as in Theorem 4. For each possible answer $s$ draw a hypothetical reply $r$ from $mu_s$ in Section~#sec(<hypothetical>). Conditional on this reply let $Q=pi_(s,r)$ in Eq.~#er(<prelaw>). Ignore zero-probability replies. Orientations $i$ specify a survivor side at every position. Each has probability $1/d$ in this experiment and all give the same conditional pair law $Q$. Call the larger side high, the smaller low. A balanced cut has sizes two and three, a singleton cut one and four.
+
+For orientation $i$ let $cal(B)_i$ be its survivor box. In these coordinates a crossing pair word is equivalent to $(x,e)$, where $x$ lies in the box and $e$ on the opposite sides. Define
+$ t_i=bb(E)_Q b_s (X), quad P_i (x,e)=frac(Q(x,e)b_s (x),t_i) quad (t_i>0), $
+$ G_i=frac(1,D)sum_(x in cal(B)_i)b_s (x)+t_i [ln D-1-H_(P_i) (X thin bar.v thin E)]. $ <d-cost>
+Zero-weight terms vanish. The actual probability of this cell is $mu_s (r)t_i/d$. As the reply and loss determine the orientation,
+$ Delta=frac(1,d)bb(E)sum_s sum_i G_i . $ <d-exact>
+Indeed the first terms in Eq.~#er(<d-cost>) sum to $d$ for every draw by the box partitions and $sum_s b_s (x)=1$. The $t_i$ sum to $d$ in expectation. We may draw replies for different answers independently. Each entropy in Eq.~#er(<d-cost>) conditions only on its own records.
+
+We first give a lower bound on $G_i$ in terms of $Q$ and one marginal of $P_i$. Write $W_i$ for the loss law under $P_i$ and within this orientation put
+$ r_x=D Q_X (x), quad nu_x (e)=Q(e thin bar.v thin x), quad
+  w_x=sum_e sqrt(nu_x (e) W_i (e)). $ <d-affinity>
+Use any normalized conditional on a null row and any loss law for $W_i$ if $t_i=0$. Thus $0<=w_x<=1$. The likelihood changes the weights of the survivors but leaves their conditional loss laws unchanged whenever used.
+
+For $lambda>0$ and $f>=0$ put
+$ K_i=frac(1,D)sum_(x in cal(B)_i) w_x^2 exp(1-frac(lambda,r_x)),
+  quad cal(R)_i=[ln K_i+f+lambda-1]_+ . $ <d-refund>
+A summand is zero at $r_x=0$. The refund $cal(R)_i$ is zero at $K_i=0$. Call the cell active if the refund is positive. Then
+$ G_i>=frac(1-lambda,D)sum_(x in cal(B)_i)b_s (x)+t_i (f+lambda-1-cal(R)_i). $ <d-bound>
+To verify this at $t_i>0$, subtract the box term on the right and divide by $t_i$. Drop the nonnegative remaining contributions at $r_x=0$. For $p=(P_i)_X$, the result is bounded below by
+$ sum_(x\:p(x)>0) p(x) [frac(lambda,r_x)-1+ln(D p(x))+ D_"KL" (nu_x ∥ W_i)]. $
+Here we used $p(x)=frac(r_x b_s (x),D t_i)$ and expanded the mutual information of survivor and loss. Jensen's inequality gives $D_"KL" (nu_x ∥ W_i)>=-ln w_x^2$ by averaging $sqrt(W_i/nu_x)$ over $nu_x$. The log-sum inequality now gives the lower bound $-ln K_i$, proving Eq.~#er(<d-bound>). At zero $t_i$ the inequality is immediate.
+
+Since $u e^(1-u)<=1$ for $u>=0$, applying it to $u=lambda/r_x$ gives $K_i<=1/lambda$. In particular $G_i>=0$ by taking $lambda=1$ and $f=0$. In general
+$ cal(R)_i<= P:=f+lambda-1-ln lambda . $
+An upper bound on the total refund for any #emph[single] hypothetical reply now suffices. For the same $f,lambda$ across all its uses,
+$ sum_i cal(R)_i<=M quad "at every reply" quad
+  ==> quad Delta>=f-frac(J M,d). $ <d-master>
+This follows by summing Eq.~#er(<d-bound>) in Eq.~#er(<d-exact>) and using $t_i<=max_x b_s (x)$ in the refund term. We keep the actual $t_i$ in the other term.
+
+== Approximation by a uniform survivor set
+
+Fix a cell, omitting its index when convenient. Let
+$ C_i=\{x in cal(B)_i: sqrt(r_x)w_x>=1/2\}, quad
+ m_i=abs(C_i), quad A_i=m_i/D . $ <d-set>
+On the space of all crossing pair words write $v=sqrt(Q)$ and, for $m_i>0$, let $Pi_i$ be orthogonal projection onto the subspace of functions
+$ frac(bb(1)_(C_i) (x),sqrt(m_i)) g(e) $
+for arbitrary $g$. This is a projection on the #emph[pair] space specified using orientation $i$. Its loss
+$ eta_i=1-norm(Pi_i v)^2 $
+measures how far the common unit vector is from being uniform in the survivor variable on $C_i$ at every loss. A small loss also requires little mass outside $C_i$.
+
+The following scalar test gives the constants in the next three appendices. Take $A=m_i/D>0$, $alpha=lambda A$, $y=sqrt(A r_x)$ and $z=y w_x$. For some $B>=0$ and $0<p<=sqrt(A)/2$, check
+$ (z/y)^2 e^(alpha(1-y^(-2))) <=
+  1+alpha(y^2-1)-B(y^2+1-2z)
+  quad (p<=z<=y), $ <d-tangent>
+$ A e^(1-alpha) (alpha-B)>=frac(1,e lambda_"out"^2) . $ <d-out>
+Here $lambda_"out"=lambda$ unless we explicitly change the exponential in Eq.~#er(<d-refund>) off $C_i$. Under these conditions
+$ K_i<=A e^(1-alpha) (1-B eta_i). $ <d-projection>
+Indeed Eq.~#er(<d-tangent>) applies on $C_i$ after division of a summand by $e^(1-alpha)$. Off $C_i$ we have $w_x^2<=1/(4r_x)$. Dividing the summand by $y^2$ gives at most $1/(A e lambda_"out"^2)$ by maximizing $u^2 e^(-u)$ at two. Thus after the same division by $e^(1-alpha)$ its contribution is at most $(alpha-B)y^2$.
+
+In the sum $sum_x y^2=m_i$. The coefficient of $-B$ after the division, summed over all words in the box, is
+$ sum_x y^2 + m_i-2sum_(x in C_i)z
+   = m_i norm(v-frac(bb(1)_(C_i),sqrt(m_i))sqrt(W_i))^2
+   >= m_i eta_i . $
+The inequality compares a particular vector in the subspace with the best approximation. This proves Eq.~#er(<d-projection>). With the original $lambda$ on the entire box, taking logarithms gives on every active cell
+$ cal(R)_i <= U(A)-B eta_i, quad U(A)=f+ln A+lambda(1-A). $ <d-active>
+To exclude sizes outside an interval use $B=0$ and substitute a fixed $A$ at the near endpoint of the excluded range in the scalar test. This adds $(m_i-A D)(1-alpha)$ before multiplication by $e^(1-alpha)/D$. It is nonpositive when $m_i<=A D$ and $alpha<=1$, or $m_i>=A D$ and $alpha>=1$. We call this clamping. It also handles $m_i=0$.
+
+== Testing a real domain by endpoint and root comparisons
+
+It remains to verify Eq.~#er(<d-tangent>) on an unbounded domain. Its right side minus its left side is concave in $z$. It suffices to test $z=y$ and $z=p$. Take $p<=1$ and $C=alpha-B>0$, and write $T=1-alpha-B(1-2p)$. At the common endpoint $y=p$, check
+$ C p^2+T>e^(alpha(1-p^(-2))). $
+For $z=y$ the right side $C y^2+2B y+1-alpha-B$ is then positive and increasing. The log of its ratio to the left side has derivative with sign given by $y-1$ times
+$ C y^3+alpha y^2+alpha(1-alpha+B)y+alpha(1-alpha-B). $
+Check that the cubic has positive derivative at $p$ and is positive at one. Its derivative increases, so any extra stationary point is a maximum. The endpoint test and equality at one suffice.
+
+For $z=p$ put $u=y^2$. Test $u(C u+T)>=p^2 e^(alpha(1-1/u))$. The derivative of the log ratio has the sign of
+$ 2 C u^2+(T-alpha C)u-alpha T. $
+Only the larger root, when distinct and in range, can add a minimum. Bound the polynomial side of the test at the lower endpoint of a root enclosure intersected with $u>=p^2$, and the exponential at the upper. Both sides are increasing there. This is the scalar test in `flag_geometry.py`. The domain of the physical probabilities has not been discretized.
+
+== Overlap between two orientations
+
+If two orthogonal projections have squared cross norm $norm(Pi_i Pi_j)^2<=Z$, their losses satisfy
+$ g eta_i+h eta_j >= L(g,h,Z)
+  :=frac(g+h-sqrt((g-h)^2+4g h Z),2) quad (g,h>=0). $ <d-gram>
+Concatenate orthonormal column bases of the two ranges scaled by $sqrt(g)$ and $sqrt(h)$. Their Gram matrix has diagonal blocks $g I,h I$ and off-diagonal block of norm at most $sqrt(g h Z)$. Its largest eigenvalue is bounded by that of the two-by-two matrix with diagonal $g,h$ and off-diagonal $sqrt(g h Z)$. Subtract from $g+h$.
+
+For our projections the column indexed by a loss word is the normalized indicator of $C_i$ on that loss. To see how the columns overlap, use four coordinates for a pair word. Write $y,z$ for the common survivor and loss on the unchanged axes and $a,b$ for the two opposing survivor tuples on the changed axes. Then the two survivor words are $(y,a)$ and $(y,b)$, and the two loss words are $(z,b)$ and $(z,a)$, up to order. If $A_a,B_b$ are the corresponding fibers of the two sets of sizes $m,ell$, their cross Gram matrix consists of identical blocks, one per $z$, with entries $abs(A_a ∩ B_b)/sqrt(m ell)$. Its squared norm is bounded by the squared Frobenius norm of #emph[one] block. In particular
+$ norm(Pi_i Pi_j)^2 <= frac(sum_(a,b) abs(A_a ∩ B_b)^2,m ell)
+  <= frac(sum_(a,b) min(abs(A_a),abs(B_b))^2,m ell). $ <d-fibers>
+Another bound applies when all unit vectors in each range have fixed squared masses $p,q$ on an event. By Cauchy–Schwarz on the event and its complement the cross norm is then at most $sqrt(p q)+sqrt((1-p)(1-q))$. On a survivor event of a range these masses are just fractions of the corresponding set. In all these comparisons the projections act on the same $v$, even when the two actual posterior loss laws differ.
+
+= Three and four flags <app-e>
+
+For three flags we prove $Delta>=0.002352$ when Bob has at most three answers. The point is to find three survivor words on which all three answers can be charged at once. For four flags we obtain a uniform bound on the sum of refunds at #emph[one] hypothetical reply. The key to both estimates is that the same pair law $Q$ applies to every orientation. If two projection losses are small, the two corresponding survivor sets must fit together on the axes where the survivors stay put.
+
+We use the notation and projection estimates of Appendix D. At a fixed answer and reply, write $cal(B)_i$ for the box of orientation $i$. The sets $C_i$ selected by $sqrt(r_x) w_x>=1/2$ are subsets of these disjoint boxes. They need not be the supports of the likelihoods.
+
+== A price on three words
+
+Take $n=3$, $D=125/8$, $rho=0.098$ and $kappa=0.1032$. Define
+$ F_i=D-sum_(x in cal(B)_i) w_x^2
+  exp(1-frac(1-rho bb(1)_(x in.not C_i),r_x)). $ <e-cost>
+As in Appendix D, use a zero summand at $r_x=0$. For every set $Z$ of survivor words,
+$ D G_i >= rho sum_(x in Z ∩ cal(B)_i)b_s (x)
+        +t_i (F_i-kappa abs(C_i ∩ Z)). $ <e-word>
+
+To see this, put a price $gamma_x=rho$ on words outside $C_i$ or in $Z$, and zero on the others. In this cell abbreviate $t_i$ to $t$, $b_s (x)$ to $b_x$, and write $I_x=D_"KL" (Q(E thin bar.v thin x) ∥ W_i)$ for relative entropy. For $t>0$ the difference $D G_i-sum_x gamma_x b_x$ equals $D t$ plus the sum of
+$ b_x (1-gamma_x+r_x [ln(frac(r_x b_x,t))+I_x-2]). $
+Indeed $P_i (X=x)=frac(r_x b_x,D t)$ and the conditional loss law at $x$ is unchanged by the likelihood. We used $sum_x r_x b_x=D t$.
+
+Minimizing each summand separately over $b_x/t>=0$ gives a lower bound $-t exp(1-(1-gamma_x)/r_x-I_x)$ for $r_x>0$. By Jensen, $exp(-I_x)<=w_x^2$. An infinite divergence is possible only at zero weighted mass. A word with $r_x=0$ contributes a nonnegative amount. For $t=0$, Eq.~#er(<e-word>) follows directly from the definition of $G_i$. Within $C_i$ the price increase costs at most $t kappa$ per word, since
+$ sup_(u>0) e^(1-u) (e^(rho u)-1)
+          = e rho (1-rho)^((1-rho)/rho) < kappa . $
+Dropping the additional prices outside $Z$ proves Eq.~#er(<e-word>).
+
+For each reply we will find a set $H$ such that #emph[any] three distinct words $Z$ outside $H$ satisfy
+$ sum_i t_i F_i >= kappa sum_i t_i abs(C_i ∩ Z). $ <e-omit>
+The geometric restriction on $H$ will leave at least three common choices of words across the three replies.
+
+== Which orientations fit together?
+
+The first test gives $F_i>=0.31$ outside $13<=m_i<=18$. Inside this range it gives
+$ F_i >= a_m+h_m eta_i, quad m=m_i . $ <e-three-projection>
+
+#figure(
+ table(columns: 9, align: right, inset:(x:5pt,y:3pt),
+  rule, table.header([$m$],[12],[13],[14],[15],[16],[17],[18],[19]), mid,
+  [$1000a_m$],[490],[246],[90],[12],[4],[57],[163],[316],
+  [$10h_m$],[0],[57],[68],[79],[89],[92],[85],[0], rule),
+ caption:[Coefficients for three flags. The end columns bound all smaller and larger sizes, respectively.],
+) <e-three-table>
+
+Apply the scalar test of Appendix D. Clamp $m$ to the range of @e-three-table, set $A=m/D$, and use
+$ lambda=1, quad lambda_"out"=1-rho, quad
+   B=frac(h_m e^(A-1),m). $
+The sum subtracted in Eq.~#er(<e-cost>) is at most $m e^(1-A)-h_m eta_i$. At the two ends drop the term in $eta_i$ and use $(abs(C_i)-m)(1-A)<=0$. The intercepts satisfy $D-m e^(1-A)>=a_m$.
+
+Consider any group of cells with #emph[unweighted] sum of $F_i$ strictly below $0.31$. Every selected set has size 13 through 18, since each $F_i$ is nonnegative. We show that the union fits in one of the following three kinds of $H$, apart from one exceptional pair.
+
++ A cube takes four names on each axis.
++ A layer consists of all words matching a given word on exactly one axis.
++ In two boxes with one common side and opposite choices on the other two axes, take at most 18 words per box. Both changing cuts must be balanced.
+
+*Fiber tests.* For two cells let $k$ be the product of common survivor side sizes and $b,d'$ the two products on the changed axes. If the set sizes are $m,l$, list their nonempty fiber sizes on the common axes in nonincreasing order as $x_p,y_q$. Thus the lists sum to $m,l$, have lengths at most $b,d'$ and parts at most $k$. By Appendix D we only need to keep lists satisfying
+$ a_m+a_l+L(h_m,h_l,Z_*) < 0.31, quad
+  Z_* = frac(sum_(p,q) min(x_p,y_q)^2,m l). $ <e-pair>
+
+When one balanced axis changes, put the high member first. For $k=8,9,12$, enumeration leaves precisely the following ordered pairs of lists.
+$ mat((8,8), (8,8);
+      (7,7), (7,7);
+      (8,7), (8,8);
+      (8,8), (8,7);
+      (8,7), (8,7);
+      (8,8,1), (8,8)) $ <e-fibers>
+All cross intersections must attain their maximum possible sizes. Indeed a failure reduces the numerator in $Z_*$ by at least $min_(p,q) (2min(x_p,y_q)-1)$. In the first two rows there must be at least two failures if there is one, since three equalities around the two-by-two array imply the fourth. With these reductions Eq.~#er(<e-pair>) fails in every row. Largest fibers from opposite lists therefore agree, and each other fiber lies in that common set. In particular, the survivor sets have the same projection on the unchanged axes.
+
+For $k=16$ a balanced change also allows the lists $(j),(j)$ for $j=14,15,16$, and $(15),(15,1)$ or $(15),(16)$ in either order. For a singleton change at $k=16$, with the high member first, the only possibilities are $(j),(j)$ for the same three values, $(15,1),(15)$, $(15),(16)$ and $(16),(15)$.
+
+The last row of Eq.~#er(<e-fibers>), also possible at $k=16$, is the exceptional pair. Its sets have sizes 17 and 16. The third high name occurs just once in the larger set. Here $Z_*=129/136$, giving $F_i+F_j>=0.29$.
+
+*No singleton cuts.* Only the all-high box and the three boxes with one low side have sufficient volume. Suppose the all-high box occurs with two others. By the $k=9$ comparison, restricting to two names on each changed axis costs at most one word per axis, and a deletion is needed only at size 17. At least 13 words would remain in volume $2 dot 2 dot 3=12$.
+
+The three one-low boxes cannot all occur either. Each pair has $(k,b,d')=(3,6,6)$. In the nine ordered list pairs surviving Eq.~#er(<e-pair>), at least one member has size 15 and every member of size 15 has five full fibers of length three. In a triple, take such a member. Its two comparisons show closure under arbitrary replacements on either high axis. Its size must then be divisible by nine. This rules out triples. Two one-low boxes give the third kind of $H$. An adjacent pair fits in a cube unless exceptional.
+
+*One singleton cut.* Its high side is compulsory. The other two cuts give a two-by-two array. Opposite corners give the third kind of $H$. Adjacent pairs have $k=8$ or 12.
+
+In a triple a size-17 member must have a size-16 neighbor by Eq.~#er(<e-fibers>). Its other partner has size 15 or 16 by the same lists and the diagonal tests at $(4,9,4)$ and $(4,6,6)$, allowing exchange of the lists. Split $h_17$ in half. Against the first neighbor, $L(h_17/2,h_16,129/136)>=0.15$. Against the other partner the same test with half the weight and its corresponding size and overlap gives at least $0.11$ in all surviving lists. Adding the intercepts gives at least $0.15+0.11+0.057+2(0.004)>0.31$. Thus no triple contains a size-17 member.
+
+Among three or four corners, each balanced axis changes along some adjacent pair. Its high side uses at most two names in that pair. Any other cell on the same high side is adjacent by a change on the other axis. Equality of the projections keeps the same high names. Thus four names per axis suffice.
+
+*Two singleton cuts.* Both high sides are compulsory. The possible pair has $k=16$ and changes the balanced side. Apart from the exceptional pair, the two lists together have at most four entries. Hence a cube suffices.
+
+*Three singleton cuts.* The three one-low boxes lie in one layer. The only other candidate is all-high. When paired with a one-low box, its set has at least 14 words on one particular name on the changed axis. Two such restrictions on distinct axes have intersection of size at most four, impossible in a set of at most 18 words. With just one partner, the union fits in a cube. A single cell always fits in a cube. This completes the classification, including that an exceptional pair can occur only by itself.
+
+== Arbitrary weights and a common choice of words
+
+Order the cells by nonincreasing $t_i$ and take the longest initial segment with sum of $F_i$ strictly below $0.31$. Let $tau$ be the next weight, or zero if there is none. The terms with weights $min(t_i,tau)$ pay at least $0.31 tau$, since the segment including the next cell costs at least $0.31$ and all $F_i$ are nonnegative. This covers the truncated weights of any three words in Eq.~#er(<e-omit>) since $3kappa<0.31$ and the cells are disjoint. The remaining weights $(t_i-tau)_+$ are confined to the initial segment. If it fits in one of our three kinds of $H$, that choice pays Eq.~#er(<e-omit>) in full.
+
+For the exceptional pair let $u,v'$ be the remaining weights at sizes 16 and 17 respectively. One cube retains the 16 and loses only the rare word in the 17. Another retains the 17 by omitting a name on the two-name side instead. Choose the smaller of the ensuing bounds. It suffices that
+$ 0.29 min(u,v')+0.057(v'-u)_++0.004(u-v')_+
+       >= kappa min(v',3u). $ <e-exception>
+The pair bound applies to the common weight $min(u,v')$, and the individual bounds pay the excess on either side. Both sides are linear between the rays $(v',u)=(0,1),(1,1),(3,1),(1,0)$, where direct substitution proves the inequality. This choice of $H$ works simultaneously for all three-word sets outside it.
+
+*Three sets miss three words.* A cube or layer has a center, the word of the three omitted names or the three reference names, respectively. For triples of cubes and layers the minimum missed counts are $6,3,5,26$ in order of increasing number of layers. Fix the first center by relabeling and check the $125^2$ ordered pairs of other centers. Two layers meet in at least 17 words. Thus two layers and one set of the third kind cover at most $96-17+36=115$ words. Three sets of the third kind cover at most 108.
+
+For a set of the third kind call the common coordinate its axis. There is an empty slice perpendicular to this axis. On any parallel slice the set lies in two opposite rectangles on balanced cuts. These cover at most 13 entries, with at most three per row or column. On a slice in another direction it lies in a rectangle of dimensions at most four by three, in some order.
+
+With one set of the third kind and at least one cube, take the slice perpendicular to its axis on which that cube is absent. With two sets of the third kind, take an empty slice of the first. In either case there remain a set of the third kind and a cube or layer in a five-by-five slice. The cube or layer gives an empty set, eight entries or a four-by-four square. The first two cases leave at least $25-8-13=4$ entries uncovered. The square misses a full row and column, nine entries. The opposite rectangles cover at most six of these by the row and column bounds. A four-by-three rectangle also covers at most $4+3-1=6$, counting the crossing once if it meets both. At least three words remain.
+
+*Summing over reports.* Select three answer symbols, padding with unused symbols if needed. Draw their hypothetical replies independently. For each choose $H$ as above, and then take any three common missed words $Z$. Write $e(x)$ for the sum of likelihoods of all other answers at $x$. Summing Eq.~#er(<e-word>) and using Eq.~#er(<e-omit>) for each reply gives
+$ D sum_(s,i) G_(s i) >= rho sum_(x in Z) (1-e(x)). $ <e-sum>
+The sum on the left includes all answers, since the extra answers have nonnegative costs by Appendix D. The chosen words may depend on the three hypothetical draws. Only their inequalities have been combined. Each entropy uses its own reply.
+
+Taking expectations and dividing by $8D=125$ gives $Delta>=frac(3rho,125)=0.002352$ with at most three answers. More generally, if $sum_(x in Z)e(x)<=0.0114$ for #emph[every] set of three distinct words, we still obtain
+$ Delta>=frac(0.098(3-0.0114),125)=0.0023430624>3(0.000781). $
+
+== Four flags and the angle between two projections
+
+Now fix just one hypothetical reply and take $D=625/16$, $f=0.013$, $lambda=0.987$. We will prove
+$ sum_i cal(R)_i <= frac(2.057,D)=0.0526592 . $ <e-four-goal>
+For the numerical comparisons use $R_i=D cal(R)_i$. An active cell has $34<=m_i<=46$ and satisfies
+$ R_i<=U_m-h_m eta_i, quad m=m_i . $ <e-four-proj>
+Here @e-four-table uses $U_m>=D U(m/D)$, with $U$ as in Appendix D. For the scalar test use $B=h_m/D$ and clamp at 33 and 47 with $B=0$. Both clamped values have $U(m/D)<0$.
+
+#figure(
+ table(columns: 7, align: right, inset:(x:6pt,y:2.6pt),
+  rule, table.header([$m$],[$10^4 U_m$],[$100h_m$],[],[$m$],[$10^4 U_m$],[$100h_m$]), mid,
+  [34],[826],[1879],[],[41],[4865],[2425],
+  [35],[2279],[1984],[],[42],[4408],[2383],
+  [36],[3413],[2086],[],[43],[3730],[2336],
+  [37],[4246],[2188],[],[44],[2840],[2284],
+  [38],[4793],[2289],[],[45],[1749],[2224],
+  [39],[5070],[2389],[],[46],[464],[2153],
+  [40],[5090],[2463],[],[],[],[], rule),
+ caption:[Four-flag bounds in Eq.~#er(<e-four-proj>), in the indicated units.],
+) <e-four-table>
+
+Write $p=0.509$ and $q=0.3413$. Each refund $R_i$ is at most $p$, and at most $q$ in a box of volume 36. In particular, with at most four active cells we already have Eq.~#er(<e-four-goal>).
+
+Let two active sets have sizes $m,l$, and put $d_m=U_m/h_m$. The normalized projections of $v$ make angles strictly less than $arcsin sqrt(d_m)$ and $arcsin sqrt(d_l)$ with $v$. The sum of these bounds is less than a right angle. Hence any squared overlap bound $Z$ of Appendix D must satisfy
+$ sqrt(Z)>sqrt((1-d_m)(1-d_l))-sqrt(d_m d_l). $ <e-angle>
+For weights $s,t>=0$ we also have
+$ s R_i+t R_j <= s U_m+t U_l - L(s h_m,t h_l,Z). $ <e-weighted>
+
+Use the same fiber lists as in Eq.~#er(<e-pair>), now retaining zeros, and take $Z=Z_*$. For a change of one balanced axis let $r$ be the smallest of the three high counts. This is the number of words lost on restricting that coordinate of the high set to two names. For a singleton change let $r$ count all words outside the most frequent high name. Take the high member first, of size $m$. The counts in @e-lists are the numbers of list pairs passing Eq.~#er(<e-angle>).
+
+#figure(
+ table(columns: 4, align: (right,center,right,left),
+  rule, table.header([$k$],[$(b,d')$],[Pairs],[Restriction]), mid,
+  [18],[$(3,2)$],[14],[$r<=3$],
+  [24],[$(3,2)$],[261],[$m-2r>32$],
+  [27],[$(3,2)$],[261],[$m-3r>24$],
+  [36],[$(3,2)$],[292],[See Eq.~#er(<e-five-test>)],
+  [48],[$(3,2)$],[508],[$r<=4$],
+  [36, 48, 64],[$(4,1)$],[18, 150, 150],[$r<=3$], rule),
+ caption:[Fiber restrictions for a single change on four flags. The last row lists three separate counts.],
+) <e-lists>
+
+At $k=18$ the high member $i$ and low member $j$ satisfy $R_i+t R_j<=(1+t)q$ for $t=1,1/2$ by Eq.~#er(<e-weighted>). Also no other active 36-word box can use that high side. Indeed its fraction of the rare name would be at least $(l-24)/l$ for a set of size $l$. Use the squared binary affinity bound of Appendix D with fractions $r/m$ and $(l-24)/l$. The latter is the larger, and increasing it would only lower the bound. For each of the 14 rows and $l=34,35,36$, this contradicts Eq.~#er(<e-angle>).
+
+Each list entry is the size of a fiber on the common axes. Thus deleting the least frequent name of a high balanced side loses exactly $r$ words, including the case when that name is already absent. We can apply several such restrictions to the same cell and add the upper bounds for the numbers deleted.
+
+In a violation with exactly five active cells, each pair would have sum greater than $2.057-3p=0.530$. For a balanced change at $k=24$ or $36$, applying Eq.~#er(<e-weighted>) with unit weights then leaves only lists with
+$ r<=e(m), quad e(m)=bb(1)_(m in \{39,41,43\}). $ <e-five-test>
+
+== Averaging over common coordinates
+
+Two comparisons from the same cell can constrain its size more than either comparison alone. On the survivor box of the first member let $T_K$ average over the common axes $K$ and put $u=bb(1)_(C_i)/sqrt(m)$. Its squared loss is determined by the first fiber list.
+$ 1-norm(T_K u)^2=frac(k m-sum_a x_a^2,k m). $ <e-avg>
+These projections act on the entire product box, with counting measure. Two of them commute and their product averages over the union. The loss of squared norm on the union is at most the sum of the two losses, since $(I-T_K)(I-T_(K'))$ is positive semidefinite.
+
+Suppose the union includes axes of product volume $V$. Averaging on just those axes loses at least
+$ 1-frac(a V^2+r^2,V m), quad m=a V+r, quad 0<=r<V . $ <e-union>
+Indeed, filling as many fibers as possible to size $V$ maximizes the sum of squared counts. The union loses at least this much.
+
+For each choice of $(k,b,d')$ in @e-averages, take the largest numerator of Eq.~#er(<e-avg>) among all list pairs passing Eq.~#er(<e-angle>). Record zero also if none pass. The entries are in order of size $m=34,dots,46$.
+#figure(
+ table(columns: 3, align: (center,right,left),
+   rule, table.header([$(k,b,d')$],[$V$],[Upper numerators]), mid,
+   [$(9,9,4)$],[27],[0, 8, 16, 22, 16, 24, 26, 26, 24, 16, 22, 16, 8],
+   [$(12,8,3)$],[48],[0, 11, 22, 31, 22, 33, 32, 35, 0, 0, 44, 0, 0], rule),
+ caption:[Loss numerators for the two comparisons with a 36-word box.],
+) <e-averages>
+Twice the tabulated numerator divided by $k m$ is strictly less than Eq.~#er(<e-union>), except at $m=44$ in the second row. This rules out two such comparisons whenever the stated volume lies in the union, subject to that one exception.
+
+== Completing the four-flag comparison
+
+Denote the all-high box by $H$, the box with only axis $i$ low by $L_i$ and that with just $i,j$ low by $M_(i j)$. Count only boxes of volume at least 34.
+
+*No singleton cuts.* The candidates are $H$, four $L_i$ and six $M_(i j)$, each of the latter of volume 36. If $H$ is active it cannot have three active $L_i$ neighbors. Restricting the corresponding axes to two names leaves volume 24, but $m-3r>24$ for each comparison at $k=27$. Nor can $H$ coexist with two distinct active $M_(i j)$. Each comparison has $(k,b,d')=(9,9,4)$, and the union of the two different pairs of common axes contains three high axes, of volume 27. Apply the first row of @e-averages. Thus an active $H$ gives at most four cells.
+
+Without $H$, mark vertex $i$ when $L_i$ is active and draw edge $i j$ when $M_(i j)$ is active. An edge alone earns at most $q$. If an edge touches a marked vertex $i$, all edges contain its other endpoint $j$ by the $k=18$ marginal test. If no edge touches a mark, there are at most four cells when there is a mark, and otherwise the sum is at most $6q$.
+
+An edge with two marked endpoints is the only edge. Pair each endpoint with half the edge, using the $k=18$ bound twice. Even with two other marks the sum is at most $3q+2p$. In the remaining case all edges share an unmarked center. Five or more cells require two marks and three edges, or three marks and at least two edges. Pair each edge touching a mark with that mark. The sum is at most $max(6q,4q+p)$. All these bounds are below 2.057.
+
+*One singleton cut.* Its high side is compulsory. On the three balanced axes the candidates are $H$, three $L_i$ and three $M_(i j)$. An active $L_i$ cannot have two active neighbors $M_(i j),M_(i k)$. At common volume 24, two restrictions would leave more than 32 words in volume $4 dot 2^3=32$.
+
+With all three $M$ cells active no $L$ is active. With two, their common index has no active $L$. Consequently at least five cells require exactly five, including $H$. In a violation use Eq.~#er(<e-five-test>). Three active $L$ cells would leave at least $m-3e(m)>32$ words of $H$ in volume 32.
+
+The remaining arrangement is $H,L_i,L_k,M_(i j),M_(j k)$ with distinct $i,j,k$. The two changes from $H$ show that every name on $j$ occurs at least $m-32-2e(m)$ times in its set. Indeed, omitting one such name as well would leave volume 32. Each of $L_i,L_k$, of size $l$, has some name on $j$ occurring at most $e(l)$ times by its comparison to the corresponding $M$. Use that name separately for each comparison with $H$. Take the squared binary affinity of the two fractions
+$ frac(e(l),l), quad frac(m-32-2e(m),m). $
+These bound the smaller fraction above and the larger below. For all $13^2$ size pairs, Eq.~#er(<e-weighted>) gives $frac(1,2) R_H+R_L<=0.505$ for either neighbor. The sum is at most $2(0.505)+2p<2.057$.
+
+*Two singleton cuts.* Besides $H$ there are three boxes with both singleton sides high and at least one balanced cut low. Write $B,C$ for those with one balanced cut low. Two more candidates $S,T$, of volume 36, each lower just one singleton.
+
+If $H$ occurs with both $S,T$, two restrictions to a most frequent name leave at least $34-6$ words in volume nine. If $H$ occurs with just one of $S,T$, five cells require both $B,C$. Restrict $H$ on that singleton axis to one name and on the two balanced axes to two names each. The balanced comparisons at $k=48$ lose at most four words apiece. Thus at least $34-3-8$ words would remain in volume 16.
+
+Without $H$, five active cells require $B,C,S,T$ and the box low on both balanced axes. Compare $B$ to $S$ and $T$. Each comparison has $(k,b,d')=(12,8,3)$. The union of the common axes contains both high singleton axes and the same high balanced axis, of volume 48 together. The second row of @e-averages forces size 44 for $B$, and likewise for $C$. The sum is at most $2U_44+p+2q<2.057$.
+
+*Three or four singleton cuts.* Only $H$ and the four one-low boxes are possible. If all are active, compare $H$ to two singleton changes at $k=48$ or $64$. At least $34-6$ words would remain in volume at most 16. This completes Eq.~#er(<e-four-goal>). #endproof
+
+== Exact arithmetic
+
+`three_flags.py` and `four_flags.py` check the finite comparisons above. To enumerate a list, choose its next part from zero through the smaller of the remaining sum and the preceding part, starting with upper bound $k$. Recurse with one fewer slot, keeping only exact sums. The first program omits trailing zeros. To test $L(g,h,Z)>=r$, check $g+h-2r>=0$ and square the comparison. For Eq.~#er(<e-angle>) square first, isolate the remaining square root and check the sign before squaring again. Binary affinity uses an upper enclosure on its square-root term.
+
+The programs use rational arithmetic and bracket square roots on a grid of width $10^(-12)$ by integer square roots. Positive exponentials use the Taylor sum through degree 46 with a geometric tail from the next term, and negative arguments use reciprocals. For logarithms reduce by reciprocation to $1<=x<=3$ and sum $2 sum_(j=0)^44 z^(2j+1)/(2j+1)$, $z=(x-1)/(x+1)$, adding at most $frac(2 z^91,91(1-z^2))$ for the tail. For the three-flag tangent round $B$ up on the same grid, and in both tests round $sqrt(A)/2$ down. At a possible interior minimum in the scalar test of Appendix D use the lower root endpoint on the increasing polynomial and the upper endpoint on the exponential.
+
+= Five and six flags <app-f>
+
+Fix one possible answer and one hypothetical reply. All orientations use the same pair law $Q$. In particular, the probability under $Q$ of a given endpoint at one position is the same for #emph[every] choice of sides elsewhere. We show how two active neighbors can force one such probability to be small. This will restrict both the number of other active cells and their refunds.
+
+In the notation of Appendix D we prove $sum_i cal(R)_i<=M$, where
+$ (f,lambda,M)=cases(
+ (0.0162,0.9838,12.8 slash D) & quad n=5,
+ (0.024,0.95,16 dot 0.0253) & quad n=6.
+) $ <f-targets>
+Each row uses one choice of $f,lambda$ for all shapes of reply. Thus $Delta >= f-J M/d$. For at most three answers the lower bounds are $0.003912$ and $0.005025$ nats per collection, respectively.
+
+== Comparing two active orientations
+
+Write $m=|C_i|$, $u_m=U(m/D)$ and use the scalar test of Appendix D to obtain
+$ cal(R)_i <= u_m-B_m eta_i, quad eta_i=1-norm(Pi_i v)^2 < d_m:=u_m/B_m $ <f-local>
+on an active cell, where $v=sqrt(Q)$. The coefficients below are positive. For two active cells $i,j$ of sizes $m,ell$, any upper bound $Z$ on $norm(Pi_i Pi_j)^2$ must satisfy
+$ sqrt(Z)>sqrt((1-d_m)(1-d_ell))-sqrt(d_m d_ell). $ <f-angle>
+Indeed, normalize the two projections of $v$ and decompose each into its component along $v$ and its orthogonal component. The inner product is bounded below by the product of the first lengths minus the product of the second. We will also use the weighted bound $g eta_i+h eta_j>=L(g,h,Z)$ of Appendix D.
+
+*An event on the changed coordinate.* Suppose that $i$ and $j$ differ only on one axis, high in $i$ and low in $j$. Consider an event $A$ that the pair contains one of a specified set of high names. Let $r$ words of $C_i$ have their high name in this set and let the low side have size $b$. Then
+$ eta_i+eta_j >= [1-sqrt(frac(b r,ell))]_+ Q(A). $ <f-rare>
+To see this, replace $Pi_i$ by projection onto all vectors supported on $C_i$ in the survivor coordinates. This enlarges the range. The new projection commutes with restriction to $A$, as does $Pi_j$, since the high name is a loss in $j$. On $A$ at most $r$ shared survivor words can occur in the support. Each column of the low projection basis therefore has at most $b r$ of its $ell$ entries in that support. The columns have disjoint supports. Apply the two-projection bound with unit weights to the restriction of $v$ to $A$, of squared norm $Q(A)$. The two losses on the restricted vector sum to at most $eta_i+eta_j$.
+
+Conversely, if the normalized projection on a cell gives an event squared mass at least $p$ and $Q$ gives it mass at most $q<=p$, then
+$ eta_i >= (sqrt(p(1-q))-sqrt(q(1-p)))^2. $ <f-event>
+Indeed, Cauchy–Schwarz on the event and its complement bounds the inner product $norm(Pi_i v)$ by $sqrt(p q)+sqrt((1-p)(1-q))$. This upper bound decreases as the two masses move farther apart. We may also exchange the two vectors. For a survivor event the projected mass is the fraction of words in $C_i$ satisfying it, because $Pi_i v$ is constant in $x$ on $C_i$ at each fixed loss.
+
+== Five flags. The cost of changing one side
+
+Here use $R_i=D cal(R)_i$ and $p_5=1.595$. With $D=3125/32$, active sizes range from 83 through 118. The program `five_flags.py` checks
+$ R_i <= U_m-h_m eta_i, quad U_m<=p_5, quad d_m=U_m/h_m<0.027, $ <f-five>
+where $U_m$ is $D u_m$ rounded up to units of $10^(-4)$ and $B_m=h_m/D$ in the scalar test. We use this rounded ratio in Eq.~#er(<f-angle>). Our target in the new units is $sum_i R_i<=12.8$, equivalent to $sum_i cal(R)_i<=0.131072$.
+
+#figure(
+  table(columns: 10, align: right,
+    rule, table.header([First $m$], [0], [1], [2], [3], [4], [5], [6], [7], [8]), mid,
+    [83], [4448], [4553], [4658], [4763], [4867], [4970], [5073], [5175], [5277],
+    [92], [5379], [5480], [5580], [5681], [5780], [5880], [5979], [6078], [6176],
+    [101], [6142], [6105], [6065], [6025], [5983], [5939], [5893], [5846], [5796],
+    [110], [5743], [5688], [5629], [5567], [5501], [5429], [5349], [5259], [5102], rule),
+  caption: [Values of $100 h_m$ by row start plus column index. The two tail tests use 82 and 119 with coefficient zero.],
+) <f-coefficients>
+
+For a change on a balanced axis, split $C_i$ into fibers by the high name, with counts $a>=b>=r>=0$, $a+b+r=m$. Write $y,ell-y$ for the two low counts in $C_j$. The fiber bound of Appendix D gives
+$ Z=frac(F(y)+F(ell-y),m ell), quad F(y)=min(a,y)^2+min(b,y)^2+min(r,y)^2 . $
+For fixed $m,ell,r$, enumerate the integral splits of $m$. For each split maximize the numerator at $y=0,r,b,a$ in range. Indeed it is convex between consecutive breakpoints and symmetric about $ell/2$. Retain the largest bound for that triple. On all triples passing Eq.~#er(<f-angle>) we obtain
+$ r<=14, quad r<=0.14m, quad m-2r>72, quad m-4r>48, $
+$ m-4r<=64 ==> m>=94, quad R_i+R_j<=2p_5-0.22r. $ <f-switch>
+The last test checks $L(h_m,h_ell,Z)>=U_m+U_ell-2p_5+0.22r$. Integrality matters. For $(m,ell,r)=(92,85,7)$ allowing $a=b=y=42.5$ would pass the angle test and violate the implication. The integral maximum of the numerator is 7239 and fails the angle test.
+
+By Eq.~#er(<f-rare>), the high name of multiplicity $r$ has probability under $Q$ less than $0.14$, since $0.054<(1-sqrt(28/83)) dot 0.14$. Hence no active box of volume 96 can use this high side. Otherwise every high name has fraction at least $(m-64)/m$ in that set. For $83<=m<=96$ the right side of Eq.~#er(<f-event>) with this fraction and $q=0.14$ exceeds $d_m$.
+
+For a singleton change, let $a$ be the largest of the four high counts. If $a<=m/2$, the squared overlap is at most $m/(2ell)$, whereas Eq.~#er(<f-angle>) requires more than $0.946^2$. For $a>m/2$ use
+$ Z=frac(min(a,ell)^2+(m-a)^2,m ell). $ <f-single>
+Testing the integral values of $m,ell,a$ leaves $m-a<=11$.
+
+== Counting the five-flag orientations
+
+Only boxes of volume at least 83 can be active. For zero through five singleton cuts this allows $16,15,10,13,10,6$ boxes, respectively. Eight active cells suffice for the desired bound since $8p_5<12.8$. Suppose there are $k>=9$. Denote the all-high cell by $H$. In counting replies with singleton cuts, call a cell ordinary if it uses the high side of every singleton cut.
+
+*All cuts balanced.* Besides $H$ the candidates are $L_a$ with just axis $a$ low, and $M_(a b)$ with just $a,b$ low. If $H$ is active, it has at most three active $L_a$ neighbors. Otherwise delete from its set the words using the least frequent high name on each of four changes. More than 48 words would remain by the four bounds $m-4r>48$, in volume $2^4 dot 3=48$.
+
+Also, if $H$ is active, no two active $M$ cells have disjoint low pairs. To prove this compare $H$ to $M_(a b)$, of volume 108. Let $x_j$ be the fiber sizes of $C_H$ indexed by its names on $a,b$, with sum $m$. Average the normalized indicator of $C_H$ over the other three axes. Its squared norm after averaging is $sum_j x_j^2/(27m)$. The opposite list has length four, so the squared overlap is at most $4 sum_j x_j^2/(m ell)$. For all $83<=m<=118$ and $83<=ell<=108$, Eq.~#er(<f-angle>) rules out
+$ Z=frac(108,2ell)(1+m/243). $
+Thus averaging loses less than $(1-m/243)/2$ of the squared norm. Two disjoint low pairs would give two such averages whose product averages over all five axes, losing $1-m/243$. This is impossible. Coordinate averages are commuting orthogonal projections, so the loss of their product is at most the sum of the losses.
+
+A family of intersecting pairs on five vertices has size at most four, since either they share a vertex or they form a triangle. Hence an active $H$ gives at most $1+3+4=8$ cells. Without $H$, mark $a$ for each active $L_a$ and put an edge $a b$ for each active $M_(a b)$. A marked vertex has degree at most one. Two changes from $L_a$ would retain more than 72 words in volume $2^3 dot 3^2=72$. With $1<=t<=4$ marks the total is at most $2t+binom(5-t,2)<=8$, and with five marks there are at most two edges. This leaves only nine or ten active $M$ cells. We treat them below.
+
+*One singleton.* Its high side is compulsory. The active cells lie in a four-dimensional cube of balanced choices. In each direction some edge has both ends active, since there are only eight disjoint edges in that direction. Thus the volume-96 boxes are excluded by the rare-name argument. The only possibilities are $H$, four cells with one balanced axis low and six with two low.
+
+Among the first five cells, count those active with every neighbor obtained by lowering a high balanced axis also active. At least $5-2(11-k)=2k-17$ qualify, since one missing cell spoils at most two tests. At each qualifying cell the sum of the least counts $r$ on these changes is at least $m-64$, by restricting each high axis to two names. Some $r>=(m-64)/4$, so Eq.~#er(<f-switch>) forces $m>=94$. The sum is therefore at least 30. Add the edge bounds on $(p_5-R_i)+(p_5-R_j)$. Each edge is used once and no vertex occurs more than four times. Consequently
+$ sum_i R_i <= k p_5-frac(0.22,4) dot 30(2k-17)<12.8 quad (9<=k<=11). $
+
+*Two singletons.* Eight cells have both singleton cuts high. The two additional candidates each lower one singleton from $H$. With $H$ active, both changes would leave at least $83-22$ words inside volume 27. With only one change, all eight ordinary cells must be active. Restrict $H$ on that singleton to its most frequent name and on the three balanced coordinates to two names each. At least $m-11-3(0.14m)>32$ words would remain in volume 32.
+
+Without $H$, all nine other cells must occur. Take a cell with one balanced axis low and both singleton cuts high. It has two active changes lowering the other balanced axes. Deleting their rare names costs at most $0.28m$ words. Compare this cell to one of the two additional candidates. Its fibers on the common axes have sizes $x_j=u_j+v_j$, retaining $u_j<=4 dot 2^2=16$ and deleting $v_j$. The other list has length three and sum $ell$. Since $min(x_j,y)^2<=x_j u_j+y v_j$, the squared overlap is at most $48/ell+0.28<0.946^2$, again impossible.
+
+*Three or more singletons.* With three there are four ordinary cells. A cell with one low singleton can have at most one balanced low. For each singleton at most two of its three additional cells can be active. Otherwise lowering either balanced axis from the cell high on both would confine more than 72 words to volume $4^2 dot 2^2=64$. An active ordinary cell permits at most one singleton change, since two would retain at least $83-22$ words in volume at most 36. With at most two ordinary cells this gives at most $2+3 dot 2=8$ cells. With three ordinary cells at least two of the three eligible patterns admit at most one extra cell apiece, giving at most $3+2+3=8$. With four, the bound is seven.
+
+With four singletons each of the two balanced patterns permits at most four cells. An active ordinary cell again permits at most one change since $83-22>48$. With five singletons the volume count suffices.
+
+== The ten boxes with two low sides
+
+Return to five balanced cuts with $k=9$ or $10$ active $M$ cells. No Cartesian product in a box of sides $2,2,3,3,3$ has size 98, the nearest integer to $D$. The two-copy product test of Harrow and Montanaro~#c(20) quantifies the cost of deviations from product form when many projections must approximate the same $v$.
+
+For this calculation return to $cal(R)_i$ and apply Eq.~#er(<f-local>) with the common coefficient $B=0.44$, verified on the same size range. For a real unit tensor $F$ on the survivor box let $rho_K^F$ be its reduced density matrix on coordinates $K$, and put
+$ p_F (K)="tr"((rho_K^F)^2), quad beta(F)=1-bb(E)_K p_F (K), $
+with $K$ a uniform subset of the coordinates. Write $F_i$ for the normalized indicator of $C_i$ and $K_(i j)$ for the axes on which two orientations agree. In the cross Gram matrix from Appendix D, one block is the product of the two flattenings of $F_i,F_j$ contracted on $K=K_(i j)$. Its squared Frobenius norm is $"tr"(rho_K^(F_i) rho_K^(F_j))$. By Cauchy–Schwarz and the arithmetic-geometric mean inequality,
+$ norm(Pi_i Pi_j) <= (p_(F_i) (K)p_(F_j) (K))^(1/4)
+  <= 1-frac(2-p_(F_i) (K)-p_(F_j) (K),4). $
+
+Let $y_i=Pi_i v$, $u_*=max_(83<=m<=108) u_m$ and $epsilon=frac(u_*,B)$. All sums in the next display are over active cells. Since $norm(y_i)norm(y_j)>=1-epsilon$, the squared distance between them is at least $2(1-epsilon)(1-norm(Pi_i Pi_j))$. Comparing $v$ with their mean gives
+$ sum_i eta_i >= frac(1,k) sum_(i<j) norm(y_i-y_j)^2
+  >= frac(1-epsilon,2k) sum_(i,j) (1-p_(F_i) (K_(i j))). $ <f-variance>
+
+On two copies of $F$, the swap of the axes in $K$ has expectation $p_F (K)$. Indeed, writing the tensor entries as $F_(a b)$ with $a$ on $K$, the expectation is $sum_(a,a',b,b') F_(a b)F_(a' b')F_(a' b)F_(a b')$, the trace of the squared reduction. The individual swaps commute. Weight their simultaneous eigenspaces by the squared norms of the components of $F ⊗ F$, and let $T$ be the set of axes with eigenvalue $-1$. The full swap fixes $F ⊗ F$, so $|T|$ is even. We have
+$ 1-p_F (K)=2 Pr(|K ∩ T| " odd"), quad beta(F)=Pr(T!=emptyset), $
+by averaging over $K$ for the second identity. For fixed $i$ and nonempty even $T$, at most six of the ten choices of $j$ have $|K_(i j) ∩ T|$ even. Indeed the low pair of $j$ meets $T$ in odd size in six cases for $|T|=2$ and four cases for $|T|=4$. The low pair of $i$ can only interchange the two parities.
+
+It follows that the inner sum in Eq.~#er(<f-variance>) is at least $2(k-6) beta(F_i)$. If $beta_m$ bounds $beta(F)$ below for every normalized indicator of size $m$ in the box, then
+$ sum_i cal(R)_i <= max_(83<=m<=108) \{k u_m-(B-u_*)(k-6) beta_m\}. $ <f-product>
+
+*Recursion on sizes.* Split the set along one axis into nonempty slices of sizes $a_j$ with normalized indicators $G_j$. Averaging purity over subsets of the remaining axes gives the same mean as before, since a pure state has equal purities on complementary sets. Tracing out the split axis first gives
+$ 1-beta(F)=sum_(i,j) frac(a_i a_j,m^2) bb(E)_K "tr"(rho_K^(G_i) rho_K^(G_j)). $
+The mean trace is at most $1-(beta(G_i)+beta(G_j))/2$ by Cauchy–Schwarz. It is also the expectation on $G_i ⊗ G_j$ of the mean of the subset swaps. This mean is the projection onto the simultaneous $+1$ space, contained in the $+1$ space of the full swap. The full swap has expectation $|⟨G_i,G_j⟩|^2$. Thus the trace average is at most
+$ frac(1+|⟨G_i,G_j⟩|^2,2)
+ <= frac(1+min(a_i,a_j)/max(a_i,a_j),2). $
+For this split a lower bound on $beta(F)$ is
+$ sum_(i,j) frac(a_i a_j,2m^2)
+    max(1-frac(min(a_i,a_j),max(a_i,a_j)), beta_(a_i)+beta_(a_j)), $
+where the smaller bounds are for the remaining box. Start at zero on one axis. For each possible split axis minimize this sum over nonincreasing lists of positive integers summing to $m$, with length at most the size of the axis and entries at most the remaining volume. Take the largest of the axis bounds.
+
+On the box with sides $2,2,3,3,3$, the recursion with downward rounding to units of $10^(-10)$ gives upper bounds $0.114062$ and $0.126735$ in Eq.~#er(<f-product>) for $k=9,10$. Both are below $12.8/D=0.131072$. This completes the five-flag case.
+
+== Six flags. Neighboring refunds
+
+Use normalized refunds throughout the rest of the proof. Here $D=15625/64$. For $f=0.024$ and $lambda=0.95$ the shift inside the positive part in Appendix D is $-0.026$. The program `six_flags.py` checks that active sizes lie between 204 and 319, using 203 and 320 for the tails. In Eq.~#er(<f-local>) use
+$ 10^4 B_m=min(6000, 40m-4260, 12950-25m, 26920-70m). $
+Put $p_6=0.025296$. The size bounds give $u_m<=p_6$, and $u_m<=0.44p_6$ for $m<=216$.
+
+Call a balanced axis strong if each high name has probability at least $0.14$ under $Q$ of belonging to the pair. Call the other balanced axes weak. Consider neighbors $i,j$ differing on one balanced axis, with $i$ high. The following bounds hold regardless of the other cuts.
+$ cal(R)_i+cal(R)_j &<= p_6 &&"if the axis is strong or the low box has volume 216," \
+  cal(R)_i+2cal(R)_j &<= p_6 &&"if both conditions hold." $ <f-neighbors>
+
+For the verification suppose both cells are active. Let the high counts be $a>=b>=r$ and the two cell sizes $m,ell$. A squared overlap bound is
+$ Z=min(1,frac((m-r)ell+2r^2,m ell),frac(2(a^2+b^2+r^2),m ell)). $
+The first fraction uses $min(x,y)^2<=x y$ on the two large rows of the fiber comparison, and $r^2$ on the small one. The second uses the square of the high count throughout. Maximize the sum of squares by taking $a=m-2r$, $b=m-r-a$. When the low #emph[box] has volume 216, the common sides have volume 108. In this case take $a=min(108,m-2r)$, $b=m-r-a$, omitting $b>108$.
+
+Write $g=B_m$, $h=B_ell$ and take $q=0.14$ for a strong axis and zero otherwise. The weighted loss is bounded below by both
+$ frac(g h,g+h)(1-Z), quad min(g,h)q [1-sqrt(frac(2r,ell))]_+. $
+The first follows by rationalizing $L(g,h,Z)$ and the second by Eq.~#er(<f-rare>). The high name of multiplicity $r$ has probability at least $q$, even if a different name minimizes its probability under $Q$.
+
+For every $204<=m,ell<=319$ and $0<=r<=floor(m/3)$ the larger of the two bounds covers $u_m+u_ell-p_6$ when $q=0.14$. In the volume-216 test impose also $ell<=216$ and the common capacity 108. The bounds then cover the same excess for $q=0$, and cover $u_m+u_ell-p_6/2$ for $q=0.14$. Compare directly, without dividing by the second bound. At $(m,ell,r)=(306,204,102)$ both bounds vanish, and the size terms suffice. Thus when both conditions hold the two active refunds sum to at most $p_6/2$. The single-cell estimates give Eq.~#er(<f-neighbors>) also for inactive endpoints.
+
+== Six balanced cuts
+
+Measure refunds in units of $p_6$. Active cells have at least three high axes. Denote the levels with three through six high axes by $T,M,L,H$, respectively. In a cell with $s$ high axes, of which $w$ are weak, remove a least probable high name under $Q$ on each of these $w$ axes. This removes mass at most $0.14w$ and leaves volume $V=2^(6-s+w)3^(s-w)$. In the normalized projection the removed mass is at least $[1-V/m]_+$. Use Eq.~#er(<f-event>) when this lower bound exceeds $0.14w$, and zero loss otherwise. Substituting in Eq.~#er(<f-local>) for $204<=m<=min(319,2^(6-s)3^s)$ gives the following bounds.
+
+#figure(
+  table(columns: 6, align: center,
+    rule, table.header([Level], [$w=0$], [$w=1$], [$w=2$], [$w=3$], [$w=4$]), mid,
+    [$T$], [0.44], [0], [0], [0], [—],
+    [$M$], [1], [1], [0.60], [0.30], [0.25], rule),
+  caption: [Upper bounds per cell in units of $p_6$. At the two higher levels use one unit.],
+) <f-levels>
+
+We sum the neighboring inequalities with nonnegative weights. A strong $T$–$M$ edge pays for twice the $T$ refund and once the $M$ refund, since the $T$ box has volume 216. Every other strong edge, and every weak $T$–$M$ edge, pays once at each end. Each inequality costs one unit before weighting. Complete any coefficient below one with the individual cell bound.
+
+*At most three strong axes.* With $h=0,1,2,3$ strong axes the $M$ bounds sum to at most $3.75,4.25,6.25,9.3$, using multiplicities $binom(6-h,w)binom(h,4-w)$. Only $h=3$ permits a positive $T$ refund, at most $0.44$ in total. The top two levels cost seven, reduced to six if one strong edge joins $H$ to $L$. Every total is below 16.
+
+*Four strong axes.* Hold the two weak choices fixed. With neither weak axis high, use weight $1/2$ on the four $T$–$M$ edges, at cost two. With one weak axis high, use the four $M$–$L$ edges at weight one for each of the two choices, at total cost eight. With both weak axes high, use weight $1/4$ on the twelve $M$–$L$ and four $L$–$H$ edges. This leaves half of each of six $M$ coefficients, so the last cost is $4+3(0.60)=5.8$. The total is $15.8$.
+
+*Five strong axes.* Use weight $1/5$ on the 30 edges from the ten $T$ cells with the weak axis low to $M$, and on all 25 strong $M$–$L$ and five strong $L$–$H$ edges. Each of these $T$ cells has two strong edges and one weak edge. Counting incidences gives coefficient one at every possibly active vertex except the ten $M$ cells with the weak axis high. Each of those has just one used edge down and two up, giving $3/5$. The total cost is $60/5+10(2/5)=16$.
+
+*Six strong axes.* Use weight $1/6$ on all $60+30+6$ edges between the four levels. The three edges from each $T$ count twice there, and every other cell has six incident edges. The cost is 16.
+
+== Six flags with singleton cuts
+
+Keep the same fee and shift, and allow the slightly larger unit $p_*=0.0253$. We continue to use Eq.~#er(<f-neighbors>) on balanced axes. For the remaining tests apply Eq.~#er(<f-local>) with
+$ B_m=frac(min(m-110,150,420-m),D). $
+The scalar check gives $d_m<0.044$ and $D u_m<=6.176<D p_*$. Through $m=216$ the refund is below half a unit. It remains to bound the total by 16 units, or $sum_i cal(R)_i<=0.4048$.
+
+*Changing a singleton cut.* For active neighbors let $a$ be the largest high count and $r=m-a$. If $a<=m/2$, the squared overlap is at most $319/(2 dot 204)<0.912^2$, contradicting Eq.~#er(<f-angle>). For $m/2<a<=m$ use Eq.~#er(<f-single>) and the individual angle bounds. Over all size pairs the surviving counts satisfy
+$ r<=54, quad m-2r>144. $ <f-two>
+Use Eq.~#er(<f-rare>) on all high names except the one of largest count. Since $0.088<(1-sqrt(54/204)) dot 0.19$, this name has probability under $Q$ greater than $0.81$. Every active cell high on this axis must now have volume greater than 384. In a smaller or equal box the name occurs in at most 96 words. Equation~#er(<f-event>) with $p=0.81$, $q=96/204$ would force loss greater than $0.044$.
+
+*Concentration on a small set.* Suppose a cell's survivor marginal under $Q$ places all but mass $u$ on at most $V$ words and $gamma=lambda V/(D(1-u))<1$. Dropping the squared affinities gives
+$ e^(f+lambda-1) K_i <= frac(u e^(f+lambda-1),lambda)
+    +frac(V,D)e^(f+lambda-gamma). $ <f-concentration>
+For the outside words use $e^(-lambda/r)<=r/(e lambda)$. On the remaining $V$ words, padding with zeros, use the tangent to $e^(-lambda/r)$ at their mean $r=D(1-u)/V$. This mean exceeds $lambda$, so the tangent has positive intercept. It dominates the concave part above $lambda/2$ and hence also the convex part below, by checking the two endpoints. The bound increases in $u$ since $gamma^2 e^(-gamma)<1/e$. At $(V,u)=(128,0.28),(162,0.14),(64,0.56)$ the right side is below $0.983,0.988,0.969$, respectively. In each case the refund vanishes.
+
+*Counting by the number of singleton cuts.* With one through six such cuts the counts of boxes of volume at least 204 are $27,26,20,20,12,22$. We show that each shape earns at most 16 units.
+
+With one singleton, its high side permits at most three balanced lows. Its low side requires every balanced axis high. If a balanced axis is strong, group the singleton-high cells by the choices on the other four balanced axes. At most $1+4+6+4=15$ groups occur, each costing at most one unit by Eq.~#er(<f-neighbors>). The singleton-low cell adds at most one. If all balanced axes are weak, a singleton-high cell with three balanced lows loses at most $0.28$ in mass on removing one rare name on each of the two high balanced axes. This leaves volume 128. In the singleton-low cell remove one rare name on a single axis to leave volume 162. Equation~#er(<f-concentration>) excludes both types. Only $1+5+10=16$ cells remain.
+
+With two singletons there are 16 ordinary cells. Each singleton can be lowered with at most one balanced axis low. If two active neighbors differ on a singleton cut, the volume restriction above 384 on its high side leaves at most $1+4+6=11$ ordinary cells. No cell lowering the other singleton can occur, since its volume is at most 324. At most five further cells lower the switched singleton.
+
+Otherwise group by the four balanced choices. Within each group an ordinary cell cannot be active together with a cell lowering a singleton. With one balanced low, each of the latter two cells has volume 216, so together they cost at most one unit. With two or more balanced lows only an ordinary cell is possible. The only group that could need an extra unit has all balanced axes high and an active cell lowering a singleton. This forces a strong balanced axis. Otherwise removing four rare names would leave volume 64 and lose mass at most $0.56$, contrary to Eq.~#er(<f-concentration>). Pair two ordinary cells differing on the strong axis, with two of the other three balanced axes low. Their groups have no further cells. Equation~#er(<f-neighbors>) saves the required unit.
+
+With three or four singletons, at most one can be low. In a fixed balanced pattern with the ordinary cell active, two singleton changes would retain more than 144 words by Eq.~#er(<f-two>), inside volume at most $4 dot 3^3$ or $4^2 dot 3^2$, respectively. With three singletons the four patterns having at least two balanced lows admit only the ordinary cell. Each other pattern has at most three active cells, giving $4+4 dot 3=16$. With four singletons there are four patterns with at most four active cells each. Five singletons need only the volume count.
+
+With six singletons at most two can be low. Mark a vertex for each active cell with just that coordinate low and an edge for each active low pair. Every marked vertex has degree at most one. Otherwise two restrictions by Eq.~#er(<f-two>) would retain more than 144 words in volume $4^3=64$. With $t$ marks, at most $t$ edges meet a mark. Including the all-high cell gives at most $1+2t+binom(6-t,2)<=16$ cells. This finishes Eq.~#er(<f-targets>).
+
+== Arithmetic
+
+The calculations in `five_flags.py` and `six_flags.py` use the scalar tests of Appendix D in `flag_geometry.py`. All finite decimal thresholds are rational. At six flags the balanced-axis comparisons can use $u_m$ rounded up to units of $10^(-9)$. For the singleton comparisons round $D u_m$ up to units of $10^(-4)$.
+
+For explicit enclosures, on $0<=x<=5$ the degree-46 Taylor sum for $e^x$ is a lower bound. Add the first omitted term divided by $1-x/48$ for the upper bound. For $1<=x<=3$ put $z=(x-1)/(x+1)$. Sum $2 z^j/j$ over odd $j$ through 89 to bound $ln x$ below, and add $2 z^91/(91(1-z^2))$ for an upper bound. Use reciprocals or change signs for the other arguments. Square roots may be enclosed by integer square roots on a grid of width $10^(-12)$. In squared comparisons first check the signs. The integer enumerations concern cardinalities of subsets and fibers. No grid is imposed on a physical probability. #endproof
+
+#pagebreak(weak: true)
+= Opposite chains for seven through twenty-four flags <app-g>
+
+Fix an answer and a hypothetical reply as in Appendix D. Write $Q$ for the pair law before the report. An orientation specifies which side of each cut contains the survivor. Recall that the larger side is called high. With
+$ lambda=1, quad f=P=0.0375, quad x_i=frac(cal(R)_i,P)=[1+frac(ln K_i,P)]_+, $
+we have $0<=x_i<=1$. We bound the mean $d^(-1)sum_i x_i$ for each such reply. The table at the end gives $Delta>0.000781n$ for $7<=n<=24$ using the sum of the maximal likelihoods as in Appendix D.
+
+The main constraint comes from changing several survivor sides at once. Two large refunds can require $Q$ to concentrate on a few tuples of high endpoints at the changed positions. A third orientation may have too little room to concentrate on those tuples. We order the positions in two opposite ways so that the same two orientations constrain every later term in both orders.
+
+== Bounds on a single orientation
+
+Call an orientation active if $x_i>0$. Use the survivor set $C_i$, its size $m_i$, $A_i=m_i/D$ and the projection loss $eta_i$ of Appendix D. Write $V_i$ for the volume of its whole box divided by $D$. By the scalar estimate of that appendix, on every active orientation
+$ 0.75<A_i<1.30, quad P x_i<=U(A_i)-B_i eta_i, quad U(A)=P+1+ln A-A. $ <g-scalar>
+In particular $A_i<=V_i$, so $V_i<=0.75$ excludes activity. For $V_i<1$ we can use $[U(V_i)/P]_+$ as an upper bound on $x_i$.
+
+Here are the coefficients used in Eq.~#er(<g-scalar>). On the knots $0.75,0.76,dots,1.30$ take the following integers in order.
+#align(center)[
+  `367 379 390 401 412 423 434 445 456 466 477 488 498 509` \
+  `519 530 540 550 561 571 581 591 601 612 622 631 628 624` \
+  `620 616 611 607 602 597 592 587 581 575 569 562 554 546` \
+  `536 518 501 483 466 448 430 411 393 374 355 336 317 298`
+]
+Interpolate linearly, rounding down at the thousandths. On each closed interval of width $0.001$ set $1000 B_i$ to the smaller endpoint value minus one. Test the scalar inequality at both ends with the same lower bound on $sqrt(A)/2$ from the left end. For fixed $y,z$ in that test, the exponential side is convex in $A$ and the other side affine. The outside test interpolates by log concavity of $A(A-B_i)e^(2-A)$. Use the clamped tests with coefficient zero at $0.75$ and $1.30$.
+
+On each interval bound $U$ at the point nearest one. Round the upper bound up to the next multiple of $10^(-9)$ and cap it at $P$. All 550 intervals have positive upper bounds, so we retain them all.
+
+== Comparing orientations on the same pair law
+
+Suppose two active orientations $i,j$ agree off a set $I$ of $k$ balanced cuts. On $I$, orientation $i$ uses the high sides and $j$ the low sides. For each tuple $y$ of high endpoints on $I$ let $Q_y$ be its probability under $Q$. Let $c_y$ be its multiplicity in $C_i$. With $g=B_i,h=B_j$ we claim
+$ g eta_i+h eta_j >= sum_y Q_y L(g,h,Z_y), quad Z_y=min(1,2^k c_y/m_j), $ <g-local>
+where $L(g,h,Z)=(g+h-sqrt((g-h)^2+4g h Z))/2$ is the two-projection bound of Appendix D.
+
+Replace $Pi_i$ by the larger coordinate projection onto the support $X in C_i$ in orientation $i$. This can only decrease its loss. Both this projection and $Pi_j$ preserve the subspaces with fixed $y$, since $y$ forms part of the loss word in orientation $j$. In one such subspace each normalized loss column of $Pi_j$ has at most $2^k c_y$ of its $m_j$ entries in the other support. There are $c_y$ choices of the common survivors and at most $2^k$ choices on the changed positions. Distinct columns have disjoint supports. The squared cross norm is therefore at most $Z_y$. Apply the projection bound on each such subspace with its squared mass $Q_y$ and sum.
+
+*One change.* For a balanced cut let $q$ be the least of the three endpoint probabilities on the high side under $Q$. At $k=1$ replace each mass in Eq.~#er(<g-local>) by the lower bound $q$. Since $L$ is convex and decreasing in $Z$, Jensen gives a loss of at least $3 q L(g,h,min(1,frac(2 A_i,3 A_j)))$. This gives
+$ x_i+x_j<=1 quad "if" q>=0.20, quad x_i+x_j<=1.09 quad "if" q>=0.16. $ <g-edge>
+Indeed, for each pair of retained intervals take the excess of the two upper $U$ values over $P$ or $1.09 P$, respectively. Divide any positive excess by three times the stated threshold to get $t$. Check $2t<=g+h$ and $t(g+h-t)<=g h (1-frac(2 A_i,3 A_j))$ at the largest ratio $A_i/A_j$. There are 237,465 and 216,067 such comparisons. An inactive endpoint needs only the individual bound on its partner.
+
+*A third orientation.* Suppose $l$ is active and uses the high sides on all of $I$. No agreement elsewhere is required. Put $a=frac(g h,g+h)$. Rationalizing $L$ in Eq.~#er(<g-local>) shows that the right side is at least $a v^* W v$, where $v=sqrt(Q)$ and the diagonal operator $W$ multiplies the subspace of tuple $y$ by $1-Z_y$.
+
+Every unit vector in the range of $Pi_l$ has squared mass at most $V_l/(3^k A_l)$ on each such subspace. Indeed its survivor is uniform on $C_l$, and only $D V_l/3^k$ words in the whole box have this tuple. Since $sum_y Z_y<=2^k m_i/m_j$, its expectation of $1-W$ is at most
+$ Z=min(1,v_0 A_i/(A_j A_l)), quad v_0=V_l (2/3)^k . $
+Apply the isometry $u mapsto (sqrt(W) u,sqrt(1-W) u)$. The quadratic form of $W$ gives the loss to the second summand. On the transported range of $Pi_l$, projection onto that summand has squared norm at most $Z$. Hence
+$ P (x_i+x_j+x_l) <= U(A_i)+U(A_j)+U(A_l)-L(a,B_l,Z). $ <g-three>
+If $l=i$, the refund and projection loss of that orientation each enter twice.
+
+*A step function.* For $r=0,dots,11$ the following integers are thresholds on $10^6 v_0$, in increasing order.
+#align(center)[
+  `341310  374752  405007  435372  466544  498445` \
+  `531177  564729  599587  640247  691262  765642`
+]
+Let $T(v_0)=r/4$ at the first index whose threshold is at least $10^6 v_0$, and 3 if none applies. For the three #emph[active] orientations of Eq.~#er(<g-three>) we have $x_i+x_j+x_l<=T(v_0)$.
+
+To reproduce the thresholds, group the retained intervals in increasing order, ten at a time. Take the largest upper $U$ and smallest $B$ in each group. For each ordered triple of groups and each $r$, let $e$ be the excess of the sum of upper $U$ values over $frac(r P,4)$. For $e>0$ check $2e<=a+B_l$. Solving $L(a,B_l,Z)>=e$ then gives the sufficient condition
+$ v_0 <= frac(A_j A_l,A_i) (1-frac(e(a+B_l-e),a B_l)) . $
+Use the lower endpoints $A_j,A_l$ and the upper $A_i$ on the right, with the smaller projection coefficients. Take the minimum over the triples requiring a test and round down in millionths.
+
+#pagebreak(weak: true)
+== Counting marked sites
+
+Call a balanced cut strong if $q>=0.20$ and weak otherwise. In an orientation with $b$ weak high sides, mark a least probable site on each of them. Let $N(x)$ count the marks in the survivor word. Then $bb(E)_Q N(X)<=0.20b$, regardless of correlations. In a box of volume $D V$ the number of words with $N(x)=j$ is $D V binom(b,j)2^(b-j)/3^b$. This binomial count applies to words, with no distributional assumption about $N(X)$.
+
+Put $phi(z)=z e^(1-z)$. On dropping $w_x^2<=1$ in $K_i$, we obtain
+$ K_i<=sum_(x\:Q_X (x)>0) Q_X (x) phi(1/r_x). $
+For $0<=u<=1$ the tangent $u^2 e^(1-u)+(1-u)e^(1-u)z$ dominates $phi$ throughout $z>=0$. The function is concave through two and decreasing thereafter. For $c,d' >=0$ let $s_j$ bound the slope of such a tangent from above, choosing one with intercept at most $c+d' j$. This gives
+$ K_i <= c+0.20b d' + frac(V,3^b) sum_(j=0)^b binom(b,j)2^(b-j)s_j. $ <g-rare>
+Including null words in the last sum only increases the bound.
+
+Try nonnegative multiples of $1/20$ for $c,d'$ with $c+d'<=1$. If $c+d' j>=1$, use the constant one with $s_j=0$. Otherwise bisect on the $10^(-8)$ grid for $u$, keeping a lower point whose upper intercept passes. Round the resulting upper slope up to the same grid. Round the constant and the coefficient of $V$ in Eq.~#er(<g-rare>) upward separately on this grid. Use the smallest resulting bound $z$, capped at one. If $z<=1-P$ use zero for $x_i$. Otherwise use
+$ [1-frac(1,P)sum_(j=1)^4 frac((1-z)^j,j)]_+ $
+rounded up on the same grid, since the omitted terms of $ln z$ are nonpositive. Denote this cap by $C(V,b)$.
+
+== The two orders
+
+Suppose the reply has $j$ singleton cuts, $h$ strong balanced cuts and $w=n-j-h$ weak balanced cuts. Fix an orientation on the singleton and weak cuts, with $a$ singleton highs and $b$ weak highs. Pair this pattern with its complement. In a uniformly random order of the $h$ strong cuts take the following two chains at levels $s=0,dots,h$.
+
++ Use the fixed pattern and take the high side on the #emph[first] $s$ strong cuts.
++ Use the complementary pattern and take the high side on the #emph[last] $s$ strong cuts.
+
+For the two chains write $x_s,x'_s$ for the refunds divided by $P$. Their respective volumes divided by $D$ are
+$ V_s=frac(4^a 3^(b+s) 2^(n-j-b-s),D), quad
+  V'_s=frac(4^(j-a)3^(w-b+s)2^(h+b-s),D). $ <g-volume>
+Each level is uniform among $binom(h,s)$ choices. Weighting by this number recovers the sum over the level in expectation. Thus it suffices to bound the weighted sum for every order. The pair law $Q$ remains fixed.
+
+Take individual caps $C(V_s,b)$ and $C(V'_s,w-b)$, also applying the volume bounds following Eq.~#er(<g-scalar>). Round these caps up to twentieths. Each adjacent pair along a chain has sum at most one by Eq.~#er(<g-edge>).
+
+First suppose each chain has a positive term. Let $a_0,b_0$ be the respective first positive levels. Their volumes satisfy
+$ V_(a_0)V'_(b_0) = 0.64^j 0.96^(n-j) (3/2)^(a_0+b_0-h). $
+If $a_0+b_0<h$ this product is at most $0.96^7 dot frac(2,3)<0.75^2$, impossible by Eq.~#er(<g-scalar>). Thus every strong cut added after level $a_0$ of the first chain is already high at level $b_0$ of the second. The same holds with the chains exchanged.
+
+Put $z=x_(a_0)+x'_(b_0)$. The three-orientation comparison now bounds #emph[every] later level on the first chain by
+$ x_(a_0+k)<= [T(V'_(b_0)(2/3)^k)-z]_+ , quad 1<=k<=h-a_0. $ <g-later>
+Use the two first positive levels and the later level when it is active. The positive part accommodates a zero later term. Exchange the two chains for the other bound.
+
+For example, let $n=h=9$ and $a_0=b_0=5$. At level 7 of the first chain, the changed positions 6 and 7 are high on the other chain at level 5. Here $V'_5(2/3)^2=0.452984832$, giving $T=1$. Thus the two first positive terms together can already exhaust the allowance at level 7.
+
+Enumerate the possible first positive levels. Cover $z$ by successive intervals of width $1/4$ starting at zero, stopping once the sum of the two caps is reached or exceeded. Use the left endpoint in Eq.~#er(<g-later>) and its counterpart. Retain the right endpoint as an upper bound on the sum of the two first positive terms. Drop all levels before the respective first positive levels.
+
+*Optimization on a path.* Join the two remaining chains at their first vertices by an edge with this last sum bound. Each other edge has bound one. Each vertex has the smaller of its applicable caps. After multiplication by 20 all caps and bounds are integers. An integer optimum exists. Indeed for a single $u$ uniform in $[0,1]$, round the scaled values $y$ on alternate vertices to $floor(y+u)$ and $floor(y+1-u)$, respectively. This preserves their means. The edge bounds hold almost surely. On an edge the two shifted values sum to the old sum plus one. Their floors can violate an integer bound only at equality in the original constraint with both shifted values integral. Thus some integer vector does at least as well. Only the relaxed path must be preserved by this rounding.
+
+On each half start from the far end. For a vertex of weight $p=binom(h,s)$ and cap $c$ the optimum given an additional upper limit $t$ there is
+$ max_(0<=i<=min(c,t)) (p i+H(20-i)) $
+over integers, where $H$ is the function already computed for its successor. Use zero beyond the end. Maximize the sum of the two answers over all splits of the joining edge's bound into two limits in $0,dots,20$. Also test each chain alone, allowing the other to be identically zero. Take the largest value over these cases, the first levels and the intervals for $z$.
+
+For $h>0$ sum the results over $0<=a<=j$, $0<=b<=w$ with factors $binom(j,a)binom(w,b)$. Divide by $20 dot 2^(n+1)$ for the mean refund in units of $P$. Each pattern enters twice, once on each chain, even when the counts agree. For $h=0$ sum $C(V_0,b)$ with these multiplicities and divide by $2^n$, without the rounding to twentieths. We sharpen this last rule for six shapes.
+
+#pagebreak(weak: true)
+== Six direct bounds
+
+We first give an omission estimate. Suppose all but mass at most $a$ of the survivor law under $Q$ lies in at most $D V$ words. If $V>=1-a$ use $B(V,a)=1$. Otherwise
+$ x_i<=B(V,a):=[1+frac(1,P)ln(a+V e^(1-V/(1-a)))]_+ . $ <g-omit>
+Indeed if the omitted mass is $b<=a$, it adds at most $b$ to $K_i$ since $phi<=1$. On the retained words sum the tangent of $phi$ at $V/(1-b)$ with weights $Q_X$. This adds at most $V e^(1-V/(1-b))$. The sum increases with $b$ since $u^2 e^(1-u)<=1$ for $0<=u<=1$. Write $B(V)=B(V,0)$.
+
+*One singleton cut.* For $n=7,8,9$ and $j=1$, first suppose a balanced cut has $q>=0.16$. Pair orientations along it. If the high member has volume $D V$, bound the pair by $min(1.09,B(V)+B(2V/3))$ by Eq.~#er(<g-edge>). Otherwise each balanced cut has a high site of mass below $0.16$. In a cell with $b$ balanced highs omit one such site on each of any $t$ of them. The omitted mass is at most $0.16t$ by the union bound. Use the minimum over integers $0<=t<=b$ of $B(V(2/3)^t,0.16t)$. When $t=7$ or $8$ use the first branch, with bound one.
+
+*Switching a singleton cut.* For $(n,j)=(7,4),(7,6),(8,4)$, distinguish one singleton cut and pair the orientations along it. Let $theta$ be the largest $Q$ probability of a particular site on its high side. Suppose first that $theta<=2/3$. We claim that the sum of the two refunds in units of $P$ is at most one.
+
+Consider an active pair $i,j'$ with $i$ high. The proof of Eq.~#er(<g-local>) still applies. Now $y$ ranges over four high endpoints, and the low side has just one site, so $Z_y=min(1,c_y/m_(j'))$. Consequently
+$ sum_y Q_y Z_y <= frac(theta m_i,m_(j')) <= frac(2 A_i,3 A_(j')). $
+Jensen's inequality with the actual masses $Q_y$ gives a loss at least
+$ L(B_i,B_(j'),min(1,frac(2 A_i,3 A_(j')))). $
+This suffices by the first test in Eq.~#er(<g-edge>), which needed only $3 dot 0.20$ times this lower bound. If either cell is inactive the claim follows from the individual cap.
+
+Use $min(1,B(V)+B(V/4))$ for such a pair with high volume $D V$. When $theta>2/3$, retain the most probable high site. This restricts the high member to a quarter of its box while omitting mass at most $1/3$. The pair then contributes at most $B(V/4,1/3)+B(V/4)$.
+
+For each direct calculation, count high singleton and balanced sides among the remaining positions. For $j'$ singleton cuts and $k'$ balanced cuts this gives multiplicities $binom(j',a)binom(k',b)$ and remaining volumes $4^a 3^b 2^(k'-b)$. In a paired sum restore the distinguished high factor to get $D V$. The following bounds on the sums precede division by $2^n$. Use the larger entry for each shape.
+
+#align(center)[#table(columns: 4, align: right,
+ rule, table.header([$n$], [$j$], [Paired at the stated threshold], [Other case]), mid,
+ [7], [1], [35.998699], [36.167801],
+ [8], [1], [68.521220], [63.923487],
+ [9], [1], [137.473471], [134.991441],
+ [7], [4], [30.834297], [19.144181],
+ [7], [6], [28.114321], [22.057161],
+ [8], [4], [62.989237], [45.299554], rule)]
+
+== Arithmetic and totals
+
+The checks in `checks/opposite_chains.py` use the scalar helpers in `checks/flag_geometry.py`. For the projection comparisons enclose square roots on a $10^(-12)$ grid. Use the exponential series through degree 46 on $[0,5]$ with a geometric tail of ratio $x/48$ starting at term 47, and reciprocals for negative arguments. For $x>=1$ put $t=(x-1)/(x+1)$. Sum $2t^j/j$ over the odd powers through 89 and bound the remainder by $frac(2t^91,91(1-t^2))$. Use reciprocals below one.
+
+For Eq.~#er(<g-rare>) and the direct sums use exponential upper bounds on $[0,1]$ through degrees 18 and 28, respectively, adding twice the next term. For Eq.~#er(<g-omit>) take the bound one if the upper argument $x$ of the logarithm is at least one. Otherwise use twice the first five terms of the series for $"atanh"((x-1)/(x+1))$ as an upper bound on $ln x$. Increase interior bounds to the next multiple of $10^(-7)$.
+
+#figure(
+ table(columns: 9, align: right,
+  rule, table.header([$n$], [$(j,h)$], [Mean], [$n$], [$(j,h)$], [Mean], [$n$], [$(j,h)$], [Mean]), mid,
+  [7], [(1, 0)], [282561], [13], [(0, 13)], [209473], [19], [(0, 19)], [176198],
+  [8], [(3, 0)], [272576], [14], [(1, 0)], [218962], [20], [(1, 19)], [183656],
+  [9], [(1, 0)], [268503], [15], [(0, 15)], [203473], [21], [(1, 20)], [169050],
+  [10], [(1, 0)], [250948], [16], [(1, 15)], [197007], [22], [(1, 21)], [175056],
+  [11], [(2, 0)], [246957], [17], [(0, 17)], [190951], [23], [(1, 22)], [167048],
+  [12], [(1, 0)], [233649], [18], [(1, 17)], [191006], [24], [(1, 23)], [165296], rule),
+ caption:[Upper bounds on $d^(-1)sum_i x_i$, rounded up in millionths. The indicated singleton and strong balanced counts maximize the bound among all $frac((n+1)(n+2),2)$ choices.],
+) <g-table>
+
+Let $mu_n$ be the indicated mean bound, the tabulated integer times $10^(-6)$. Appendix D gives
+$ Delta>=P(1-J mu_n)>0.000781n quad (J<=3.0007). $
+The last comparison uses the rounded bounds in the table. #endproof
+
+#pagebreak(weak: true)
+= Prediction from the loss for 25 or more flags <app-h>
+
+The proof uses five cosine polynomials and two affine functions of the sorted reciprocals of endpoint inclusion probabilities. It takes advantage of the order of the measurements twice. A prediction at a given loss can be tested at a fixed survivor instead. And after bounding each report likelihood by its maximum, we can average the independent orientation coins before taking absolute values. The resulting expressions contract with the length of the collection.
+
+== A prediction with two normalizations
+
+Fix $s,r$ in the hypothetical experiment of Eq.~#er(<prelaw>) and call the conditional pair law $Q$. At a pair prefix $a_(< i)$ let $u_i (j)$ be the conditional probability that the next pair contains name $j$. The sum on each side of the next cut is one. At a fixed loss word, predict the first survivor on the opposite side by this marginal. The survivor and loss identify the pair, so the prediction can be continued. Thus
+$ T=product_(i=1)^n u_i (x_i) $
+is a normalized forecast of $X$ given $E,s,r$. Continue arbitrarily with normalized predictions on null prefixes. On the actual law $T>0$ almost surely. Cross entropy gives $Y<=bb(E)[-ln T]$.
+
+Now hold the survivor word fixed. For each prefix, divide the conditional pair probabilities on the edges containing $x_i$ by $u_i (x_i)$. This leaves a normalized distribution of the next lost name, or no continuation when the denominator is zero. Thus the sum of $Q(a)/T$ on compatible supported pair words is at most one. In Eq.~#er(<weights>), multiply by $1/T$ and sum on those pairs. This gives at most $2^(-n)b_s (x)mu_s (r)$. Summing over $r,s,x$ gives $bb(E)(1/T)<=D$, using the same likelihood at every hidden pair with that survivor.
+
+Write $Z=-ln T-ln D$. For $lambda>0$ we have
+$ bb(E)e^Z<=1, quad Delta>=-bb(E)Z>=bb(E)[-Z+lambda(e^Z-1)]. $ <h-moments>
+For each row of @h-prices take a cosine polynomial $L$ with nonnegative weights $h_j$ satisfying
+$ L(x)=sum_(j=0)^22 h_j cos(j x/2)>=0, quad
+  -x+lambda(e^x-1)+e^(x/2)L(x)>=c_0 $ <h-scalar>
+on the entire real line. We give the coefficients and the checks below. It remains to bound $bb(E)[e^(Z/2)L(Z)]$. The first inequality in Eq.~#er(<h-scalar>) lets us replace every likelihood $b_s (x)$ in this expectation by its maximum over the full survivor alphabet. The sum of these maxima is $J$. For each answer we are now back to the hypothetical reply law for that answer, with fair orientations independent given the pair word.
+
+== Keeping one frequency throughout
+
+At a realized pair let $v>=w$ be the reciprocals of the two endpoint inclusion probabilities, in decreasing numerical order. Put
+$ M=frac(sqrt(v)+sqrt(w),sqrt(10)), quad z=frac(1,2)ln(v/w),
+ quad H_j (z)=frac(abs(1+e^((1+"i" j)z)),1+e^z), $
+where $"i"^2=-1$. Given the whole pair word, average the complex exponential $e^((1+"i" j)Z/2)$ over the orientations. The modulus is the product of $M H_j (z)$ over the positions. Indeed a single fair choice gives the modulus of the sum of the two complex powers $v^((1+"i"j)/2), w^((1+"i"j)/2)$ divided by $sqrt(10)$. The normalizing phase has modulus one. Bound the real part by the modulus for each frequency, using $h_j>=0$.
+
+Before sorting, the conditional mean of a reciprocal on each side is the number of its supported names. By concavity, at any prefix
+$ bb(E)[M thin bar.v thin A_(<i)]<=rho:=frac(sqrt(3)+sqrt(2),sqrt(10))<0.99494. $
+Use $H_j<=1$ on the last $n-m$ positions and average these factors out backwards. This costs $rho^(n-m)$. On the first $m$ positions all factors in a term still have the same $j$.
+
+Use two prices, indexed by $b=1,6$,
+$ W_b=frac(1,2)+frac(v+b w,6+4b). $
+Each has conditional mean at most one. Indeed sorting can only decrease $v+b w$ compared with placing the larger side first. In that order the conditional mean of the numerator is at most $max(3+2b,4+b)=3+2b$. By successive conditioning the product of $m$ copies of the same price has expectation at most one.
+
+Let $t=e^z$ and $a_b=(t^2+b)/(3+2b)$. Minimizing $W_b/M$ at fixed $t$ gives $w=max(1,1/a_b)$. Write the minimum as $P_b (t)$. Then
+$ P_b (t)^2=frac(10,(1+t)^2)cases(
+ a_b & quad a_b<=1,
+ (1+a_b)^2/4 & quad a_b>=1.
+) $ <h-price>
+The finite inequality to verify on #emph[every] list $z_1,dots,z_m>=0$, with $t_i=e^(z_i)$, is
+$ sum_j h_j product_(i=1)^m H_j (z_i)
+  <= K (alpha product_(i=1)^m P_1 (t_i)
+       +(1-alpha)product_(i=1)^m P_6 (t_i)). $ <h-list>
+Multiply by the product of the $M$ factors. Each product on the right is now at most the corresponding product of prices. Taking expectations proves
+$ Delta>=c_0-J K rho^(n-m). $ <h-main>
+
+#figure(
+ table(columns: 7, align: right,
+ rule, table.header([Lengths $n$], [$m$], [$c_0$], [$lambda$], [$K$], [$alpha$], [Rectangles]), mid,
+ [25–29],[24],[0.12211980],[0.94287444],[0.0339],[0.370],[24,099],
+ [30–41],[30],[0.11439730],[0.94912878],[0.0290],[0.465],[1,872],
+ [42–69],[42],[0.09899780],[0.95599470],[0.0170],[0.610],[8,236],
+ [70–164],[70],[0.21313700],[0.90541047],[0.0440],[0.710],[426],
+ [165–234],[165],[0.38747230],[0.82940847],[0.0500],[0.790],[203], rule),
+ caption:[Parameters for Eqs.~#er(<h-scalar>) and~#er(<h-list>). The last column counts accepted rectangles after subdivision, identifying transposes.],
+) <h-prices>
+
+The restriction $w>=1$ in Eq.~#er(<h-price>) matters. If we kept the first branch everywhere, at $m=24$ we could take four contrasts tending to infinity and the other twenty zero. The left side of Eq.~#er(<h-list>) would tend to $0.124509654$, and the right side to $0.0339[4(0.37)+0.63(2/3)^2 (7/6)^10]<0.095$. This tests the proposed inequality on lists. Such a list need not realize an optimal physical experiment.
+
+== A direct check with two distinct contrasts
+
+Divide Eq.~#er(<h-list>) by the product of the first prices. On any given finite list consider varying its empirical weights, keeping the mean of $ln(P_6/P_1)$ fixed. The right side is constant. The left side is a sum of exponentials of linear functions of the weights, hence convex. Here all $H_j$ are positive at finite $z$, including zero. An extreme point has at most two positive coordinates, by the two equalities including total weight. It suffices to check any two contrasts with #emph[real] multiplicities summing to $m$.
+
+Take closed intervals in $[0,2]$ and one tail. On each interval take lower bounds for $P_b$ and upper bounds for $H_j$. From Eq.~#er(<h-price>), $P_1$ increases, and $P_6$ decreases then increases with minimum $sqrt(10)(sqrt(22)-1)/15$ at $t=sqrt(22)-1$. Thus a price minimum on the enlarged interval for $t$ uses an endpoint or this minimum. On the tail $z>=2$ use $t=e^2$ for both prices and $H_j<=1$. On a finite interval $[l,r]$ use
+$ H_j (z)^2=1-frac(2t,(1+t)^2)(1-cos(j z)). $
+Use the prefactor at the upper bound on $t$ and bound the cosine by the larger endpoint upper bound plus $j^2 (r-l)^2/8$, capped at one. The second derivative bound justifies this chord error.
+
+For these two intervals start with all $m$ copies of one contrast, or all of the other. At any two multiplicities let $u,v$ bound the respective left sides above. Let $a,b$ and $c,d'$ bound the two summands on the right below, in the same units. Require $a+b>=u$ and $c+d'>=v$. At fraction $s$ between the multiplicities, each summand on the right has a geometric lower bound from its endpoints. The left side is bounded above by $u^(1-s)v^s$ by Hölder's inequality. Thus it suffices to check
+$ frac(a c,(1-s)c u+s a v)+frac(b d',(1-s)d' u+s b v)>=1 quad (0<=s<=1). $ <h-harmonic>
+These are the harmonic lower bounds on the geometric interpolants of the two ratios. Clear denominators and write the difference as $A(1-s)^2+B s(1-s)+C s^2$. The endpoints give $A,C>=0$. Check $B>=0$ or $B^2<=4A C$. The endpoint tests alone can fail to cover the interior. For $u=v=100$ with $(a,b)=(400,1)$ and $(c,d')=(1,400)$ the two geometric interpolants sum to only 40 halfway across.
+
+On failure of Eq.~#er(<h-harmonic>) bisect the multiplicity interval and bound each product at the midpoint by the geometric mean of its endpoint bounds, with directed rounding. An unsuccessful endpoint or a failure after twelve bisections requires a smaller contrast rectangle. Start with the finite square, the finite interval paired with the tail, and the two tails together. Bisect the longer finite interval, or both intervals on a diagonal square. Exchanging the two axes only reverses the multiplicities. Reaching the grid limit without success aborts the proof.
+
+== Checking the length intervals
+
+With $J<=3.0007$ and $rho$ replaced by 0.99494, the bound in Eq.~#er(<h-main>) exceeds $0.000781n$ by more than $0.000078$ nats at both endpoints of each range in @h-prices. Concavity gives the result throughout. Finally, the zero frequency alone gives $bb(E)e^(Z/2)<=J rho^n$. Jensen's inequality and Eq.~#er(<h-moments>) yield $Delta>=-2ln(J rho^n)$. Since
+$ 3.0007 (frac(0.99494,1-0.000781/2))^235 < 1, $
+the same strict conclusion holds for every $n>=235$.
+
+#pagebreak(weak: true)
+== Coefficients and reproducible arithmetic
+
+#figure(
+ table(columns: 6, align: right, inset:(x:6pt,y:2.2pt),
+  rule, table.header([$j$], [$m=24$], [30], [42], [70], [165]), mid,
+  [0], [15793609], [10971962], [5722492], [17809162], [43913959],
+  [1], [0], [5653513], [10369348], [33850010], [84816182],
+  [2], [27016006], [19538871], [10936337], [32835239], [76998102],
+  [3], [5284514], [7725239], [9837782], [29725535], [66508402],
+  [4], [16776581], [14588346], [9858044], [26983840], [54533329],
+  [5], [11609675], [9761903], [8763318], [23116932], [41645513],
+  [6], [6910862], [9248834], [8430417], [19128915], [29001588],
+  [7], [14347222], [10720364], [7321992], [15200904], [18049934],
+  [8], [1416817], [4661539], [6824462], [11252999], [9596664],
+  [9], [12044284], [10306020], [5714096], [8492553], [3872376],
+  [10], [292723], [1473629], [5195204], [5337623], [875370],
+  [11], [7210909], [8512368], [4115051], [3794946], [0],
+  [12], [806956], [0], [3685475], [1702691], [0],
+  [13], [2999975], [5656036], [2668087], [1062184], [0],
+  [14], [921387], [0], [2408617], [0], [92391],
+  [15], [667327], [2578420], [1479390], [0], [556762],
+  [16], [410807], [505839], [1422118], [0], [1069626],
+  [17], [0], [522321], [622948], [0], [1111354],
+  [18], [0], [452163], [719799], [0], [695522],
+  [19], [0], [0], [142211], [0], [252507],
+  [20], [0], [0], [252357], [140599], [41867],
+  [21], [0], [0], [0], [145667], [0],
+  [22], [0], [0], [0], [202665], [0],
+  rule),
+ caption:[The integers $10^9 h_j$ in Eq.~#er(<h-scalar>), read down each column.],
+) <h-coeff>
+
+Here are the scalar checks for @h-coeff. Convert $L(x)$ to a polynomial in $u=cos(x/2)$ by $T_0=1,T_1=u,T_(j+1)=2u T_j-T_(j-1)$. Check the identity against the binomial expansion of the real part of $(u+"i" sqrt(1-u^2))^j$ summed with the weights at 33 distinct rational points. The degree is at most 22. On $[-1,1]$ convert to the Bernstein basis, bisecting dyadically until all coefficients on each subinterval are nonnegative.
+
+For the second inequality of Eq.~#er(<h-scalar>) multiply the difference by $e^(-x/2)$ on $[-3,3]$. The function
+$ L(x)+lambda e^(x/2)-(lambda+c_0+x)e^(-x/2) $
+has second derivative bounded above by $(sum_j h_j j^2+5(lambda+7))/4$, using $e^(3/2)<5$. Require both endpoint values on each subinterval to cover this bound times squared width divided by eight. Bisect on failure. On each outer ray check the scalar expression without the nonnegative reward by its endpoint and derivative sign.
+
+The program `long_flags.py` imports the coefficients, scalar verification and elementary enclosures of `three_answers.py`. Enclose exponentials for arguments of magnitude at most three by Taylor sums through degree 32, adding one final term of the same size for the positive remainder. Use reciprocals at negative arguments. For cosine use the corresponding alternating bounds through degree 32 and the recurrence for multiples. These calculations round out at scale $2^(max(60,m+32))$. The contrast grid has spacing $2^(-20)$. Round outward to multiples of $2^(-80)$ for $t$, the prices, the angular factors and their products at the tested multiplicities. Use integer square roots for the bisections. The weighted comparisons in Eq.~#er(<h-harmonic>) use units of $10^(-12)2^(-80)$.
+
+This completes Theorem 4. #endproof
+
+#pagebreak(weak: true)
 #heading(numbering: none)[References] <references>
 #set text(size: 10.3pt, hyphenate: false)
 #set par(leading: .51em, first-line-indent: 0pt, justify: false)
@@ -878,4 +1708,11 @@ The remaining tables specify the prices on words and the points at which to take
   pdf("2611.13397v1",7), [arXiv:2611.13397v1 (2026), Theorem 8.]) <r18>
 #refitem(19, [Two-way quantum communication project],
   [Computational supplement to “One nonlinear bit versus complete linear reports in entanglement distillation”],
-  project + "/tree/" + version, [GitHub (16 December 2026), revision #raw(version).]) <r19>
+  project + "/tree/" + version, [GitHub, first version (16 December 2026), revision #raw(version).]) <r19>
+#refitem(20, [A. W. Harrow and A. Montanaro],
+  [Testing product states, quantum Merlin-Arthur games and tensor optimisation],
+  pdf("1001.0017v6",3), [arXiv:1001.0017v6 (2012), Theorem 1 and Section 2.]) <r20>
+
+#refitem(21, [V. Singh and M. M. Wilde],
+  [Two-way assisted quantum and secret-key capacities from bipartite state distillation],
+  "https://arxiv.org/html/2612.25102v1#S3", [arXiv:2612.25102v1 (2026), Theorem 3.1.]) <r21>

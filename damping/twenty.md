@@ -5,8 +5,9 @@ obstruction to this proof strategy. **Every mixture of those two
 price products and every nonnegative cosine envelope at the same
 exponential tilt** can certify at most .014261 nats of deficit
 from the inequalities below. The required comparison exceeds
-.0156 nats. This leaves the physical case open. Changing the prices,
-the tilt or the path comparison could avoid the obstruction.
+.0156 nats. The [proof with opposite orders](opposite-chains.md)
+now excludes a physical tie at 20. It uses the common pair law
+across orientations instead of the fixed prices tested here.
 
 ## Scope
 

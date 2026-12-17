@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 16 December 2026 UTC.** Chris Hadad directs this
+**Updated 17 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -473,7 +473,7 @@ external human validation or formal verification.
 ## The preprint and the one-bit limit
 
 Chris Hadad commissioned the first version of the
-[preprint](paper/README.md) and chose this repository as
+[preprint](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/README.md) and chose this repository as
 its initial home. He retains the decisions about outside
 review and submission. Codex developed the mathematics,
 verification software, exposition and typesetting. The
@@ -551,6 +551,54 @@ and the reporting bounds, and wrote the exposition and software.
   checks in the same model family. Neither another preprint
   with an overlapping claim nor these checks certify the
   conversion, the communication curve or the high-loss bounds.
+
+## The three-answer proof
+
+**17 December 2026 UTC.** Chris Hadad directed the inquiry,
+commissioned the [paper](paper/README.md) and asked for revisions
+when new results changed the story. The mathematical discoveries,
+drafting, typesetting, software and internal scrutiny for version
+2.0 are the work of OpenAI Codex under that direction.
+
+* Two Codex contexts began with the physical problem and recorded
+  different first attempts before exchanging them. One charged
+  replacement pairs on the same loss row. The other used
+  square-root coordinates and later developed the three-word
+  comparison, the four-flag geometry and several subsequent
+  finite bounds. A separate line tested whether a physical
+  preparation could actually realize the two disputed ranks.
+* Further work supplied a two-copy product test for the difficult
+  five-flag layer, a weighted six-flag count and the comparison
+  of two chains. The first version of that comparison covered
+  7–20. A reconstruction used different scalar enclosures and
+  a continuous path calculation. Changing the common fee and
+  the threshold for a rare site then gave 7–24 in one calculation.
+  This allowed a shorter ending using five earlier cosine sums.
+  The two long-length computations share the coefficients and
+  parts of the scalar arithmetic.
+* Other contexts recovered the short-length estimates, tested
+  adverse correlated inputs and checked the cyclic example on
+  its specified prior. Some attempts started without the
+  proposed proof. Others received bounds, laws or numerical
+  targets to examine. Counting every survivor on the modified
+  grid corrected two draft rank numerators before publication.
+  Review restricted the equality description to a fixed name
+  and orientation slice. A label can split by a known side
+  without disclosing a new survivor.
+* A further reading identified a missed implication of the
+  [earlier triple calculation](damping/triple.md). Three flags
+  were already covered after the local readouts, even for larger
+  alphabets. Codex checked the reduction both on the pure paths
+  and directly at the table inequality, and extended the grouping
+  argument to account for a hidden transcript. The [correction](PROVENANCE.md#three-answers-at-every-length)
+  changes the count of newly settled lengths.
+* The article and this repository receive separate internal
+  readings in addition to the scientific checks. These use
+  the same model family and share definitions, mathematical
+  ideas and, in places, constants or code. The tests can
+  detect incorrect signs and incomplete case lists. They
+  cannot establish that the physical reduction itself is valid.
+  Neither outside review nor formal verification is claimed.
 
 ## What changed under scrutiny
 

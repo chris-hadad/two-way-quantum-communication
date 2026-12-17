@@ -70,9 +70,10 @@ python3 -BS checks/twenty.py
 | [three_controls.py](three_controls.py) | The forbidden pair-dependent first answer breaks the reciprocal moment on a full law. Sparse support loses paths. Negative controls cover a missing range, an invalid mesh, the original negative cosine value and the wrong polynomial seed. Repeating one contrast 21 times gives a ratio above .0313025, ruling out a cap of .0313 for those parameters. |
 | [twenty.py](twenty.py) | [The obstruction at 20](../damping/twenty.md). Look for upper costs 999962 and 999964 in millionths and 22 Bernstein intervals for degree 130. The obstruction is to the fixed-price argument. |
 
-Allow about half a minute and 200 MiB for the seven new
-programs. The full replay includes all seven. The focused
-paper run below keeps the evidence for version 1.1 separate.
+Allow about half a minute and 200 MiB for these seven
+programs. Two also appear in the preprint run below. The
+[all-length proof](../damping/three-reports.md) makes no change
+to the older frequency checks or to their obstruction at 20.
 
 ## The preprint and its companion results
 
@@ -83,32 +84,58 @@ calculations, run
 python3 -BS checks/replay.py --paper
 ```
 
-The nine Python programs use the standard library. They cover
-the six earlier calculations below and three additions.
+The twenty programs need only the standard library. Look
+for **All twenty paper and companion checks passed.** The driver
+checks every dependency before starting the numerical work. Use
+a clean directory and match the source revision of the PDF.
+The earlier [triple estimate used in Section 7](../damping/three-reports.md#why-three-flags-were-already-covered)
+uses [table.py](table.py), included in the full replay or
+available separately with `python3 -BS checks/table.py`. The
+twenty-program option verifies the separate geometric argument
+in Appendix E.
 
-| New check | What to look for |
+| New program in version 2.0 | Check |
+| --- | --- |
+| [flag_geometry.py](flag_geometry.py) | Shared [scalar estimates](../damping/three-reports.md#the-scalar-and-projection-tests). Includes failures of the outside-domain and strict angle comparisons. |
+| [three_flags.py](three_flags.py) | [Three missed words](../damping/three-words.md). The four counts for zero through three layers must be 6, 3, 5, 26. |
+| [four_flags.py](four_flags.py) | [Common axes](../damping/flag-counts.md#four-flags), both singleton and balanced cut changes and two adverse laws. |
+| [five_flags.py](five_flags.py) | [Integer fibers and the two-copy calculation](../damping/flag-counts.md#five-flags). Require 114062 and 126735 in millionths for the two middle cases. |
+| [six_flags.py](six_flags.py) | [Strong and weak positions](../damping/flag-counts.md#six-flags). Include all three concentration bounds. |
+| [opposite_chains.py](opposite_chains.py) | [Seven through 24](../damping/opposite-chains.md). Check all 18 maximizing count pairs and their upper means against Table 19, including 282561 at seven and 165296 at 24. |
+| [long_flags.py](long_flags.py) | [The shorter tail](../damping/long-flags.md). Five ranges cover 25 through 234, then one geometric comparison. Look for 24099, 1872, 8236, 426 and 203 accepted rectangles. |
+| [cycle_controls.py](cycle_controls.py) | Bounds on 18 timing pairs and the [biased cycle](../damping/biased-cycle.md). Twelve maximizing sharp partitions on a fixed slice. The unrestricted optimum and exact bit gap rely on the proof. |
+| [cycle_rows.py](cycle_rows.py) | [Actual histories](../damping/grid-rows.md), including the full grid, the deletion of probability $`1/23040`$ and perturbations. |
+
+Version 2.0 also runs [three_answers.py](three_answers.py) and
+[three_controls.py](three_controls.py) above. The nine original paper programs remain in the run. Six
+are described under [One bit or a linear report](#one-bit-or-a-linear-report).
+
+| Other original check | What to look for |
 | --- | --- |
 | [one_bit.py](one_bit.py) | [All lengths](../damping/one-bit.md) and [the finite prices](../damping/mask-prices.md). The 35 exceptional cases go through a common-name calculation. Require the last line reporting all lengths and a deficit above 0.0008 nats per flag. |
 | [sign_words.py](sign_words.py) | [The shorter deterministic measurements](../damping/sign-words.md). The examples use 999,424 and 16,777,216 flags. Both count false hits and the negative response. |
 | [quartic.py](quartic.py) | [The noisy experiments](../damping/quartic.md) and [the error bounds](../damping/quartic-check.md). This also uses the arithmetic in [bank_cycle.py](bank_cycle.py). Both report probabilities stay positive. |
 
-For the six score ranges in Table 3 of preprint 1.1 use the
+For the six score ranges in Table 3 of preprint 2.0 use the
 `--groups` option of [threshold.py](threshold.py). The full
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
-repository replay includes all nine numerical arguments.
+repository replay includes all twenty programs.
 Appendix A details the group calculation. Appendices B and C
 give the short-length enumeration and all the integer tables
 used by [one_bit.py](one_bit.py). For the earlier three-flag
 example in Section 6.1, run `python3 -BS checks/gain.py`
 separately or use the general replay.
 
-The three main theorem certificates use integer and rational
+The four main theorem certificates use integer and rational
 bounds. The sign-word calculation uses outward decimal
 intervals at 55 digits. The sample entropy identities for
 fixed tables use floating point, while the bounds on the
-cost of repetition use rational enclosures.
+cost of repetition use rational enclosures. The cyclic example
+uses 220-digit decimal arithmetic and explicit error bounds
+for its timing comparisons. The formula for the bit gap
+has a separate analytic proof.
 
 ## One bit or a linear report
 

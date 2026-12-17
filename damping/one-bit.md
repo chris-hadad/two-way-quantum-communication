@@ -18,10 +18,9 @@ between the pairs and either size of cut, we obtain
 
 This is **less than 1.32077394 ebits per flag**. A tie at first
 order needs at least $`5\log_2(3)/6=1.32080208\ldots`$ in these units.
-Bob would need at least three possible answers in a winning
-fixed-preparation experiment. Sending a noisy bit or increasing
-the length of the bank cannot close the gap. The question
-for three or more answers remains open in general.
+Sending a noisy bit or increasing the length of the bank
+cannot close the gap. The [three-answer proof](three-reports.md)
+now shows that Bob would need at least four possible answers.
 
 [The finite comparisons](mask-prices.md) · [Exact checker](../checks/one_bit.py)
 
@@ -127,7 +126,9 @@ the volume restriction. This interpolates consecutive logarithms
 at D. At one and two flags we obtain respectively $`\ln(6)/2`$
 and $`(3\ln6+\ln7)/4`$ nats per bank, both strictly below the
 claimed ceilings. At three flags this interpolation would allow
-the winning complete list.
+the winning complete list. The [earlier ordered bound](three-reports.md#why-three-flags-were-already-covered)
+excludes a tie there for every finite alphabet. The short binary
+calculation above also covers this length independently.
 
 ## Lengths 26 through 109
 
@@ -200,10 +201,12 @@ exceeds 1.006 for $`n\ge110`$, a contradiction.
 
 ## What this requires of a larger report
 
-The [later comparison](three-answers.md) gives additional
+The [frequency comparison](three-answers.md) gives additional
 bounds using a maximum over all survivor words. It prices
 three answers from 21 flags, four from 42 and five from 89.
-The two-answer statement here remains valid at every length.
+The [geometric argument](three-reports.md) closes the shorter
+lengths for three answers. The two-answer statement here gives
+a larger gap at every length.
 
 For lengths 3 through 25 take any two answer labels and put
 $`\epsilon=5^{-n}\sum_w\sum_{s\ \mathrm{outside\ the\ two}} b_s(w)`$.

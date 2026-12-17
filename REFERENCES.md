@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 16 December 2026 UTC.** This is a reading
+**Literature check updated 17 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -49,6 +49,40 @@ available from any state with positive key.
   The lower bound measures additional initial entanglement
   for a fixed joint experiment with independent mixed resources
   and an inaccessible reference.
+
+## Three answers and the product test
+
+The [three-answer argument](damping/three-reports.md) uses the
+five-site one-survivor problem from the [weight-two comparison](#amplitude-damping).
+The restriction is to one diagonal measurement of the survivor
+word followed by a joint separating reply. Both parties can keep
+coherence within the alternatives of an outcome. The restriction
+does not follow from a theorem about general channels, and the
+broader separable class admits [a different answer](damping/triple.md).
+
+* [Harrow and Montanaro, v6, Theorem 1 and Section 2](https://arxiv.org/pdf/1001.0017v6#page=3)
+  study the product test by local swaps on two copies. We use
+  the expression for the acceptance probability as a mean of
+  purities. At [five flags](damping/flag-counts.md#five-flags)
+  the test is applied to abstract normalized indicators of
+  survivor sets. Appendix F of the [paper](paper/one-bit.pdf)
+  derives the required integer recursion and the inequality for
+  nine or ten orientations. The laboratories need not perform
+  a swap test.
+* [Issa, Wagner and Kamath, Theorem 1](https://arxiv.org/pdf/1807.07878v1#page=7)
+  identify the logarithm of the sum of the maximum transition
+  probabilities as maximal leakage. We take each maximum over
+  all survivor words. Restricting the maximum to orientations
+  of an individual pair word gives a different parameter, used
+  in [the binary proof](damping/one-bit.md).
+* The [cycle](damping/biased-cycle.md) uses the same conditioning
+  on a table of names as the [earlier comparison](damping/permutations.md).
+  Its two-position biased input and separate optimizations are
+  specific to this experiment. The [calculation for erasing a
+  measurement result](damping/grid-rows.md#erased-labels) uses
+  [Devetak and Winter's hashing inequality](https://arxiv.org/pdf/quant-ph/0306078#page=7)
+  for the achievable rate and the separable comparison for
+  the converse. The row states are maximally correlated.
 
 ## The first message on many triples
 

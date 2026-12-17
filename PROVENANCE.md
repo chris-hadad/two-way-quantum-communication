@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 16 December 2026 UTC.** These results were developed
+**Updated 17 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1322,7 +1322,7 @@ This version is pending outside review and submission.
 ## Preprint revision
 
 **16 December 2026 UTC · Version 1.1 of the preprint.**
-[The revised paper](paper/one-bit.pdf) has a conventional
+[The revised paper](https://github.com/chris-hadad/two-way-quantum-communication/blob/73acd922e02f06f5fc28b7f3cd1a0bc5ba7834f5/paper/one-bit.pdf) has a conventional
 byline, a front-page disclosure of extensive AI work and a
 separate [author contribution statement](AI-ASSISTANCE.md#the-preprint-and-the-one-bit-limit).
 It separates the physical model, main theorems, related
@@ -1352,7 +1352,7 @@ are unchanged.
   local recovery of the loss label and identifies a
   classical interpretation of the orientation statistic.
 
-The [reproduction guide](paper/README.md) maps the new numbering
+The [reproduction guide](https://github.com/chris-hadad/two-way-quantum-communication/blob/73acd922e02f06f5fc28b7f3cd1a0bc5ba7834f5/paper/README.md) maps the new numbering
 to the checks. This revision remains a preprint pending
 outside review and submission.
 
@@ -1392,11 +1392,65 @@ They keep both endpoint orders, nonintegral multiplicities,
 support changes and the continuation to arbitrarily long banks.
 The threshold conclusions do not use any numerical search results.
 
+## Three answers at every length
+
+**17 December 2026 UTC · Seventeenth damping edition · Preprint 2.0.**
+The [previous edition](https://github.com/chris-hadad/two-way-quantum-communication/tree/29857a941bd8b9eb9187d4f133fde598919b1af7)
+listed lengths 3 through 20 as unresolved with three first
+answers. **Correction.** At three, the [earlier ordered bound](damping/triple.md)
+already covers every finite alphabet after the local readouts
+in [the decoding argument](damping/three-reports.md#why-three-flags-were-already-covered).
+The new lengths in the [revised paper](paper/one-bit.pdf) are
+4 through 20. Appendix E gives an independent geometric proof
+at three for a narrower class. The [group calculation](damping/three-reports.md#what-a-combined-answer-can-hide)
+extends the earlier disjoint product argument, with an explicit
+information cost if the finer record is hidden. The general
+channel theorem, the one-bit construction and the preceding
+binary bound are unchanged. The
+[version 1.1 PDF](https://github.com/chris-hadad/two-way-quantum-communication/blob/73acd922e02f06f5fc28b7f3cd1a0bc5ba7834f5/paper/one-bit.pdf)
+remains available.
+
+| Claim | Main new work and evidence |
+| --- | --- |
+| [Any three answers](damping/three-reports.md) | One pre-report law across all reversals. [Affinity and projection bounds](checks/flag_geometry.py) control near equality even on correlated inputs. Theorem 4 and Appendix D give the normalization. |
+| [Three flags](damping/three-words.md) | Price any three words outside one restricted set for each possible reply. The [integer check](checks/three_flags.py) includes the exceptional pair, where a simple union would lose a word. |
+| [Four to six flags](damping/flag-counts.md) | At four, [commuting averages](checks/four_flags.py) exclude incompatible approximations. At five, [integer slices](checks/five_flags.py) bound the two-copy product test. At six, [weak and strong axes](checks/six_flags.py) give a weighted count. |
+| [Seven through 24](damping/opposite-chains.md) | The first positive levels on two chains constrain every subsequent level. The [path calculation](checks/opposite_chains.py) covers all 2,841 choices of counts. |
+| [Longer collections](damping/long-flags.md) | The [new comparison](checks/long_flags.py) uses five lists of coefficients from [the previous method](checks/three_answers.py). It minimizes one price at a time and uses a quadratic check for every real multiplicity. The original eighteen rows remain separately checked. |
+| [The biased cycle](damping/biased-cycle.md) | An input where a new bit recovers a loss at equal weights. The third answer wins at every other interior weight. [Competing measurements](checks/cycle_controls.py) and [all histories](checks/cycle_rows.py) distinguish reoptimization, coherent merging and erasure. The [modified grid](damping/grid-rows.md) keeps a flat sixteen and a single deletion on the same preparation. |
+
+**Where attempts failed.** At three, likelihood equalities on a
+single word of pairs can conceal losses on other words that
+reach the same row. The geometric argument instead constrains
+the whole distribution on pair words, retaining the loss. At
+five, continuous fiber sizes can pass an angle test that
+integer sizes fail. At 20, the earlier [fixed two-price
+obstruction](damping/twenty.md) still holds. Opposite chains
+avoid that obstruction by comparing orientations before
+averaging. The five longer-length tests would also fail if
+we omitted the scale restriction in the [first list](damping/long-flags.md#two-failure-checks).
+
+The cycle example is on a different preparation from the
+[earlier exact comparison](damping/permutations.md). Counting only
+the three mergers of the new measurement overstates the value
+of adding an outcome. The unrestricted likelihood characterization
+for biased inputs applies only after conditioning on the table
+of names and any extra orientation. And the deletion used in the
+example earns its stated rank with probability just $`1/23040`$.
+Neither of the two examples improves on the best silent strategy
+when the input is free.
+
+The [paper guide](paper/README.md) connects the new arguments
+to the [twenty-program run](checks/README.md#the-preprint-and-its-companion-results).
+The root Python replay adds nine programs, retaining the previous
+207 numerical checks. The [AI account](AI-ASSISTANCE.md#the-three-answer-proof)
+records the roles, shared inputs and limits of verification.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-16 December 2026 UTC, sixteenth damping edition with preprint 1.1.
+17 December 2026 UTC, seventeenth damping edition with preprint 2.0.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

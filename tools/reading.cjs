@@ -19,6 +19,13 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['three-reports', 'damping/three-reports.md', 'Three answers at every length'],
+  ['three-words', 'damping/three-words.md', 'Three missed words'],
+  ['flag-counts', 'damping/flag-counts.md', 'Counting orientations at four, five and six'],
+  ['opposite-chains', 'damping/opposite-chains.md', 'Two opposite orders'],
+  ['long-flags', 'damping/long-flags.md', 'Five cosine comparisons'],
+  ['biased-cycle', 'damping/biased-cycle.md', 'When a bit stops being enough'],
+  ['grid-rows', 'damping/grid-rows.md', 'A grid with one word missing'],
   ['permutations', 'damping/permutations.md', 'What a third answer buys'],
   ['answer-rate', 'damping/answer-rate.md', 'A quarter bit per triple'],
   ['three-answers', 'damping/three-answers.md', 'How many answers can reach three rails?'],
@@ -196,7 +203,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
-  permutations: 3, 'answer-rate': 1, 'three-answers': 4,
+  'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
   'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
   'pentagons': 2, 'companion': 2, 'joint-cost': 2, 'split-forecast': 2,

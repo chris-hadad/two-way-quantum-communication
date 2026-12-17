@@ -40,12 +40,21 @@ per triple. The [rate calculation](answer-rate.md) prices one
 message about many triples. The later cuts can still depend
 on every pair and the first answer.
 
-The gains on this source are real but too small for a leading
-win. On **arbitrary joint inputs**, [three answers](three-answers.md)
-cannot reach the three-rail coefficient from length 21 on,
-four from 42, five from 89, six from 128 and seven from 165.
-With three answers the open lengths are 3 through 20.
-Both cut sizes and stochastic first and second choices are included.
+On [two saved flags](biased-cycle.md) the answer can turn on
+the input probabilities. With equally likely directions of a
+cycle, a redesigned bit ties the optimum. Any interior bias makes
+a third answer strictly better. With a third flag the difference
+survives even on a [grid with one word missing](grid-rows.md).
+
+On **arbitrary joint inputs** in this order, [three answers
+fall short at every length](three-reports.md). The
+[larger alphabet bounds](three-answers.md) exclude four from
+42, five from 89, six from 128 and seven from 165. At three
+flags the [older ordered bound](three-reports.md#why-three-flags-were-already-covered)
+already works for any finite first alphabet, correcting the
+range in the preceding edition. With four answers the open
+lengths are 4 through 41. Both cut sizes and stochastic first
+and second choices are included.
 
 ## Two different targets for the receiver
 
@@ -58,13 +67,14 @@ destroy the entanglement that a big side would have saved.
 | --- | --- |
 | Can a deterministic bit beat the best early cuts? | [Yes](threshold.md), even charging the common negative answer. [Sign words](sign-words.md) shorten the bank to 999,424 saved flags. [A fully noisy bit](quartic.md) gives the larger guaranteed gain per flag. |
 | Can a binary first report beat three rails to leading order? | [No at any length](one-bit.md), even on a correlated preparation. [Keeping one name fixed](mask-prices.md#an-isolated-name) settles several of the hardest short cases. |
+| Can three answers match the triple-rail slope? | [No](three-reports.md). Check the [three missed words](three-words.md), [four to six flags](flag-counts.md), [opposite chains](opposite-chains.md) and [longer collections](long-flags.md). |
 | Is the whole value of a linear test enough? | [No](density.md). We count possible names on a fixed loss and bound how much Alice can exploit the syndrome. |
 | Do randomized reports improve the best rate on repetition? | [Both decisions can be fixed](fixed-maps.md) with a logarithmic cost in the number of repetitions. No shared seed is needed. |
 | Does any fixed independent balanced design with pair masses capped at $`2/15`$ beat three rails at first order? | [No](balanced.md). One argument pays for [a change of companion](companion.md), the other for [a change of prediction](split-forecast.md). |
 
 [Read the revised preprint](../paper/README.md), [start with the experiment](counted.md) or
 [run the small numerical checks](../checks/README.md#one-bit-or-a-linear-report).
-The preprint gives the three proofs, including the numerical
+The preprint gives four theorems, including the numerical
 witnesses for the short lengths. These results concern a
 particular order of operations.
 The unrestricted high-loss coefficient remains open.
