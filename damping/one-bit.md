@@ -205,8 +205,9 @@ The [frequency comparison](three-answers.md) gives additional
 bounds using a maximum over all survivor words. It prices
 three answers from 21 flags, four from 42 and five from 89.
 The [geometric argument](three-reports.md) closes the shorter
-lengths for three answers. The two-answer statement here gives
-a larger gap at every length.
+lengths for three answers. The [four-answer proof](four-answers.md)
+also covers four from 33 onward and through six. The two-answer
+statement here gives a larger uniform gap.
 
 For lengths 3 through 25 take any two answer labels and put
 $`\epsilon=5^{-n}\sum_w\sum_{s\ \mathrm{outside\ the\ two}} b_s(w)`$.

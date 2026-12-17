@@ -41,14 +41,16 @@ have the same law under every reversal of the pairs for that
 answer. We retain the actual lost word in the entropy.
 
 **What is still open.** The first row bounds J, even with
-more than three labels. The [new proof](three-reports.md)
+more than three labels. The [geometric proof](three-reports.md)
 covers $`J\le3.0007`$ from four flags onward. At one and two
 flags [integer interpolation](one-bit.md#lengths-1-and-2-and-a-support-budget-at-all-lengths)
 works for any finite alphabet. The earlier version of this page
 missed the [ordered bound at three](three-reports.md#why-three-flags-were-already-covered),
 also valid for any finite alphabet. Thus $`J\le3.0007`$ rules
-out a tie at every length. With four answers the remaining
-lengths are 4 through 41.
+out a tie at every length. The [four-answer proof](four-answers.md#which-lengths-are-covered)
+raises this sufficient bound on J to $`3.0017`$ at all lengths,
+with stronger bounds at most lengths. With four answers the
+remaining lengths are 7 through 32.
 None of these thresholds is claimed sharp. Different measurement
 orders and the ordinary two-way capacity require separate arguments.
 

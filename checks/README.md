@@ -13,7 +13,7 @@ common numerical-library thread limits to one. The computation is offline.
 The repository pins LF line endings and preserves all five XZ files as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
-Allow about 10–20 minutes and 400 MiB of working memory on a recent laptop.
+Allow about 15–25 minutes and 500 MiB of working memory on a recent laptop.
 We tested CPython 3.14.8 and NumPy 2.4.3 on arm64. Time
 varies with machine load. The individual checks below can
 be run separately. [Replay and input hashes](replay.py)
@@ -70,8 +70,8 @@ python3 -BS checks/twenty.py
 | [three_controls.py](three_controls.py) | The forbidden pair-dependent first answer breaks the reciprocal moment on a full law. Sparse support loses paths. Negative controls cover a missing range, an invalid mesh, the original negative cosine value and the wrong polynomial seed. Repeating one contrast 21 times gives a ratio above .0313025, ruling out a cap of .0313 for those parameters. |
 | [twenty.py](twenty.py) | [The obstruction at 20](../damping/twenty.md). Look for upper costs 999962 and 999964 in millionths and 22 Bernstein intervals for degree 130. The obstruction is to the fixed-price argument. |
 
-Allow about half a minute and 200 MiB for these seven
-programs. Two also appear in the preprint run below. The
+Allow about half a minute and 200 MiB for these five
+standard-library programs. Two also appear in the preprint run below. The
 [all-length proof](../damping/three-reports.md) makes no change
 to the older frequency checks or to their obstruction at 20.
 
@@ -84,15 +84,42 @@ calculations, run
 python3 -BS checks/replay.py --paper
 ```
 
-The twenty programs need only the standard library. Look
-for **All twenty paper and companion checks passed.** The driver
-checks every dependency before starting the numerical work. Use
-a clean directory and match the source revision of the PDF.
-The earlier [triple estimate used in Section 7](../damping/three-reports.md#why-three-flags-were-already-covered)
-uses [table.py](table.py), included in the full replay or
-available separately with `python3 -BS checks/table.py`. The
-twenty-program option verifies the separate geometric argument
-in Appendix E.
+The 33 programs need only the standard library. Look for
+**All 33 paper and companion checks passed.** Keep the
+[runner](replay.py), all the programs and [adaptive33.json](adaptive33.json)
+from the same revision. The runner checks the 34 input digests
+before starting. It includes the [earlier triple estimate used in
+Section 7](../damping/three-reports.md#why-three-flags-were-already-covered)
+and the separate argument in Appendix E. For the former, one
+can also run `python3 -BS checks/table.py` separately.
+
+| Added to the paper check in version 3.0 | What to test |
+| --- | --- |
+| [table.py](table.py) | [Four by sixteen](../damping/table.md) at three saved flags. The last line is `Total 12470139 967329 minimum 8601`. |
+| [four_axis.py](four_axis.py) | [The four splits](../damping/four-axis.md) in Theorem 5, including 31,124 degree profiles, real weights and the single-split obstruction. |
+| [four_orbits.py](four_orbits.py) | A complete list paying for all 6,250,000 input pairs. Check the weights on ranks 39 and 40 in Appendix I. |
+| [five.py](five.py) and [six_ordered.py](six_ordered.py) | [Ordered likelihoods](../damping/line-prices.md) in Appendix J. At five flags the program checks 5,823 designations. At six it checks 5,398. Keep the programs together. The second reuses the first. |
+| [line_controls.py](line_controls.py) | Clipping, mass on omitted answers and the transfer to lines with unequal mass. |
+| [signed_tail.py](signed_tail.py) and [shared_scale.py](shared_scale.py) | [Bounds from 34](../damping/signed-tail.md). Keep both prices on the same scale at 34. For 52–81 the prices sum to .027. |
+| [adaptive33.py](adaptive33.py) and [adaptive33.json](adaptive33.json) | [The comparison at 33](../damping/suffix-prices.md) checks every suffix witness and covers every possible prefix. Look for 18,443 suffix intervals, 5,341 prefix midpoints and the traversal of both halves of a subdivided interval. |
+| [adaptive_controls.py](adaptive_controls.py) | Why a single allocation and a simpler pair of prices each fail. |
+| [answer_lengths.py](answer_lengths.py) | [Which lengths are covered](../damping/four-answers.md#which-lengths-are-covered). Check the allowed J at each length, the infinite tail and the two slope comparisons. |
+| [tetracode.py](tetracode.py) and [transcripts.py](transcripts.py) | [Four reports](../damping/error-directions.md) and [the physical controls](../damping/error-controls.md). Check all 5,888 orientations of the occupied pairs and distinguish a coherent merger from erasure. |
+
+The following additional checks run in the general Python replay.
+Some apply to larger alphabets. Others test a proposed strategy in the
+[remaining interval](../damping/four-answers.md#a-challenge-at-32-flags).
+
+| Program or data | What it tests |
+| --- | --- |
+| [dominant.py](dominant.py) | [Any finite alphabet at five and six flags](../damping/dominant.md) when one answer dominates at enough words. Check the seven partitions and the first exception count beyond each guarantee. |
+| [column_checks.py](column_checks.py) | [Posterior and hidden-transcript costs](../damping/four-columns.md). The price comparisons are rational. The five-flag entropy example is a floating-point diagnostic. |
+| [four_lift.py](four_lift.py) | [Diagonal accumulated effects](../damping/four-local.md), in both directions and including the limitation on the hashing sender. |
+| [split_prices.py](split_prices.py), [split_prices.json](split_prices.json) | [Why testing all splits can fail](../damping/split-limits.md). Check five complete lists and the false witnesses. |
+| [message_cost.py](message_cost.py), [information_scores.json](information_scores.json) | [Information in the first answer](../damping/first-information.md). Eight scores, with list tests at the shorter lengths. |
+| [cube_masks.py](cube_masks.py) | [The same orientation cube](../damping/orientation-cube.md) for all four answers. |
+| [rounding.py](rounding.py) and [rounded_counts.py](rounded_counts.py) | [Arbitrarily biased endpoints](../damping/rounded-masks.md). Check the price bounds and the count extension. |
+| [rounded_blocks.py](rounded_blocks.py) | [A dependent block of sites](../damping/dependent-block.md), including continuations after a null prefix. |
 
 | New program in version 2.0 | Check |
 | --- | --- |
@@ -116,26 +143,29 @@ are described under [One bit or a linear report](#one-bit-or-a-linear-report).
 | [sign_words.py](sign_words.py) | [The shorter deterministic measurements](../damping/sign-words.md). The examples use 999,424 and 16,777,216 flags. Both count false hits and the negative response. |
 | [quartic.py](quartic.py) | [The noisy experiments](../damping/quartic.md) and [the error bounds](../damping/quartic-check.md). This also uses the arithmetic in [bank_cycle.py](bank_cycle.py). Both report probabilities stay positive. |
 
-For the six score ranges in Table 3 of preprint 2.0 use the
+For the six score ranges in Table 3 of preprint 3.0 use the
 `--groups` option of [threshold.py](threshold.py). The full
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
-repository replay includes all twenty programs.
+repository replay includes all 33 programs.
 Appendix A details the group calculation. Appendices B and C
 give the short-length enumeration and all the integer tables
 used by [one_bit.py](one_bit.py). For the earlier three-flag
 example in Section 6.1, run `python3 -BS checks/gain.py`
 separately or use the general replay.
 
-The four main theorem certificates use integer and rational
-bounds. The sign-word calculation uses outward decimal
+The six main theorem certificates use integer and rational
+bounds. The additional clipping examples in `line_controls.py`
+use rational masses and floating-point entropy diagnostics. The sign-word calculation uses outward decimal
 intervals at 55 digits. The sample entropy identities for
 fixed tables use floating point, while the bounds on the
 cost of repetition use rational enclosures. The cyclic example
 uses 220-digit decimal arithmetic and explicit error bounds
 for its timing comparisons. The formula for the bit gap
-has a separate analytic proof.
+has a separate analytic proof. The four-answer example uses exact
+integer masses and 80-digit decimal arithmetic in the mixed controls.
+The optimality and transcript bounds have direct proofs in Appendix L.
 
 ## One bit or a linear report
 
@@ -1315,7 +1345,11 @@ mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
-the repository for the executable files, five compressed tables, three plain text tables and five JSON files.
+the repository for the executable files, five compressed
+tables, three plain text tables and eight JSON files. The latter
+include [witnesses at 33 flags](adaptive33.json), [split
+comparisons](split_prices.json) and [information scores](information_scores.json).
+The two npm files in `tools/` are separate build inputs.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.
 

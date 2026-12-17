@@ -50,6 +50,39 @@ available from any state with positive key.
   for a fixed joint experiment with independent mixed resources
   and an inaccessible reference.
 
+## What the order of the measurements adds
+
+The [four-block result](damping/four-axis.md) compares one ordered
+instrument with a complete list of diagonal product operations on
+the very same spaces. Three pieces of background matter here.
+
+* [Bennett and coauthors, v4](https://arxiv.org/abs/quant-ph/9804053v4)
+  distinguish joint and local discrimination of orthogonal product
+  states. See also [Chitambar and coauthors, v2](https://arxiv.org/abs/1210.4583v2)
+  on local operations and classical communication. Our list pays
+  for every diagonal input and achieves the support interpolation
+  for the stated separating cuts. We know no way to implement it
+  by local operations and classical communication.
+* [Ma and Ishwar, v4, Theorem 1](https://arxiv.org/pdf/0908.3512v4#page=10)
+  characterize an interactive coding problem using concavity in
+  separate arguments. [Filmus, Hatami, Li and You, Section 3.1](https://arxiv.org/abs/1703.07833v1)
+  use local concavity conditions for information complexity. In
+  our comparison, one sum of weights splits at a measurement while
+  the other stays fixed. The terminal charge is the entropy paid
+  on matched weights. The [limitation from five blocks](damping/split-limits.md)
+  concerns a specified family of such comparisons.
+* The [Error Correction Zoo, equation (1)](https://errorcorrectionzoo.org/c/tetracode)
+  gives the generator matrix of the classical ternary tetracode.
+  The [four-answer example](damping/error-directions.md) encodes
+  omitted colors by that code. Appendix L proves the optimization
+  over measurements and the cost of disjoint queries on proper subsets
+  for the specified preparation.
+
+The restriction on the [sum of likelihood maxima](damping/three-answers.md)
+uses the full alphabet. The [information bound](damping/first-information.md)
+uses the actual input and Shannon information. These two quantities
+can behave very differently on words of small prior probability.
+
 ## Three answers and the product test
 
 The [three-answer argument](damping/three-reports.md) uses the

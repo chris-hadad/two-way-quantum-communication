@@ -64,14 +64,15 @@ at longer lengths. The [obstruction at 20](twenty.md) remains
 a test of the fixed prices in that proof.
 
 In particular a leading tie here needs **at least four answers**.
-With four answers the remaining lengths are 4 through 41. The argument
+[With four answers](four-answers.md) the remaining lengths are
+7 through 32. The argument
 does not show that four suffice. It also leaves open different
 measurement orders, coherent changes of basis, nonseparating
 replies and ordinary two-way capacity.
 
 ## Why three flags were already covered
 
-The preceding edition listed lengths 3 through 20 as open for
+The [16 December edition](https://github.com/chris-hadad/two-way-quantum-communication/blob/29857a941bd8b9eb9187d4f133fde598919b1af7/damping/three-answers.md) listed lengths 3 through 20 as open for
 three answers. It overlooked an implication of the [ordered
 triple bound](triple.md). That result prices the mean positive
 reverse coherent information when Bob's accumulated effect is
@@ -115,6 +116,10 @@ reduces to the table price. The [integer calculation](../checks/table.py)
 checks 967,329 supports after sorting.
 
 ## What a combined answer can hide
+
+The [four-block extension](four-columns.md) allows larger groups
+and a set of repeated positions. Here we give the three-block
+case, which produces a larger gap per flag.
 
 Consider an arbitrary number of flags. Bob can first describe a
 likelihood by a tree. At each prefix u take a nonempty group G

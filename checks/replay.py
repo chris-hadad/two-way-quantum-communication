@@ -240,6 +240,30 @@ PINS = {
     "long_flags.py": "dfcf37850c474a5d32d6da6184569f8bc40daa9d7468cc751710d2fa470762f7",
     "cycle_controls.py": "52621eaeb3c03ce4f7c11857e726e96690d4e60088cf8d6610c0a77f8e35e9a8",
     "cycle_rows.py": "2124698b9a6c7852e3a4a06abf7cc5050ea2666d837c1605547e44f3b1e6adb0",
+    "four_axis.py": "095fd68b8e73deb0d3bc29313b226d072641c9f1c1fc387ad3f9a88860de5515",
+    "four_orbits.py": "e67d1107958a15b80a520866cae91a119836dd7cc5652fc0362d7278718fa334",
+    "five.py": "c0b5a3436285c584e4734ad60f52dfbc147ce975a0744b9765441248efd1d930",
+    "six_ordered.py": "cce667f31770e87f8606521bbe47d1708d0cf7c076d69bc4cedb31b451f504c8",
+    "line_controls.py": "ff8c2de6b2045ce12923d9db70a3cd88785260297d44566f007fb9ebfd6e1758",
+    "signed_tail.py": "acdee17f9eeaac8665b33e7b1dfd79358c90025e84f98b3ed039fbd642f6424c",
+    "shared_scale.py": "8419dda822974c2df5eddc2d4cc12f11d75074e1b62dc6a24e93bfa2dc438c24",
+    "adaptive33.json": "7570abbfb3f8e9682f147093c3cc2b3cad27bcf09fb17422d8aa5cac1144013e",
+    "adaptive33.py": "aa3eead7c0c30b8d6c9c88d56a0085c7f01205d57e11b466522fa2c420bfdcbe",
+    "adaptive_controls.py": "83d18048d272855ac44a857504504ce11693d24744f8c76998c6cff69b21bfae",
+    "answer_lengths.py": "681b621a6b69ce5d2122cf4659118a8073db1436ff12803213b9fe854422617a",
+    "tetracode.py": "9b13ef7696a875af93bac3b5cec45b9e9b40be879db713dacd50a09369218f18",
+    "transcripts.py": "71b0593f254e659f83a86acc0d499afbf66faecb7f8a89efaa2265a21f1f68be",
+    "four_lift.py": "cc96bbbc1836b8898f908f0e8aa3512528ec1f3bc8a200fa086b772127233739",
+    "split_prices.json": "8881fad953af68e6dfbf6d4cabde6c498cd2c3c94fdf6a7f166a6f82c4d19c27",
+    "split_prices.py": "275d5f4d2a509fef9ee785dc2fe04de943858724705da3fb073188af3269ce6e",
+    "cube_masks.py": "fd0c68d81962305be0818f72eb4d8c2740b50caa457aafb3f1b52cd17c32dd51",
+    "rounding.py": "ab4aa36cde2980056e276f468d9c1c9721270953e63c1f1ce592c4b17efffabd",
+    "rounded_counts.py": "5632c7fdd145855ca83af9e1952139fb7ad62fd5943595f4f083af14d88998a9",
+    "rounded_blocks.py": "ef80a396cf2cca124ee879a7cbe76eaacaa074665e9dff9ff1e4e434601a01f6",
+    "information_scores.json": "48b88742d69e8f9809acb147df36a69b012da1213ae752efa27b4c147b7cdb1a",
+    "message_cost.py": "96fbe9da44764509479405909aa79c81a59d298f827e29b2ca59d692e2a8c7ae",
+    "column_checks.py": "672fa69e9febe71f9bb6f5366564cf135e8d48baddae8962369ac53fd77480b8",
+    "dominant.py": "e5b7988986deb63e4df3427c82eea5a96cb8a72ee5217a125be86d7ee763cba3",
 }
 THREADS = dict.fromkeys(
     (
@@ -260,6 +284,11 @@ PAPER = (
     "flag_geometry.py", "three_flags.py", "four_flags.py", "five_flags.py",
     "six_flags.py", "opposite_chains.py", "three_answers.py", "three_controls.py",
     "long_flags.py", "cycle_controls.py", "cycle_rows.py",
+    "table.py", "four_axis.py", "four_orbits.py",
+    "five.py", "six_ordered.py", "line_controls.py",
+    "signed_tail.py", "shared_scale.py", "adaptive33.json",
+    "adaptive33.py", "adaptive_controls.py", "answer_lengths.py",
+    "tetracode.py", "transcripts.py",
 )
 
 
@@ -274,7 +303,7 @@ def replay():
     for name in selected:
         digest = PINS[name]
         path = checks / name
-        if not path.is_file() or sha256(path.read_bytes()).hexdigest() != digest:
+        if path.is_symlink() or not path.is_file() or sha256(path.read_bytes()).hexdigest() != digest:
             raise SystemExit(f"Missing or changed {name}. Expected SHA-256 {digest}")
 
     env = {**os.environ, **THREADS}
@@ -445,13 +474,20 @@ def replay():
                 "long_flags.py",
                 "cycle_controls.py",
                 "cycle_rows.py",
+                "four_axis.py", "four_orbits.py", "five.py",
+                "six_ordered.py", "line_controls.py", "signed_tail.py",
+                "shared_scale.py", "adaptive33.py", "adaptive_controls.py",
+                "answer_lengths.py", "tetracode.py", "transcripts.py",
+                "four_lift.py", "split_prices.py", "cube_masks.py",
+                "rounding.py", "rounded_counts.py", "rounded_blocks.py",
+                "message_cost.py", "column_checks.py", "dominant.py",
             )
             else "-BE"
         )
         extra = ["--groups"] if paper and name == "threshold.py" else []
         subprocess.run([sys.executable, flags, name, *extra], cwd=checks, env=env, check=True)
     if paper:
-        print("All twenty paper and companion checks passed.")
+        print("All 33 paper and companion checks passed.")
         return
     print("Python checks passed. Also run the four compiled checks in checks/README.md for complete coverage.")
 

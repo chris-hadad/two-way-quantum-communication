@@ -19,6 +19,21 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['four-answers', 'damping/four-answers.md', 'What four answers can buy'],
+  ['error-directions', 'damping/error-directions.md', 'A fourth answer from one error'],
+  ['error-controls', 'damping/error-controls.md', 'Erased labels and a missing survivor'],
+  ['four-axis', 'damping/four-axis.md', 'Four flags and the order of measurement'],
+  ['four-local', 'damping/four-local.md', 'The price on a local tree'],
+  ['four-columns', 'damping/four-columns.md', 'One posterior and a hidden transcript'],
+  ['split-limits', 'damping/split-limits.md', 'Why testing every split stops working'],
+  ['line-prices', 'damping/line-prices.md', 'Four answers on a line of five letters'],
+  ['dominant', 'damping/dominant.md', 'Any number of dominant answers'],
+  ['signed-tail', 'damping/signed-tail.md', 'Four answers from 34 flags onward'],
+  ['suffix-prices', 'damping/suffix-prices.md', 'Six pairs determine the next 27 prices'],
+  ['first-information', 'damping/first-information.md', 'How much an answer must reveal'],
+  ['orientation-cube', 'damping/orientation-cube.md', 'One cube of orientations'],
+  ['rounded-masks', 'damping/rounded-masks.md', 'Rounding biased predictions'],
+  ['dependent-block', 'damping/dependent-block.md', 'A block of dependent sites'],
   ['three-reports', 'damping/three-reports.md', 'Three answers at every length'],
   ['three-words', 'damping/three-words.md', 'Three missed words'],
   ['flag-counts', 'damping/flag-counts.md', 'Counting orientations at four, five and six'],
@@ -203,7 +218,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
-  'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
+  'four-columns': 2, 'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
   'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
   'pentagons': 2, 'companion': 2, 'joint-cost': 2, 'split-forecast': 2,
@@ -349,6 +364,8 @@ function render(mj) {
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
+    'In addition to the Python files, the preprint uses <code>checks/adaptive33.json</code>. ' +
+    'For the longer comparisons also take <code>checks/split_prices.json</code> and <code>checks/information_scores.json</code>. ' +
     'The two probability tables <code>checks/triangle-data.txt</code> and ' +
     '<code>checks/triangle-second.txt</code> are also in the repository. ' +
     'For the missing edge download the four-class table <code>checks/late.txt.xz</code>, ' +

@@ -1,8 +1,8 @@
 # One nonlinear bit versus complete linear reports in entanglement distillation
 
-**Chris Hadad · Preprint 2.0 · 17 December 2026 · Pending outside review and submission**
+**Chris Hadad · Preprint 3.0 · 17 December 2026 · Pending outside review and submission**
 
-[Read the 59-page paper](one-bit.pdf) · [Editable Typst source and bibliography](one-bit.typ) · [Repository overview](../README.md)
+[Read the 95-page paper](one-bit.pdf) · [Editable Typst source and bibliography](one-bit.typ) · [Repository overview](../README.md)
 
 Which information should the receiver actually measure? Keep
 five-site blocks in which one of two excitations survives
@@ -18,9 +18,34 @@ short of the triple-rail coefficient at every length** in the
 two high-loss conversions. The preparation and both stochastic
 rules can be redesigned. Ordinary two-way capacity remains open.
 
+A fourth answer can also help on a fixed input. Yet
+[on four saved blocks](../damping/four-axis.md) **any finite number
+of answers falls short**, and with four answers only lengths
+**7–32** remain open. Use the clickable reading guide on page 3.
+The proofs concern the stated measurement order.
+
 ## What changed
 
-Version 2.0 adds [Theorem 4](../damping/three-reports.md), the
+Version 3.0 adds two theorems and one proposition. The first
+four theorems stand unchanged.
+
+* [Theorem 5](../damping/four-axis.md) compares local order
+  and an unordered separable instrument at four flags. One
+  separation of the positions into two parts can undercharge
+  an impossible input. Appendix I combines four separations.
+* [Theorem 6](../damping/four-answers.md) excludes even a tie
+  with four answers through six and from 33 onward. The
+  newly covered lengths are **4–6 and 33–41**. Appendix J
+  orders the likelihoods on five letters. Appendix K gives
+  the longer cases. At 33, [the first six pairs](../damping/suffix-prices.md)
+  change how the proof bounds the last 27.
+* [Proposition 3](../damping/error-directions.md) gives the
+  exact optimum for every alphabet size on one joint input.
+  A fourth outcome adds one eighth of an ebit. Appendix L
+  also determines the number of transcripts needed when
+  each query uses a disjoint group of one, two or three positions.
+
+[Version 2.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/one-bit.pdf) added [Theorem 4](../damping/three-reports.md), the
 [biased two-flag example](../damping/biased-cycle.md) and
 Appendices D–H. The first three theorem bounds are unchanged.
 Use Section 2 for the model and Table 4 for the proof by length.
@@ -47,23 +72,25 @@ verification software and drafted the manuscript.
 The first-page disclosure and the contribution statement
 after Section 7 describe the extensive AI use and the
 limits of the internal checks. We make no claim of independent
-human verification. See the [AI use record](../AI-ASSISTANCE.md#the-three-answer-proof)
-and the [revision history](../PROVENANCE.md#three-answers-at-every-length).
+human verification. See the [AI use record](../AI-ASSISTANCE.md#four-blocks-and-four-answers)
+and the [revision history](../PROVENANCE.md#four-blocks-and-four-answers).
 
 ## Reproduce the paper
 
 In a checkout of this revision run the following from the root.
-Use Python 3.10 or later with assertions enabled. The twenty
+Use Python 3.10 or later with assertions enabled. The 33
 programs need only the standard library. Allow a few minutes
-and about 400 MiB of free working memory on a recent laptop.
+and about 500 MiB of free working memory on a recent laptop.
 
 ```sh
 python3 -BS checks/replay.py --paper
 ```
 
 The [runner](../checks/replay.py) verifies the digests of
-all twenty programs before starting them. Require exit zero and
-**All twenty paper and companion checks passed.** This is a
+all 33 programs and [one file of witnesses](../checks/adaptive33.json)
+before starting the programs. The SHA-256 of the runner itself
+is given on page 26. Require exit zero and
+**All 33 paper and companion checks passed.** This is a
 focused replay. The [full project checks](../checks/README.md)
 also need NumPy and a C++17 compiler. No scientific check
 loads the PDF or needs the typesetter.
@@ -83,14 +110,13 @@ loads the PDF or needs the typesetter.
 | Appendix G | [Opposite orders](../damping/opposite-chains.md) with [opposite_chains.py](../checks/opposite_chains.py). Match the 18 rows of Table 19. |
 | Appendix H | [Five prefixes](../damping/long-flags.md) with [long_flags.py](../checks/long_flags.py). Match Table 20 and the coefficients in Table 21. The driver also runs the [earlier comparison](../damping/three-answers.md) and adverse controls in [three_answers.py](../checks/three_answers.py) and [three_controls.py](../checks/three_controls.py). |
 | Section 6.3 | [Best bit and unrestricted optimum](../damping/biased-cycle.md), [realized ranks and timing](../damping/grid-rows.md) with [cycle_controls.py](../checks/cycle_controls.py) and [cycle_rows.py](../checks/cycle_rows.py). |
-
-For the earlier result used in the discussion, run
-`python3 -BS checks/table.py` separately. Its [support calculation](../damping/table.md)
-ends with `Total 12470139 967329 minimum 8601`. Theorem 4
-uses its own proof at three and the twenty-program replay above.
+| Theorem 5, Appendix I | [Four splits](../damping/four-axis.md) with [four_axis.py](../checks/four_axis.py) and [four_orbits.py](../checks/four_orbits.py). Compare the six single-split tests and five orbit templates with Tables 23 and 24. |
+| Theorem 6 through six | [table.py](../checks/table.py) checks the earlier [three-flag lemma](../damping/table.md). Appendix E gives a second proof for three answers. Use Theorem 5 at four and [the ordered likelihoods](../damping/line-prices.md) at five and six with [five.py](../checks/five.py), [six_ordered.py](../checks/six_ordered.py) and [line_controls.py](../checks/line_controls.py). See Tables 25 and 26. |
+| Theorem 6, Appendix K | [Longer lengths](../damping/signed-tail.md) with [signed_tail.py](../checks/signed_tail.py) and [shared_scale.py](../checks/shared_scale.py). Check Tables 27–29, including [the adaptive comparison](../damping/suffix-prices.md) at 33 with [adaptive33.py](../checks/adaptive33.py), [adaptive_controls.py](../checks/adaptive_controls.py) and [answer_lengths.py](../checks/answer_lengths.py). |
+| Proposition 3, Appendix L | [The ternary code](../damping/error-directions.md), [deletion and timing](../damping/error-controls.md), [tetracode.py](../checks/tetracode.py) and [transcripts.py](../checks/transcripts.py). |
 
 The earlier three-flag [stochastic experiment](../damping/gain.md)
-in Section 6.1 is separate from the twenty programs. The four
+in Section 6.1 is separate from the 33 programs. The four
 commands below check it, the junction calculation, the six
 score ranges in Table 3 and the wrong-sign control, respectively.
 
@@ -139,13 +165,14 @@ already includes all five lists of coefficients used in Appendix H.
 ## Cite a specific version
 
 Chris Hadad, *One nonlinear bit versus complete linear reports
-in entanglement distillation*, preprint, version 2.0,
+in entanglement distillation*, preprint, version 3.0,
 17 December 2026. Include the repository and the full Git
 revision when referring to a proof or check. The [original
 21-page version](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf) uses different
 section and equation numbers. The [28-page revision
 1.1](https://github.com/chris-hadad/two-way-quantum-communication/blob/73acd922e02f06f5fc28b7f3cd1a0bc5ba7834f5/paper/one-bit.pdf)
-was the last version before Theorem 4.
+was the last version before Theorem 4. The [59-page revision 2.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/one-bit.pdf)
+was the last before Theorems 5 and 6.
 
 Report any error with the revision, equation, failing input
 or command. The repository keeps older editions in its history.

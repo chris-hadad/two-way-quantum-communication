@@ -1400,7 +1400,7 @@ listed lengths 3 through 20 as unresolved with three first
 answers. **Correction.** At three, the [earlier ordered bound](damping/triple.md)
 already covers every finite alphabet after the local readouts
 in [the decoding argument](damping/three-reports.md#why-three-flags-were-already-covered).
-The new lengths in the [revised paper](paper/one-bit.pdf) are
+The new lengths in [version 2.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/one-bit.pdf) were
 4 through 20. Appendix E gives an independent geometric proof
 at three for a narrower class. The [group calculation](damping/three-reports.md#what-a-combined-answer-can-hide)
 extends the earlier disjoint product argument, with an explicit
@@ -1440,17 +1440,63 @@ example earns its stated rank with probability just $`1/23040`$.
 Neither of the two examples improves on the best silent strategy
 when the input is free.
 
-The [paper guide](paper/README.md) connects the new arguments
-to the [twenty-program run](checks/README.md#the-preprint-and-its-companion-results).
-The root Python replay adds nine programs, retaining the previous
+The [guide for 2.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/README.md)
+links those arguments to its twenty-program run.
+The root Python replay added nine programs, retaining the previous
 207 numerical checks. The [AI account](AI-ASSISTANCE.md#the-three-answer-proof)
 records the roles, shared inputs and limits of verification.
+
+## Four blocks and four answers
+
+**17 December 2026 UTC · Eighteenth damping edition · Preprint 3.0.**
+The [preceding edition](https://github.com/chris-hadad/two-way-quantum-communication/tree/f00eb1f5b02486b068da210e3059b5fc6a1296b7)
+left 4–41 open with four answers. The newly covered lengths
+are **4–6 and 33–41**. At four flags we can allow any finite
+alphabet. At 33 and above even the sum of the largest likelihood
+for each answer can reach 4.0001 in the exclusion. The first
+four theorem bounds, the earlier correction at three flags,
+the general probe result and the older protocols stand.
+[Version 3.0](paper/README.md) adds Theorems 5 and 6, Proposition 3,
+a reading guide and Appendices I–L.
+
+| Claim | Argument and evidence |
+| --- | --- |
+| [Four flags](damping/four-axis.md) | [Table comparison](checks/four_axis.py) with positive prices after averaging. The [complete product list](checks/four_orbits.py) shows what completeness alone permits. |
+| [Beyond the two ordered messages](damping/four-local.md) | [Test both directions](checks/four_lift.py) with the accumulated effect on the hashing sender. The [posterior calculation](damping/four-columns.md) also prices a disclosure, with [a five-flag example](checks/column_checks.py). |
+| [Five and six](damping/line-prices.md) | Use the earlier single-reply bounds in Appendix F. [Five](checks/five.py) and [six](checks/six_ordered.py) compare the same likelihoods across the replies. [Controls](checks/line_controls.py) test which distribution pays each charge. |
+| [Dominant answers](damping/dominant.md) | [Six tangent evaluations](checks/dominant.py) cover all deterministic first reports and some noisy reports with no restriction on the finite alphabet at five and six. The counts of exceptions compare with the exact leading target. |
+| [From 34 onward](damping/signed-tail.md) | Reuse [the earlier prediction](damping/long-flags.md) and scalar arithmetic. Add [signed coefficients](checks/signed_tail.py) and [a common scale](checks/shared_scale.py). |
+| [At 33](damping/suffix-prices.md) | The [integer verification](checks/adaptive33.py) reads [two coefficient arrays and finite witnesses](checks/adaptive33.json). [Two simpler comparisons](checks/adaptive_controls.py) fail. The [arithmetic by length](checks/answer_lengths.py) includes the shortened inequalities at 26–32. |
+| [Inside 7–32](damping/first-information.md) | [Information scores](checks/information_scores.json) and [list test](checks/message_cost.py). Compare [four masks on one cube](damping/orientation-cube.md) using [the volume count](checks/cube_masks.py), then [round biased endpoints](damping/rounded-masks.md) with [two prices](checks/rounding.py), [counts](checks/rounded_counts.py) and [a dependent block](checks/rounded_blocks.py). |
+| [Limit of the split test](damping/split-limits.md) | [Five product constructions](checks/split_prices.json) and [verification](checks/split_prices.py) for lengths five through nine. The proof combines them for every longer length. This is a limitation of the specified functions of two fractions. |
+| [A fourth answer](damping/error-directions.md) | [The site calculation](checks/tetracode.py) includes all positive histories of one preparation. [The tree check](checks/transcripts.py) tests the realization. Appendix L gives the optimality proof. [Other timings and mergers](damping/error-controls.md) distinguish changed measurements from erased records. |
+
+**What testing changed.** In a draft of the 33-flag check,
+interchanging two endpoint masks during subdivision could leave
+a subinterval untreated. The repaired algorithm checks both
+orders of the failing example. The original witnesses pass
+the corrected calculation. A draft length comparison used
+the wrong sum of two coefficients for 52–81. The checker now
+reads the original rows directly and tests the sum .027 and
+the bound across that entire range. Both repairs preceded
+this edition and leave the stated thresholds unchanged.
+The disjoint-query bound concerns exposed transcripts from
+queries on proper subsets. A proof
+about revealing the outcomes of a particular optimal rule would
+miss a different strategy with twelve outcomes.
+
+The [focused replay](checks/README.md#the-preprint-and-its-companion-results)
+uses its driver, 33 programs and one data file. The general
+Python replay adds 21 programs to the earlier 216 and checks
+three new data files. The [AI contribution record](AI-ASSISTANCE.md#four-blocks-and-four-answers)
+describes the separation and overlap of the checks. None
+of these results determines ordinary two-way damping capacity.
 
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-17 December 2026 UTC, seventeenth damping edition with preprint 2.0.
+17 December 2026 UTC, eighteenth damping edition with preprint 3.0.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

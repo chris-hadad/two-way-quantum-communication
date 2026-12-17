@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**17 December 2026 UTC · Seventeenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**17 December 2026 UTC · Eighteenth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -20,50 +20,67 @@ each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. [Compare the two
 proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
-## What can the receiver buy with a third answer?
+## What does the order of two measurements cost?
 
-**A third answer can help on one input. It still cannot match
-three rails at high loss at any length in our measurement order.**
-On [two saved five-site blocks](damping/biased-cycle.md), Bob
-can use a bit optimally when the two directions of a cycle are
-equally likely. Give one direction twice the weight and three
-answers win by **0.00680868 ebits**, even against a completely
-redesigned bit. [Measuring and erasing a finer result](damping/grid-rows.md#timing-and-mergers)
-changes the yield again.
+Save four five-site blocks in which one of two excitations reaches
+Bob. Alice can prepare any joint distribution on the four occupied
+pairs. Bob reports something about the surviving sites. Alice
+then splits the sites into two groups at each position, separating
+the occupied pair. The goal is to preserve enough entanglement
+to match the high-loss rate of sending one excitation over three
+rails.
 
-In the [all-length proof](damping/three-reports.md) Alice may
-prepare any joint distribution on the occupied pairs. Bob gives
-one stochastic answer about the surviving sites. Alice then
-separates the two sites of every pair with a joint reply.
-With at most three answers the yield is below **1.32080136**
-ebits per saved flag. A leading tie requires more than 1.32080208.
-The narrow gap is uniform. The [four-flag calculation](damping/flag-counts.md#four-flags)
-is particularly close.
+**Even an arbitrarily large finite report falls short on four
+blocks.** The [upper bound](damping/four-axis.md) is 3.662030 nats,
+against a target above 3.662040. Yet a complete list of product
+operations on the same input spaces can exceed 3.665144 nats.
+Every operation in the list factors across the two labs. That
+fact alone gives no way to carry it out by local measurements
+and classical communication.
 
-**Correction to the previous edition.** At three flags
-[our earlier bound already excludes every finite first alphabet](damping/three-reports.md#why-three-flags-were-already-covered).
-The new lengths settled for three answers are **4 through 20**.
-With four answers the remaining lengths are **4 through 41**.
-The [larger alphabet calculation](damping/three-answers.md)
-rules out four from 42, five from 89, six from 128 and seven
-from 165. The ordinary two-way capacity of the damping channel
+* [Four answers](damping/four-answers.md) fall short through six
+  blocks and from 33 onward. The **7–32** interval remains open.
+  At 32, a tie would require [more than 1.663 bits of information](damping/first-information.md)
+  and [dependence among the sites](damping/rounded-masks.md).
+  [Three answers](damping/three-reports.md) fall short at every length.
+* On [one fixed input](damping/error-directions.md) a fourth answer
+  can still add exactly **one eighth of an ebit** over the best
+  three. Bob locates a single error in a ternary codeword. Four
+  exposed outcomes suffice if he can revisit a site. With disjoint
+  queries on proper subsets the minimum is twelve.
+* [At five blocks](damping/split-limits.md), even testing every split
+  with a family of separately concave functions admits a winning
+  product list. The [five- and six-block arguments](damping/line-prices.md)
+  use the common restrictions on the four actual answers instead.
+  At both lengths even [arbitrarily many answers](damping/dominant.md)
+  fall short if Bob's report is deterministic.
+
+These results cover one stochastic report followed by one joint
+stochastic separating reply, with collective distillation allowed
+afterward. The ordinary two-way capacity of the damping channel
 remains open.
 
 ## Preprint
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
-[Source and bibliography](paper/one-bit.typ) · [Reproduce the twenty checks](paper/README.md) · [What changed](PROVENANCE.md#three-answers-at-every-length)
+[Source and bibliography](paper/one-bit.typ) · [Reproduce the 33 paper checks](paper/README.md) · [What changed](PROVENANCE.md#four-blocks-and-four-answers)
 
-**Chris Hadad · Revised version 2.0 · 17 December 2026.** Pending outside
+**Chris Hadad · Revised version 3.0 · 17 December 2026.** Pending outside
 review and submission. Codex developed the proofs, verification
 software and manuscript under the author's direction. The
-[contribution statement](AI-ASSISTANCE.md#the-three-answer-proof)
+[contribution statement](AI-ASSISTANCE.md#four-blocks-and-four-answers)
 explains the extent of AI use and the limits of the checks.
 
-Version 2.0 includes the new proof by length, from three
-[common words](damping/three-words.md) to [opposite orders](damping/opposite-chains.md)
-and a [shorter infinite tail](damping/long-flags.md).
+Version 3.0 adds Theorems 5 and 6, Proposition 3 and Appendices I–L.
+Use the reading guide on page 3. The [previous revision](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/one-bit.pdf)
+gave the [three-answer proof](damping/three-reports.md), including
+the [correction at three blocks](damping/three-reports.md#why-three-flags-were-already-covered).
+On [two biased blocks](damping/biased-cycle.md), giving one
+direction twice the weight lets three answers beat a redesigned
+bit by 0.00680868 ebits. [Erasing a finer measurement](damping/grid-rows.md#timing-and-mergers)
+can change the yield again.
+
 For a different exact example, on [three saved blocks](damping/permutations.md)
 a third answer raises the best yield from 2.5 to 2.75 ebits per
 triple. On the same input, [a quarter bit per triple](damping/answer-rate.md)
@@ -355,12 +372,19 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
+* Can every [four-block table](damping/four-axis.md) be priced
+  across all four splits even when a single split undercharges
+  an unmatched pair? At five, can a test that keeps an intermediate
+  message rule out [the complete product list](damping/split-limits.md)?
+* [At 33 flags](damping/suffix-prices.md), check the bound after
+  fixing the first six pairs. Does a different choice of the
+  remaining prices also work at 32?
 * At three flags, can the [same three missed words](damping/three-words.md)
   be charged across every likelihood, including the exceptional
   adjacent pair? At five, can the [ten middle boxes](damping/flag-counts.md#five-flags)
   evade the two-copy test? At 20 the old [fixed-price obstruction](damping/twenty.md)
   leaves room for the new [opposite orders](damping/opposite-chains.md).
-* Could **four answers** ever reach three rails in this order?
+* Can four answers reach three rails [at 7–32 flags](damping/four-answers.md#a-challenge-at-32-flags)?
   With the input fixed instead, can an unrestricted report improve
   the [color curve](damping/answer-rate.md) beyond the range of
   its six-state certificate?

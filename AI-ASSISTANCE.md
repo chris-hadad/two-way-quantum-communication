@@ -600,6 +600,55 @@ drafting, typesetting, software and internal scrutiny for version
   cannot establish that the physical reduction itself is valid.
   Neither outside review nor formal verification is claimed.
 
+## Four blocks and four answers
+
+Chris Hadad directed the continuing investigation and asked that
+the existing preprint be revised as the results developed. OpenAI
+Codex, using GPT-6.3 Astra, developed the new proofs, instruments,
+software, [version 3.0](paper/README.md) and companion chapters.
+The roles below refer to separate AI contexts. Some arguments reuse
+methods, constants and code from earlier results in this project.
+
+* One investigator started with the physical question before
+  seeing the proposed solution. It derived restrictions on
+  neighboring orientations and developed a second line of
+  reasoning about the short collections. A different argument
+  combined four ways of splitting the coordinates. The latter
+  gives [Theorem 5](damping/four-axis.md). Another calculation
+  rechecked its polynomials and degree profiles with different
+  interval and counting methods. A separate investigation applied
+  the bound to [longer trees of local operations](damping/four-local.md).
+* At five and six flags, Codex combined the earlier estimates on
+  a single reply with clipping and [common prices on a line](damping/line-prices.md).
+  The reconstructions used other bounds for the continuous
+  parameters and independent checks of the finite choices.
+  The [dominant-answer comparison](damping/dominant.md) uses
+  the shorter reconstruction with six tangent evaluations. The
+  comparison also includes [complete product lists](damping/split-limits.md)
+  which defeat one possible extension of the proof.
+* The long-length checks use the earlier loss forecast. Codex
+  found signed coefficients, tested the cost of using the same
+  two prices on each whole list, then [changed their mixture after
+  six pairs](damping/suffix-prices.md). A second implementation
+  checked the supplied witnesses with a different subdivision.
+  The witnesses and parts of the analytical argument were shared.
+  Review found an interval that the first traversal could miss.
+  The corrected traversal and both orientations of a test case
+  are in [the public calculation](checks/adaptive33.py).
+* For [the example](damping/error-directions.md) Codex used the
+  classical ternary tetracode. Separate calculations reconstructed
+  the probability space and optimum, checked the transcript
+  constraints and tested the effects of a real deletion and
+  [discarded records](damping/error-controls.md). The claim of
+  uniqueness covers four answers on the support of that input.
+
+Additional internal readings examined the scientific results,
+manuscript and public presentation. Verifying inequalities on
+specific constants can catch transcription and implementation
+errors. These checks still rely on the models having identified
+the right inequalities to verify. No outside human review,
+proof-assistant verification or experimental validation is claimed.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when
