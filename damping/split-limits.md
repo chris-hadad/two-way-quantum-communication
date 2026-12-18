@@ -32,8 +32,8 @@ In particular the construction establishes no gain for the
 [protocol with four actual answers](four-answers.md). In that
 order Bob reports one of at most four values and Alice replies
 with separating cuts. A leading tie is excluded through six flags
-and [from 22 onward](competing-answers.md). Lengths 7 through 21 remain open. Through
-four flags the exclusion holds for every finite alphabet.
+and [from 13 onward](competing-answers.md). Lengths 7 through 12 remain open. Through
+[five flags](line-simplex.md) the exclusion holds for every finite alphabet.
 
 ## The input and the unit of payment
 

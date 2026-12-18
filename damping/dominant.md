@@ -1,5 +1,9 @@
 # When one answer usually wins
 
+For five flags the [unrestricted finite-alphabet comparison](line-simplex.md)
+now covers all of these cases. At six the conditions below
+still matter.
+
 A deterministic report can partition the survivor words any way
 Bob likes. On five or six flags, **no such report reaches the
 three-rail slope**, regardless of the number of labels. The

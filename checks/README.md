@@ -1,7 +1,7 @@
 # Reproduce the checks
 
-Run this from the repository root with Python 3.10 or later, the Python
-`lzma` module, NumPy and `clang++` with C++17 installed.
+Run this from the repository root with Python 3.12 or later, the Python
+`lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
 
 ```sh
 python3 -B checks/replay.py
@@ -10,10 +10,11 @@ python3 -B checks/replay.py
 The replay verifies SHA-256 for its scripts, the C++ sources and the data files,
 then runs the scripts in separate processes with assertions enabled. It sets
 common numerical-library thread limits to one. The computation is offline.
-The repository pins LF line endings and preserves all five XZ files as binary.
+The repository pins LF line endings and preserves the XZ, gzip and zlib inputs as binary.
 If a hash fails, check the revision and the checkout settings before
 running anything from a modified copy.
-Allow about 25–45 minutes and 600 MiB of working memory on a recent laptop.
+Allow several hours on a recent laptop, two GiB of working memory
+and a GiB of free space for temporary programs and tables.
 We tested CPython 3.14.8 and NumPy 2.4.3 on arm64. Time
 varies with machine load. The individual checks below can
 be run separately. [Replay and input hashes](replay.py)
@@ -84,20 +85,101 @@ calculations, run
 python3 -BS checks/replay.py --paper
 ```
 
-Look for **All 55 paper and companion checks passed.**
-Keep the [runner](replay.py), 58 Python sources, five JSON inputs
-and two C++ sources together in the same directory. Three of
-the Python sources are used as libraries. The runner checks all
-65 input digests before starting any calculation. The earlier
-[triple bound](../damping/three-reports.md#why-three-flags-were-already-covered)
+Look for **All 59 paper and companion checks passed.**
+Keep the [runner](replay.py) with all 437 inputs listed in its PAPER
+tuple, including the two complete subdirectories. The driver checks
+the SHA-256 of every selected input before starting any calculation.
+The general run checks 668 inputs and launches 268 top-level
+checks, including the two new theorem checks, the prediction test and the
+large-box test. The separate balanced-design command below uses
+its own additional inputs. The earlier [triple bound](../damping/three-reports.md#why-three-flags-were-already-covered)
 is included along with the separate argument in Appendix E.
+
+## Five letters and shorter orders
+
+Run from the repository root. The first command checks Appendix M,
+the second checks N and O, and the third checks P. The fourth
+tests two inadequate comparisons at 21. The last checks Appendix Q.
+The general run includes all five.
+
+```sh
+python3 -BS checks/real_lines.py
+python3 -BS checks/four_answers.py
+python3 -BS checks/partial_words.py
+python3 -IBS checks/shared_means.py
+python3 -BS checks/large_boxes.py
+```
+
+* [Five flags, arbitrary finite alphabets](../damping/line-simplex.md).
+  The [driver](real_lines.py) builds [the integer comparison](line_simplex/orient.cpp)
+  with overflow trapping. The [tail estimates](line_simplex/tails.py)
+  and [controls](line_simplex/controls.py) precede the
+  [sixteen groups](line_simplex/replay.py). Compare 82,991 leaves
+  and the [tree digests](line_simplex/tree-hashes.txt). For a
+  quick test append `04` to the command. Use all groups for
+  the result.
+* [Four answers, 13 through 21](../damping/shared-edges.md).
+  The [driver](four_answers.py) uses the `shorter` subdirectory.
+  It expands the new XZ inputs only after checking the compressed
+  bytes. The uncompressed data have separate pins. The checks
+  also read gzip and zlib data by group. The public checkout
+  does not need any saved executables, search state or optimizer.
+  Append `--controls` to run the small and adverse cases. To
+  repeat one or more lengths append their distinct numbers.
+  The program can run three single-threaded groups at once.
+  Append `--jobs 1` to run them successively using less memory.
+  At each length from 14 to 21 check all three stages, including
+  the [two-block prices](shorter/shared/evidence.py),
+  [other balanced cases](shorter/axes.py) and the mixed comparison.
+  Use the sums of the columns in the balanced table of Appendix N
+  and the counts in its last table. A negative intermediate
+  saving is allowed. A final nonpositive margin fails the check.
+* Mixed prices use [21](shorter/mixed/verify.py) and [20](shorter/mixed/twenty.py)
+  with the [single estimates](shorter/mixed/singles.py), [18 and 19](shorter/shortmixed/verify.py),
+  [16 and 17](shorter/midmixed/verify.py), [15](shorter/mixed15/verify.py)
+  and [14](shorter/mixed14/verify.py). The latter tests the new
+  [signed potentials](shorter/mixed14/charged.cpp). Look for
+  132,617 direct placements at 14. Restoring only the best-looking
+  cases or refitting a table after a failure is insufficient.
+* At **13** use `python3 -BS checks/four_answers.py 13`.
+  [The balanced calculation](shorter/shorter.py) and [its last
+  54 orbits](shorter/coverage13.py) give 4,356. With mixed cuts
+  use the cases of [one or no balanced answer](shorter/mixed13cover/verify.py),
+  [two](shorter/two_balanced13/replay.py) and [three](shorter/three_balanced13/verify.py).
+  In particular all 41,370 cases at two include [two joint
+  prices](shorter/mixed_pairs.py). With the argument `13` alone
+  all steps run. For separate partial checks append `--part`
+  with `balanced`, `three`, `two` or `one-or-none`.
+  The prices couple candidates on the same orientation.
+  [The example](../damping/shared-edges.md#at-thirteen-keep-the-two-refunds-together)
+  gives an exact fraction for a case that needed a finer grid.
+* In the remaining range [predicting on four partial words](../damping/partial-words.md)
+  gives a short sufficient condition. [The full enumeration](partial_words.py)
+  checks all six lengths and the example with holes.
+* [A limitation on using means](../damping/common-means.md).
+  The [checker](shared_means.py) uses [edge_means.json](edge_means.json)
+  and [physical_means.json](physical_means.json). It tests all 76
+  preselection means, an impossible joint use of the laws at adjacent
+  counts, support slopes and damaged inputs. This diagnostic has
+  no role in the proof of an achievable rate.
+* [When survivor probabilities are nearly uniform](../damping/large-boxes.md).
+  The [integer and rational check](large_boxes.py) covers all six
+  lengths from 7 through 12. Look for 116,280 triples of site
+  patterns at seven and the six `Large-box exception test` lines.
+  These give the length, peak in millionths, lower bound and
+  penalty in billionths, and allowed actual probability in millionths.
+  Use a single length for a partial check.
+
+In each case require all applicable comparisons and a zero exit.
+After missing, damaged or interrupted input restore the original
+bytes from the same revision and rerun the affected group.
+A subset of the groups cannot verify a whole theorem.
 
 ## Four answers on one word
 
 Start with the [common orientation argument](../damping/competing-answers.md)
 and Appendix K. The focused run uses Python's standard library
-and builds temporary executables with `clang++`. Allow about
-15–30 minutes for the focused run. The largest checks compare
+and builds temporary executables with `clang++`. The earlier checks compare
 complete sets of center distances and conditional continuations.
 Individual commands can be run as `python3 -BS checks/NAME.py`
 using the linked filenames below. Keep all the inputs together.
@@ -128,17 +210,24 @@ the upward-direction failure before inferring any physical gain.
 
 ### Reusing compiled programs
 
-The usual command builds each program when needed. An optional
-alternative is to build the three binaries once in a new
-directory and pass that directory to the runner. Use only
-trusted binaries compiled locally from this revision. The
-input hashes cover the source, not a supplied executable.
+The usual command builds each program when needed. To reuse
+a local build of the 17 numerical programs, run this entire
+block in a shell at the repository root. Enable assertions.
+The input hashes cover the sources. Use only trusted local
+executables built from this revision. The last command also
+runs the complete paper checks.
 
 ```sh
-work=$(mktemp -d)
+set -eu
+work=$(mktemp -d "${TMPDIR:-/tmp}/two-way.XXXXXXXX")
 clang++ -std=c++17 -O3 -Wall -Wextra -Werror checks/cube.cpp -o "$work/cube"
 clang++ -std=c++17 -O3 -Wall -Wextra -Werror checks/linear_prices.cpp -o "$work/prices"
 clang++ -std=c++17 -O3 -Wall -Wextra -Werror -DCHECK_22 checks/linear_prices.cpp -o "$work/prices22"
+clang++ -std=c++17 -O3 -ftrapv checks/line_simplex/orient.cpp -o "$work/orient"
+for source in checks/shorter/axes.cpp checks/shorter/*/*.cpp; do
+    name=$(basename "$source" .cpp)
+    clang++ -std=c++17 -O3 -Wall -Wextra -Werror "$source" -o "$work/$name"
+done
 python3 -BS checks/replay.py --paper --compiled "$work"
 ```
 
@@ -199,7 +288,7 @@ For the six score ranges in Table 3 of the paper use the
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
-repository replay includes all 55 paper checks.
+repository replay includes all 59 paper checks.
 Appendix A details the group calculation. Appendices B and C
 give the short-length enumeration and all the integer tables
 used by [one_bit.py](one_bit.py). For the earlier three-flag
@@ -1396,13 +1485,15 @@ mathematics in native MathML. It uses no network to display the
 equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
-the repository for the executable files, five compressed
-tables, three plain text tables and thirteen JSON files. Among
-the earlier eight are [witnesses at 33 flags](adaptive33.json),
-[split comparisons](split_prices.json) and [information scores](information_scores.json).
-The five new tables give prices at [22](fees22.json), [23](fees23.json)
-and [24](fees24.json), [mixed cuts at 23](mixed_fees_23.json)
-and [backward comparisons](drift.json).
+the complete checkout for executable files and numerical tables.
+Keep both `checks/shorter/` and `checks/line_simplex/` intact.
+The [shared-mean comparison](shared_means.py) uses
+[edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
+Under `checks` the data include 248 compressed files,
+59 JSON files, four plain `.txt` files and a separate
+`.sha256` manifest. The [22](fees22.json), [23](fees23.json)
+and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
+and [backward comparisons](drift.json) are still required.
 The two npm files in `tools/` are separate build inputs.
 The numbered equations 1 through 23 belong to the main note.
 The damping chapters have their own local notation and numbering.

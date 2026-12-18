@@ -315,7 +315,8 @@ finds $`2A(x)/(e^{x/2}+e^{-x/2}) < 4V_n`$ for every length
 concerns this even part and charging an absolute sum four times.
 The [shortened comparison](signed-tail.md#shortening-without-adding-flags)
 still works for $`J\le3.889`$ at 32. The [shared orientation comparison](competing-answers.md) covers
-four answers at 32 and every length from 22. The open range is 7–21.
+four answers from 22. The [shorter proof](shared-edges.md)
+extends that range down to 13, leaving 7–12 open.
 
 Run from the repository root with assertions enabled. Keep
 `adaptive33.json` beside the [proof program](../checks/adaptive33.py).

@@ -1,8 +1,9 @@
 # Five flags with overlapping answers
 
-On five saved flags, Bob can use **any finite number of answers**.
-He cannot tie the three-rail slope if each answer passes the
-following test.
+The [general comparison at five](line-simplex.md) now excludes a
+leading tie for every finite first report. The earlier argument
+here gives a **larger deficit** under the following additional
+test of the likelihoods.
 
 Fix the answer s, a position i and the other four letters of the
 survivor word x. This gives a **line** of five probabilities

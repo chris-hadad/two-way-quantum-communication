@@ -55,8 +55,9 @@ deletion from a row of 40 alternatives.
 On **arbitrary joint inputs** in this measurement order,
 [three answers fall short of the three-rail slope at every length](three-reports.md).
 [Four answers](competing-answers.md) fall short through six flags and
-from 22 onward, leaving **7–21**. On four flags the [ordered
-bound](four-axis.md) works for any finite first alphabet. The
+[from 13 onward](shared-edges.md), leaving **7–12**. The [four-flag bound](four-axis.md)
+and the [new five-flag result](line-simplex.md) hold for
+every finite first alphabet. The
 [earlier frequency argument](three-answers.md) also excludes five
 answers from 89 flags, six from 128 and seven from 165. Both cut
 sizes and stochastic first and second choices are included.
@@ -66,8 +67,11 @@ orientation fixed changes the bound. For another test, the
 [seven-flag example](six-projections.md) separates what each
 box could do in isolation from what they can all do together.
 A [concrete measurement](hidden-shift.md) at 32 flags has enough
-rank on average and still falls far short. At five a
-[noisy line test](five-letter.md) works for every finite alphabet.
+rank on average and still falls far short. Try the
+[21-flag test](common-means.md) to see why the correlations
+between orders matter. The earlier [nearly constant positive
+likelihoods](five-letter.md) give a sharper bound under their
+additional hypothesis.
 
 ## Two different targets for the receiver
 
@@ -84,8 +88,12 @@ destroy the entanglement that a big side would have saved.
 | How can a product list win on four blocks when Bob and Alice cannot? | [The four splits together](four-axis.md) test how local outcomes refine previous outcomes. See [the wider terminal bound](four-local.md) and [a hidden transcript](four-columns.md). |
 | Which argument rules out four answers at five and six flags? | [Price five likelihoods in order](line-prices.md). A family of comparisons using [every split](split-limits.md) fails at both lengths. |
 | Could a deterministic first report win with more labels at five or six? | [No](dominant.md). The argument also works for some noisy reports. |
-| Why 33 as the start of the infinite range? | [Prices chosen after six pairs](suffix-prices.md) cover 33. A [common scale and signed harmonics](signed-tail.md) cover 34 and beyond. |
-| What would a counterexample at 32 need? | [Informative answers](first-information.md) and [dependent endpoints](rounded-masks.md). At 27 even [a dependent block of 15](dependent-block.md) can be insufficient. |
+| Can noise throughout a first report help at five? | Even [an arbitrary stochastic report](line-simplex.md) on the whole word falls short. |
+| Inside 7–12 can a local rule cover some words? | [Predicting an answer from two letters](partial-words.md) on just four ordered pairs can force a strict loss. |
+| How uneven must the survivor probabilities be? | With four answers a [large, uneven box](large-boxes.md) is necessary on more than 1.5 percent of the actual outcomes at 7–12. |
+| What gives a converse from 13 through 21? | [Price changes at adjacent orientations](shared-edges.md) before adding the four contributions. |
+| Why did an earlier infinite-range estimate start at 33? | [Prices chosen after six pairs](suffix-prices.md) cover 33. A [common scale and signed harmonics](signed-tail.md) cover 34 and beyond. |
+| What do the earlier necessary tests tell us at 32? | [Informative answers](first-information.md) and [dependent endpoints](rounded-masks.md). At 27 even [a dependent block of 15](dependent-block.md) can be insufficient. |
 | Is the whole value of a linear test enough? | [No](density.md). We count possible names on a fixed loss and bound how much Alice can exploit the syndrome. |
 | Do randomized reports improve the best rate on repetition? | [Both decisions can be fixed](fixed-maps.md) with a logarithmic cost in the number of repetitions. No shared seed is needed. |
 | Does any fixed independent balanced design with pair masses capped at $`2/15`$ beat three rails at first order? | [No](balanced.md). One argument pays for [a change of companion](companion.md), the other for [a change of prediction](split-forecast.md). |

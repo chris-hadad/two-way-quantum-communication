@@ -73,7 +73,7 @@ def main():
         raise SystemExit("Use python3 -BS checks/balanced.py [--complete] with assertions enabled")
     for path, expected in PINS.items():
         p = ROOT/path
-        if not p.is_file() or sha256(p.read_bytes()).hexdigest() != expected:
+        if p.is_symlink() or not p.is_file() or sha256(p.read_bytes()).hexdigest() != expected:
             raise SystemExit(f"Missing or changed balanced/{path}. Expected SHA-256 {expected}")
     print("Verified", len(PINS), "balanced sources and data files", flush=True)
     env = dict(os.environ)

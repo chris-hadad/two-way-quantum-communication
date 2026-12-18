@@ -362,6 +362,6 @@ The first two programs use rational and integer bounds.
 [The controls](../checks/line_controls.py) use rational
 probabilities and numerical entropy checks for illustration.
 The [four-answer question](four-answers.md) remains open on
-[7 through 21 flags](competing-answers.md). These line prices rely on the specified
+[7 through 12 flags](competing-answers.md). These line prices rely on the specified
 order and the four lists. A bound on the sum of their maxima
 alone would leave the fifth-list example in play.

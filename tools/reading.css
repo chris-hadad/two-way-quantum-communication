@@ -56,7 +56,7 @@ th,td{border-bottom:1px solid var(--line);padding:.62rem .54rem;text-align:left;
 th{font-weight:680;color:var(--accent)}
 td:first-child{font-weight:600}
 details{margin:1.1rem 0}
-summary{cursor:pointer;color:var(--accent);font:600 .95rem/1.5 var(--sans)}
+summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95rem/1.5 var(--sans)}
 @media screen and (max-width:760px){
   body{font-size:1.08rem}
   main{padding-top:1.7rem}

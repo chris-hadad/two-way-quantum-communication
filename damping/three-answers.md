@@ -50,7 +50,7 @@ also valid for any finite alphabet. Thus $`J\le3.0007`$ rules
 out a tie at every length. The [four-answer proof](four-answers.md#which-lengths-are-covered)
 raises this sufficient bound on J to $`3.0017`$ at all lengths,
 with stronger bounds at most lengths. With four answers the
-remaining lengths are [7 through 21](competing-answers.md).
+remaining lengths are [7 through 12](competing-answers.md).
 None of these thresholds is claimed sharp. Different measurement
 orders and the ordinary two-way capacity require separate arguments.
 

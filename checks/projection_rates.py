@@ -46,8 +46,12 @@ def join():
     for face in ({22}, {23}, {24}, {25, 26}, {27, 28, 30}, {29, 31}, set(range(32, 300))):
         assert not known.intersection(face)
         known.update(face)
+    # Only the full calculations in four_answers.py establish 13 through 21.
+    shorter = set(run_path(str(HERE / "four_answers.py"))["MIXED"])
+    assert shorter == set(range(13, 22)) and known.isdisjoint(shorter)
+    known.update(shorter)
     open_cases = sorted(set(range(1, 300)) - known)
-    assert open_cases == list(range(7, 22))
+    assert open_cases == list(range(7, 13))
     for n, fee, bound in [(29, 889, 16510771), (31, 924, 16807414)]:
         assert F(fee, 10000) - J * F(bound, 10**9) > RATE * n
     # Use the lower slack at J=4 and the original bound on the mean charge
@@ -61,7 +65,8 @@ def join():
     rho = F(".99494")
     assert rho < 1 - RATE / 2 and J * rho**300 < F(".982") * (1 - RATE / 2)**300
     print("Effective count at most 4.0001 at 29 and all lengths from 31")
-    print("Four answers excluded at 1 to 6 and from 22. General gap 7 to 21.")
+    print("With four_answers.py for 13 to 21, four answers are excluded at 1 to 6 and from 13.")
+    print("The general four-answer question in this order remains open at 7 to 12.")
 
 
 if __name__ == "__main__":

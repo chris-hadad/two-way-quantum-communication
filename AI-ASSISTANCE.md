@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 17 December 2026 UTC.** Chris Hadad directs this
+**Updated 18 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -692,6 +692,53 @@ These checks can expose errors in a proposed method while
 sharing its starting assumptions. They are internal, with no
 claim of outside verification, human mathematical validation
 or formal proof.
+
+## Five letters and shared projections
+
+**18 December 2026 UTC.** Chris Hadad asked for further work
+on the physical high-loss question, independent verification
+and revision of the unsubmitted paper as the findings warranted.
+OpenAI Codex using GPT-6.3 Astra developed the new proofs,
+searched for prices and counterexamples, wrote the programs
+and prepared [version 5.0](paper/README.md) with its supporting
+articles. The leading claims concern the specified order of
+measurements, with joint preparations and stochastic reports.
+
+* The [five-letter proof](damping/line-simplex.md) uses a price
+  on the entire simplex of likelihoods. The first calculation
+  used integer bounds. A different internal effort, after an
+  initial reconstruction of the physical model, used the proposed
+  method and the generated subdivisions to check all inequalities
+  with separate outward arithmetic. It contributed two candidate
+  price rows during development. The proof checks their validity
+  in the same way as all other rows.
+* For [four competing answers](damping/shared-edges.md) the
+  work used independent derivations of the physical comparison,
+  different enumerations of center configurations, separate
+  implementations of the interval bounds and tests on actual
+  laws. Some efforts started with the state and the question,
+  others with the mathematical methods or price files. The
+  [shared-means example](damping/common-means.md) was reconstructed
+  from its supplied probability data.
+* [The prediction test](damping/partial-words.md) uses a shared
+  prior and pairs each box with its reversal. A different internal
+  calculation verified the error allowance and counted the holes
+  independently. At 13 the reconstructions checked different lists
+  of intermediate placements, sharing the proposed price tables.
+  Each remaining case needed a separate calculation.
+* For [the six remaining lengths](damping/large-boxes.md)
+  a second internal effort reconstructed the physical
+  comparison before receiving suggested prices. It proposed
+  a shift between two terms in the box estimate. The
+  integrated proof uses that shift, different rounded bounds
+  and a second count at nine. The overlap tests draw on
+  earlier work on seven blocks in the project.
+* The new proof programs distributed here use integer and
+  rational comparisons. The internal checks reused some of the
+  same lemmas and earlier arithmetic modules. They could therefore
+  share errors. The checks do not constitute outside peer review,
+  independent human verification, a laboratory demonstration or a
+  proof checked by a formal proof assistant.
 
 ## What changed under scrutiny
 

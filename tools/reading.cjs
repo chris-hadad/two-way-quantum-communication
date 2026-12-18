@@ -19,6 +19,11 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['line-simplex', 'damping/line-simplex.md', 'Five blocks and any finite report'],
+  ['shared-edges', 'damping/shared-edges.md', 'Different orders on the same state'],
+  ['partial-words', 'damping/partial-words.md', 'Predicting an answer on some words'],
+  ['large-boxes', 'damping/large-boxes.md', 'When the surviving names are almost uniform'],
+  ['common-means', 'damping/common-means.md', 'Why matching the means is insufficient'],
   ['competing', 'damping/competing-answers.md', 'Four answers share one word'],
   ['hidden-shift', 'damping/hidden-shift.md', 'When a larger Schmidt rank pays less'],
   ['backward-prices', 'damping/backward-prices.md', 'What a backward walk forgets'],
@@ -353,6 +358,16 @@ function render(mj) {
       '</span><a href="#contents">Contents ↑</a></header>\n' + html +
       '<footer>' + prefix + suffix + '</footer></article>';
   }).join('\n');
+  // The shorter proofs import several additional routines, including
+  // arithmetic modules that have no separate chapter link.
+  for (const group of ['shorter', 'line_simplex']) {
+    const base = path.join(root, 'checks', group);
+    for (const file of fs.readdirSync(base, {recursive:true})) {
+      if (!/\.(py|cpp|hpp)$/.test(file)) continue;
+      const rel = group + '/' + file.split(path.sep).join('/');
+      programs.set('checks/' + rel, 'listing-' + slug(rel.replaceAll('/', '-')));
+    }
+  }
   const listings = [...programs.keys()].sort().map(file => {
     const key = declare(programs.get(file));
     const source = escape(fs.readFileSync(path.join(root, file), 'utf8'));
@@ -367,7 +382,10 @@ function render(mj) {
     '<code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. ' +
     'Use the revision that supplied this file. See the <a href="#preprint">build and reproduction guide</a>.</p><p>' +
     'This offline reader includes the supporting proofs and program listings. ' +
-    'Run the files from a checkout of the repository. The compressed policy ' +
+    'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code> and ' +
+    '<code>checks/line_simplex/</code> folders, including their data files. ' +
+    'The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. ' +
+    'The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
     'The paper checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, ' +
     '<code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, ' +

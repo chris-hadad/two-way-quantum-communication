@@ -2,7 +2,7 @@
 
 Which four-answer protocols could still match the leading high-loss
 rate of three rails? Under the two measurements described below,
-**only lengths 7 through 21 remain open**. Alice may correlate the
+**only lengths 7 through 12 remain open**. Alice may correlate the
 inputs across the entire collection. Both laboratories may use
 stochastic rules.
 
@@ -10,7 +10,14 @@ At 30 flags a calculation that lets each answer use the same
 favorable events four times gives too weak an estimate. At 22
 the hardest four alternatives are easy to describe. Flip one
 bit, all the other bits, both, or neither. To handle this case,
-keep one bit fixed while comparing the other 21.
+keep one bit fixed while comparing the other 21. At
+[13 through 21 flags](shared-edges.md) we transfer charges
+between different orders on the same state. The [joint price
+of two answers](shared-edges.md#at-thirteen-keep-the-two-refunds-together)
+matters at thirteen. Another [test at 7 through 12](partial-words.md)
+prices a first report that can be predicted on part of the word space.
+The [survivor test](large-boxes.md) applies even if the winner
+is different on every word.
 
 [Read the theorem](../paper/one-bit.pdf) · [Check the arithmetic](../checks/README.md#four-answers-on-one-word) · [Try to defeat the method](backward-prices.md)
 
@@ -36,7 +43,7 @@ This counts every loss and allows collective distillation afterward.
 Neither laboratory observes a copy of the environment.
 
 **Theorem 6 of the [paper](../paper/README.md).** With at most
-four possible values of S and with $`1\le n\le6`$ or $`n\ge22`$,
+four possible values of S and with $`1\le n\le6`$ or $`n\ge13`$,
 
 ```math
  \Delta=n\ln(5/2)-Y>0.000781n.
@@ -53,9 +60,9 @@ in the [channel constructions](counted.md#two-normalizations) satisfy
 Both are below $`\log_2(3)/3>0.5283208335`$. Count the number of
 flags used when mixing covered lengths. At 29 and every length
 from 31 onward one may allow any finite first alphabet if
-$`J=\sum_s\max_x b_s(x)\le4.0001`$. At four or fewer flags there
-is [no alphabet restriction](four-axis.md). See also the
-[five-letter test](five-letter.md) for more than four first answers.
+$`J=\sum_s\max_x b_s(x)\le4.0001`$. At [four flags](four-axis.md) and
+[through five](line-simplex.md) the result holds with any
+finite first alphabet.
 The ordinary two-way capacity of the channel remains open.
 
 ## Two constraints from the same experiment
@@ -170,8 +177,9 @@ sizes two and three.
 
 | Flags | How the proof uses the constraints |
 | --- | --- |
-| 1–6 | The [short comparisons](line-prices.md) include a real-weight bound at four and a separate price for concentration on five-letter lines at five and six. |
-| 7–21 | The unrestricted four-answer question in this order is open. A tie would need [dependence within the replies](rounded-masks.md) and [enough information in the report](first-information.md). |
+| 1–6 | Through five use the [arbitrary-alphabet results](line-simplex.md). For six use the [four-answer line prices](line-prices.md). |
+| 7–12 | The unrestricted four-answer question in this order is open. A tie would need [dependence within the replies](rounded-masks.md) and [enough information in the report](first-information.md). |
+| 13–21 | [Use the shared projection field](shared-edges.md). Match all ordinary and marked directions, including the singleton cases. |
 | 22 | Keep a bit fixed for one exceptional quartet and one triangle. For the triangle the fourth answer has a singleton cut. All 128 relative placements and signs enter the [shared payment](../checks/one_bit_slice.py). |
 | 23 | Keep a common price over each interval of squared projections. Optimizing at the two endpoints separately can fail. The [controls](../checks/chord_tests.py) exhibit this already at three steps. |
 | 24–26 | Use all six distances among the four centers. Where distances do not fix the counts of coordinate types, enumerate the remaining possibilities. |

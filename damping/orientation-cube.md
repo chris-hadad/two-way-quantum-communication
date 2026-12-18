@@ -15,7 +15,7 @@ the same cube for all four.
 Here is how to use this observation in the
 [five-site experiment](counted.md). The [general four-answer
 bound](four-answers.md) rules out a leading tie through six flags
-and [from 22 onward](competing-answers.md). This leaves **7–21 flags** open.
+and [from 13 onward](competing-answers.md). This leaves **7–12 flags** open.
 
 The following test works at 7–34 flags. It rules out a leading
 tie for every sharp partition into four rectangles and for many

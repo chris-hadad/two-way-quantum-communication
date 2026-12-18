@@ -71,7 +71,7 @@ deficit in nats.
 | 22 | 4 | 34 | 12 |
 
 The [general four-answer question](four-answers.md) is open at
-[7–21 flags](competing-answers.md). The table gives sufficient conditions. It also checks
+[7–12 flags](competing-answers.md). The table gives sufficient conditions. It also checks
 the two longer lengths by this method. A [leading tie](counted.md#two-normalizations)
 would require less than .000781 deficit per flag.
 

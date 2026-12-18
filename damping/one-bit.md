@@ -206,7 +206,7 @@ bounds using a maximum over all survivor words. It prices
 three answers from 21 flags, four from 42 and five from 89.
 The [geometric argument](three-reports.md) closes the shorter
 lengths for three answers. The [four-answer proof](four-answers.md)
-also covers four [from 22 onward](competing-answers.md) and through six. The two-answer
+also covers four [from 13 onward](competing-answers.md) and through six. The two-answer
 statement here gives a larger uniform gap.
 
 For lengths 3 through 25 take any two answer labels and put

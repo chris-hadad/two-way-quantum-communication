@@ -1,12 +1,22 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 17 December 2026 UTC.** This is a reading
+**Literature check updated 18 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
 we could examine. A search cannot certify priority. We distinguish our
 arguments and software from the ingredients we use. The linked
 papers and their figures are not redistributed.
+
+The [larger first alphabet](damping/line-simplex.md) and
+[shorter four-answer estimates](damping/shared-edges.md)
+concern measurements after saving five-site successes.
+The three-rail benchmark and original larger-rail question
+come from [Abdelhadi et al.](https://arxiv.org/abs/2410.22295v2).
+The extra hypotheses on the reply order and the physical
+accounting in the [paper](paper/README.md) matter when comparing
+with the channel results below. A complete separable list can
+outperform the ordered protocols.
 
 ## Joint and individual outputs
 

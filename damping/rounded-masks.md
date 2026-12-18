@@ -12,7 +12,7 @@ For **7–34 flags and at most four actual first answers** this
 gives a necessary feature of any protocol that ties three rails.
 Under at least one possible reply, selecting one endpoint of
 each pair by its cut side must give **dependent names** for
-some choice of sides. This test covers 7–32, including the [remaining interval 7–21](competing-answers.md). There is a
+some choice of sides. This test covers 7–32, including the [remaining interval 7–12](competing-answers.md). There is a
 [stronger result at twenty lengths](dependent-block.md) allowing
 a whole block of names to be dependent.
 

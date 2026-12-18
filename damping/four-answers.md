@@ -113,9 +113,10 @@ excludes even a leading tie on every preparation.
 | 1–2 | Any finite | Any | [Integer support sizes](one-bit.md#lengths-1-and-2-and-a-support-budget-at-all-lengths) |
 | 3 | Any finite | Any | [Read out the opposite endpoints](three-reports.md#why-three-flags-were-already-covered) |
 | 4 | Any finite | Any | [All four axes](four-axis.md) |
-| 5 | 4 | 3.0017 | [Least likelihood on a line](line-prices.md) |
+| 5 | Any finite | Any | [All likelihoods on a line](line-simplex.md) |
 | 6 | 4 | 3.053 | [Share a cost between directions](line-prices.md) |
-| 7–21 | 3 | 3.023 | [Opposite orders](opposite-chains.md) |
+| 7–12 | 3 | 3.023 | [Opposite orders](opposite-chains.md) |
+| 13–21 | 4 | 3.023 | [Shared projections](shared-edges.md) and [earlier comparisons](opposite-chains.md) |
 | 22–25 | 4 | 3.023 | [Fixed and moving orientations](competing-answers.md) and [earlier comparisons](long-flags.md) |
 | 26 | 4 | 3.138 | [Four centers](competing-answers.md) and [shortening](signed-tail.md) |
 | 27 | 4 | 3.295 | [Common events](competing-answers.md) and [shortening](suffix-prices.md) |
@@ -124,30 +125,28 @@ excludes even a leading tie on every preparation.
 | 30 | 4 | 3.658 | [Competition between replies](competing-answers.md) and [shortening](suffix-prices.md) |
 | 31 onward | 4 | 4.0001 | [One reply and the tail](competing-answers.md) |
 
-The [new calculation](../checks/projection_rates.py) uses a joint
+The [calculation for longer banks](../checks/projection_rates.py) uses a joint
 comparison at 22–28 and 30. Where J is below four, the last column
 also identifies the separate test using just J. The earlier
 [signed estimates](signed-tail.md) and [comparison at 33](suffix-prices.md)
 remain available.
 
-There is a different restriction at five and six.
-At five a [line test](five-letter.md) also covers noisy reports with
-arbitrary support on each line. [Every deterministic report](dominant.md) falls short, no matter
-how many labels it uses. Even allowing noise, a tie at six requires
+The [unrestricted finite-alphabet result at five](line-simplex.md)
+uses both sides of each cut. There is a stronger bound on
+[nearly constant positive likelihoods](five-letter.md).
+At six, [every deterministic report](dominant.md) falls short,
+no matter how many labels it uses. A tie there would require
 at least 91 words whose most likely answer has probability below .95.
-The separate tests allowing exceptional words compare directly with
-the leading target. They can give a smaller gap than the table.
+The separate tests allowing exceptional words can give a
+smaller gap than the table.
 
-For five flags we can keep four labels and allow other labels
-of total likelihood at most $`1/400`$ **on average over uniform
-words**. This test uses a different distribution from the actual
-first-answer probabilities. The [earlier bounds](three-answers.md)
+The [earlier bounds](three-answers.md)
 also work for J at most five from 89, six from 128 and seven from
 165. See [the length arithmetic](../checks/answer_lengths.py).
 
 ## A challenge at 32 flags
 
-With four answers the remaining interval is **7–21**. At 32
+With four answers the remaining interval is **7–12**. At 32
 the [projection calculation](competing-answers.md) closes the
 question. A [noisy measurement](hidden-shift.md) illustrates why
 a test using only the rank can mislead. The following three
@@ -174,7 +173,7 @@ sites](dependent-block.md). A protocol still needs to realize all
 its replies from one common preparation. A single favorable
 orientation says little about the mean.
 
-With more than four answers there are open cases starting at five
+With more than four answers there are open cases starting at six
 flags. Coherent changes of basis, other orders of measurement,
 nonseparating replies and the ordinary two-way capacity of the
 amplitude-damping channel remain separate questions.

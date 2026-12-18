@@ -296,7 +296,7 @@ For 26 through 32 the sufficient bounds on J are respectively
 3.138, 3.295, 3.417, 3.539, 3.658, 3.775 and 3.889. The earlier
 comparisons suffice for $`J\le3.023`$ at 7 through 25. The [projection argument](competing-answers.md) strengthens the
 bounds on J at 29, 31 and 32. With four answers the remaining
-range is 7–21.
+range is 7–12.
 
 See Appendix K of [version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf) for all
 coefficients and enclosure details. Run from the repository root

@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 17 December 2026 UTC.** These results were developed
+**Updated 18 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1521,11 +1521,68 @@ replay checks 65 input hashes and runs 55 calculations. The
 general run now checks 293 direct inputs and runs 263 Python
 entry points, including the controllers for the new integer programs.
 
+## Arbitrary reports and shared projections
+
+**18 December 2026 UTC · Twentieth damping edition · Preprint 5.0.**
+
+[Version 4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf) still gives the proof from 22 onward.
+Theorem 6 now excludes a leading tie at 13 through 21 with four
+answers and at five flags with any finite first alphabet. These
+are extensions of the bounds for the ordered five-site experiment.
+The general probe conversion and earlier constructive results
+are unchanged. See [the contribution record](AI-ASSISTANCE.md#five-letters-and-shared-projections).
+
+* [The full simplex at five](damping/line-simplex.md) uses one set
+  of prices for every cut and the full interval of masses on
+  each simplex. [The checker](checks/real_lines.py) regenerates
+  16 trees. The 82,991 leaves include the boundary cases.
+  The earlier five-percent test retains its better bound on
+  that narrower domain.
+* [The common field](damping/shared-edges.md) permits transfers
+  between orientations and signed powers of the projections.
+  [The program](checks/four_answers.py) checks the full geometry,
+  including shapes that isolate one site. At 20 flags, an initial
+  search suggested that an explicit fee was unnecessary on the
+  counts (0,4,0,12,0,4,0,0). An interval calculation found only
+  .000002495 of initial saving. That missed the chosen routing
+  cutoff of .000005, and the default price in the next test
+  failed. Adding the explicit fee gives .004068938. The
+  [control](checks/shorter/axis_controls.py) repeats the failed
+  default and verifies the replacement. The earlier published
+  comparison at 20 concerned fewer answers.
+* At 13, [pairing two refunds](damping/shared-edges.md#at-thirteen-keep-the-two-refunds-together)
+  requires a bound across an entire square of possible projections.
+  [The last mixed configurations](checks/shorter/mixed_pairs.py) are
+  checked along with every case where only one reply or no reply
+  uses balanced cuts throughout. The application in [Appendix P](damping/partial-words.md)
+  needs no bound on the alphabet and permits prediction errors.
+* At 7 through 12, [large boxes](damping/large-boxes.md)
+  with uneven survivor probabilities are necessary on more
+  than 1.5 percent of the actual branches of any tie with
+  four answers. [The checker](checks/large_boxes.py) tests a
+  different allowance at each length. At nine the argument
+  gives weight to both uniform words and fair reversals of
+  the same occupied pairs. The prices are rounded against
+  the proposed bound.
+* At 21, replacing a field by [all its means](damping/common-means.md)
+  can give a false opening. The [additional check](checks/shared_means.py)
+  verifies the distributions and the strict separation at common
+  words. There is no claim of an achievable higher rate.
+
+The [focused reproduction](checks/README.md#the-preprint-and-its-companion-results)
+checks 437 input hashes and runs 59 top-level checks. The
+general replay covers 668 pinned inputs and 268 programs,
+including the extra diagnostic. Neither requires numerical
+optimization. The [earlier additional compiled checks](checks/README.md)
+retain their own commands. The mathematical arguments connecting
+the calculations to the physical state and to the limit are part
+of the claims open to scrutiny.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-17 December 2026 UTC, nineteenth damping edition with preprint 4.0.
+18 December 2026 UTC, twentieth damping edition with preprint 5.0.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

@@ -1,8 +1,8 @@
 # One nonlinear bit versus complete linear reports in entanglement distillation
 
-**Chris Hadad · Preprint 4.0 · 17 December 2026 · Pending outside review and submission**
+**Chris Hadad · Preprint 5.0 · 18 December 2026 · Unsubmitted · Internal verification only**
 
-[Read the 107-page paper](one-bit.pdf) · [Editable Typst source and bibliography](one-bit.typ) · [Repository overview](../README.md)
+[Read the 136-page paper](one-bit.pdf) · [Editable Typst source and bibliography](one-bit.typ) · [Repository overview](../README.md)
 
 Which information should the receiver actually measure? Keep
 five-site blocks in which one of two excitations survives
@@ -19,14 +19,37 @@ two high-loss conversions. The preparation and both stochastic
 rules can be redesigned. Ordinary two-way capacity remains open.
 
 A fourth answer can also help on a fixed input. Yet
-[on four saved blocks](../damping/four-axis.md) **any finite number
+[through five saved blocks](../damping/line-simplex.md) **any finite number
 of answers falls short**, and with four answers only lengths
-**7–21** remain open. Use the clickable reading guide on page 3.
+**7–12** remain open. Use the clickable reading guide on page 3.
 The proofs concern the stated measurement order.
 
 ## What changed
 
-Version 4.0 strengthens Theorem 6. It excludes four answers
+Version 5.0 expands Theorem 6. The proof of Theorem 5 and the
+earlier four-answer arguments remain in place. The revision puts four new
+restrictions on a possible high-loss improvement.
+
+* With [five saved flags](../damping/line-simplex.md) the leading
+  comparison is strict for every finite first alphabet. Appendix M
+  retains zeros, unequal likelihoods and the cost of missing a name.
+* With [four answers](../damping/shared-edges.md) the proof now
+  covers lengths 13 through 21 as well. Appendix N combines orders
+  on one field of projections. Appendix O keeps two answers
+  together at thirteen. Try the [two-order example](../damping/common-means.md)
+  to see why keeping all the means would still be insufficient.
+* Inside 7–12, the [prediction test](../damping/partial-words.md)
+  of Appendix P rules out a leading tie when two letters
+  predict the answer on four specified pairs of values with
+  mean error at most 5.6 percent. Average uniformly over the
+  indicated words, even those the actual input never produces.
+* With four answers a tie at any remaining length needs
+  [large, uneven sets of survivors](../damping/large-boxes.md)
+  on more than **1.5 percent** of the actual outcomes. Appendix Q
+  defines the overlap before the first likelihood and gives
+  larger allowances for some lengths.
+
+[Version 4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf) excluded four answers
 at **22 through 32 flags**, for every joint preparation in the
 specified measurement order. The earlier results stand. Use
 [the common-orientation proof](../damping/competing-answers.md)
@@ -83,27 +106,30 @@ verification software and drafted the manuscript.
 The first-page disclosure and the contribution statement
 after Section 7 describe the extensive AI use and the
 limits of the internal checks. We make no claim of independent
-human verification. See the [AI use record](../AI-ASSISTANCE.md#the-common-orientations)
-and the [revision history](../PROVENANCE.md#one-word-and-four-answers).
+human verification. See the [AI use record](../AI-ASSISTANCE.md#five-letters-and-shared-projections)
+and the [revision history](../PROVENANCE.md#arbitrary-reports-and-shared-projections).
 
 ## Reproduce the paper
 
 In a checkout of this revision run the following from the root.
-Use Python 3.10 or later with the standard library and assertions
-enabled. Have `clang++` with C++17 on the path. The check builds
-the integer programs in temporary directories. Allow about
-15–30 minutes and 600 MiB of working memory on a recent laptop.
+Use Python 3.12 or later with LZMA, the standard library and assertions
+enabled. Have `clang++` with C++17 and signed 128-bit integers
+on the path. The check builds temporary programs and unpacks
+the pinned numerical files in a fresh directory. Allow several
+hours, two GiB of working memory and a GiB of free space. The
+[program guide](../checks/README.md#five-letters-and-shorter-orders)
+gives short tests and partial restarts.
 
 ```sh
 python3 -BS checks/replay.py --paper
 ```
 
-The [runner](../checks/replay.py) verifies 65 input digests before
+The [runner](../checks/replay.py) verifies 437 input digests before
 starting the calculations. The paper gives the runner's own
 SHA-256 under “Computational methods and availability.” Require exit
-zero and **All 55 paper and companion checks passed.**
+zero and **All 59 paper and companion checks passed.**
 The [full project checks](../checks/README.md) also need NumPy.
-The [program guide](../checks/README.md#four-answers-on-one-word)
+The [program guide](../checks/README.md#five-letters-and-shorter-orders)
 describes the data and checks for the new calculations.
 No scientific check loads the PDF or needs the typesetter.
 
@@ -127,8 +153,17 @@ No scientific check loads the PDF or needs the typesetter.
 | Theorem 6, Appendix K | [One word and four answers](../damping/competing-answers.md). [Joint estimates](../checks/README.md#four-answers-on-one-word) at 22 through 28 and 30, [individual estimates](../checks/projections.py) at 29 and 31 and [from 32 onward](../checks/drift_tail.py), [rate conversion](../checks/projection_rates.py). |
 | Proposition 3, Appendix L | [The ternary code](../damping/error-directions.md), [deletion and timing](../damping/error-controls.md), [tetracode.py](../checks/tetracode.py) and [transcripts.py](../checks/transcripts.py). |
 
+Theorem 6 also uses two new checks. For Appendix M run
+[real_lines.py](../checks/real_lines.py) with its `line_simplex`
+directory. For Appendices N and O run [four_answers.py](../checks/four_answers.py)
+with `shorter` and the earlier projection modules. Both are included
+in the focused replay. The test in Appendix P uses
+[partial_words.py](../checks/partial_words.py). The one in Appendix Q
+uses [large_boxes.py](../checks/large_boxes.py). Use the [short tests and check list](../checks/README.md#five-letters-and-shorter-orders)
+for data names and output.
+
 The earlier three-flag [stochastic experiment](../damping/gain.md)
-in Section 6.1 is separate from the 55 checks. The four
+in Section 6.1 is separate from the 59 checks. The four
 commands below check it, the junction calculation, the six
 score ranges in Table 3 and the wrong-sign control, respectively.
 
@@ -156,7 +191,7 @@ typst.compile(
     root="paper",
     output="rebuilt.pdf",
     ignore_system_fonts=True,
-    timestamp=1797465600,
+    timestamp=1797552000,
 )
 PY
 cmp paper/one-bit.pdf rebuilt.pdf
@@ -177,8 +212,8 @@ already includes all five lists of coefficients used in Appendix H.
 ## Cite a specific version
 
 Chris Hadad, *One nonlinear bit versus complete linear reports
-in entanglement distillation*, preprint, version 4.0,
-17 December 2026. Include the repository and the full Git
+in entanglement distillation*, preprint, version 5.0,
+18 December 2026. Include the repository and the full Git
 revision when referring to a proof or check. The [original
 21-page version](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf) uses different
 section and equation numbers. The [28-page revision
@@ -186,7 +221,8 @@ section and equation numbers. The [28-page revision
 was the last version before Theorem 4. The [59-page revision 2.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/f00eb1f5b02486b068da210e3059b5fc6a1296b7/paper/one-bit.pdf)
 was the last before Theorems 5 and 6. The [95-page revision
 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf) gave the signed proof from 33
-and left lengths 7 through 32 open.
+and left lengths 7 through 32 open. The [107-page revision
+4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf) added 22 through 32.
 
 Report any error with the revision, equation, failing input
 or command. The repository keeps older editions in its history.
