@@ -47,7 +47,7 @@ five site names at each position.
 
 Use arithmetic modulo three. Choose the word a of omitted colors
 uniformly from the nine words of the ternary tetracode, cited in
-[Appendix L of the paper](../paper/one-bit.pdf).
+[Appendix L of the record](../paper/record.pdf).
 
 ```math
  D=\{(p,q,p+q,p-q):p,q\in\{0,1,2\}\}.
@@ -360,4 +360,4 @@ and 2,940 loss rows apiece. The analytical lower bound above
 does not require the enumeration.
 
 [Four answers](four-answers.md) · [Timing, erasure and deletion](error-controls.md)
-· [Three answers](three-reports.md) · [Appendix L](../paper/one-bit.pdf)
+· [Three answers](three-reports.md) · [Appendix L](../paper/record.pdf)

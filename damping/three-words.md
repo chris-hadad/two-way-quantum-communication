@@ -28,7 +28,7 @@ three chosen words contributes $`.098/125`$ to the deficit. Two words
 would give only .001568.
 
 [Common estimates](three-reports.md) · [Four to six flags](flag-counts.md)
-· [Paper](../paper/one-bit.pdf) · [Source](../paper/one-bit.typ)
+· [Record](../paper/record.pdf) · [Source](../paper/record.typ)
 · [Exact checks](../checks/three_flags.py)
 
 ## Why the same words matter
@@ -274,5 +274,5 @@ crossing once. This leaves the required three words.
 Run `python3 -BS checks/three_flags.py` from the repository root.
 The [checker](../checks/three_flags.py) verifies the scalar
 constants, fiber comparisons and center counts. Appendices D
-and E of the [paper](../paper/one-bit.pdf) give the full
+and E of the [record](../paper/record.pdf) give the full
 arithmetic and projection proofs.

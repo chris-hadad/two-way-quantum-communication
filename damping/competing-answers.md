@@ -22,7 +22,7 @@ is different on every word. Other companion tests use
 [dependence among the endpoints](rounded-masks.md) and
 [the information in the first report](first-information.md).
 
-[Read the theorem](../paper/one-bit.pdf) · [Check the longer-length arithmetic](../checks/README.md#four-answers-on-one-word) · [Try to defeat the method](backward-prices.md)
+[Read the theorem](../paper/record.pdf) · [Check the longer-length arithmetic](../checks/README.md#four-answers-on-one-word) · [Try to defeat the method](backward-prices.md)
 
 ## The result
 
@@ -45,7 +45,7 @@ on repetition is $`Y=H(X\mid E,S,R)`$ nats for a bank of n flags.
 This counts every loss and allows collective distillation afterward.
 Neither laboratory observes a copy of the environment.
 
-**Theorem 6 of the [paper](../paper/README.md).** With at most
+**Theorem 6 of the [record](../paper/record.md).** With at most
 four possible values of S and any positive length n,
 
 ```math

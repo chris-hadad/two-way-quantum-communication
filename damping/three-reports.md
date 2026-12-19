@@ -36,8 +36,8 @@ the question? An ordered protocol pays for every other loss and
 orientation on those replies as well. Completeness of the products
 alone gives no such order.
 
-[Paper and guide](../paper/README.md) · [PDF](../paper/one-bit.pdf) ·
-[Editable source](../paper/one-bit.typ) · [Reproduce the checks](../checks/README.md#the-preprint-and-its-companion-results)
+[Extended proof record](../paper/record.md) · [PDF](../paper/record.pdf) ·
+[Editable source](../paper/record.typ) · [Reproduce the checks](../checks/README.md#the-preprint-and-its-companion-results)
 
 ## Where to look for a counterexample
 
@@ -100,7 +100,7 @@ joint preparation. Applying the earlier bound gives
 ```
 
 This prices the attainable mean. The separate loss-extension
-comparison in [Proposition 1](../paper/one-bit.pdf) bounds all
+comparison in [Proposition 1](../paper/record.pdf) bounds all
 distillation on repetitions by that same mean. The readouts
 matter. Before Bob reports the sides, even an uninformative
 first answer on uniform balanced crossings leaves one bit of
@@ -292,7 +292,7 @@ six-label report has $`J=1`$ but would fail this omission test.
 
 ## The scalar and projection tests
 
-Here is the main geometric step from Appendix D of the paper.
+Here is the main geometric step from Appendix D of the record.
 Let $`v=\sqrt Q`$ in the space of crossing pair words and take
 
 ```math

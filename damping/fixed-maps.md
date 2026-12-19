@@ -132,7 +132,7 @@ of its marginal contributes separately to the gain.
 At $`k=10^6`$ the elementary bound retains a gain above
 **26 nats** over omission in the entire bank. At $`k=10^8`$
 it retains over 99 percent of that stated lower gain per flag.
-The [preprint](../paper/README.md), Proposition 2, instead
+The [record](../paper/record.md), Proposition 2, instead
 uses the Li and El Gamal penalty. Its guarantee at a million
 repetitions is over 22 nats on the same input.
 [The small check](../checks/fixed_maps.py) includes the two literature

@@ -1,6 +1,18 @@
 # Reproduce the checks
 
-Run this from the repository root with Python 3.12 or later, the Python
+For the [one-bit paper](../paper/README.md) use Python 3.12 or
+later with assertions enabled and the standard library alone.
+
+```sh
+python3 -IBS checks/replay.py --one-bit
+```
+
+The [six checks](../paper/README.md#reproduce-the-paper) cover the
+linear bound, the three-block example, the binary projection and
+the all-length limit on a bit. Use `--paper` separately for the
+[extended record](../paper/record.md#reproduce-the-extended-record).
+
+For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
 
 ```sh
@@ -72,14 +84,16 @@ python3 -BS checks/twenty.py
 | [twenty.py](twenty.py) | [The obstruction at 20](../damping/twenty.md). Look for upper costs 999962 and 999964 in millionths and 22 Bernstein intervals for degree 130. The obstruction is to the fixed-price argument. |
 
 Allow about half a minute and 200 MiB for these five
-standard-library programs. Two also appear in the preprint run below. The
+standard-library programs. Two also appear in the extended run below. The
 [all-length proof](../damping/three-reports.md) makes no change
 to the older frequency checks or to their obstruction at 20.
 
 ## The preprint and its companion results
 
-For just the [preprint](../paper/README.md), including its companion
-calculations, run
+The original `--paper` option reproduces the [extended proof record](../paper/record.md).
+It includes the larger-alphabet calculations. The two direct three-block
+checks in `--one-bit` run separately from this option. For the extended
+record run
 
 ```sh
 python3 -BS checks/replay.py --paper
@@ -98,7 +112,7 @@ is included along with the separate argument in Appendix E.
 ## Six flags and the last four-answer cases
 
 [The argument by length](../damping/reversals.md) and Appendices R
-through V of the [preprint](../paper/one-bit.pdf) use these checks.
+through V of the [extended record](../paper/record.pdf) use these checks.
 From the repository root, Python with LZMA and clang++ suffice.
 No numerical Python packages or presaved executables are required.
 
@@ -108,8 +122,8 @@ python3 -IBS checks/reversals.py
 
 The run checks 48 new files including its own driver, as well as
 the earlier [projection coefficients](projections.py). It builds
-13 programs in a temporary directory. The two complete runs at
-the top of this page already include it. Look for
+13 programs in a temporary directory. Both `python3 -BS checks/replay.py --paper` and the general
+replay include it. The six-check `--one-bit` command omits it. Look for
 **All reversal checks passed at six through twelve flags.**
 At six the first alphabet may be any finite size. The four-answer
 conclusion at all lengths needs the earlier results as well.
@@ -137,7 +151,7 @@ not describe measurements the parties can perform. In particular
 the two-copy comparisons use the pre-report amplitude. The edge
 weights can cover a vertex only once in total. The conversion
 to channel use counts and the joint law in the [ordered
-model](../paper/one-bit.typ) also require mathematical arguments.
+model](../paper/record.typ) also require mathematical arguments.
 After any failed build, incomplete check or interruption, use
 the original files and repeat the affected group from the start.
 
@@ -224,7 +238,7 @@ A subset of the groups cannot verify a whole theorem.
 ## Four answers on one word
 
 Start with the [common orientation argument](../damping/competing-answers.md)
-and Appendix K. The focused run uses Python's standard library
+and Appendix K. The extended run uses Python's standard library
 and builds temporary executables with `clang++`. The earlier checks compare
 complete sets of center distances and conditional continuations.
 Individual commands can be run as `python3 -BS checks/NAME.py`
@@ -261,7 +275,7 @@ a local build of the 30 numerical programs, run this entire
 block in a shell at the repository root. Enable assertions.
 The input hashes cover the sources. Use only trusted local
 executables built from this revision. The last command also
-runs the complete paper checks.
+runs all 60 extended checks.
 
 ```sh
 set -eu
@@ -278,7 +292,7 @@ python3 -IBS checks/reversals.py --build "$work"
 python3 -BS checks/replay.py --paper --compiled "$work"
 ```
 
-### Earlier calculations retained in the paper run
+### Earlier calculations retained in the extended run
 
 | Added to the paper check in version 3.0 | What to test |
 | --- | --- |
@@ -286,7 +300,7 @@ python3 -BS checks/replay.py --paper --compiled "$work"
 | [four_axis.py](four_axis.py) | [The four splits](../damping/four-axis.md) in Theorem 5, including 31,124 degree profiles, real weights and the single-split obstruction. |
 | [four_orbits.py](four_orbits.py) | A complete list paying for all 6,250,000 input pairs. Check the weights on ranks 39 and 40 in Appendix I. |
 | [five.py](five.py) and [six_ordered.py](six_ordered.py) | [Ordered likelihoods](../damping/line-prices.md) in Appendix J. At five flags the program checks 5,823 designations. At six it checks 5,398. Keep the programs together. The second reuses the first. |
-| [line_controls.py](line_controls.py) | Clipping, mass on omitted answers and the transfer to lines with unequal mass. |
+| [line_controls.py](line_controls.py) | Clipping in a four-answer experiment, actual versus uniform excess and a five-answer example with zero local cost. The transfer argument is in Appendix J of the [record](../paper/record.pdf). |
 | [signed_tail.py](signed_tail.py) and [shared_scale.py](shared_scale.py) | [Bounds from 34](../damping/signed-tail.md). Keep both prices on the same scale at 34. For 52–81 the prices sum to .027. |
 | [adaptive33.py](adaptive33.py) and [adaptive33.json](adaptive33.json) | [The comparison at 33](../damping/suffix-prices.md) checks every suffix witness and covers every possible prefix. Look for 18,443 suffix intervals, 5,341 prefix midpoints and the traversal of both halves of a subdivided interval. |
 | [adaptive_controls.py](adaptive_controls.py) | Why a single allocation and a simpler pair of prices each fail. |
@@ -335,14 +349,12 @@ For the six score ranges in Table 3 of the paper use the
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
-repository replay includes all 60 paper checks.
+repository replay includes all 60 extended checks.
 Appendix A details the group calculation. Appendices B and C
 give the short-length enumeration and all the integer tables
-used by [one_bit.py](one_bit.py). For the earlier three-flag
-example in Section 6.1, run `python3 -BS checks/gain.py`
-separately or use the general replay.
+used by [one_bit.py](one_bit.py). For the three-block example in Section 4.1 of the paper and Section 6.1 of the record use `--one-bit` or the general replay.
 
-The six main theorem certificates use integer and rational
+The six theorem certificates in the record use integer and rational
 bounds. The additional clipping examples in `line_controls.py`
 use rational masses and floating-point entropy diagnostics. The sign-word calculation uses outward decimal
 intervals at 55 digits. The sample entropy identities for
@@ -356,7 +368,9 @@ The optimality and transcript bounds have direct proofs in Appendix L.
 
 ## One bit or a linear report
 
-All six checks use standard-library Python with assertions.
+These companion calculations use standard-library Python with assertions.
+Use [the paper guide](../paper/README.md#reproduce-the-paper) for the exact
+six programs selected by `--one-bit`.
 For a fast way into the proof, start with the central
 density. From the repository root run
 
@@ -1533,12 +1547,11 @@ equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
-Keep both `checks/shorter/` and `checks/line_simplex/` intact.
+Keep `checks/shorter/`, `checks/line_simplex/` and `checks/reversals/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
-Under `checks` the data include 248 compressed files,
-59 JSON files, four plain `.txt` files and a separate
-`.sha256` manifest. The [22](fees22.json), [23](fees23.json)
+Use the input list in [the runner](replay.py) and the nested
+[balanced-design manifest](balanced.py) for the full inventory. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.
 The two npm files in `tools/` are separate build inputs.

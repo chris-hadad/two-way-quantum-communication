@@ -15,7 +15,7 @@ overlapping probabilities for the answers, either cut shape at
 each site and a joint stochastic reply to each answer. Each
 announcement uses a single positive diagonal square root in the
 specified basis. After [the local readouts](counted.md) the labs
-may distill jointly. The [proof](../paper/one-bit.pdf) is
+may distill jointly. The [proof](../paper/record.pdf) is
 computer-assisted.
 
 ## The cost per saved block
@@ -39,10 +39,9 @@ alphabet*. In particular a tie would require both five or more
 first answers and seven or more saved blocks. We do not know
 whether any finite experiment in this order reaches the target.
 
-| Saved blocks | Restriction sufficient for the inequality | Proof in the preprint |
+| Saved blocks | Restriction sufficient for the inequality | Proof in the extended record |
 | --- | --- | --- |
-| 1–4 | Any finite alphabet | Sections 5 and 7, [triple](triple.md) and [four cuts](four-axis.md) |
-| 5, 6 | Any finite alphabet | [Five-letter comparison](line-simplex.md) in M and the loss test in R |
+| 1–6 | Any finite alphabet | The loss test in Appendix R, using the line masses from M |
 | 7 | Four first labels | The four columns in R |
 | 8, 10, 12 | Sum of likelihood maxima at most four | Two copies in S and a common size in T |
 | 9, 11 | Four first labels | S, U and V, including the common prior |
@@ -125,8 +124,12 @@ zeros. There is no need to count answer labels. For $`n\le6`$,
  {1+1.05\cdot .0634/(.067n)}.
 ```
 
-This gives more than .005302707 nats at six, and more than
-.00515 at five. A useful check on the length limit is
+Dividing by n, the bound is smallest at six. Even there it
+exceeds .000883 nats per flag. Earlier separate checks use
+the small-length interpolation, [three flags](triple.md),
+[four cuts](four-axis.md) and the [five-letter comparison](line-simplex.md).
+For the whole collection it gives more than .005302707 nats
+at six and more than .00515 at five. A useful check on the length limit is
 $`(5/2)^6=244.140625<6\cdot40.7`$. At seven the analogous
 line budget fails. We keep the excess where it can be positive
 and price four columns of likelihoods together. The
@@ -152,9 +155,18 @@ purity of their reduction. In particular a sufficiently impure
 split rules out a large projection for *every* z. These copies
 are a device for the proof. The protocol acquires no extra input.
 
-If a single sign pattern accounts for much of the error, it
-may leave half the orientations untouched. Appendix S identifies
-two positions to treat together in the difficult case. When both
+At a position multiply its two endpoint signs. The resulting
+whole-position swap is negative exactly when the signs differ.
+Let U be the set of these positions and P the probability that
+U is nonempty. A [consequence of linear entropy inequalities](../REFERENCES.md#how-large-can-a-single-pattern-be)
+shows that any particular nonempty U with probability greater
+than P/3 has size two. Both endpoint signs can be negative at
+a position outside U.
+
+Appendix S also keeps the parity on one set of endpoints.
+A single joint choice of nonempty U and parity can leave half
+the orientations untouched. The proof treats two positions
+together in the difficult case. When both
 sign tests are small, we compare the input with a product. Each
 end gets one integer size, even when its probabilities are unequal
 or some names are missing. Its size and the error in using it
@@ -258,7 +270,7 @@ python3 -IBS checks/reversals.py
 
 The [program guide](../checks/README.md#six-flags-and-the-last-four-answer-cases)
 identifies inputs and partial runs. This checks the new finite
-comparisons. The [paper run](../paper/README.md#reproduce-the-paper)
+comparisons. The [extended run](../paper/record.md#reproduce-the-extended-record)
 also covers the earlier lengths. The state-to-entropy argument,
 the inequalities between the numerical tests and the physical
 protocol, and the infinite tail all require reading the proofs.

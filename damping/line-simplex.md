@@ -56,9 +56,9 @@ Nothing is measured on an extra copy.
 
 ## How the bound is checked
 
-[Appendix M of the paper](../paper/one-bit.pdf) gives the proof,
+[Appendix M of the record](../paper/record.pdf) gives the proof,
 including the conversion back from these lines to the actual
-entropy. [The editable source](../paper/one-bit.typ) contains
+entropy. [The editable source](../paper/record.typ) contains
 the formulas and constants. The following are useful points
 to test.
 

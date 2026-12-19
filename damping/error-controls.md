@@ -20,7 +20,7 @@ still beats the best ternary report by **.06576298 ebit**.
 ## The four reports
 
 Use the same 368 pair words as in
-[Appendix L of the paper](../paper/one-bit.pdf). Write the survivor
+[Appendix L of the record](../paper/record.pdf). Write the survivor
 colors as $`U=b+\delta e_j`$, with b the nearest codeword, j
 the position of the error and $`\delta=\pm1`$. Positions and
 answer labels run from 0 to 3. A center b is **marked** when
@@ -325,7 +325,7 @@ the new ternary optimum is at most
 ```
 
 The exact flat rows above concern the sparse preparation.
-[Appendix L](../paper/one-bit.pdf) also gives a gap exceeding
+[Appendix L](../paper/record.pdf) also gives a gap exceeding
 one tenth of a bit by mixing the canonical four-answer rule
 directly, without requiring the deletion.
 

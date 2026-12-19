@@ -270,7 +270,8 @@ needed local prefix splits.
 
 Use the [physical rate calculation](guesses.md) with
 $`Y=(21969/8000)/\ln 2`$ as an upper comparison for this
-score. Its linear coefficient is less than .528243. The
+score. The direct slope is below .528243 and the eight-site split
+slope below .528273. The
 argument needs the original basis. Even a fixed balanced
 change of modes can leave a second compatible cell on
 one free word, as in [the double-occupation example](basis.md#where-the-change-of-basis-stops).

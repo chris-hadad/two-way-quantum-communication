@@ -14,7 +14,7 @@ allows a complete list of product operations above the target. The
 order of the two measurements supplies more information.
 
 [Four-answer results](four-answers.md) · [Three-answer argument](three-reports.md)
-· [Appendix J and its tables](../paper/one-bit.pdf) · [Source](../paper/one-bit.typ)
+· [Appendix J and its tables](../paper/record.pdf) · [Source](../paper/record.typ)
 
 A [separate proof](dominant.md) covers any finite number of
 answers when one dominates at enough words. The [later argument
@@ -343,7 +343,7 @@ respectively, with the two exceptional six-flag partitions
 checked directly.
 
 For the validity of each row see Appendix J.5–J.7 of the
-[paper](../paper/one-bit.pdf). The tangent calculation gives
+[record](../paper/record.pdf). The tangent calculation gives
 quadratic lower bounds in the square roots of sorted likelihoods.
 Each descending vector is a nonnegative sum of indicators of
 initial segments. This turns the 13 and 17 price rows into small

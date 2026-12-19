@@ -76,7 +76,7 @@ The same positive filter must account for every occurrence
 of a word. The bound is particularly strong when the product
 of supported names is small. In large products the sum of
 square roots gives a second bound. It also counts zeros
-inside the product. The [paper, Appendix Q](../paper/one-bit.pdf)
+inside the product. The [record, Appendix Q](../paper/record.pdf)
 gives the two scalar inequalities and accounts for the maximum
 penalty even if the second bound fails.
 

@@ -163,7 +163,7 @@ intersection size. Each small side is uniquely defined.
    costs on a bipartite graph. The proof checks their actual volumes
    and does not require optimality.
 4. The remaining two balanced patterns use the next bound. The 35
-   other exceptions printed by the checker have one axis of type
+   other exceptions counted in the seventh column have one axis of type
    0 or 4 and three to five flags in total. Apply
    the singleton argument below individually to these
    patterns. Its common endpoint marginal across side words is

@@ -4,9 +4,9 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**19 December 2026 UTC · Twenty-first damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**19 December 2026 UTC · One-bit paper and extended proof record · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
-**[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
+**[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
 [Singh and Wilde](https://arxiv.org/html/2612.25102v1#S3)
 also obtain this capacity formula. Their proof makes each
@@ -19,6 +19,28 @@ Their qutrit example pinpoints the difference. At 1,600 calls,
 each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. [Compare the two
 proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
+
+## Preprint
+
+**[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
+
+Chris Hadad · 19 December 2026 · Unsubmitted · Internal review only
+
+In the five-site experiment, any complete linear syndrome of positive
+rank leaves less entanglement than the optimum with Bob silent. A single nonlinear bit can improve even the best
+early choice of measurements. The gain is very small. Start
+with the [three-block example](damping/gain.md) to see what
+changes when Bob reverses his answer.
+
+[Source and bibliography](paper/one-bit.typ) · [Six numerical checks](paper/README.md#reproduce-the-paper) · [AI use](AI-ASSISTANCE.md#the-focused-paper) · [What changed](PROVENANCE.md#the-one-bit-paper-and-the-extended-record)
+
+```sh
+python3 -IBS checks/replay.py --one-bit
+```
+
+The paper needs only standard-library Python for its calculations.
+The [extended proof record](paper/record.md) contains the work on
+larger alphabets, including the full proof of the next result.
 
 ## What does the order of two measurements cost?
 
@@ -72,43 +94,6 @@ stochastic separating reply, with collective distillation allowed
 afterward. The ordinary two-way capacity of the damping channel
 remains open.
 
-## Preprint
-
-**[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
-
-[Source and bibliography](paper/one-bit.typ) · [Reproduce the 60 paper checks](paper/README.md) · [What changed](PROVENANCE.md#four-answers-at-every-length)
-
-**Chris Hadad · Revised version 6.0 · 19 December 2026.** Unsubmitted. No outside
-review has been reported. Codex developed the proofs, verification
-software and manuscript under the author's direction. The
-[contribution statement](AI-ASSISTANCE.md#reversing-pairs-and-counting-answers)
-explains the extent of AI use and the limits of the checks.
-
-Version 6.0 strengthens Theorem 6. The [previous version](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/one-bit.pdf)
-left six lengths open with four answers. See page 21 for the
-result, Appendices R–V for the proofs and [the short verification
-guide](checks/README.md#six-flags-and-the-last-four-answer-cases)
-for a first check. These four tests from the previous version
-still help locate the difficult steps.
-
-1. [Can zeros be left out of a price on a line?](damping/line-simplex.md)
-   On an unused word the likelihood can still be positive.
-2. [Can two orders share every mean but disagree on a neighbor?](damping/common-means.md)
-   On 21 flags, test the same three marked positions in both orders.
-   An extra restriction on the distributions changes the result.
-3. [Can two letters almost predict an answer?](damping/partial-words.md)
-   At seven flags, even a mistake on every two-dimensional
-   face of a chosen region can leave a provable loss.
-4. [Which probabilities should be close to uniform?](damping/large-boxes.md)
-   An apparently flat distribution can result from the first
-   measurement itself. The test uses the law before that step.
-
-For a different exact example, on [three saved blocks](damping/permutations.md)
-a third answer raises the best yield from 2.5 to 2.75 ebits per
-triple. On the same input, [a quarter bit per triple](damping/answer-rate.md)
-of first communication reaches 2.5 ebits per triple in the
-limit of large banks.
-
 ## Can a single bit beat silence?
 
 Save the five-site blocks where one of two excitations reaches
@@ -159,7 +144,7 @@ sharper estimate holds there. [At the weak limit](damping/weak-length.md)
 with a free input, three blocks give the best gain per block
 as the whole report tends uniformly to an uninformative one.
 The [earlier rare bit](damping/bank-bit.md) has a zero in its likelihood.
-The new quartic report stays positive but can be far from constant.
+The quartic report stays positive but can be far from constant.
 
 [Pirandola's December revision](https://arxiv.org/html/2611.29650v2#S6)
 gives an identical-probe reduction for qubit damping
@@ -364,7 +349,8 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
-Use a complete checkout. From the repository root, with Python
+For the [one-bit paper](paper/README.md), use the six checks above.
+For the broader project, use a complete checkout. From the repository root, with Python
 3.12 or later, NumPy, the standard `lzma` module and `clang++`
 with C++17 and signed 128-bit integers available, run
 

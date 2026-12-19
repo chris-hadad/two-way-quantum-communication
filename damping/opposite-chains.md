@@ -16,8 +16,8 @@ exponentially many orientations into a calculation along a path.
 This is the middle range of the [three-answer bound](three-reports.md).
 The neighboring arguments cover [four through six flags](flag-counts.md)
 and [25 or more](long-flags.md). Appendix G of the
-[paper](../paper/one-bit.pdf) gives the proof in full, with
-[editable source](../paper/one-bit.typ) and an
+[record](../paper/record.pdf) gives the proof in full, with
+[editable source](../paper/record.typ) and an
 [exact checker](../checks/opposite_chains.py).
 
 ## What to bound on one reply

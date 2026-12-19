@@ -38,7 +38,7 @@ side. Every candidate sees the same orientation coins.
 
 To bound the yield, fix a nonnegative fee on each orientation
 and look at what each candidate can claim beyond the fee.
-[Appendix N](../paper/one-bit.pdf) prices this excess along a
+[Appendix N](../paper/record.pdf) prices this excess along a
 random order of the positions. Here are three lower bounds on
 the *same* deficit contribution in nats with the same numerical
 fees and the same interpolation grid.
@@ -110,7 +110,7 @@ physical copies or observations added.
 
 One [case](../checks/shorter/pair13_060c1d01.json) has twelve
 positions of type 6 and one of type 29, in the notation of
-[Appendix O](../paper/one-bit.pdf). The first two candidates
+[Appendix O](../paper/record.pdf). The first two candidates
 are balanced. The other two isolate a name on the last
 position, with opposite high choices there. The two pairs
 agree internally on their twelve ordinary bits.
@@ -178,7 +178,20 @@ needs **both** columns.
 
 ## Reproduction and failure controls
 
-[Appendices N and O](../paper/one-bit.pdf) give the inequalities, price
+**Checking the stored exceptions.** At 14 through 17 take
+the smaller (count, bit) pair under balanced exchange for each
+choice of mixed label. Then compare the resulting full signatures.
+At 18 and 19 in the case
+of two balanced candidates and two candidates with one singleton
+each, the [verifier](../checks/shorter/shortmixed/basic.py)
+compares the entire five-entry signature under exchange of the
+two balanced labels. The singleton bit comes before the last
+count here. Also exchange the mixed labels, again testing both
+balanced orders. Keep equal minima. For example, at 18 use
+`(17,1,0,0,15)` in place of the equivalent `(17,1,1,0,1)`.
+See the [correction record](../PROVENANCE.md#the-one-bit-paper-and-the-extended-record).
+
+[Appendices N and O](../paper/record.pdf) give the inequalities, price
 units and counts. See [the program guide](../checks/README.md)
 for exact dependencies. Use the [driver](../checks/four_answers.py)
 from the root.

@@ -13,7 +13,7 @@ product operations can reach the target and even exceed it, while
 the two ordered measurements fall short. The upper bound on the
 ordered yield misses the target by just over .00001096 nats.
 
-[Try the example](error-directions.md) · [Examine the price](four-axis.md) · [Read the paper](../paper/README.md) · [Run the checks](../checks/README.md#the-preprint-and-its-companion-results)
+[Try the example](error-directions.md) · [Examine the price](four-axis.md) · [Read the record](../paper/record.md) · [Run the checks](../checks/README.md#the-preprint-and-its-companion-results)
 
 ## Count everything the two laboratories learn
 
@@ -48,7 +48,7 @@ the cuts already determine these sides. Alice can then read only
 the opposite sites. Each resulting pure state has the conditional
 Schmidt probabilities in Y. The same ensemble gives the separable
 comparison bounding collective continuation. See Proposition 1 of
-the [paper](../paper/one-bit.pdf). Reading a finer answer and
+the [record](../paper/record.pdf). Reading a finer answer and
 discarding its record can change the state.
 
 With $`y=Y/(n\ln 2)`$ in ebits per flag, the [two channel

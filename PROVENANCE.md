@@ -1496,7 +1496,7 @@ of these results determines ordinary two-way damping capacity.
 
 **17 December 2026 UTC · Nineteenth damping edition · Preprint 4.0.**
 
-The [current preprint](paper/README.md) extends Theorem 6 to
+The [fourth major revision](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/README.md) extends Theorem 6 to
 **22–32 flags**, leaving 7–21 open for four answers in the
 specified order. [Version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf) gave the
 earlier proof from 33. Its signed estimates are preserved as
@@ -1586,7 +1586,7 @@ of the claims open to scrutiny.
 [Version 5.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/one-bit.pdf)
 left seven through twelve saved blocks open with four first
 answers and six open with an arbitrary finite alphabet.
-[Version 6.0](paper/README.md) covers those cases in Theorem 6.
+[Version 6.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/README.md) covers those cases in Theorem 6.
 All the statements use the specified order of diagonal
 measurements. The unrestricted channel question remains open.
 
@@ -1624,11 +1624,74 @@ mathematical steps need separate scrutiny. The earlier four additional
 compiled comparisons remain separate. See also the
 [contribution account](AI-ASSISTANCE.md#reversing-pairs-and-counting-answers).
 
+## The one-bit paper and the extended record
+
+**19 December 2026 UTC.** The [one-bit manuscript](paper/README.md)
+now treats the three results about the first measurement, with
+a worked three-block example from the [earlier calculation](damping/gain.md).
+It retains the proof of the deterministic gain and all lengths of
+the binary converse. Only six unchanged Python programs are needed.
+The new `--one-bit` option of [the runner](checks/replay.py) selects
+them. The paper cites the fixed source revision that already contains
+all six.
+
+The [extended proof record](paper/record.md) retains the original
+six theorems, their numbering, the auxiliary results, all 22 appendices
+and the full calculation guide. The original [long preprint](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.pdf)
+and [source](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.typ) remain available.
+Cite the appropriate document and revision because the two PDFs
+number equations separately.
+
+### Corrections to the long account
+
+* **Table 3.** The displayed contributions use lower estimates for
+  the score terms in addition to rounding. The bounds on the two
+  outcomes and the total gain are unchanged.
+* **Theorem 6.** Appendix R gives one proof for every length
+  through six. The earlier estimates at shorter lengths provide
+  separate checks. The [triple calculation](damping/triple.md)
+  now gives the direct and split slope bounds separately.
+* **Appendix L.** The full-support estimate in the text mixes the
+  canonical rule. The [noisier comparison](damping/error-controls.md#full-support)
+  includes a deletion. The exposed outcomes are checked separately
+  by [transcripts.py](checks/transcripts.py).
+* **Appendix N.** To match the [literal exception keys](damping/shared-edges.md),
+  compare the full five-entry signature for two balanced candidates
+  and two one-singleton candidates at 18 and 19. The earlier
+  ordering chose equivalent representatives, differing on 114 and
+  113 override records respectively. The stored checks already
+  used the full signature. At 14–17, first order by the count and
+  bit, then compare full signatures across mixed labels. At 20 the
+  common-fee test accepts equality at 20 millionths.
+  At 14 the scalar check uses a finer grid
+  and its own rounding convention, now specified.
+* **Appendix T.** Each marked pair uses two different positions.
+  Distinct pairs may overlap. Of 1,526 assignments at twelve,
+  532 need no displacement bits. The other 994 come from
+  130 patterns on 29 layouts.
+* **Programs.** [bank_steps.py](checks/bank_steps.py) now compares
+  two probability limits as exact fractions. A comment in
+  [five.py](checks/five.py) now identifies the divided refund.
+  Both input digests in the runner were updated. The guide
+  distinguishes the clipping tests from the analytic transfer
+  proof, and the [mask chapter](damping/mask-prices.md) specifies
+  where the 35 exceptions are counted.
+
+These corrections leave the theorem bounds unchanged.
+
+The [linear entropy comparison](REFERENCES.md#how-large-can-a-single-pattern-be)
+was identified while checking related work after the long preprint.
+It is a corollary of Morelli and Huber. The argument applies
+to one step of Appendix S.4. The proof record retains its direct
+argument. Neither this comparison nor the larger-alphabet proofs
+are needed for the one-bit paper.
+[How the revisions were checked](AI-ASSISTANCE.md#the-focused-paper)
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-19 December 2026 UTC, twenty-first damping edition with preprint 6.0.
+19 December 2026 UTC, one-bit paper and extended proof record.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

@@ -59,7 +59,7 @@ at plus or minus the log of 1.4. The key is that every
 candidate reply, averaged with its own probabilities before
 applying Bob's likelihood, must return **the same original
 survivor law**. This allows a compensation on error words
-whose cost can be bounded uniformly. [Appendix P](../paper/one-bit.pdf)
+whose cost can be bounded uniformly. [Appendix P](../paper/record.pdf)
 derives the inequality including the error term. All first
 likelihoods must be defined on the full alphabet, including
 words absent under the actual preparation.

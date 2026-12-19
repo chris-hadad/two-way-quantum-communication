@@ -40,7 +40,7 @@ For a credited coarser report require the condition on every
 refinement in the chosen direction. The bound follows there by
 convexity of the positive part of negative conditional entropy.
 The [four-axis inequality](four-axis.md) supplies the continuous
-table estimate in the proof. [Appendix I](../paper/one-bit.pdf)
+table estimate in the proof. [Appendix I](../paper/record.pdf)
 places the bound in the channel comparison.
 
 ## What the direction changes

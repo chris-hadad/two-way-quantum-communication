@@ -4,7 +4,7 @@ At one density the ordinary bound comes too close. The
 translator of a single bit follows an odd cycle through
 the possible outputs. This lets us compute the exact
 envelope for one output line. Use [the layer argument](density.md)
-and its notation for the full five-element syndrome.
+and its notation for the full syndrome over the field of five elements.
 The two bounds needed below are for the junction of
 the second and third price intervals.
 

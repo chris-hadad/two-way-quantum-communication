@@ -16,7 +16,7 @@ python3 -BS checks/long_flags.py
 ```
 
 Each K below is larger than the cap used in the earlier proof.
-See Appendix H of the [paper](../paper/one-bit.pdf) for the full table.
+See Appendix H of the [record](../paper/record.pdf) for the full table.
 
 | Lengths | m | c | $`\lambda`$ | K | $`\alpha`$ | Accepted rectangles |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

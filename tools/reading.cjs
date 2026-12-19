@@ -216,7 +216,8 @@ const chapters = [
   ['nonlinear', 'damping/nonlinear.md', 'One-way messages on the orientations'],
   ['adaptive', 'damping/adaptive.md', 'A gain from adapting the checks'],
   ['packing', 'damping/packing.md', 'Product codes for coherent alternatives'],
-  ['preprint', 'paper/README.md', 'The preprint and its numerical supplement'],
+  ['preprint', 'paper/README.md', 'The one-bit paper'],
+  ['record', 'paper/record.md', 'Extended proof record'],
   ['checks', 'checks/README.md', 'Reproduction'],
   ['references', 'REFERENCES.md', 'Prior work'],
   ['contributions', 'AI-ASSISTANCE.md', 'Human and AI contributions'],
@@ -381,14 +382,14 @@ function render(mj) {
     '<h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. ' +
     '</p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open ' +
     '<code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. ' +
-    'Use the revision that supplied this file. See the <a href="#preprint">build and reproduction guide</a>.</p><p>' +
+    'For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>' +
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
     'The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. ' +
     'The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +
-    'The paper checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, ' +
+    'The extended checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, ' +
     '<code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, ' +
     '<code>fees23.json</code> and <code>fees24.json</code> under <code>checks/</code>. ' +
     'Take <code>checks/drift.json</code> for the backward comparison. ' +

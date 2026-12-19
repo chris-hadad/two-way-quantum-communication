@@ -654,7 +654,7 @@ proof-assistant verification or experimental validation is claimed.
 Chris Hadad directed the continuing research and the revision
 of the paper. OpenAI Codex, using GPT-6.3 Astra, derived the
 mathematics, proposed the tests, implemented the checkers and
-wrote and typeset [version 4.0](paper/README.md). Internal AI
+wrote and typeset [version 4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/README.md). Internal AI
 review included separate mathematical and computational readings.
 
 An investigator starting from the physical question developed
@@ -747,7 +747,7 @@ search for the leading amplitude-damping rate, with checks on
 the physical experiments, prior work and proofs. OpenAI Codex
 using GPT-6.3 Astra developed the arguments, made and tested
 the numerical certificates, and wrote the new sections of the
-[preprint](paper/README.md) and [supplement](damping/reversals.md).
+[preprint](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/README.md) and [supplement](damping/reversals.md).
 GPT-6.2 Sol assisted with checking the coverage of verification
 commands and reconciling older guides with the new claims.
 
@@ -778,6 +778,30 @@ commands and reconciling older guides with the new claims.
   gives examples of issues found and corrected in preparation.
   This work has no independent human validation, formal
   verification, external review or laboratory demonstration.
+
+## The focused paper
+
+**19 December 2026 UTC.** Chris Hadad requested a review of the
+whole preprint, its length and the case for one or several papers.
+OpenAI Codex (GPT-6.3 Astra) selected the three linked questions
+about linear measurements and one bit, rewrote the article,
+expanded the three-block example and prepared the shorter
+verification route. It also revised the [technical record](paper/record.md)
+to preserve the proofs of the larger-alphabet results and
+[correct the guidance](PROVENANCE.md#the-one-bit-paper-and-the-extended-record).
+
+A Codex reader identified the connection with Morelli and Huber.
+Separate derivations checked the [consequence for local swap signs](REFERENCES.md#how-large-can-a-single-pattern-be)
+using different inequalities from their Theorem A.
+
+Separate AI readers examined the original arguments in sections
+and checked the revisions. They had access to the proposed proofs
+and computational witnesses. The same model family developed and
+reviewed the mathematics. The numerical checks are reproducible
+tests of specific inequalities. Errors in the passage from the
+physical protocol to those inequalities could survive a successful
+run. We claim no human peer review, formal verification or
+experimental demonstration.
 
 ## What changed under scrutiny
 

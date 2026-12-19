@@ -425,7 +425,7 @@ def resources():
     assert 2*F(41, 10000)*F(139, 100)**2 < flags*F(64, 10**6)**2
     # Minimum cell weight and a sufficient finite concentration test.
     assert W/36/144 > F(1, 2**19)
-    assert min(KNOTS)/10**8 > F(1, 32) and max(KNOTS)/10**8 < F(31, 32)
+    assert F(min(KNOTS), 10**8) > F(1, 32) and F(max(KNOTS), 10**8) < F(31, 32)
     assert (35+M*T)*UNIT < 3000*(LN2-1000)
     assert 19*M+3000+5 < 20*M
     assert 2*10**28*(flags*F(4, 10**12))**2 > 1000*(20*M)**2

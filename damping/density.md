@@ -27,7 +27,7 @@ identity syndrome. [One such bit beats silence](threshold.md).
 
 There are two effects to compare. A syndrome can shrink
 the set of names compatible with the loss. Some rows may
-stay intact, as in Section 7 of the [preprint](../paper/README.md).
+stay intact, as in Section 6 of the [preprint](../paper/README.md).
 The syndrome can also help Alice put the more likely survivor
 on a larger side. We count
 the remaining names and bound how much help she can get.

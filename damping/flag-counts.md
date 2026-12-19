@@ -18,8 +18,8 @@ restrict a whole family of boxes.
 
 ## What to check first
 
-Use Appendix D of the [paper](../paper/one-bit.pdf)
-([Typst source](../paper/one-bit.typ)). Fix a possible first answer
+Use Appendix D of the [record](../paper/record.pdf)
+([Typst source](../paper/record.typ)). Fix a possible first answer
 and one separating reply. Before weighting by that answer's likelihood,
 let $`Q`$ be the conditional law of the occupied pairs. Each choice
 of survivor sides is an orientation. Its box contains every word on

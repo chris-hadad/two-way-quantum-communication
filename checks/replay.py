@@ -217,7 +217,7 @@ PINS = {
     "line_price.py": "7ddaad94a10fb62866ffe5fa9e08839e0c351278e224e4dbaa71245ad659fecf",
     "density.py": "52de361106443e8446b5e2d11d508bb32ab0d4fdcd37c5406ad2f3250aecf1df",
     "threshold.py": "2aae3aa5e84bb341648f02424070937569a19b4b1893fb881358481dce4bc2f7",
-    "bank_steps.py": "e1bcb708a935058a353b347b05689c0bd50c2643e09823df5f5e7e23fb18a28c",
+    "bank_steps.py": "b7bbea457e9f965d5c4007a83ff06affaa504495be2016c5e3f5f02f398cc47f",
     "bank_cycle.py": "37e62d105b735ece2e637d68a630465f664c078178527cdcbd8416d5446773b0",
     "fixed_maps.py": "9305526f34e35ba640073cc1e626e6a06b174bca5f1d992ba83593d64975c6db",
     "balanced.py": "52487ba009e9c44cbccc7db815f10e778f7371d61b9c127a303f5a157dfcc71a",
@@ -242,7 +242,7 @@ PINS = {
     "cycle_rows.py": "2124698b9a6c7852e3a4a06abf7cc5050ea2666d837c1605547e44f3b1e6adb0",
     "four_axis.py": "095fd68b8e73deb0d3bc29313b226d072641c9f1c1fc387ad3f9a88860de5515",
     "four_orbits.py": "e67d1107958a15b80a520866cae91a119836dd7cc5652fc0362d7278718fa334",
-    "five.py": "c0b5a3436285c584e4734ad60f52dfbc147ce975a0744b9765441248efd1d930",
+    "five.py": "321021e976b5deeb35493a08305657c01446b32ad795a8a22d63e97a4589ddfe",
     "six_ordered.py": "cce667f31770e87f8606521bbe47d1708d0cf7c076d69bc4cedb31b451f504c8",
     "line_controls.py": "ff8c2de6b2045ce12923d9db70a3cd88785260297d44566f007fb9ebfd6e1758",
     "signed_tail.py": "acdee17f9eeaac8665b33e7b1dfd79358c90025e84f98b3ed039fbd642f6424c",
@@ -738,6 +738,8 @@ THREADS = dict.fromkeys(
 )
 
 
+# The short paper and the extended proof record can be reproduced separately.
+ONE_BIT = ("density.py", "line_price.py", "gain.py", "second_gain.py", "threshold.py", "one_bit.py")
 PAPER = (
     "line_price.py", "density.py", "threshold.py", "bank_steps.py", "bank_cycle.py",
     "fixed_maps.py", "sign_words.py", "quartic.py", "one_bit.py",
@@ -780,10 +782,13 @@ def replay():
     if len(args) >= 2 and args[-2] == "--compiled":
         compiled = Path(args[-1]).resolve()
         args = args[:-2]
-    if args not in ([], ["--paper"]):
-        raise SystemExit("Usage: python3 -B checks/replay.py [--paper] [--compiled DIRECTORY]")
-    paper = bool(args)
-    selected = PAPER if paper else tuple(PINS)
+    focused = args == ["--one-bit"]
+    paper = args == ["--paper"]
+    if (args and not (focused or paper)) or (focused and compiled is not None):
+        raise SystemExit(
+            "Usage: python3 -B checks/replay.py {--one-bit | [--paper] [--compiled DIRECTORY]}"
+        )
+    selected = ONE_BIT if focused else PAPER if paper else tuple(PINS)
     for name in selected:
         digest = PINS[name]
         path = checks / name
@@ -983,7 +988,9 @@ def replay():
             )
             else "-BE"
         )
-        extra = ["--groups"] if paper and name == "threshold.py" else []
+        if focused:
+            flags = "-IBS"
+        extra = ["--groups"] if (focused or paper) and name == "threshold.py" else []
         if compiled is not None and name == "real_lines.py":
             extra += ["--engine", str(compiled / "orient")]
         if compiled is not None and name in ("four_answers.py", "reversals.py"):
@@ -991,6 +998,9 @@ def replay():
         if compiled is not None and name in ENGINES:
             extra += ["--engine", str(compiled / ENGINES[name])]
         subprocess.run([sys.executable, flags, name, *extra], cwd=checks, env=env, check=True)
+    if focused:
+        print("All six one-bit checks passed.")
+        return
     if paper:
         print("All 60 paper and companion checks passed.")
         return

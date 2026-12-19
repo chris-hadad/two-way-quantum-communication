@@ -340,7 +340,7 @@ def constants():
     slope = F(26, 1000)
     assert 4 / F(UNIT) == price and F(104, UNIT) == slope and F(52, UNIT) == slope / 2
     assert price + slope / 2 == F(14, 1000)
-    # The imported five-flag price has f=.0162, lambda=1-f, M=12.8/3125.
+    # The imported five-flag price has f=.0162, lambda=1-f, M/32=12.8/3125.
     f, refund = F(162, 10000), F(4096, 10**6)
     assert refund == F(128, 31250)
     w = 1 - (price + slope / 2) / 2

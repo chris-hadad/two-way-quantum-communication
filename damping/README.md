@@ -99,9 +99,10 @@ destroy the entanglement that a big side would have saved.
 | Does any fixed independent balanced design with pair masses capped at $`2/15`$ beat three rails at first order? | [No](balanced.md). One argument pays for [a change of companion](companion.md), the other for [a change of prediction](split-forecast.md). |
 
 [Read the revised preprint](../paper/README.md), [start with the experiment](counted.md) or
-[run the small numerical checks](../checks/README.md#one-bit-or-a-linear-report).
-The preprint gives six theorems, including the numerical
-witnesses for the short lengths. These results concern a
+[run the six paper checks](../paper/README.md#reproduce-the-paper).
+The paper presents the one-bit and linear results. The separate
+[extended record](../paper/record.md) gives the six theorems and
+all the proofs for larger alphabets. These results concern a
 particular order of operations.
 The unrestricted high-loss coefficient remains open.
 

@@ -13,8 +13,7 @@ and [the earlier comparison at five flags](damping/line-simplex.md)
 concern measurements after saving five-site successes.
 The three-rail benchmark and original larger-rail question
 come from [Abdelhadi et al.](https://arxiv.org/abs/2410.22295v2).
-The extra hypotheses on the reply order and the physical
-accounting in the [paper](paper/README.md) matter when comparing
+The reply order and the physical accounting in the [one-bit paper](paper/README.md) and [extended record](paper/record.md) matter when comparing
 with the channel results below. A complete separable list can
 outperform the ordered protocols.
 
@@ -125,7 +124,7 @@ broader separable class admits [a different answer](damping/triple.md).
   the expression for the acceptance probability as a mean of
   purities. At [five flags](damping/flag-counts.md#five-flags)
   the test is applied to abstract normalized indicators of
-  survivor sets. Appendix F of the [paper](paper/one-bit.pdf)
+  survivor sets. Appendix F of the [extended record](paper/record.pdf)
   derives the required integer recursion and the inequality for
   nine or ten orientations. The laboratories need not perform
   a swap test.
@@ -176,6 +175,38 @@ subsets, including the case of a dominant parity and the cost
 on its two halves. The comparison then has to work at the loss
 distribution after the report. The product-test bound alone
 does not settle the entropy question.
+
+### How large can a single pattern be?
+
+[Morelli and Huber, Theorem A, Eqs. (4) and (5)](https://arxiv.org/html/2612.17074v1#S1)
+give a shorter route to one step of Appendix S.4. The following
+is a consequence of their linear entropy inequalities.
+
+Take two identical copies of the pure state in Appendix S.2 of the
+[extended record](paper/record.pdf). At each
+position multiply the two endpoint swap signs to get the sign
+of the swap of that whole position. Let U be the set of negative
+positions and P the probability that U is nonempty. Fix three
+distinct positions. Let b, c and t be the probabilities of
+exactly one, two and three negative signs among these three.
+
+Label the three positions 1, 2 and 3. For a subset S of them, the linear entropy
+$`\tau_S=1-\mathop{\mathrm{Tr}}(\rho_S^2)`$ is twice the probability
+of an odd number of negative signs on S. Apply the cited
+inequalities to the three-position marginal. Each of
+$`2\tau_1,2\tau_2,2\tau_3,2\tau_{123}`$ is at most
+$`\tau_{12}+\tau_{13}+\tau_{23}=4(b+c)`$.
+Adding the four left sides gives $`8(b+c)+16t`$.
+Hence $`2t\le b+c`$ and $`3t\le b+c+t\le P`$.
+
+Any specified pattern U of size at least four requires three
+specified negative signs. Its probability is at most P/3, even
+before requiring a particular parity on the low endpoints.
+Since the full swap fixes the two copies, U has even size.
+A nonempty pattern of probability greater than P/3 must
+therefore have size two. This dispenses with the small residual
+hypothesis for that implication. It leaves the remaining
+estimates and the physical rate bounds unchanged.
 
 ## The first message on many triples
 
@@ -243,7 +274,7 @@ For [the reported state](damping/counted.md), we apply
 to the rows after learning the loss. The ensemble upper bound
 is also a special case of [Leditzky, Datta and Smith, v4,
 Theorem 3.7](https://arxiv.org/pdf/1701.03081v4#page=21).
-The [revised paper](paper/README.md) gives the finite overlap
+The [one-bit paper](paper/README.md) gives the finite overlap
 bound directly by [data processing](https://link.springer.com/article/10.1007/BF01609396).
 The additional point here is that the laboratories can identify
 the row by local operations using the announced cuts.

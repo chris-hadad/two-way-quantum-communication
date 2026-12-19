@@ -25,8 +25,8 @@ for the [two high-loss conversions](counted.md#two-normalizations).
 It leaves ordinary two-way capacity open.
 
 [Four answers at other lengths](four-answers.md) ·
-[Theorem 5 and Appendix I](../paper/one-bit.pdf) ·
-[Editable proof](../paper/one-bit.typ)
+[Theorem 5 and Appendix I](../paper/record.pdf) ·
+[Editable proof](../paper/record.typ)
 
 ## What a local decision divides
 
@@ -72,7 +72,7 @@ on those axes. Keep entries even if only one list has them.
 
 The Schmidt probabilities are q. Their mean entropy is exactly
 $`Y=H(X\mid E,S,R)`$ on repetition, by Proposition 1 of the
-[paper](../paper/one-bit.pdf). At zero matched mass the payment
+[record](../paper/record.pdf). At zero matched mass the payment
 is zero. Rejections can be completed with legal cuts for an
 upper bound.
 
