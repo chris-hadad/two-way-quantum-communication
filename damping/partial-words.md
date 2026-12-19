@@ -98,4 +98,6 @@ It checks the table with both shapes of cut and counts the
 excludes a tie at seven through twelve for all joint preparations
 and first reports with at most four answers. The separate test
 here applies to every finite alphabet when the specified local
-prediction is accurate enough.
+prediction is accurate enough. At seven, the [later
+proof](noisy-seven.md) excludes a tie for every finite first
+report.

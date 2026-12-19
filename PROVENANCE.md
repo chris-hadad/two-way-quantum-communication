@@ -1687,11 +1687,46 @@ argument. Neither this comparison nor the larger-alphabet proofs
 are needed for the one-bit paper.
 [How the revisions were checked](AI-ASSISTANCE.md#the-focused-paper)
 
+## Seven saved blocks
+
+**19 December 2026 UTC.** The [previous edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/a06f1dee0762b3e9afbf6a25bcaeeb6335f3770d)
+excluded four first answers at every length, and any finite
+first alphabet through six saved blocks. The [new note](damping/noisy-seven.md)
+covers every finite first alphabet at seven. It preserves the
+arbitrary joint input, both cut shapes and the same ordered
+measurements. See [the related work](REFERENCES.md#seven-blocks-and-erasure)
+and [the account of AI use](AI-ASSISTANCE.md#seven-saved-blocks).
+
+The proof assigns coefficients separately to the five names
+and matches their weighted means across all answers. It also
+uses one adjustment on a whole word to pay for testing a lost
+name. The [verification](checks/README.md#any-finite-report-at-seven)
+covers a continuous inequality in five normalized heights and
+the associated mass parameters. These checks are internal.
+They cannot establish that every step from the physical state
+to that inequality is justified.
+
+In preparation, readers identified a deduction on a singleton
+that could put its cost below the ordinary cost at the original
+box mean. Only the [minimum over that parameter](damping/noisy-lines.md#justifying-the-two-half-payments)
+was needed and used by the calculations. The proof now states
+and proves that bound. The example distinguishes the laws of the
+reply and of the survivor given the loss. Its numerical check
+uses opposite ends of the enclosing intervals when comparing
+the entropy ceiling and the target.
+
+The [one-bit paper](paper/README.md), [extended record](paper/record.md),
+both editable manuscript sources and the earlier numerical
+replay are unchanged. Their dates and claims refer to those
+versions. Cite this note separately for seven blocks. Neither
+the minimum of eight saved blocks nor the minimum of five first
+answers is known to be sufficient for a leading tie.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-19 December 2026 UTC, one-bit paper and extended proof record.
+19 December 2026 UTC, seven saved blocks and any finite first report.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

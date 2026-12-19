@@ -23,8 +23,8 @@ can beat every bit and a fourth can beat every report with
 three answers. **Even four possible answers
 fall short of the leading three-rail coefficient at every length.**
 The comparison allows arbitrary joint preparation and both
-stochastic rules. Through six saved blocks any finite first
-alphabet falls short.
+stochastic rules. The record excludes a leading tie for every
+finite first report through six saved blocks.
 
 The statements concern the specified order of measurements.
 Ordinary two-way capacity remains open. See page 3 for a
@@ -33,9 +33,18 @@ clickable reading guide or go to page 21 for Theorem 6.
 ## Proof by length
 
 The [long preprint](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.pdf) completed the four-answer proof in Theorem 6 and added
-the finite-alphabet result at six. A leading tie would need at least seven saved blocks
+the finite-alphabet result at six. [Read the argument by
+length](../damping/reversals.md).
+
+The [later seven-flag note](../damping/noisy-seven.md) excludes
+both leading three-rail ties for every finite first alphabet in
+the same ordered experiment. It allows arbitrary joint
+preparations, stochastic reports and either shape of separating
+cut at each position. The labs use one positive diagonal square
+root per announced outcome, then perform the prescribed local
+readouts. A leading tie would need at least eight saved blocks
 and at least five first answers. Neither condition is known to
-suffice. [Read the argument by length](../damping/reversals.md).
+suffice.
 
 | Page | Appendix | What to test |
 | ---: | --- | --- |
@@ -118,7 +127,8 @@ and the [revision history](../PROVENANCE.md#four-answers-at-every-length).
 
 ## Reproduce the extended record
 
-In a checkout of this revision run the following from the root.
+In a checkout matching the extended record, run the following
+from the root.
 Use Python 3.12 or later with LZMA, the standard library and assertions
 enabled. Have `clang++` with C++17 and signed 128-bit integers
 on the path. The check builds temporary programs and unpacks
@@ -137,7 +147,7 @@ SHA-256 under “Computational methods and availability.” Require exit
 zero and **All 60 paper and companion checks passed.**
 The [full project checks](../checks/README.md) also need NumPy.
 The [program guide](../checks/README.md#six-flags-and-the-last-four-answer-cases)
-describes the data and checks for the new calculations.
+describes the data and checks for the record's calculations.
 No scientific check loads the PDF or needs the typesetter.
 
 | Where to look | Argument and program |

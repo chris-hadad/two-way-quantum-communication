@@ -19,6 +19,8 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['noisy-seven', 'damping/noisy-seven.md', 'Seven blocks, any finite report'],
+  ['noisy-lines', 'damping/noisy-lines.md', 'Charging a word on all seven lines'],
   ['reversals', 'damping/reversals.md', 'Four answers at every length'],
   ['line-simplex', 'damping/line-simplex.md', 'Five blocks and any finite report'],
   ['shared-edges', 'damping/shared-edges.md', 'Different orders on the same state'],
@@ -362,7 +364,7 @@ function render(mj) {
   }).join('\n');
   // The shorter proofs import several additional routines, including
   // arithmetic modules that have no separate chapter link.
-  for (const group of ['shorter', 'line_simplex', 'reversals']) {
+  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven']) {
     const base = path.join(root, 'checks', group);
     for (const file of fs.readdirSync(base, {recursive:true})) {
       if (!/\.(py|cpp|hpp|h)$/.test(file)) continue;
@@ -386,6 +388,7 @@ function render(mj) {
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
+    'For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. ' +
     'The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. ' +
     'The compressed policy ' +
     '<code>checks/cuts-252.txt.xz</code> is supplied separately there. ' +

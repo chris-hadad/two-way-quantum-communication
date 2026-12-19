@@ -21,8 +21,9 @@ order needs at least $`5\log_2(3)/6=1.32080208\ldots`$ in these units.
 Sending a noisy bit or increasing the length of the bank
 cannot close the gap. The [four-answer proof](four-answers.md)
 shows that a leading tie would require at least five possible first
-answers. By the [unrestricted finite-alphabet result through
-six](reversals.md), a tie would also require at least seven flags.
+answers. The [finite-alphabet bounds through six](reversals.md)
+and [the proof at seven](noisy-seven.md) show that it would also
+require at least eight flags.
 Neither number is known to suffice.
 
 [The finite comparisons](mask-prices.md) · [Exact checker](../checks/one_bit.py)

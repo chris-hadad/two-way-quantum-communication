@@ -34,10 +34,8 @@ word. With natural logarithms the yield Y and deficit satisfy
 ```
 
 The inequality holds for at most four first answers and every
-positive length n. Through **six** it holds with *any finite first
-alphabet*. In particular a tie would require both five or more
-first answers and seven or more saved blocks. We do not know
-whether any finite experiment in this order reaches the target.
+positive length n. The extended record proves it through **six**
+with *any finite first alphabet*.
 
 | Saved blocks | Restriction sufficient for the inequality | Proof in the extended record |
 | --- | --- | --- |
@@ -51,8 +49,8 @@ whether any finite experiment in this order reaches the target.
 The sum is $`J=\sum_s\max_x b_s(x)`$ over the full word alphabet.
 At 29 and from 31 onward $`J\le4.0001`$ suffices. For example, an
 independent uniform report on a thousand labels has J equal to
-one. The new arguments at seven, nine and eleven count actual
-labels. Bounds on J alone there have [different thresholds](four-answers.md#which-lengths-are-covered).
+one. The proofs in the record at seven, nine and eleven count
+actual labels. Bounds on J alone there have [different thresholds](four-answers.md#which-lengths-are-covered).
 
 In ebits per saved flag the bound is
 $`y=Y/(n\ln 2)<1.320801351`$. A leading tie needs
@@ -73,6 +71,11 @@ margin is uniform in the bank size, so it also applies to public
 mixtures weighted by the number of flags used. At fixed positive
 survival other counts can matter. The ordinary two-way capacity,
 additional rounds and other measurements remain separate questions.
+
+The [later seven-flag proof](noisy-seven.md) rules out a leading
+tie in both constructions for any finite first alphabet. A tie
+in this order would require at least eight saved blocks and at
+least five first answers.
 
 ## One law under every reversal
 
@@ -278,6 +281,6 @@ protocol, and the infinite tail all require reading the proofs.
 A useful challenge is to keep one pair law but let the posterior
 loss direction change on an entire square of orientations.
 Can any step in passing from the four actual directions to the
-common choices of sizes charge the same error twice? A separate
-open question is whether a **fifth** answer or a much larger
-alphabet can reach the leading target, starting at seven flags.
+common choices of sizes charge the same error twice? Can a
+**fifth** answer or a larger alphabet reach the leading target
+at eight flags or beyond?

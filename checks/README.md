@@ -12,6 +12,9 @@ linear bound, the three-block example, the binary projection and
 the all-length limit on a bit. Use `--paper` separately for the
 [extended record](../paper/record.md#reproduce-the-extended-record).
 
+The [new seven-block note](#any-finite-report-at-seven) has a
+separate command. Run that check as well for the whole project.
+
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
 
@@ -108,6 +111,64 @@ checks, including the reversal calculations, the prediction test and the
 large-box test. The separate balanced-design command below uses
 its own additional inputs. The earlier [triple bound](../damping/three-reports.md#why-three-flags-were-already-covered)
 is included along with the separate argument in Appendix E.
+
+## Any finite report at seven
+
+Start with the [one-block example](../damping/noisy-seven.md#where-a-false-gain-comes-from)
+or go directly to the [local inequality](../damping/noisy-lines.md#the-local-inequality).
+From the root of the checkout run
+
+```sh
+python3 -IBS checks/seven/verify.py
+```
+
+This checks the full stored partition. To construct it afresh
+as well, run
+
+```sh
+python3 -IBS checks/seven/verify.py --regenerate
+```
+
+Use Python 3.12 or later with LZMA and assertions, plus clang++
+with C++20, signed 128-bit integers and signed overflow trapping.
+The [arithmetic assumptions](../damping/noisy-lines.md#two-arithmetic-routes)
+include nearest IEEE binary64 with gradual underflow. Use the
+driver's compilation flags. Neither NumPy nor a network connection
+is needed. Allow about 30 seconds for verification or 2½ minutes
+including generation on a recent arm64 Mac, with a few hundred
+MiB free. The checks use a temporary folder. If interrupted,
+rerun the command from the beginning.
+
+The [driver](seven/verify.py) checks eight inputs in its folder
+before computation and again on completion. It is independent
+of all three modes of the [earlier replay](replay.py). Its
+own SHA-256 is
+`8961615785782a06737257df3ad276ac8ab91d71e77dc3530b75d60a8fc45547`.
+The eight inputs are
+
+* [The example](seven/example.py), [scalar bounds](seven/scalar.py),
+  [two competing profiles and matching controls](seven/prices.py)
+  and [exterior checks](seven/exterior.py). These use rational
+  arithmetic, including series or integer bounds on transcendental
+  functions and square roots.
+* [The price tree](seven/family.tree.xz), [its generator](seven/generate.cpp),
+  [the verifier](seven/verify.cpp) and [its arithmetic](seven/bounds.hpp).
+  The 276,924 uncompressed bytes have SHA-256
+  `955e44ca9f1596179352b57cb782b50d585e5892e74e934d02bbd98cf3b20e43`.
+
+Expect 15,851 leaves, all 15 cuts at each leaf, 4,517,535
+initial interior regions and 126,808 exterior tests. Compare
+the [refinements and margins](../damping/noisy-lines.md#two-arithmetic-routes).
+Refinement choices can differ across machines. The verifier
+must reject seven bad trees, including a missing child and
+a legal price that fails the inequality on the whole simplex.
+In generation mode a one-node budget must stop unfinished,
+then a complete run must match the stored partition byte for byte.
+Require exit zero and **Seven saved blocks, all finite first
+alphabets. Numerical inequalities passed.** A partial calculation
+proves nothing about the unvisited regions. The programs check
+the numerical inequalities. The physical reduction, signed
+transfers, matching and final averaging require reading the proof.
 
 ## Six flags and the last four-answer cases
 
@@ -1547,11 +1608,11 @@ equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
-Keep `checks/shorter/`, `checks/line_simplex/` and `checks/reversals/` intact.
+Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/` and `checks/seven/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 Use the input list in [the runner](replay.py) and the nested
-[balanced-design manifest](balanced.py) for the full inventory. The [22](fees22.json), [23](fees23.json)
+[balanced-design manifest](balanced.py) together with the [seven-block list](seven/verify.py) for the full inventory. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.
 The two npm files in `tools/` are separate build inputs.

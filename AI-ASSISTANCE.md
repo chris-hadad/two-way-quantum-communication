@@ -803,6 +803,30 @@ physical protocol to those inequalities could survive a successful
 run. We claim no human peer review, formal verification or
 experimental demonstration.
 
+## Seven saved blocks
+
+**19 December 2026 UTC.** Chris Hadad directed the continuing
+research and its publication strategy. OpenAI Codex using
+GPT-6.3 Astra developed the [seven-block argument](damping/noisy-lines.md),
+worked out the [one-block example](damping/noisy-seven.md#where-a-false-gain-comes-from),
+wrote the programs and prepared the note. GPT-6.2 Sol helped
+reconcile earlier reader guides with the new scope.
+
+Separate AI investigations began from the physical experiment.
+The subsequent proofs and computations used the existing
+shorter-length results. The [integer program](checks/seven/generate.cpp)
+and [binary64 verifier](checks/seven/verify.cpp) use different
+arithmetic and different tests for varying coefficients. The
+verifier receives the proposed partition, so they share both
+the local statement and the data being tested. Other internal
+checks went back to the preparatory measurement and the reversal
+of an occupied pair, recalculated the final constants and
+compared physically erasing an answer with omitting the first
+measurement. The separate AI readers of the proposed work
+saw the arguments and evidence. See the [revision record](PROVENANCE.md#seven-saved-blocks)
+for limits and corrections. There has been no independent
+human validation or formal proof check.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

@@ -53,10 +53,14 @@ needs twelve. The [controls](error-controls.md) include a single
 deletion from a row of 40 alternatives.
 
 For **arbitrary joint inputs** in this measurement order,
-[at most four possible answers fall short at every length](reversals.md).
-Through six saved flags **any finite report** falls short.
-Start with [one missing letter](reversals.md#a-letter-that-can-be-lost)
-or see how a [uniform input defeats a simple bound](reversals.md#a-calculation-that-fails-even-on-a-product).
+[at most four possible first answers fall short at every length](reversals.md).
+The [missing-letter bound](reversals.md#a-letter-that-can-be-lost)
+covers any finite first report through six flags. The [later
+proof](noisy-seven.md) extends that exclusion to seven in both
+leading comparisons with three rails. A tie needs **at least
+eight flags and at least five first answers**.
+
+See how a [uniform input defeats a simple bound](reversals.md#a-calculation-that-fails-even-on-a-product).
 The [earlier frequency argument](three-answers.md) also excludes five
 answers from 89 flags, six from 128 and seven from 165. Both cut
 sizes and stochastic first and second choices are included.
@@ -87,7 +91,7 @@ destroy the entanglement that a big side would have saved.
 | How can a product list win on four blocks when Bob and Alice cannot? | [The four splits together](four-axis.md) test how local outcomes refine previous outcomes. See [the wider terminal bound](four-local.md) and [a hidden transcript](four-columns.md). |
 | Which argument rules out four answers at five and six flags? | [Price five likelihoods in order](line-prices.md). A family of comparisons using [every split](split-limits.md) fails at both lengths. |
 | Could a deterministic first report win with more labels at five or six? | [No](dominant.md). The argument also works for some noisy reports. |
-| Can noise throughout a first report help at five or six? | [All finite first reports](reversals.md#a-letter-that-can-be-lost) fall short, even with arbitrary noise. See also [the first proof at five](line-simplex.md). |
+| Can a noisy first report of any finite size match three rails at five, six or seven flags? | No. See [the missing-letter proof at five and six](reversals.md#a-letter-that-can-be-lost) and [the proof at seven](noisy-seven.md). The [first proof at five](line-simplex.md) gives a separate check. |
 | What rules out four answers on 7–12 blocks? | [Compare the same endpoints across reversals](reversals.md). At nine and eleven the largest charges have to be assigned to actual words. |
 | Inside 7–12 can a local rule cover some words? | [Predicting an answer from two letters](partial-words.md) on just four ordered pairs can force a strict loss. |
 | What if the survivor distribution is nearly uniform on its support? | [The earlier mass test](large-boxes.md) gives a quantitative bound at 7–12 even before comparing reversals. |
@@ -101,9 +105,9 @@ destroy the entanglement that a big side would have saved.
 [Read the revised preprint](../paper/README.md), [start with the experiment](counted.md) or
 [run the six paper checks](../paper/README.md#reproduce-the-paper).
 The paper presents the one-bit and linear results. The separate
-[extended record](../paper/record.md) gives the six theorems and
-all the proofs for larger alphabets. These results concern a
-particular order of operations.
+[extended record](../paper/record.md) gives the six theorems,
+including the all-length result for four answers. These results
+concern a particular order of operations.
 The unrestricted high-loss coefficient remains open.
 
 ## A whole segment of five-site preparations

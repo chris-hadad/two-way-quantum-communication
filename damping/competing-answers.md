@@ -65,10 +65,11 @@ flags used when mixing covered lengths. Through six flags the
 bound holds with any finite first alphabet. At eight, ten and twelve
 it suffices to require $`J=\sum_s\max_x b_s(x)\le4`$.
 At 29 and from 31 onward the sufficient threshold on J is 4.0001.
-The new proofs at seven, nine and eleven count actual labels.
-Seven is the first open length with an arbitrary finite alphabet.
+The proofs in the record at seven, nine and eleven count actual
+labels. The [separate seven-flag proof](noisy-seven.md) rules out
+a leading tie there for any finite first alphabet.
 A leading tie in this order would require at least five actual
-first answers and at least seven flags. Neither number is known
+first answers and at least eight flags. Neither number is known
 to suffice. The ordinary two-way capacity of the channel remains open.
 
 ## Two constraints from the same experiment

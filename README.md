@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**19 December 2026 UTC · One-bit paper and extended proof record · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**19 December 2026 UTC · Seven saved blocks, any finite first report · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -40,7 +40,9 @@ python3 -IBS checks/replay.py --one-bit
 
 The paper needs only standard-library Python for its calculations.
 The [extended proof record](paper/record.md) contains the work on
-larger alphabets, including the full proof of the next result.
+larger alphabets through the four-answer theorem. The new
+[seven-block note](damping/noisy-seven.md) has its own proof
+and numerical check.
 
 ## What does the order of two measurements cost?
 
@@ -52,12 +54,19 @@ the occupied pair. Can they match the high-loss rate of sending
 one excitation over three rails?
 
 **Four possible first answers fall short at every length.**
-Through **six saved blocks** the same is true of every finite
+Through **seven saved blocks** the same is true of every finite
 first report. A leading tie in this experiment would need at
-least seven blocks and at least five first answers. We do not
+least eight blocks and at least five first answers. We do not
 know if any number suffices.
 
-* [The proof by length](damping/reversals.md) allows Bob to
+* [Seven blocks, any finite report](damping/noisy-seven.md).
+  Start with [one block](damping/noisy-seven.md#where-a-false-gain-comes-from).
+  Throwing away a noisy answer seems to leave 1.50 bits of
+  entanglement. The physical state pays less than half an ebit.
+  At seven, a [single adjustment on each word](damping/noisy-lines.md#the-same-word-on-seven-lines)
+  lets us bound all the answers together.
+
+* [The four-answer proof by length](damping/reversals.md) allows Bob to
   measure the entire word with a noisy instrument. The input
   and reply can be optimized together. In the two conversions
   the leading coefficients are below **0.528320541** and
@@ -350,6 +359,14 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 ## Try to catch a mistake
 
 For the [one-bit paper](paper/README.md), use the six checks above.
+For the [seven-block note](checks/README.md#any-finite-report-at-seven)
+use standard-library Python with LZMA and a C++20 clang++ compiler.
+The new check takes about half a minute on the development machine.
+
+```sh
+python3 -IBS checks/seven/verify.py
+```
+
 For the broader project, use a complete checkout. From the repository root, with Python
 3.12 or later, NumPy, the standard `lzma` module and `clang++`
 with C++17 and signed 128-bit integers available, run
@@ -384,6 +401,10 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
+* At [seven blocks](damping/noisy-lines.md#matching-the-prices),
+  can different answers share a price at each name without
+  paying twice for predicting the lost site? Check especially
+  the [last average](damping/noisy-lines.md#the-last-average).
 * At [five flags](damping/line-simplex.md), does one set of
   prices really cover both halves of every cut throughout a
   simplex of likelihoods? Does the [additional loss test](damping/reversals.md#a-letter-that-can-be-lost)
@@ -399,7 +420,7 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
   leaves room for the new [opposite orders](damping/opposite-chains.md).
 * At [nine flags](damping/reversals.md#paying-once-for-each-word)
   how often could the same cut appear in the replies to one answer?
-  Can a fifth answer reach three rails at seven flags or beyond?
+  Can a fifth answer reach three rails at eight flags or beyond?
   With the input fixed instead, can an unrestricted report improve
   the [color curve](damping/answer-rate.md) beyond the range of
   its six-state certificate?

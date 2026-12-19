@@ -50,12 +50,12 @@ also valid for any finite alphabet. Thus $`J\le3.0007`$ rules
 out a tie at every length. The earlier comparisons gave the
 sufficient bound $`J\le3.0017`$ at all lengths. The [current
 alphabet and J table](four-answers.md#which-lengths-are-covered)
-gives larger thresholds. The [new short-length
-proofs](reversals.md) complete the four-answer result at every
-length and exclude a leading tie for any finite alphabet
-through six flags.
+gives larger thresholds. The [short-length proofs](reversals.md)
+complete the four-answer result at every length and exclude a
+leading tie for any finite alphabet through six flags. The [later
+proof](noisy-seven.md) extends that exclusion to seven.
 A leading tie now requires at least five actual first answers
-and at least seven flags. Neither number is known to suffice.
+and at least eight flags. Neither number is known to suffice.
 None of the thresholds on J is claimed sharp. Different measurement
 orders and the ordinary two-way capacity require separate arguments.
 

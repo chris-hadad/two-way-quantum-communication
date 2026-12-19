@@ -29,7 +29,9 @@ For four answers at 32 the information test alone leaves less
 than .337 bits for the noise $`H(S\mid X)`$. The [general four-answer
 theorem](four-answers.md), including the [proofs at seven through
 twelve](reversals.md), rules out a four-answer tie at every length.
-The information test remains useful for larger finite alphabets.
+The information test applies to larger finite alphabets. At seven
+flags, a [separate proof](noisy-seven.md) excludes a leading tie
+for every finite first report.
 
 ## A list drawn after seeing the answer
 

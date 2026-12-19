@@ -108,8 +108,9 @@ each column,
 
 J can be much smaller than the number of answers. Splitting any
 answer in fixed proportions preserves J. The two middle columns
-below give **alternative** sufficient conditions. Either one
-excludes even a leading tie on every preparation.
+below give **alternative** sufficient conditions for the stated
+deficit bound. The [later seven-flag proof](noisy-seven.md)
+excludes a leading tie there for any finite first alphabet.
 
 | Flags | At most this many answers | Or at most this J | Argument |
 | ---: | ---: | ---: | --- |
@@ -186,9 +187,8 @@ sites](dependent-block.md). A protocol still needs to realize all
 its replies from one common preparation. A single favorable
 orientation says little about the mean.
 
-With an arbitrary finite first alphabet, the first length still
-open in this order is seven. A leading tie requires **at least five
-actual first answers and at least seven flags**. Neither number is
-known to suffice. Coherent changes of basis, other orders of measurement,
+A leading tie in this order requires **at least five actual first
+answers and at least eight flags**. Neither number is known to
+suffice. Coherent changes of basis, other orders of measurement,
 nonseparating replies and the ordinary two-way capacity of the
 amplitude-damping channel remain separate questions.

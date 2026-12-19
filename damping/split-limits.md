@@ -33,8 +33,8 @@ In particular the construction establishes no gain for the
 order Bob reports one of at most four values and Alice replies
 with separating cuts. The [short-bank bounds](reversals.md)
 and the [other length results](competing-answers.md) exclude a
-leading tie at every length. Through six flags the exclusion
-holds with every finite first alphabet.
+leading tie at every length. The exclusion holds with every
+finite first alphabet through six flags and [at seven](noisy-seven.md).
 
 ## The input and the unit of payment
 

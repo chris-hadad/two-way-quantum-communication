@@ -192,12 +192,13 @@ on all five site names cannot improve the leading rate.
 [A further bound](five-names.md) now excludes
 a leading gain on independent copies of the missing-edge
 input for every joint report on the five original names.
-With both preparation and report unrestricted the leading
-comparison remains open, with seven flags the first open length.
-The [four-answer theorem](four-answers.md) requires a leading tie
-to use at least five first answers. The [bounds through six for any
-finite alphabet](reversals.md) exclude shorter banks. Neither number
-is known to suffice.
+The [four-answer theorem](four-answers.md) applies at every
+length. The [bounds through six](reversals.md) and [the proof at
+seven](noisy-seven.md) allow any joint preparation and any finite
+first alphabet in the same measurement order. A leading tie
+requires at least eight flags and at least five first answers.
+Whether any finite protocol in this order reaches the target
+remains open.
 
 The [three-flag decision](majority.md) also shows why simply
 forgetting the reply timing on a varying source is not a valid

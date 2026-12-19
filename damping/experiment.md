@@ -11,9 +11,12 @@ gives $`\log_2(3)/3`$ ebits per transmitted qubit per unit of
 small survival probability. In both constructions below,
 a strict improvement requires more than **1.32080208… ebits
 per saved block**. The information upper bound of
-$`\log_2(5/2)=1.32192809\ldots`$ leaves little room. We can
-exclude several ways of using that room. The unrestricted
-two-message comparison is open.
+$`\log_2(5/2)=1.32192809\ldots`$ leaves little room.
+[At most four first answers](four-answers.md) fall short at every
+length, and through [seven saved flags](noisy-seven.md) every
+finite first report falls short. Whether a bank of eight or more
+flags with at least five first answers can tie in this measurement
+order remains open.
 
 [The five-name result](five-names.md) uses this same
 order with a different preparation. [The new rate checks](counted.md)

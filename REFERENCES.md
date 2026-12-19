@@ -17,6 +17,27 @@ The reply order and the physical accounting in the [one-bit paper](paper/README.
 with the channel results below. A complete separable list can
 outperform the ordered protocols.
 
+## Seven blocks and erasure
+
+[Abdelhadi et al., Sections 2.2 and 2.4](https://arxiv.org/html/2410.22295v2#S2.SS2)
+give the three-rail rate and study weight-two encodings.
+[Pirandola, v2](https://arxiv.org/html/2611.29650v2)
+analyzes the sectors and the different assistance classes.
+The [new comparison](damping/noisy-seven.md) fixes the order
+after saving seven five-site successes. It excludes an arbitrary
+finite noisy first report in that experiment. It does not give
+a general LOCC converse matching the three-rail lower bound.
+
+For the [one-block example](damping/noisy-seven.md#where-a-false-gain-comes-from)
+we use [Devetak and Winter, Theorem 10](https://arxiv.org/pdf/quant-ph/0306078#page=7)
+for the hashing lower bound on a maximally correlated state.
+Comparing with the separable diagonal gives the matching upper
+bound. See also [the earlier measurement references](#measurements-and-coherence)
+and [the distinction from locking a classical bit](#losing-a-classical-bit).
+Here the labs can use a finer answer before discarding it.
+Changing the measurement changes which reply Alice can implement
+in the first place.
+
 ## Joint and individual outputs
 
 [Vishal Singh and Mark M. Wilde, *Two-way assisted quantum
