@@ -1,10 +1,11 @@
 # Four answers share one word
 
-Which four-answer protocols could still match the leading high-loss
-rate of three rails? Under the two measurements described below,
-**only lengths 7 through 12 remain open**. Alice may correlate the
-inputs across the entire collection. Both laboratories may use
-stochastic rules.
+Can four-answer protocols match the leading high-loss rate of three
+rails? Under the two measurements described below, they fall short
+**at every length**. Alice may correlate the inputs across the entire
+collection. Both laboratories may use stochastic rules. The
+[short-length proofs](reversals.md) include the exclusion at six
+flags with any finite first alphabet.
 
 At 30 flags a calculation that lets each answer use the same
 favorable events four times gives too weak an estimate. At 22
@@ -17,9 +18,11 @@ of two answers](shared-edges.md#at-thirteen-keep-the-two-refunds-together)
 matters at thirteen. Another [test at 7 through 12](partial-words.md)
 prices a first report that can be predicted on part of the word space.
 The [survivor test](large-boxes.md) applies even if the winner
-is different on every word.
+is different on every word. Other companion tests use
+[dependence among the endpoints](rounded-masks.md) and
+[the information in the first report](first-information.md).
 
-[Read the theorem](../paper/one-bit.pdf) · [Check the arithmetic](../checks/README.md#four-answers-on-one-word) · [Try to defeat the method](backward-prices.md)
+[Read the theorem](../paper/one-bit.pdf) · [Check the longer-length arithmetic](../checks/README.md#four-answers-on-one-word) · [Try to defeat the method](backward-prices.md)
 
 ## The result
 
@@ -43,7 +46,7 @@ This counts every loss and allows collective distillation afterward.
 Neither laboratory observes a copy of the environment.
 
 **Theorem 6 of the [paper](../paper/README.md).** With at most
-four possible values of S and with $`1\le n\le6`$ or $`n\ge13`$,
+four possible values of S and any positive length n,
 
 ```math
  \Delta=n\ln(5/2)-Y>0.000781n.
@@ -58,12 +61,15 @@ in the [channel constructions](counted.md#two-normalizations) satisfy
 ```
 
 Both are below $`\log_2(3)/3>0.5283208335`$. Count the number of
-flags used when mixing covered lengths. At 29 and every length
-from 31 onward one may allow any finite first alphabet if
-$`J=\sum_s\max_x b_s(x)\le4.0001`$. At [four flags](four-axis.md) and
-[through five](line-simplex.md) the result holds with any
-finite first alphabet.
-The ordinary two-way capacity of the channel remains open.
+flags used when mixing covered lengths. Through six flags the
+bound holds with any finite first alphabet. At eight, ten and twelve
+it suffices to require $`J=\sum_s\max_x b_s(x)\le4`$.
+At 29 and from 31 onward the sufficient threshold on J is 4.0001.
+The new proofs at seven, nine and eleven count actual labels.
+Seven is the first open length with an arbitrary finite alphabet.
+A leading tie in this order would require at least five actual
+first answers and at least seven flags. Neither number is known
+to suffice. The ordinary two-way capacity of the channel remains open.
 
 ## Two constraints from the same experiment
 
@@ -170,15 +176,19 @@ shows what can still be lost by looking at each box separately.
 
 ## How to check a length
 
-Represent each answer by the coin word that picks the smaller
-side everywhere. The distance from this center counts the survivors
-on larger sides. Call a candidate balanced when every cut has
-sizes two and three.
+In the longer-length arguments represent each answer by the coin
+word that picks the smaller side everywhere. The distance from this
+center counts the survivors on larger sides. Call a candidate balanced
+when every cut has sizes two and three. The shorter lengths use the
+arguments linked in the first rows.
 
 | Flags | How the proof uses the constraints |
 | --- | --- |
-| 1–6 | Through five use the [arbitrary-alphabet results](line-simplex.md). For six use the [four-answer line prices](line-prices.md). |
-| 7–12 | The unrestricted four-answer question in this order is open. A tie would need [dependence within the replies](rounded-masks.md) and [enough information in the report](first-information.md). |
+| 1–4 | Use the [integer support and table arguments](four-answers.md#which-lengths-are-covered). |
+| 5, 6 | At five use the [first arbitrary-alphabet result](line-simplex.md). The [missing-letter prices](reversals.md) improve the bound at five and extend it to six. The [four-answer line prices](line-prices.md) give an earlier check at both lengths. |
+| 7 | Use [four likelihood columns and count clipped boxes](reversals.md). |
+| 8, 10, 12 | Use [reversals and a common size for each end of a pair](reversals.md). A bound of four on J suffices. |
+| 9, 11 | Use [prices shared across replies and answers](reversals.md). Count words that are charged by competing labels. |
 | 13–21 | [Use the shared projection field](shared-edges.md). Match all ordinary and marked directions, including the singleton cases. |
 | 22 | Keep a bit fixed for one exceptional quartet and one triangle. For the triangle the fourth answer has a singleton cut. All 128 relative placements and signs enter the [shared payment](../checks/one_bit_slice.py). |
 | 23 | Keep a common price over each interval of squared projections. Optimizing at the two endpoints separately can fail. The [controls](../checks/chord_tests.py) exhibit this already at three steps. |

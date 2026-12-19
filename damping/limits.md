@@ -193,7 +193,11 @@ on all five site names cannot improve the leading rate.
 a leading gain on independent copies of the missing-edge
 input for every joint report on the five original names.
 With both preparation and report unrestricted the leading
-comparison remains open.
+comparison remains open, with seven flags the first open length.
+The [four-answer theorem](four-answers.md) requires a leading tie
+to use at least five first answers. The [bounds through six for any
+finite alphabet](reversals.md) exclude shorter banks. Neither number
+is known to suffice.
 
 The [three-flag decision](majority.md) also shows why simply
 forgetting the reply timing on a varying source is not a valid

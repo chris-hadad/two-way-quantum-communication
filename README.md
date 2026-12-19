@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**18 December 2026 UTC · Twentieth damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**19 December 2026 UTC · Twenty-first damping edition · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -29,24 +29,26 @@ then splits the sites into two groups at each position, separating
 the occupied pair. Can they match the high-loss rate of sending
 one excitation over three rails?
 
-**Through five saved blocks, no finite report reaches that rate.** On [five](damping/line-simplex.md) the yield
-is below 4.577539 nats against a target above 4.577551.
-A useful clue comes from fixing four of Bob’s letters. The
-probability that Alice’s cut isolates a particular site, before
-weighting by the answer likelihood, has to work on every such
-line. The new calculation allows arbitrary probabilities and zeros.
+**Four possible first answers fall short at every length.**
+Through **six saved blocks** the same is true of every finite
+first report. A leading tie in this experiment would need at
+least seven blocks and at least five first answers. We do not
+know if any number suffices.
 
-* With [four possible answers](damping/competing-answers.md) the
-  exclusion covers **one through six blocks and every length from
-  13 onward**. In [the new range](damping/shared-edges.md) several
-  ways of ordering the positions use the same underlying state.
-  [Matching all the means](damping/common-means.md) can still leave
-  a false opening. [Three answers](damping/three-reports.md)
-  fall short at every length.
-* Any four-answer contender at **7–12** must have [large,
-  uneven sets of possible survivors](damping/large-boxes.md)
-  on more than 1.5 percent of actual outcomes. Test the
-  probabilities before weighting by Bob's answer.
+* [The proof by length](damping/reversals.md) allows Bob to
+  measure the entire word with a noisy instrument. The input
+  and reply can be optimized together. In the two conversions
+  the leading coefficients are below **0.528320541** and
+  **0.528320651** respectively. Three rails give **0.52832083357…**.
+* [Try a uniform product](damping/reversals.md#a-calculation-that-fails-even-on-a-product).
+  At nine and eleven blocks a tempting bound pays each answer
+  too much. There is only one distribution of occupied pairs
+  and one unit of probability to spend on each word.
+* [Reverse a pair](damping/reversals.md#one-law-under-every-reversal).
+  A letter that seldom triggers a particular answer can be
+  lost on the other side of the cut. At six we can rule out an
+  arbitrarily detailed report. At [13 through 21](damping/shared-edges.md)
+  different orders of reversal have to use the same state.
 * [Why the probabilities matter](damping/hidden-shift.md). At 32 flags
   the mean log rank exceeds the target. The actual entanglement in
   the same example falls short by more than five ebits. At seven
@@ -74,18 +76,20 @@ remains open.
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
-[Source and bibliography](paper/one-bit.typ) · [Reproduce the 59 paper checks](paper/README.md) · [What changed](PROVENANCE.md#arbitrary-reports-and-shared-projections)
+[Source and bibliography](paper/one-bit.typ) · [Reproduce the 60 paper checks](paper/README.md) · [What changed](PROVENANCE.md#four-answers-at-every-length)
 
-**Chris Hadad · Revised version 5.0 · 18 December 2026.** Unsubmitted. No outside
+**Chris Hadad · Revised version 6.0 · 19 December 2026.** Unsubmitted. No outside
 review has been reported. Codex developed the proofs, verification
 software and manuscript under the author's direction. The
-[contribution statement](AI-ASSISTANCE.md#five-letters-and-shared-projections)
+[contribution statement](AI-ASSISTANCE.md#reversing-pairs-and-counting-answers)
 explains the extent of AI use and the limits of the checks.
 
-Version 5.0 strengthens Theorem 6. [Version 4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf)
-remains available. Appendices M through O give the new proofs. Appendices P
-and Q give two further tests inside the open range.
-Four checks help locate the difficult steps.
+Version 6.0 strengthens Theorem 6. The [previous version](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/one-bit.pdf)
+left six lengths open with four answers. See page 21 for the
+result, Appendices R–V for the proofs and [the short verification
+guide](checks/README.md#six-flags-and-the-last-four-answer-cases)
+for a first check. These four tests from the previous version
+still help locate the difficult steps.
 
 1. [Can zeros be left out of a price on a line?](damping/line-simplex.md)
    On an unused word the likelihood can still be positive.
@@ -374,8 +378,8 @@ Four further checks use C++17. Follow the
 [full four-flag sweep](checks/README.md#full-four-flag-sweep)
 and [four-class certificate](checks/README.md#four-class-certificate).
 The replay checks the data and builds the comparison programs
-in temporary directories. Keep the full `checks/shorter/` and
-`checks/line_simplex/` folders. The [short tests](checks/README.md#five-letters-and-shorter-orders)
+in temporary directories. Keep the full `checks/shorter/`,
+`checks/line_simplex/` and `checks/reversals/` folders. The [short tests](checks/README.md#five-letters-and-shorter-orders)
 help isolate a failed step. The four further checks above are
 needed for the other complete results.
 
@@ -396,7 +400,8 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 * At [five flags](damping/line-simplex.md), does one set of
   prices really cover both halves of every cut throughout a
-  simplex of likelihoods? Can the same argument reach six?
+  simplex of likelihoods? Does the [additional loss test](damping/reversals.md#a-letter-that-can-be-lost)
+  spend a different part of the deficit at six?
 * At [21 flags](damping/shared-edges.md), which of the
   [mean constraints](damping/common-means.md) survive when
   a calculation on each edge has to use both of its actual
@@ -406,7 +411,9 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
   adjacent pair? At five, can the [ten middle boxes](damping/flag-counts.md#five-flags)
   evade the two-copy test? At 20 the old [fixed-price obstruction](damping/twenty.md)
   leaves room for the new [opposite orders](damping/opposite-chains.md).
-* Can four answers reach three rails [at 7–12 flags](damping/competing-answers.md#how-to-check-a-length)?
+* At [nine flags](damping/reversals.md#paying-once-for-each-word)
+  how often could the same cut appear in the replies to one answer?
+  Can a fifth answer reach three rails at seven flags or beyond?
   With the input fixed instead, can an unrestricted report improve
   the [color curve](damping/answer-rate.md) beyond the range of
   its six-state certificate?

@@ -572,4 +572,7 @@ For a different use of the same price see the
 [bound with a choice of hashing sender](four-local.md).
 The [limitation from five flags onward](split-limits.md)
 explains why combining all splits in the indicated class
-eventually ceases to settle the ordered question.
+eventually ceases to settle the ordered question. The
+[proofs using loss probabilities and reversals](reversals.md)
+at five through twelve flags use further restrictions from the
+actual answer and reply laws.

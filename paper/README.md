@@ -1,8 +1,8 @@
 # One nonlinear bit versus complete linear reports in entanglement distillation
 
-**Chris Hadad · Preprint 5.0 · 18 December 2026 · Unsubmitted · Internal verification only**
+**Chris Hadad · Preprint 6.0 · 19 December 2026 · Unsubmitted · Internal verification only**
 
-[Read the 136-page paper](one-bit.pdf) · [Editable Typst source and bibliography](one-bit.typ) · [Repository overview](../README.md)
+[Read the 182-page paper](one-bit.pdf) · [Editable Typst source and bibliography](one-bit.typ) · [Repository overview](../README.md)
 
 Which information should the receiver actually measure? Keep
 five-site blocks in which one of two excitations survives
@@ -12,42 +12,42 @@ occupied sites at every position.
 
 One nonlinear bit can beat the best early choice of cuts.
 Announcing a complete linear syndrome of positive rank always
-loses against that benchmark. A third answer can outperform
-every bit on a fixed input. **Even three answers fall strictly
-short of the triple-rail coefficient at every length** in the
-two high-loss conversions. The preparation and both stochastic
-rules can be redesigned. Ordinary two-way capacity remains open.
+loses against that benchmark. On a fixed input a third answer
+can beat every bit and a fourth can beat every report with
+three answers. **Even four possible answers
+fall short of the leading three-rail coefficient at every length.**
+The comparison allows arbitrary joint preparation and both
+stochastic rules. Through six saved blocks any finite first
+alphabet falls short.
 
-A fourth answer can also help on a fixed input. Yet
-[through five saved blocks](../damping/line-simplex.md) **any finite number
-of answers falls short**, and with four answers only lengths
-**7–12** remain open. Use the clickable reading guide on page 3.
-The proofs concern the stated measurement order.
+The statements concern the specified order of measurements.
+Ordinary two-way capacity remains open. See page 3 for a
+clickable reading guide or go to page 21 for Theorem 6.
 
 ## What changed
 
-Version 5.0 expands Theorem 6. The proof of Theorem 5 and the
-earlier four-answer arguments remain in place. The revision puts four new
-restrictions on a possible high-loss improvement.
+Version 6.0 completes the four-answer proof in Theorem 6 and adds
+the finite-alphabet result at six. Theorems 1–5 and Proposition 3
+stand. A leading tie would now need at least seven saved blocks
+and at least five first answers. Neither condition is known to
+suffice. [Read the argument by length](../damping/reversals.md).
 
-* With [five saved flags](../damping/line-simplex.md) the leading
-  comparison is strict for every finite first alphabet. Appendix M
-  retains zeros, unequal likelihoods and the cost of missing a name.
-* With [four answers](../damping/shared-edges.md) the proof now
-  covers lengths 13 through 21 as well. Appendix N combines orders
-  on one field of projections. Appendix O keeps two answers
-  together at thirteen. Try the [two-order example](../damping/common-means.md)
-  to see why keeping all the means would still be insufficient.
-* Inside 7–12, the [prediction test](../damping/partial-words.md)
-  of Appendix P rules out a leading tie when two letters
-  predict the answer on four specified pairs of values with
-  mean error at most 5.6 percent. Average uniformly over the
-  indicated words, even those the actual input never produces.
-* With four answers a tie at any remaining length needs
-  [large, uneven sets of survivors](../damping/large-boxes.md)
-  on more than **1.5 percent** of the actual outcomes. Appendix Q
-  defines the overlap before the first likelihood and gives
-  larger allowances for some lengths.
+| Page | Appendix | What to test |
+| ---: | --- | --- |
+| 136 | R | [At six](../damping/reversals.md#a-letter-that-can-be-lost), compare a missing letter to the actual loss. At seven, combine four columns and bound the excess over the line budget. |
+| 144 | S | [One law on pairs](../damping/reversals.md#one-law-under-every-reversal) under every reversal. Count the swap signs on two copies of the amplitude. A dominant pattern can spare half the orientations. |
+| 158 | T | At eight, ten and twelve, assign one size to each end of a pair. At twelve use 17.0248 for the total in Table 57. |
+| 166 | U | [Test the uniform product](../damping/reversals.md#a-calculation-that-fails-even-on-a-product) at nine and eleven. Check that adjacent comparisons charge each orientation at most once. |
+| 177 | V | [Use the initial preparation](../damping/reversals.md#paying-once-for-each-word) to limit repeated cuts. Check how often the same word could pay a large charge. |
+
+[Version 5.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/one-bit.pdf)
+added the [full five-letter simplex](../damping/line-simplex.md)
+in Appendix M and the [shared projections](../damping/shared-edges.md)
+at 13–21 flags in N and O. [Matching every mean](../damping/common-means.md)
+can still miss a restriction. [The prediction test](../damping/partial-words.md)
+in P also works with larger first alphabets at 7–12. [The mass estimate](../damping/large-boxes.md)
+in Q bounds the deficit for four answers in terms of the actual
+probability of exceptional survivor sets.
 
 [Version 4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf) excluded four answers
 at **22 through 32 flags**, for every joint preparation in the
@@ -106,8 +106,8 @@ verification software and drafted the manuscript.
 The first-page disclosure and the contribution statement
 after Section 7 describe the extensive AI use and the
 limits of the internal checks. We make no claim of independent
-human verification. See the [AI use record](../AI-ASSISTANCE.md#five-letters-and-shared-projections)
-and the [revision history](../PROVENANCE.md#arbitrary-reports-and-shared-projections).
+human verification. See the [AI use record](../AI-ASSISTANCE.md#reversing-pairs-and-counting-answers)
+and the [revision history](../PROVENANCE.md#four-answers-at-every-length).
 
 ## Reproduce the paper
 
@@ -117,19 +117,19 @@ enabled. Have `clang++` with C++17 and signed 128-bit integers
 on the path. The check builds temporary programs and unpacks
 the pinned numerical files in a fresh directory. Allow several
 hours, two GiB of working memory and a GiB of free space. The
-[program guide](../checks/README.md#five-letters-and-shorter-orders)
+[program guide](../checks/README.md#six-flags-and-the-last-four-answer-cases)
 gives short tests and partial restarts.
 
 ```sh
 python3 -BS checks/replay.py --paper
 ```
 
-The [runner](../checks/replay.py) verifies 437 input digests before
+The [runner](../checks/replay.py) verifies 485 input digests before
 starting the calculations. The paper gives the runner's own
 SHA-256 under “Computational methods and availability.” Require exit
-zero and **All 59 paper and companion checks passed.**
+zero and **All 60 paper and companion checks passed.**
 The [full project checks](../checks/README.md) also need NumPy.
-The [program guide](../checks/README.md#five-letters-and-shorter-orders)
+The [program guide](../checks/README.md#six-flags-and-the-last-four-answer-cases)
 describes the data and checks for the new calculations.
 No scientific check loads the PDF or needs the typesetter.
 
@@ -149,21 +149,35 @@ No scientific check loads the PDF or needs the typesetter.
 | Appendix H | [Five prefixes](../damping/long-flags.md) with [long_flags.py](../checks/long_flags.py). Match Table 20 and the coefficients in Table 21. The driver also runs the [earlier comparison](../damping/three-answers.md) and adverse controls in [three_answers.py](../checks/three_answers.py) and [three_controls.py](../checks/three_controls.py). |
 | Section 6.3 | [Best bit and unrestricted optimum](../damping/biased-cycle.md), [realized ranks and timing](../damping/grid-rows.md) with [cycle_controls.py](../checks/cycle_controls.py) and [cycle_rows.py](../checks/cycle_rows.py). |
 | Theorem 5, Appendix I | [Four splits](../damping/four-axis.md) with [four_axis.py](../checks/four_axis.py) and [four_orbits.py](../checks/four_orbits.py). Compare the six single-split tests and five orbit templates with Tables 23 and 24. |
-| Theorem 6 through six | [table.py](../checks/table.py) checks the earlier [three-flag lemma](../damping/table.md). Appendix E gives a second proof for three answers. Use Theorem 5 at four and [the ordered likelihoods](../damping/line-prices.md) at five and six with [five.py](../checks/five.py), [six_ordered.py](../checks/six_ordered.py) and [line_controls.py](../checks/line_controls.py). See Tables 25 and 26. |
+| Theorem 6 through six, earlier comparisons | [table.py](../checks/table.py) checks the earlier [three-flag lemma](../damping/table.md). Appendix E gives a second proof for three answers. Use Theorem 5 at four and [the earlier four-answer bounds](../damping/line-prices.md) at five and six with [five.py](../checks/five.py), [six_ordered.py](../checks/six_ordered.py) and [line_controls.py](../checks/line_controls.py). See Tables 25 and 26. For any finite alphabet through six use Appendix R and `python3 -IBS checks/reversals.py 6`. |
 | Theorem 6, Appendix K | [One word and four answers](../damping/competing-answers.md). [Joint estimates](../checks/README.md#four-answers-on-one-word) at 22 through 28 and 30, [individual estimates](../checks/projections.py) at 29 and 31 and [from 32 onward](../checks/drift_tail.py), [rate conversion](../checks/projection_rates.py). |
 | Proposition 3, Appendix L | [The ternary code](../damping/error-directions.md), [deletion and timing](../damping/error-controls.md), [tetracode.py](../checks/tetracode.py) and [transcripts.py](../checks/transcripts.py). |
 
-Theorem 6 also uses two new checks. For Appendix M run
+Theorem 6 uses two earlier collections of checks. For Appendix M run
 [real_lines.py](../checks/real_lines.py) with its `line_simplex`
 directory. For Appendices N and O run [four_answers.py](../checks/four_answers.py)
 with `shorter` and the earlier projection modules. Both are included
 in the focused replay. The test in Appendix P uses
 [partial_words.py](../checks/partial_words.py). The one in Appendix Q
-uses [large_boxes.py](../checks/large_boxes.py). Use the [short tests and check list](../checks/README.md#five-letters-and-shorter-orders)
-for data names and output.
+uses [large_boxes.py](../checks/large_boxes.py). See [the earlier
+program guide](../checks/README.md#five-letters-and-shorter-orders)
+for the expected output.
+
+For Appendices R–V use [reversals.py](../checks/reversals.py) with
+the entire `checks/reversals/` directory, [projections.py](../checks/projections.py)
+and the matching [runner](../checks/replay.py). The option `words`
+checks the final sum at nine and eleven, assuming the local prices.
+Run the complete command to check those premises too. Either full
+replay above or in the [program guide](../checks/README.md#six-flags-and-the-last-four-answer-cases)
+includes the comparison.
+
+```sh
+python3 -IBS checks/reversals.py words
+python3 -IBS checks/reversals.py
+```
 
 The earlier three-flag [stochastic experiment](../damping/gain.md)
-in Section 6.1 is separate from the 59 checks. The four
+in Section 6.1 is separate from the 60 checks. The four
 commands below check it, the junction calculation, the six
 score ranges in Table 3 and the wrong-sign control, respectively.
 
@@ -191,7 +205,7 @@ typst.compile(
     root="paper",
     output="rebuilt.pdf",
     ignore_system_fonts=True,
-    timestamp=1797552000,
+    timestamp=1797638400,
 )
 PY
 cmp paper/one-bit.pdf rebuilt.pdf
@@ -212,8 +226,8 @@ already includes all five lists of coefficients used in Appendix H.
 ## Cite a specific version
 
 Chris Hadad, *One nonlinear bit versus complete linear reports
-in entanglement distillation*, preprint, version 5.0,
-18 December 2026. Include the repository and the full Git
+in entanglement distillation*, preprint, version 6.0,
+19 December 2026. Include the repository and the full Git
 revision when referring to a proof or check. The [original
 21-page version](https://github.com/chris-hadad/two-way-quantum-communication/blob/ece89a9e13a7723e894751e055435576eceefa2d/paper/one-bit.pdf) uses different
 section and equation numbers. The [28-page revision
@@ -222,7 +236,8 @@ was the last version before Theorem 4. The [59-page revision 2.0](https://github
 was the last before Theorems 5 and 6. The [95-page revision
 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf) gave the signed proof from 33
 and left lengths 7 through 32 open. The [107-page revision
-4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf) added 22 through 32.
+4.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/b4073adfc236dbccdfdfd86ab8276f2664b20cb1/paper/one-bit.pdf) added 22 through 32. The [136-page revision
+5.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/one-bit.pdf) added 13 through 21.
 
 Report any error with the revision, equation, failing input
 or command. The repository keeps older editions in its history.

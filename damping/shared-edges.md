@@ -22,6 +22,11 @@ This is a statement about a leading coefficient under a
 particular restriction on local operations. It does not
 determine the rate at a fixed survival probability.
 
+This chapter checks the earlier proof for 13 through 21 flags.
+The [reversal and word arguments](reversals.md) handle seven
+through twelve. Together with the [other lengths](four-answers.md#which-lengths-are-covered),
+they give a strict four-answer bound at every length.
+
 ## A calculation that changes its answer
 
 Take 21 flags. Imagine four candidates, one possible reply

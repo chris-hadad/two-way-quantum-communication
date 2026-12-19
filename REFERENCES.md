@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 18 December 2026 UTC.** This is a reading
+**Literature check updated 19 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -8,8 +8,8 @@ we could examine. A search cannot certify priority. We distinguish our
 arguments and software from the ingredients we use. The linked
 papers and their figures are not redistributed.
 
-The [larger first alphabet](damping/line-simplex.md) and
-[shorter four-answer estimates](damping/shared-edges.md)
+The [four-answer proof at every length](damping/reversals.md)
+and [the earlier comparison at five flags](damping/line-simplex.md)
 concern measurements after saving five-site successes.
 The three-rail benchmark and original larger-rail question
 come from [Abdelhadi et al.](https://arxiv.org/abs/2410.22295v2).
@@ -143,6 +143,39 @@ broader separable class admits [a different answer](damping/triple.md).
   [Devetak and Winter's hashing inequality](https://arxiv.org/pdf/quant-ph/0306078#page=7)
   for the achievable rate and the separable comparison for
   the converse. The row states are maximally correlated.
+
+## Signed swaps and an approximate product
+
+The comparison under [reversals](damping/reversals.md#same-names-different-losses)
+uses two mathematical copies of a vector on the ends of the
+occupied pairs. The underlying product test and the bound on
+product overlap are established tools.
+
+* [Foulds, Kendon and Spiller, v3](https://arxiv.org/abs/2009.07613v3)
+  use controlled swaps to detect entanglement. For the joint
+  law of the local signs and the vanishing probability of odd
+  Hamming weight on a pure input, see [Beckey, Gigena, Coles
+  and Cerezo, Propositions 2 and 3](https://arxiv.org/pdf/2104.06923v3#page=3)
+  in the qubit setting. Appendix S uses the commuting swaps on
+  endpoint spaces of different dimensions. Orthogonality and
+  the full swap suffice for the parity identity.
+* [Soleimanifar and Wright, Theorem 8 and Section 2.2](https://arxiv.org/pdf/2201.01824v1#page=6)
+  give the sharp upper branch of product-test acceptance as
+  a function of squared product overlap. [Beckey, Granha Jeronimo
+  and Wu, Theorem 1.1](https://arxiv.org/pdf/2607.21477v1#page=4)
+  give the exact curve for all overlaps. We need the branch
+  above one half. At a product-test failure probability below
+  one quarter, the squared product overlap is at least the
+  larger root of the equation equating failure to the product
+  of the root and its complement. Appendix S includes a short
+  Schmidt-decomposition argument for this implication.
+
+In the five-site problem each orientation selects exactly one
+end at every position. We use the signs on these particular
+subsets, including the case of a dominant parity and the cost
+on its two halves. The comparison then has to work at the loss
+distribution after the report. The product-test bound alone
+does not settle the entropy question.
 
 ## The first message on many triples
 
@@ -766,7 +799,8 @@ conditional entropy bounds, interaction, local order tests,
 first measurements, coherent groupings, crossing partitions,
 post-measurement information, adaptive collective distillation,
 overlapping weak measurements, secure source coding, common
-information, coding with side information and joint decision rules.
+information, coding with side information, joint decision rules,
+parallel swap outcomes and the product-test acceptance curve.
 Indexes, especially
 for new work, need not be complete. Public code searches were noisy.
 Private work, inaccessible versions and developments after this

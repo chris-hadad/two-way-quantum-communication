@@ -316,12 +316,13 @@ concerns this even part and charging an absolute sum four times.
 The [shortened comparison](signed-tail.md#shortening-without-adding-flags)
 still works for $`J\le3.889`$ at 32. The [shared orientation comparison](competing-answers.md) covers
 four answers from 22. The [shorter proof](shared-edges.md)
-extends that range down to 13, leaving 7–12 open.
+extends that range down to 13. The [proofs at seven through
+twelve](reversals.md) complete the four-answer comparison.
 
 Run from the repository root with assertions enabled. Keep
 `adaptive33.json` beside the [proof program](../checks/adaptive33.py).
 The [last check](../checks/answer_lengths.py) uses the proved
-constants for the comparisons across lengths.
+constants for the earlier comparisons across lengths.
 
 ```sh
 python3 -BS checks/adaptive33.py

@@ -29,6 +29,12 @@ all relative likelihoods and arbitrary zeros. It concerns the
 for this measurement order. It does not settle a different
 receiver measurement, a different order or ordinary capacity.
 
+The [missing-letter proof](reversals.md#a-letter-that-can-be-lost)
+gives a stronger deficit at five flags, above .00515 nats, and
+extends the unrestricted finite-alphabet exclusion to six flags,
+with a deficit above .005302707 nats. The calculation below
+checks the earlier five-flag bound.
+
 ## Why a line matters
 
 Fix one answer and four survivor letters. The fifth letter

@@ -14,10 +14,11 @@ the same cube for all four.
 
 Here is how to use this observation in the
 [five-site experiment](counted.md). The [general four-answer
-bound](four-answers.md) rules out a leading tie through six flags
-and [from 13 onward](competing-answers.md). This leaves **7–12 flags** open.
+bound](four-answers.md) rules out a leading tie at every length.
+The [proofs at seven through twelve](reversals.md) use further
+constraints on the same input law.
 
-The following test works at 7–34 flags. It rules out a leading
+The following earlier test works at 7–34 flags. It rules out a leading
 tie for every sharp partition into four rectangles and for many
 stochastic reports. A second use of the count handles
 [arbitrarily biased endpoint probabilities](rounded-masks.md).

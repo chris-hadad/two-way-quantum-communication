@@ -94,7 +94,8 @@ python3 -BS checks/partial_words.py
 ```
 
 It checks the table with both shapes of cut and counts the
-500 changed words. The [remaining interval](competing-answers.md)
-concerns the best joint preparation and first report. The
-test here only applies if the specified local prediction is
-accurate enough.
+500 changed words. The [general four-answer proof](reversals.md)
+excludes a tie at seven through twelve for all joint preparations
+and first reports with at most four answers. The separate test
+here applies to every finite alphabet when the specified local
+prediction is accurate enough.

@@ -91,8 +91,11 @@ All 6,250,000 input pairs enter completeness, even incompatible
 ones. The list alone supplies no local implementation. At five or
 more flags even a whole family of [comparisons on every split](split-limits.md)
 admits such winning lists. A successful extension must use additional
-structure. At five and six the extra information is the ordering of
-the five likelihoods on each line of words.
+structure. The earlier line prices at five and six use the ordering
+of the five likelihoods on each line of words. The
+[proofs using loss probabilities and reversals](reversals.md)
+give a strict bound through six flags for any finite alphabet and
+complete the four-answer result at seven through twelve.
 
 ## Which lengths are covered?
 
@@ -113,9 +116,11 @@ excludes even a leading tie on every preparation.
 | 1–2 | Any finite | Any | [Integer support sizes](one-bit.md#lengths-1-and-2-and-a-support-budget-at-all-lengths) |
 | 3 | Any finite | Any | [Read out the opposite endpoints](three-reports.md#why-three-flags-were-already-covered) |
 | 4 | Any finite | Any | [All four axes](four-axis.md) |
-| 5 | Any finite | Any | [All likelihoods on a line](line-simplex.md) |
-| 6 | 4 | 3.053 | [Share a cost between directions](line-prices.md) |
-| 7–12 | 3 | 3.023 | [Opposite orders](opposite-chains.md) |
+| 5 | Any finite | Any | [All likelihoods on a line](line-simplex.md) and [the missing letter at the loss](reversals.md) |
+| 6 | Any finite | Any | [The missing letter across directions](reversals.md) |
+| 7 | 4 | 3.023 | [Four likelihood columns and clipped boxes](reversals.md) and [earlier comparisons](opposite-chains.md) |
+| 8, 10, 12 | 4 | 4 | [Reversals and common integer sizes](reversals.md) |
+| 9, 11 | 4 | 3.023 | [Word prices and shared cuts](reversals.md) and [earlier comparisons](opposite-chains.md) |
 | 13–21 | 4 | 3.023 | [Shared projections](shared-edges.md) and [earlier comparisons](opposite-chains.md) |
 | 22–25 | 4 | 3.023 | [Fixed and moving orientations](competing-answers.md) and [earlier comparisons](long-flags.md) |
 | 26 | 4 | 3.138 | [Four centers](competing-answers.md) and [shortening](signed-tail.md) |
@@ -131,12 +136,21 @@ also identifies the separate test using just J. The earlier
 [signed estimates](signed-tail.md) and [comparison at 33](suffix-prices.md)
 remain available.
 
-The [unrestricted finite-alphabet result at five](line-simplex.md)
-uses both sides of each cut. There is a stronger bound on
-[nearly constant positive likelihoods](five-letter.md).
-At six, [every deterministic report](dominant.md) falls short,
-no matter how many labels it uses. A tie there would require
-at least 91 words whose most likely answer has probability below .95.
+At seven, nine and eleven the four-answer proofs count actual
+labels. The earlier comparison for $`J\le3.023`$ throughout
+7–12 remains valid. At six the earlier [line prices for four
+answers](line-prices.md) and [individual refund bound for J at
+most 3.053](flag-counts.md) remain available.
+
+The [first unrestricted finite-alphabet result at five](line-simplex.md)
+uses both sides of each cut. The earlier test of
+[nearly constant positive likelihoods](five-letter.md) improved
+that bound. The [missing-letter proof](reversals.md) gives a
+deficit above .00515 nats at five and .005302707 at six for
+every finite alphabet. The [separate test on dominant answers](dominant.md)
+already excluded deterministic reports at either length and also
+excluded reports at six with fewer than 91 words whose most likely
+answer has probability below .95.
 The separate tests allowing exceptional words can give a
 smaller gap than the table.
 
@@ -146,10 +160,9 @@ also work for J at most five from 89, six from 128 and seven from
 
 ## A challenge at 32 flags
 
-With four answers the remaining interval is **7–12**. At 32
-the [projection calculation](competing-answers.md) closes the
-question. A [noisy measurement](hidden-shift.md) illustrates why
-a test using only the rank can mislead. The following three
+At 32 the [projection calculation](competing-answers.md)
+rules out a four-answer tie. A [noisy measurement](hidden-shift.md)
+illustrates why a test using only the rank can mislead. The following three
 earlier necessary conditions are still useful for comparison.
 
 * The four maxima must sum to more than 3.889. Each answer must
@@ -173,7 +186,9 @@ sites](dependent-block.md). A protocol still needs to realize all
 its replies from one common preparation. A single favorable
 orientation says little about the mean.
 
-With more than four answers there are open cases starting at six
-flags. Coherent changes of basis, other orders of measurement,
+With an arbitrary finite first alphabet, the first length still
+open in this order is seven. A leading tie requires **at least five
+actual first answers and at least seven flags**. Neither number is
+known to suffice. Coherent changes of basis, other orders of measurement,
 nonseparating replies and the ordinary two-way capacity of the
 amplitude-damping channel remain separate questions.

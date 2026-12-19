@@ -19,8 +19,11 @@ between the pairs and either size of cut, we obtain
 This is **less than 1.32077394 ebits per flag**. A tie at first
 order needs at least $`5\log_2(3)/6=1.32080208\ldots`$ in these units.
 Sending a noisy bit or increasing the length of the bank
-cannot close the gap. The [three-answer proof](three-reports.md)
-now shows that Bob would need at least four possible answers.
+cannot close the gap. The [four-answer proof](four-answers.md)
+shows that a leading tie would require at least five possible first
+answers. By the [unrestricted finite-alphabet result through
+six](reversals.md), a tie would also require at least seven flags.
+Neither number is known to suffice.
 
 [The finite comparisons](mask-prices.md) · [Exact checker](../checks/one_bit.py)
 
@@ -206,8 +209,8 @@ bounds using a maximum over all survivor words. It prices
 three answers from 21 flags, four from 42 and five from 89.
 The [geometric argument](three-reports.md) closes the shorter
 lengths for three answers. The [four-answer proof](four-answers.md)
-also covers four [from 13 onward](competing-answers.md) and through six. The two-answer
-statement here gives a larger uniform gap.
+covers every length, including [seven through twelve](reversals.md).
+The two-answer statement here gives a larger uniform gap.
 
 For lengths 3 through 25 take any two answer labels and put
 $`\epsilon=5^{-n}\sum_w\sum_{s\ \mathrm{outside\ the\ two}} b_s(w)`$.

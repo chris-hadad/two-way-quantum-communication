@@ -12,9 +12,12 @@ For **7–34 flags and at most four actual first answers** this
 gives a necessary feature of any protocol that ties three rails.
 Under at least one possible reply, selecting one endpoint of
 each pair by its cut side must give **dependent names** for
-some choice of sides. This test covers 7–32, including the [remaining interval 7–12](competing-answers.md). There is a
-[stronger result at twenty lengths](dependent-block.md) allowing
-a whole block of names to be dependent.
+some choice of sides. The [general proof at seven through
+twelve flags](reversals.md) covers arbitrarily dependent names
+under the same order of measurements with four answers.
+The rounding test here gives a separate bound under the independence
+condition. There is a [stronger result at twenty lengths](dependent-block.md)
+allowing a whole block of names to be dependent.
 
 ## Which distribution to test
 

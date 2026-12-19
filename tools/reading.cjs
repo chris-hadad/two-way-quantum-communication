@@ -19,6 +19,7 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['reversals', 'damping/reversals.md', 'Four answers at every length'],
   ['line-simplex', 'damping/line-simplex.md', 'Five blocks and any finite report'],
   ['shared-edges', 'damping/shared-edges.md', 'Different orders on the same state'],
   ['partial-words', 'damping/partial-words.md', 'Predicting an answer on some words'],
@@ -328,7 +329,7 @@ md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
     } else {
       // Keep the reading copy self-contained. The compressed cut data and
       // optional build inputs are listed separately from the program text.
-      const listed = file.endsWith('.py') || file.endsWith('.cpp') || file.endsWith('.hpp');
+      const listed = file.endsWith('.py') || file.endsWith('.cpp') || file.endsWith('.hpp') || file.endsWith('.h');
       const location = file.startsWith('paper/') ? 'paper-files' : 'assets';
       const id = listed ? 'listing-' + slug(file.slice('checks/'.length).replaceAll('/', '-')) : location;
       if (listed) programs.set(file, id);
@@ -360,10 +361,10 @@ function render(mj) {
   }).join('\n');
   // The shorter proofs import several additional routines, including
   // arithmetic modules that have no separate chapter link.
-  for (const group of ['shorter', 'line_simplex']) {
+  for (const group of ['shorter', 'line_simplex', 'reversals']) {
     const base = path.join(root, 'checks', group);
     for (const file of fs.readdirSync(base, {recursive:true})) {
-      if (!/\.(py|cpp|hpp)$/.test(file)) continue;
+      if (!/\.(py|cpp|hpp|h)$/.test(file)) continue;
       const rel = group + '/' + file.split(path.sep).join('/');
       programs.set('checks/' + rel, 'listing-' + slug(rel.replaceAll('/', '-')));
     }
@@ -382,7 +383,7 @@ function render(mj) {
     '<code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. ' +
     'Use the revision that supplied this file. See the <a href="#preprint">build and reproduction guide</a>.</p><p>' +
     'This offline reader includes the supporting proofs and program listings. ' +
-    'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code> and ' +
+    'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
     'The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. ' +
     'The compressed policy ' +

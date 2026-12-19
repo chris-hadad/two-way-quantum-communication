@@ -1,12 +1,14 @@
 # When the surviving names are almost uniform
 
 **A four-answer protocol that reaches the leading three-rail
-target must sometimes leave a large, uneven box of possibilities.**
-This is a necessary condition in the [ordered five-site
+target would have to leave a large, uneven box of possibilities.**
+This earlier necessary condition holds in the [ordered five-site
 experiment](counted.md), with any joint law on the occupied
 pairs. It holds for noisy answers, joint replies and either
-shape of separating cut. The [length theorem](competing-answers.md)
-already confines a possible tie or gain to 7–12 saved flags.
+shape of separating cut. The [general length
+theorem](reversals.md) now excludes a four-answer tie at all six
+lengths from seven through twelve. The estimate here separately
+quantifies the role of uneven survivor probabilities.
 
 ## A test on the actual outcomes
 
@@ -109,7 +111,7 @@ reply that leaves no weight on some survivor words, or one
 where the posterior on every occupied word looks uniform
 only after Bob's measurement.
 
-A protocol outside these conditions still needs an actual
-entropy evaluation. The test gives no gain, and it imposes
-no restriction on the optimum with an arbitrary sequence
-of local operations and classical messages.
+For larger exceptional probabilities these particular estimates
+may be too weak to decide the leading comparison. The exact yield
+still requires an entropy evaluation. The optimum with an arbitrary
+sequence of local operations and classical messages remains open.

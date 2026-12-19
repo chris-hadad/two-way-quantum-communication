@@ -85,15 +85,61 @@ calculations, run
 python3 -BS checks/replay.py --paper
 ```
 
-Look for **All 59 paper and companion checks passed.**
-Keep the [runner](replay.py) with all 437 inputs listed in its PAPER
-tuple, including the two complete subdirectories. The driver checks
+Look for **All 60 paper and companion checks passed.**
+Keep the [runner](replay.py) with all 485 inputs listed in its PAPER
+tuple, including the three complete subdirectories. The driver checks
 the SHA-256 of every selected input before starting any calculation.
-The general run checks 668 inputs and launches 268 top-level
-checks, including the two new theorem checks, the prediction test and the
+The general run checks 716 inputs and launches 269 top-level
+checks, including the reversal calculations, the prediction test and the
 large-box test. The separate balanced-design command below uses
 its own additional inputs. The earlier [triple bound](../damping/three-reports.md#why-three-flags-were-already-covered)
 is included along with the separate argument in Appendix E.
+
+## Six flags and the last four-answer cases
+
+[The argument by length](../damping/reversals.md) and Appendices R
+through V of the [preprint](../paper/one-bit.pdf) use these checks.
+From the repository root, Python with LZMA and clang++ suffice.
+No numerical Python packages or presaved executables are required.
+
+~~~sh
+python3 -IBS checks/reversals.py
+~~~
+
+The run checks 48 new files including its own driver, as well as
+the earlier [projection coefficients](projections.py). It builds
+13 programs in a temporary directory. The two complete runs at
+the top of this page already include it. Look for
+**All reversal checks passed at six through twelve flags.**
+At six the first alphabet may be any finite size. The four-answer
+conclusion at all lengths needs the earlier results as well.
+
+For a partial replay append one or more distinct group names to
+the command. Every numbered group includes its prerequisites.
+When the resulting list omits a group, the final line identifies it as partial. To use local
+programs you built and verified from this revision, the optional
+argument `--compiled DIRECTORY` goes last. It expects the names in
+[the build list](reversals.py). The complete build recipe is below.
+
+| Group | Evidence to compare |
+| --- | --- |
+| `6` | [The six-position calculation](reversals/short/revsix.cpp) checks 13,502 terminal simplices, every five-letter cut and both incidence endpoints. The exposure of a missing name is measured against the pre-report probability in the entire orientation. |
+| `7` | [The clipped comparison](reversals/short/verify.py) checks 148,454 terminal simplices, with one shared tree for rows 1 and 2. [The columns](reversals/short/revcolumns.cpp) and [the earlier fee](reversals/short/refund.py) are required. A one-node budget must stop with status 3. |
+| `signs` | [The signed comparison](reversals/signs/verify.py) includes the dispersed and merged branches and the ordinary change of scale. At nine a large signed mass can leave a positive refund. Keep that part of the charge. |
+| `8`, `10`, `12` | Reproduce respectively [24,310](reversals/eight/verify.py), [92,378](reversals/ten/verify.py) and [293,930](reversals/twelve/verify.py) layouts. Compare 46, 113 and 561 second-stage cases. At twelve 17.020 applies in the small-swap calculation. Use 17.0248 for the entire proof. |
+| `scales` | [One integer for two bounds](reversals/scales/check.py) with 4,989 tabulated probability boxes, plus regular regions. Check 190 exceptional ternary boxes, groups of up to four factors, and [the nine-position edge](reversals/scales/edge.py). |
+| `words` | [The same preparation at every answer](reversals/words/verify.py). The totals over 3,060 and 123,410 lists round up to 14.319740194675 and 56.128129974835. The corresponding budgets are 14.321152 and 56.133632. Raising the ordinary allowances to 3.270 and 13.410 fails this test. |
+| `9`, `11` | [The two complete counts](reversals/odd/verify.py) check 48,620 and 167,960 layouts. Check all 669 and 70 finer cases including 218 pieces at nine that share a cost between neighbors. The [price calculation](reversals/odd/prices.py) includes both ends of every error range. A zero slack on a fully charged class A case is allowed. |
+| `controls` | [Damaged inputs](reversals/odd/controls.py), including a missing range, a false slope and an edge with its gain charged at only one end. This short check runs without a compiler. |
+
+The numerical tables are upper bounds used in a proof. They do
+not describe measurements the parties can perform. In particular
+the two-copy comparisons use the pre-report amplitude. The edge
+weights can cover a vertex only once in total. The conversion
+to channel use counts and the joint law in the [ordered
+model](../paper/one-bit.typ) also require mathematical arguments.
+After any failed build, incomplete check or interruption, use
+the original files and repeat the affected group from the start.
 
 ## Five letters and shorter orders
 
@@ -153,7 +199,7 @@ python3 -BS checks/large_boxes.py
   The prices couple candidates on the same orientation.
   [The example](../damping/shared-edges.md#at-thirteen-keep-the-two-refunds-together)
   gives an exact fraction for a case that needed a finer grid.
-* In the remaining range [predicting on four partial words](../damping/partial-words.md)
+* At 7–12, [predicting on four partial words](../damping/partial-words.md)
   gives a short sufficient condition. [The full enumeration](partial_words.py)
   checks all six lengths and the example with holes.
 * [A limitation on using means](../damping/common-means.md).
@@ -211,7 +257,7 @@ the upward-direction failure before inferring any physical gain.
 ### Reusing compiled programs
 
 The usual command builds each program when needed. To reuse
-a local build of the 17 numerical programs, run this entire
+a local build of the 30 numerical programs, run this entire
 block in a shell at the repository root. Enable assertions.
 The input hashes cover the sources. Use only trusted local
 executables built from this revision. The last command also
@@ -228,6 +274,7 @@ for source in checks/shorter/axes.cpp checks/shorter/*/*.cpp; do
     name=$(basename "$source" .cpp)
     clang++ -std=c++17 -O3 -Wall -Wextra -Werror "$source" -o "$work/$name"
 done
+python3 -IBS checks/reversals.py --build "$work"
 python3 -BS checks/replay.py --paper --compiled "$work"
 ```
 
@@ -248,7 +295,7 @@ python3 -BS checks/replay.py --paper --compiled "$work"
 
 The following additional checks run in the general Python replay.
 Some apply to larger alphabets. Others test a proposed strategy in the
-[remaining interval](../damping/four-answers.md#a-challenge-at-32-flags).
+[earlier challenge at 32 flags](../damping/four-answers.md#a-challenge-at-32-flags).
 
 | Program or data | What it tests |
 | --- | --- |
@@ -288,7 +335,7 @@ For the six score ranges in Table 3 of the paper use the
 181-bin calculation checks the sign independently of that
 rounded display. The [paper guide](../paper/README.md#rebuild-the-pdf)
 also gives the separate typesetting command. The general
-repository replay includes all 59 paper checks.
+repository replay includes all 60 paper checks.
 Appendix A details the group calculation. Appendices B and C
 give the short-length enumeration and all the integer tables
 used by [one_bit.py](one_bit.py). For the earlier three-flag

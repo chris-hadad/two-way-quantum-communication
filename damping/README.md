@@ -52,13 +52,12 @@ on one joint input. For disjoint queries on proper subsets, he
 needs twelve. The [controls](error-controls.md) include a single
 deletion from a row of 40 alternatives.
 
-On **arbitrary joint inputs** in this measurement order,
-[three answers fall short of the three-rail slope at every length](three-reports.md).
-[Four answers](competing-answers.md) fall short through six flags and
-[from 13 onward](shared-edges.md), leaving **7–12**. The [four-flag bound](four-axis.md)
-and the [new five-flag result](line-simplex.md) hold for
-every finite first alphabet. The
-[earlier frequency argument](three-answers.md) also excludes five
+For **arbitrary joint inputs** in this measurement order,
+[at most four possible answers fall short at every length](reversals.md).
+Through six saved flags **any finite report** falls short.
+Start with [one missing letter](reversals.md#a-letter-that-can-be-lost)
+or see how a [uniform input defeats a simple bound](reversals.md#a-calculation-that-fails-even-on-a-product).
+The [earlier frequency argument](three-answers.md) also excludes five
 answers from 89 flags, six from 128 and seven from 165. Both cut
 sizes and stochastic first and second choices are included.
 
@@ -70,8 +69,8 @@ A [concrete measurement](hidden-shift.md) at 32 flags has enough
 rank on average and still falls far short. Try the
 [21-flag test](common-means.md) to see why the correlations
 between orders matter. The earlier [nearly constant positive
-likelihoods](five-letter.md) give a sharper bound under their
-additional hypothesis.
+likelihoods](five-letter.md) give a separate proof on a narrower
+domain at five flags.
 
 ## Two different targets for the receiver
 
@@ -88,9 +87,10 @@ destroy the entanglement that a big side would have saved.
 | How can a product list win on four blocks when Bob and Alice cannot? | [The four splits together](four-axis.md) test how local outcomes refine previous outcomes. See [the wider terminal bound](four-local.md) and [a hidden transcript](four-columns.md). |
 | Which argument rules out four answers at five and six flags? | [Price five likelihoods in order](line-prices.md). A family of comparisons using [every split](split-limits.md) fails at both lengths. |
 | Could a deterministic first report win with more labels at five or six? | [No](dominant.md). The argument also works for some noisy reports. |
-| Can noise throughout a first report help at five? | Even [an arbitrary stochastic report](line-simplex.md) on the whole word falls short. |
+| Can noise throughout a first report help at five or six? | [All finite first reports](reversals.md#a-letter-that-can-be-lost) fall short, even with arbitrary noise. See also [the first proof at five](line-simplex.md). |
+| What rules out four answers on 7–12 blocks? | [Compare the same endpoints across reversals](reversals.md). At nine and eleven the largest charges have to be assigned to actual words. |
 | Inside 7–12 can a local rule cover some words? | [Predicting an answer from two letters](partial-words.md) on just four ordered pairs can force a strict loss. |
-| How uneven must the survivor probabilities be? | With four answers a [large, uneven box](large-boxes.md) is necessary on more than 1.5 percent of the actual outcomes at 7–12. |
+| What if the survivor distribution is nearly uniform on its support? | [The earlier mass test](large-boxes.md) gives a quantitative bound at 7–12 even before comparing reversals. |
 | What gives a converse from 13 through 21? | [Price changes at adjacent orientations](shared-edges.md) before adding the four contributions. |
 | Why did an earlier infinite-range estimate start at 33? | [Prices chosen after six pairs](suffix-prices.md) cover 33. A [common scale and signed harmonics](signed-tail.md) cover 34 and beyond. |
 | What do the earlier necessary tests tell us at 32? | [Informative answers](first-information.md) and [dependent endpoints](rounded-masks.md). At 27 even [a dependent block of 15](dependent-block.md) can be insufficient. |

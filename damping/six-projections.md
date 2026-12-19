@@ -255,7 +255,9 @@ tuples contribute at least zero at these parameters. A leading
 tie therefore needs qualifying tuples to have probability
 **below .389** under every coupling of the replies at each
 pair word, averaged over pair words and preparations.
-This leaves the general seven-flag comparison open.
+This is a test on particular tuples. The [seven-flag proof](reversals.md)
+establishes the general four-answer exclusion in the same
+measurement order.
 
 Run `python3 -BS checks/six_projections.py` with assertions
 enabled. The rational checks include every orientation and

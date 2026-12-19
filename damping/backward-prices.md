@@ -12,7 +12,9 @@ guarantees a payment **above** the target for the same centers.
 
 The low prices come from a relaxation. The examples violate a
 necessary condition on physical states. They give no protocol
-for improving the channel rate.
+for improving the channel rate. The [proofs at seven through
+twelve](reversals.md) use further restrictions from the actual
+pair laws.
 
 ## The deficit to be proved
 

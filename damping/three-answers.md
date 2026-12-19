@@ -47,11 +47,16 @@ flags [integer interpolation](one-bit.md#lengths-1-and-2-and-a-support-budget-at
 works for any finite alphabet. The earlier version of this page
 missed the [ordered bound at three](three-reports.md#why-three-flags-were-already-covered),
 also valid for any finite alphabet. Thus $`J\le3.0007`$ rules
-out a tie at every length. The [four-answer proof](four-answers.md#which-lengths-are-covered)
-raises this sufficient bound on J to $`3.0017`$ at all lengths,
-with stronger bounds at most lengths. With four answers the
-remaining lengths are [7 through 12](competing-answers.md).
-None of these thresholds is claimed sharp. Different measurement
+out a tie at every length. The earlier comparisons gave the
+sufficient bound $`J\le3.0017`$ at all lengths. The [current
+alphabet and J table](four-answers.md#which-lengths-are-covered)
+gives larger thresholds. The [new short-length
+proofs](reversals.md) complete the four-answer result at every
+length and exclude a leading tie for any finite alphabet
+through six flags.
+A leading tie now requires at least five actual first answers
+and at least seven flags. Neither number is known to suffice.
+None of the thresholds on J is claimed sharp. Different measurement
 orders and the ordinary two-way capacity require separate arguments.
 
 ## Predicting on the actual loss row

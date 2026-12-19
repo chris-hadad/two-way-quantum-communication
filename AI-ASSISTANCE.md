@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 18 December 2026 UTC.** Chris Hadad directs this
+**Updated 19 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -700,7 +700,7 @@ on the physical high-loss question, independent verification
 and revision of the unsubmitted paper as the findings warranted.
 OpenAI Codex using GPT-6.3 Astra developed the new proofs,
 searched for prices and counterexamples, wrote the programs
-and prepared [version 5.0](paper/README.md) with its supporting
+and prepared [version 5.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/README.md) with its supporting
 articles. The leading claims concern the specified order of
 measurements, with joint preparations and stochastic reports.
 
@@ -726,7 +726,7 @@ measurements, with joint preparations and stochastic reports.
   independently. At 13 the reconstructions checked different lists
   of intermediate placements, sharing the proposed price tables.
   Each remaining case needed a separate calculation.
-* For [the six remaining lengths](damping/large-boxes.md)
+* For [the six lengths then remaining](damping/large-boxes.md)
   a second internal effort reconstructed the physical
   comparison before receiving suggested prices. It proposed
   a shift between two terms in the box estimate. The
@@ -739,6 +739,45 @@ measurements, with joint preparations and stochastic reports.
   share errors. The checks do not constitute outside peer review,
   independent human verification, a laboratory demonstration or a
   proof checked by a formal proof assistant.
+
+## Reversing pairs and counting answers
+
+**19 December 2026 UTC.** Chris Hadad directed the continuing
+search for the leading amplitude-damping rate, with checks on
+the physical experiments, prior work and proofs. OpenAI Codex
+using GPT-6.3 Astra developed the arguments, made and tested
+the numerical certificates, and wrote the new sections of the
+[preprint](paper/README.md) and [supplement](damping/reversals.md).
+GPT-6.2 Sol assisted with checking the coverage of verification
+commands and reconciling older guides with the new claims.
+
+* The first investigations made separate predictions from the
+  physical question. The later work used earlier results on
+  lines, projections, swaps and word counts. The [source guide](REFERENCES.md#signed-swaps-and-an-approximate-product)
+  identifies the product-test results used in the proof.
+* For six and seven saved blocks the checks included a second
+  derivation of the cost of testing a loss, constructions from
+  actual occupied pairs, and independent arithmetic with the
+  proposed prices. A different ordering of artificial replies
+  at different orientations need not give a valid instrument.
+* For eight, ten and twelve, separate investigators checked
+  continuous bounds and finite assignments from common proposed
+  data. They used different interval enclosures and enumerations.
+  The check at twelve included both cut shapes, changes in the
+  number of supported names and overlapping pairs of marked ends.
+* At nine and eleven, separate calculations tested the deduction
+  from the common input, the signed sums on the word alphabet,
+  the use of neighboring orientations and the bound for every
+  reply. Some investigators started with the state before
+  receiving proof strategies. Others knew the proposed inequalities,
+  constants or subdivisions. Separate checks of a given table
+  can still share the same incorrect hypothesis.
+* Additional internal AI readings examined the scientific
+  arguments, the manuscript and the verification code. The
+  [revision record](PROVENANCE.md#four-answers-at-every-length)
+  gives examples of issues found and corrected in preparation.
+  This work has no independent human validation, formal
+  verification, external review or laboratory demonstration.
 
 ## What changed under scrutiny
 

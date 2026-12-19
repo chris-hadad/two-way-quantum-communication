@@ -70,9 +70,12 @@ deficit in nats.
 | 21 | 7 | 33 | 2 |
 | 22 | 4 | 34 | 12 |
 
-The [general four-answer question](four-answers.md) is open at
-[7–12 flags](competing-answers.md). The table gives sufficient conditions. It also checks
-the two longer lengths by this method. A [leading tie](counted.md#two-normalizations)
+The [general four-answer theorem](four-answers.md) holds at
+every length. The [short-length proofs](reversals.md) allow arbitrary
+joint preparations and replies with four labels. The table here gives
+a separate conditional deficit above .000782 nats per flag and allows
+any finite alphabet with J at most four. It also checks the two longer
+lengths by this method. A [leading tie](counted.md#two-normalizations)
 would require less than .000781 deficit per flag.
 
 ## One rank for any finite probability vector

@@ -1,8 +1,10 @@
 # When one answer usually wins
 
-For five flags the [unrestricted finite-alphabet comparison](line-simplex.md)
-now covers all of these cases. At six the conditions below
-still matter.
+The [first unrestricted finite-alphabet comparison](line-simplex.md)
+covered all of these cases at five flags. The [missing-letter
+proof](reversals.md#a-letter-that-can-be-lost) improves that general
+bound and extends the unrestricted result to six flags. The
+thresholds below give a separate test on how often one answer dominates.
 
 A deterministic report can partition the survivor words any way
 Bob likes. On five or six flags, **no such report reaches the
@@ -29,14 +31,16 @@ allowances for exceptional words or bad lines.
 
 Multiply the third column by the fraction of good lines for
 a general bound. Each of the last two columns suffices by itself
-to exclude a leading tie. For instance, a tie on six flags
-would need at least 91 words on which no single answer gets even
-95 percent of the probability. In that row the floor at 90 exceptions is
+to exclude a leading tie. For instance, this test alone would
+require a tie on six flags to have at least 91 words on which no
+single answer gets even 95 percent of the probability. In that
+row the floor at 90 exceptions is
 $`.004821863776(1-90/3125)/6`$ per flag. This exceeds .000780499,
-just enough for the leading comparison. The stronger .000781
-floor in the alphabet and J table uses different hypotheses.
-The [four-answer proof](line-prices.md)
-already rules out arbitrary noise if there are at most four labels.
+just enough for the leading comparison. The [general six-flag
+bound](reversals.md#a-letter-that-can-be-lost) gives a deficit above
+.005302707 nats per collection, including when more words are
+exceptional. The [earlier four-answer proof](line-prices.md)
+also rules out arbitrary noise with at most four labels.
 The argument here has no restriction on label count.
 
 The reason is visible on a single line. Assign each of its five

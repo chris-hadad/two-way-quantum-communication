@@ -26,9 +26,10 @@ strict lower bounds on $`I(X;S)`$ in **bits per collection**.
 | 14–17 | 1.107 | 32–34 | 1.663 |
 
 For four answers at 32 the information test alone leaves less
-than .337 bits for the noise $`H(S\mid X)`$. The [stronger
-exclusion](competing-answers.md) rules out four answers from 13 onward. The information test there can
-still be used with larger alphabets.
+than .337 bits for the noise $`H(S\mid X)`$. The [general four-answer
+theorem](four-answers.md), including the [proofs at seven through
+twelve](reversals.md), rules out a four-answer tie at every length.
+The information test remains useful for larger finite alphabets.
 
 ## A list drawn after seeing the answer
 

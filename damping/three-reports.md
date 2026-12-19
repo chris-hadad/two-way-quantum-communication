@@ -63,12 +63,13 @@ calculation from 21 onward. It applies also to larger alphabets
 at longer lengths. The [obstruction at 20](twenty.md) remains
 a test of the fixed prices in that proof.
 
-In particular a leading tie here needs **at least four answers**.
-[With four answers](four-answers.md) the remaining lengths are
-7 through 12. The argument
-does not show that four suffice. It also leaves open different
-measurement orders, coherent changes of basis, nonseparating
-replies and ordinary two-way capacity.
+The [four-answer proof](four-answers.md) extends the conclusion
+to every length. Through six flags the [unrestricted finite-alphabet
+result](reversals.md) holds for any finite first report. A leading tie
+here needs **at least five actual first answers and at least seven
+flags**. Neither number is known to suffice.
+Different measurement orders, coherent changes of basis,
+nonseparating replies and ordinary two-way capacity remain open.
 
 ## Why three flags were already covered
 

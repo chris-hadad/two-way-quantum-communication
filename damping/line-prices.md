@@ -17,9 +17,10 @@ order of the two measurements supplies more information.
 · [Appendix J and its tables](../paper/one-bit.pdf) · [Source](../paper/one-bit.typ)
 
 A [separate proof](dominant.md) covers any finite number of
-answers when one dominates at enough words. In particular, a
-candidate with more than four labels at these lengths has to
-use genuinely stochastic likelihoods on its support.
+answers when one dominates at enough words. The [later argument
+using the actual loss](reversals.md#a-letter-that-can-be-lost)
+gives deficits above .00515 nats at five and .005302707 at six
+for arbitrary stochastic reports with any finite alphabet.
 
 ## The two bounds
 
@@ -361,7 +362,9 @@ python3 -IBS checks/line_controls.py
 The first two programs use rational and integer bounds.
 [The controls](../checks/line_controls.py) use rational
 probabilities and numerical entropy checks for illustration.
-The [four-answer question](four-answers.md) remains open on
-[7 through 12 flags](competing-answers.md). These line prices rely on the specified
-order and the four lists. A bound on the sum of their maxima
-alone would leave the fifth-list example in play.
+These programs check the earlier five- and six-flag bounds.
+The [missing-letter and reversal arguments](reversals.md)
+complete the four-answer proof at seven through twelve.
+The line prices here rely on the specified order and the four lists.
+A bound on the sum of their maxima alone would leave the fifth-list
+example in play.

@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 18 December 2026 UTC.** These results were developed
+**Updated 19 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1536,8 +1536,8 @@ are unchanged. See [the contribution record](AI-ASSISTANCE.md#five-letters-and-s
   of prices for every cut and the full interval of masses on
   each simplex. [The checker](checks/real_lines.py) regenerates
   16 trees. The 82,991 leaves include the boundary cases.
-  The earlier five-percent test retains its better bound on
-  that narrower domain.
+  The five-percent test gave a better bound on that narrower
+  domain here. Version 6.0 improves both.
 * [The common field](damping/shared-edges.md) permits transfers
   between orientations and signed powers of the projections.
   [The program](checks/four_answers.py) checks the full geometry,
@@ -1569,20 +1569,66 @@ are unchanged. See [the contribution record](AI-ASSISTANCE.md#five-letters-and-s
   verifies the distributions and the strict separation at common
   words. There is no claim of an achievable higher rate.
 
-The [focused reproduction](checks/README.md#the-preprint-and-its-companion-results)
-checks 437 input hashes and runs 59 top-level checks. The
-general replay covers 668 pinned inputs and 268 programs,
+In [that revision](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/checks/README.md#the-preprint-and-its-companion-results)
+the focused reproduction checked 437 input hashes and ran
+59 top-level checks. The general replay covered 668 pinned
+inputs and 268 programs,
 including the extra diagnostic. Neither requires numerical
 optimization. The [earlier additional compiled checks](checks/README.md)
 retain their own commands. The mathematical arguments connecting
 the calculations to the physical state and to the limit are part
 of the claims open to scrutiny.
 
+## Four answers at every length
+
+**19 December 2026 UTC · Twenty-first damping edition · Preprint 6.0.**
+
+[Version 5.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/62a7f1a3aae93536379ad2a3725d6e19d17d2c40/paper/one-bit.pdf)
+left seven through twelve saved blocks open with four first
+answers and six open with an arbitrary finite alphabet.
+[Version 6.0](paper/README.md) covers those cases in Theorem 6.
+All the statements use the specified order of diagonal
+measurements. The unrestricted channel question remains open.
+
+| Argument | Evidence and limit |
+| --- | --- |
+| [A little-used letter as a possible loss](damping/reversals.md#a-letter-that-can-be-lost) | Appendix R proves the finite-alphabet comparison through six. The same line budget can fail at seven. The seven-flag result also uses [four columns](checks/reversals/short/revcolumns.cpp) and [a bound on the excess cost](checks/reversals/short/refund.py). |
+| [Swap signs shared by the different orientations](damping/reversals.md#same-names-different-losses) | Appendix S uses [the product test](REFERENCES.md#signed-swaps-and-an-approximate-product). The [parity calculation](checks/reversals/signs/verify.py) keeps the cost on the half cut by a dominant sign. |
+| One assignment of sizes | Appendix T and the checks at [eight](checks/reversals/eight/verify.py), [ten](checks/reversals/ten/verify.py) and [twelve](checks/reversals/twelve/verify.py) keep each size attached to its end of the pair, even at orientations where that end is lost. At twelve use both columns of Table 57. |
+| [The obstruction on a product](damping/reversals.md#a-calculation-that-fails-even-on-a-product) | Appendix U compares all common fees and multipliers with the same input at nine and eleven. The [two scale tests](checks/reversals/scales/check.py) have to work with a single integer. [The count](checks/reversals/odd/verify.py) allows marks on adjacent positions and pairs sharing an end. |
+| [Competing claims on a word](damping/reversals.md#paying-once-for-each-word) | Appendix V's [signed comparison](checks/reversals/words/verify.py) uses the actual four labels. At these odd lengths a bound on the sum of likelihood maxima alone would be a different claim. |
+
+**Corrections during preparation.** A preliminary argument on
+two copies omitted a nonnegative squared norm in an identity.
+The corrected identity retained the square. The final weighted
+bound in Appendix U uses a separate comparison of block norms.
+A deterministic simplification of the example there made three
+answers impossible at each orientation. The stated convention
+assigns no refund to a null answer. The example now gives all
+four answers positive probability and includes the fee shift.
+The typeset proof also needed corrections to fractions and
+function arguments inside and beside scripts. These changes
+concern development of this edition. None withdraws a theorem
+of the previous one.
+
+The [focused reproduction](checks/README.md#the-preprint-and-its-companion-results)
+checks 485 input hashes and runs 60 top-level checks. The general
+comparison checks 716 hashes and runs 269 top-level checks.
+The new [driver](checks/reversals.py) builds 13 programs. It
+checks the individual inputs before the numerical work and
+again afterward. The verifier for prebuilt programs now tests
+the full result headers and work limits for the corresponding
+scalar counts. Use independently trusted binaries or build
+directly from the sources. A digest establishes file identity. The
+mathematical steps need separate scrutiny. The earlier four additional
+compiled comparisons remain separate. See also the
+[contribution account](AI-ASSISTANCE.md#reversing-pairs-and-counting-answers).
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-18 December 2026 UTC, twentieth damping edition with preprint 5.0.
+19 December 2026 UTC, twenty-first damping edition with preprint 6.0.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

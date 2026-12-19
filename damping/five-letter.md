@@ -1,9 +1,11 @@
 # Five flags with overlapping answers
 
-The [general comparison at five](line-simplex.md) now excludes a
-leading tie for every finite first report. The earlier argument
-here gives a **larger deficit** under the following additional
-test of the likelihoods.
+The [first general comparison at five](line-simplex.md) gives a
+deficit above .00391497 nats for every finite first report.
+The argument here gives a **larger deficit than that first
+bound** under the following additional test of the likelihoods. The [later proof
+using the loss](reversals.md#a-letter-that-can-be-lost) improves the
+unrestricted deficit at five to more than .00515 nats.
 
 Fix the answer s, a position i and the other four letters of the
 survivor word x. This gives a **line** of five probabilities

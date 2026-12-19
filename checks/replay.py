@@ -294,7 +294,7 @@ PINS = {
     "one_bit_slice.py": "958ff96d6b1a0313d3b4d6db0ceaa41ff08a28957e3271c354d357de1c267272",
     "twentytwo.py": "6fc6dbd81eb319d1ea40eae7991bff9b7f91abdb4f17e570fa11998d22c44497",
     "fees22.json": "75acf31d968ecad8b8e26809aa74631f5749d6c0382bdd85bbcaccc83679f920",
-    "projection_rates.py": "5737db826d75d712cbb6c418480208d094387d6aa564e58f2c376525d16a2a6b",
+    "projection_rates.py": "1b5e388e8e7d20c532779e040d0bf2b2686751bf6df54310fe35066eed98e3d9",
     "drift.py": "b58d98253e1b6ffbc9b9efd2520c3ed7b69f90c4744a329c6424ec87807a520e",
     "drift.json": "26ae78502da1d30d69e12ef18c5901a4918957e4413145c2c6721d023b84bbe0",
     "five_letter.py": "e5c3c45bd99dac98afdca6a920eb037909ae441a1a74aa309357b0fb1fabb27a",
@@ -675,12 +675,61 @@ PINS = {
     "shorter/two_balanced13/vertical11-03.json.gz": "2202bc85343c72c752c2b023aa2a5f8d090471b045231aafad8bfb8e38e9512e",
     "shorter/two_balanced13/vertical12-00.json.gz": "88bc0ae7c0b4bc60447d5b8cfd91e0e43f6773c2ddd0feb668f63ffa5ddb8b89",
     "shorter/two_balanced13/vertical22-00.json.gz": "e1ed6ec857fb2eb180d9891a3738375a65560498badda61b0e58bb1702d75dbd",
+    "reversals/eight/angles8.json": "7d0016763e257bee3479d6c1211211e236d36f434f93467b1f6f489968c8bc41",
+    "reversals/eight/layouts.cpp": "af1bb5a2628a455f07a9283fc7c27beca5ac2dfb6333d84b230cb55db2e944bd",
+    "reversals/eight/prices8.json": "b69c6a6ef213f9ef0ae39ff9e6d365bae21e6b5cb96021de2f4862385a284724",
+    "reversals/eight/rates8.txt": "81d686669d3a75209dc78334754133239f58c8d2189c5c3e9e2706ddb96af7d2",
+    "reversals/eight/scalars.cpp": "f4e44518ad68ad027d97d823ece69cc88e57e9c66cc90e77fb716c088ef456f8",
+    "reversals/eight/verify.py": "ad1ce33b1f39912c277671355cd6d64e440e4c42785e43abb9b0387f5baf770d",
+    "reversals/odd/cert11.json.xz": "dd9f82d30544763e5632a07b0f3226b6886c41888845139c1742b93ac559d3ba",
+    "reversals/odd/cert9.json.xz": "88b00e228fbe372c7c12565743ab7016050afbb60d014ef1217915f2d288b381",
+    "reversals/odd/controls.py": "100de773d5de789e3dbe9fe1779d873464c6e4a5f58334f172ef4a3bcd0522b7",
+    "reversals/odd/counts.cpp": "ea29d67f6ea659aefc22c15d3d38f2460fc6ac05a73364ca7d2dcd3189761a17",
+    "reversals/odd/prices.py": "02020d13e81b1138806a74b06a947c896d723d09db8b55d4f1e24d8d433f3c6c",
+    "reversals/odd/verify.py": "aee6a7d28aaf36d74fb8ef91823e8c5bcce3c502d2e959cb732a4d0c24368dda",
+    "reversals/scales/bounds.py": "497a156ff829a716142eed5f0058650f9761acedacc73e004fde994d86e72c00",
+    "reversals/scales/check.py": "899c0cf5a0427743e43087aa76a4305d327643441d37924164613ac00bbd68d4",
+    "reversals/scales/edge.py": "8c22f2492f67eb6ef567c2fd13368d112a3b273737e9237cd53b173dbd33be62",
+    "reversals/scales/prof2.txt": "63fd11b3cf6b9c9233ec1e83d8ebc4643316ff0b206038a4a0de59255a68d6b6",
+    "reversals/scales/prof3.txt": "897c1f0a0ba71d5dccf40012c8df23f6521df416ea4fee1f8d27cb087c5a99bb",
+    "reversals/scales/prof4.txt": "aed2f9dd2347f3be260ef8f3792860a270eb45bf364507f5faffb9c1e4fad257",
+    "reversals/short/fees.h": "1302aa105eedd83dd861134e38169603843c54b8bc3acce1adc381357c40725c",
+    "reversals/short/line.h": "6f31ee93d3255c0fddd10724fecb90b125e600d9614ca1ab184adda4e395f2e9",
+    "reversals/short/physical6.py": "4d10d90e4ca7adcade18d839faf255e266416c28256ff17364c30d29e9733fcb",
+    "reversals/short/physical7.py": "7376df552c58f4953612023cd28a748d13fc4df0e6aa1f0f01d0c0b7d71e6e0d",
+    "reversals/short/refund.py": "b8066817bb8b14bd2542da844b51fb79eeb19b065486a6b633a8d6ad6ea46b26",
+    "reversals/short/revcolumns.cpp": "0ad9a6460ecc152b9484f3ff4d680cccd976bdc0db8d28eae2f364536b3d60e6",
+    "reversals/short/revseven.cpp": "a0ba1c2045f719dba1b68c9d2bdc6c04f2aea29865217a6a91da0cd4aee033c0",
+    "reversals/short/revsix.cpp": "7fa01c6e4183142f73ef80bb8f725c18bc50abfda13c0154a6e776926bcb7d9c",
+    "reversals/short/verify.py": "06db531921c3e1a440034b61252c5867da7d3a9706c8fd997cafd0bcfe58527e",
+    "reversals/signs/dilation.py": "1b7339ca034f7c1d32fce87b3b3a0b3065c1f2100eb9a787006cd9dadd9aff68",
+    "reversals/signs/even.py": "da194f5ca00ad3475282d3cae341fefd49468d019ec29d82b645382be9f98fdd",
+    "reversals/signs/merge.cpp": "f7d3c56cc96bc507327096695714012e20f632551034c810f3376464d435a4d2",
+    "reversals/signs/odd.py": "fa673ddaa3db1393f481f0af01231f54dfdfef749f32c5f5c802ee707ba21dd3",
+    "reversals/signs/projection.cpp": "58a860d0f019a544764f299495af13c82544d081aebb5de730c03be0c54df587",
+    "reversals/signs/sizes.py": "1e0b9014a99ee871b359780e562ae5858e3394db9aac7f1e0e55fe920d482513",
+    "reversals/signs/verify.py": "68635215f8b820ab4ab9dc53ef8dbe356202e922e00ec24017a0b55cba4d2913",
+    "reversals/ten/angles10.json": "677cedfa7150ea389562218fe87ea2f7e185a14ac29cc1018e3620ae435d98b4",
+    "reversals/ten/layouts.cpp": "96c7286e610f06daa0b91753933b2f20c60648d5091ffef9c33096b75917b5cc",
+    "reversals/ten/prices10.json": "561745f1e777e82d3185223022eec439bc7c746c4f7a3f74417272761e0ae653",
+    "reversals/ten/rates10.txt": "44941b17f451485804345709c8cdf60071254d2689d29f4c30894fba8dd6dac5",
+    "reversals/ten/verify.py": "9175227ccf7b51293eb32e38a3428c36e799c87e0e1106d78bb21f2c94bfe704",
+    "reversals/twelve/angles12.json.xz": "34f8bed3d17157dff8fda25989f611ea963c9870422ad50663730903bce5cfc6",
+    "reversals/twelve/layouts.cpp": "f05a5c3b1cad3756b05c4926f24fc7458c133fa5798218a157ca89bf60ee6a0a",
+    "reversals/twelve/prices12.json": "20ab041c643b6efd4f7948276e76a17aa2ef1cf253310465d895e3497fc3e9fe",
+    "reversals/twelve/rates12.txt": "1f0125a9bd4e76ae7cc03e73b1ec845bec9e161f9d49eead6c8dabadbb1d01a3",
+    "reversals/twelve/verify.py": "66d9dc8086cced70760bde696445dc20cd80651c90aaddf153bb6f2ab443878d",
+    "reversals/words/intersections.cpp": "d9b583f73e85faeb1517a27da18a2e7d6cd743b54e85c91d633b799938390b03",
+    "reversals/words/layers.cpp": "e5830e188482651af6856973b5f3266e88f52a5ed8ff6a15443a674c54893fb8",
+    "reversals/words/verify.py": "e458eb7552711bb7f0aff478343a19f3740d8f56af2eaf82f3ec4d7e09591ff7",
+    "reversals.py": "82381487e4396cf52b709580ec022c119a97c6f6a127b1efa807e0721cad6316",
 }
 THREADS = dict.fromkeys(
     (
         "BLIS_NUM_THREADS",
         "MKL_NUM_THREADS",
         "OMP_NUM_THREADS",
+        "OMP_THREAD_LIMIT",
         "OPENBLAS_NUM_THREADS",
         "VECLIB_MAXIMUM_THREADS",
         "NUMEXPR_NUM_THREADS",
@@ -709,7 +758,8 @@ PAPER = (
     "fees23.json", "mixed_22.py", "mixed_22_checks.py", "one_bit_slice.py",
     "twentytwo.py", "fees22.json", "projection_rates.py",
     "real_lines.py", "four_answers.py", "partial_words.py", "large_boxes.py",
-    *(name for name in PINS if name.startswith(("line_simplex/", "shorter/"))),
+    *(name for name in PINS if name.startswith(("line_simplex/", "shorter/", "reversals/"))),
+    "reversals.py",
 )
 
 
@@ -741,13 +791,15 @@ def replay():
             raise SystemExit(f"Missing or changed {name}. Expected SHA-256 {digest}")
 
     if compiled is not None:
-        for binary in sorted(set(ENGINES.values()) | {"axes", "chains", "charged", "charged13", "direct", "direct13", "edges", "edges13", "hinge", "mark", "order", "orient", "pcheck", "rankmin"}):
+        from runpy import run_path
+        newer = run_path(str(checks / "reversals.py"))["BUILD"]
+        for binary in sorted(set(ENGINES.values()) | set(newer) | {"axes", "chains", "charged", "charged13", "direct", "direct13", "edges", "edges13", "hinge", "mark", "order", "orient", "pcheck", "rankmin"}):
             path = compiled / binary
             if path.is_symlink() or not path.is_file():
                 raise SystemExit(f"Expected a separately verified executable at {path}")
     env = {**os.environ, **THREADS}
     for name in selected:
-        if not name.endswith(".py") or name in MODULES or name.startswith(("line_simplex/", "shorter/")):
+        if not name.endswith(".py") or name in MODULES or name.startswith(("line_simplex/", "shorter/", "reversals/")):
             continue
         flags = (
             "-BES"
@@ -927,20 +979,20 @@ def replay():
                 "twentythree.py", "chord_tests.py", "mixed_22.py",
                 "mixed_22_checks.py", "one_bit_slice.py", "twentytwo.py",
                 "projection_rates.py", "drift.py", "five_letter.py",
-                "six_projections.py", "hidden_shift.py", "real_lines.py", "four_answers.py", "partial_words.py", "large_boxes.py", "shared_means.py",
+                "six_projections.py", "hidden_shift.py", "real_lines.py", "four_answers.py", "partial_words.py", "large_boxes.py", "shared_means.py", "reversals.py",
             )
             else "-BE"
         )
         extra = ["--groups"] if paper and name == "threshold.py" else []
         if compiled is not None and name == "real_lines.py":
             extra += ["--engine", str(compiled / "orient")]
-        if compiled is not None and name == "four_answers.py":
+        if compiled is not None and name in ("four_answers.py", "reversals.py"):
             extra += ["--compiled", str(compiled)]
         if compiled is not None and name in ENGINES:
             extra += ["--engine", str(compiled / ENGINES[name])]
         subprocess.run([sys.executable, flags, name, *extra], cwd=checks, env=env, check=True)
     if paper:
-        print("All 59 paper and companion checks passed.")
+        print("All 60 paper and companion checks passed.")
         return
     print("Offline replay passed. Run the additional checks in checks/README.md for complete coverage.")
 
