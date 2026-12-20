@@ -17,6 +17,56 @@ The reply order and the physical accounting in the [one-bit paper](paper/README.
 with the channel results below. A complete separable list can
 outperform the ordered protocols.
 
+## Entanglement and reduced states
+
+The [matching inputs](damping/same-marginals.md) concern the
+yield of two specified preparations under the same ordered
+measurements. Three nearby questions help locate the claim.
+
+* [Brandão and Eisert, v3, Theorem 1](https://arxiv.org/pdf/0709.3835v3#page=3)
+  characterize the set of states that admit undistillable
+  correlations across copies with the same bipartite marginals.
+  They identify it with the convex hull of the undistillable
+  states and explicitly set rates aside. Here two particular
+  inputs agree on whole groups of positions. We compare **rates**
+  in a restricted order, including joint messages across
+  independent repetitions of these inputs.
+* [Baio, Chruściński, Horodecki, Messina and Sarbicki, v2](https://arxiv.org/abs/1904.07650v2)
+  study entanglement given local density matrices, including
+  candidates maximizing negativity. [Kandpal, Arvind and Dorai, v1](https://arxiv.org/abs/2609.04896v1)
+  study inference of multipartite entanglement from reduced
+  states on small systems. Our two examples give exactly
+  identical data to any method supplied just the indicated
+  marginals.
+* [Lami, Li, Regula, Wang and Zhu, v1, Theorem 1](https://arxiv.org/pdf/2612.29274v1#page=4)
+  show product optimality for the entanglement cost of forming
+  states with prescribed bipartite marginals. Our comparison
+  goes in the distillation direction. The state preparation
+  here is a public local filter on saved channel outputs.
+
+For [the code states](damping/matched-small.md#matching-positive-amplitudes)
+we use the link between uniform projections, minimum distance
+and quantum reductions in [Goyeneche and Życzkowski, v2,
+p. 5](https://arxiv.org/pdf/1404.3586v2#page=5).
+See also [Rötteler and Wocjan, Theorem 10](https://arxiv.org/pdf/quant-ph/0409135v1#page=16)
+on dual distance, [Shi, Li, Chen and Zhang, v2](https://arxiv.org/abs/2009.12497v2)
+on uniform states and masking, and [Bajalan and Boyvalenkov,
+Theorem 3](https://arxiv.org/pdf/2506.03688v1#page=5)
+on irredundant arrays. For random linear distance estimates
+see [Hao, Huang, Livshyts and Tikhomirov, v2](https://arxiv.org/abs/1912.12833v2).
+The [three-basis estimate](damping/matched-long.md#low-input-from-three-bases)
+uses elementary counts for its particular distribution of
+generator columns.
+
+The small states in our comparison have positive off-diagonal
+entries in the logical basis. We match their values by including
+the cross terms in one amplitude vector and, at large lengths,
+by a [field product](damping/matched-long.md#high-input-from-a-field-product)
+on the high side. The [swap at a common loss](damping/matched-small.md#an-identity-that-pays-for-the-loss)
+and its weighted count turn these constructions into a
+quantitative yield separation. No claim of priority follows
+from these comparisons.
+
 ## Likelihoods and communication
 
 The [new comparison](damping/how-many.md) uses the same

@@ -1,6 +1,8 @@
 # One nonlinear bit versus complete linear reports in entanglement distillation
 
-**Chris Hadad · 19 December 2026 · Preprint · Unsubmitted**
+**Chris Hadad · 19 December 2026 · Public preprint · Internal review only**
+
+[Zenodo article](https://zenodo.org/records/25457944) · [Zenodo companion](https://zenodo.org/records/25458091)
 
 [Read the paper](one-bit.pdf) · [Editable Typst source](one-bit.typ) · [Check the calculations](#reproduce-the-paper) · [Extended proof record](record.md)
 
@@ -89,8 +91,9 @@ engine or platform can change the output.
 ## Cite a specific version
 
 Chris Hadad, *One nonlinear bit versus complete linear reports in
-entanglement distillation*, preprint, 19 December 2026.
-Include the full Git revision and the path `paper/one-bit.pdf`.
+entanglement distillation*, preprint, 19 December 2026,
+[DOI 10.5281/zenodo.25457944](https://doi.org/10.5281/zenodo.25457944).
+For a repository citation include the full Git revision and the path `paper/one-bit.pdf`.
 The date alone also occurs on an earlier, much longer document.
 
 The [extended proof record](record.md) preserves the proofs about

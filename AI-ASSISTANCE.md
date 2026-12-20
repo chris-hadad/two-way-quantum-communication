@@ -857,6 +857,36 @@ are AI checks with shared training, assumptions and notation.
 No result here has been verified by an outside specialist
 or a proof assistant.
 
+## Matching quantum states
+
+**20 December 2026 UTC.** Chris Hadad directed the research
+and deposited the [article](https://zenodo.org/records/25457944)
+and [companion](https://zenodo.org/records/25458091) on Zenodo.
+OpenAI Codex using GPT-6.3 Astra developed the
+[separate result on two inputs](damping/same-marginals.md),
+its proofs, examples, verification programs and exposition.
+
+The first calculations used two complementary cycles to
+encode a bit and compared two different codes. Further
+internal investigations checked the physical reduction and
+coherent cross terms, improved the weighted count at eight
+and tested the use of the same loss on the two draws.
+A later construction [uses a field product](damping/matched-long.md)
+to keep the cost of matching small reductions bounded in the
+high example. A separate calculation started with that proposed
+construction and parameters. It checked the entropy on every
+subset, joint conversations across copies and the finite
+error bound. It tested a different small field and a failed
+replacement of that field by a ring.
+
+The [public checks](checks/README.md#matching-quantum-states)
+share mathematical inputs with those calculations. They
+include a joint two-position example from the reconstruction,
+with holes in the input and both instruments. Separate Astra
+readings examined the proof and the public presentation.
+These internal checks can share errors. We welcome a
+specialist's challenge to the result.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

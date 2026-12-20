@@ -31,6 +31,19 @@ sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
 
+## What the small reductions miss
+
+Given the complete quantum state on every group of up to
+55 of 500 saved blocks, even together with Bob's entire
+system, can we estimate the yield in the ordered experiment?
+[Two matching inputs](same-marginals.md) differ by more
+than six ebits per 500 blocks on repetition. Every initial
+subset passes a natural entropy test. The
+[eight-block example](matched-small.md#six-words-at-eight)
+starts with just six binary words. The
+[large construction](matched-long.md) keeps the loss in the
+silent lower bound to at most four bits over the whole collection.
+
 ## First messages with more than two answers
 
 On **eight saved blocks** an additional answer can help at

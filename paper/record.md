@@ -2,6 +2,8 @@
 
 **Chris Hadad · Technical companion · 19 December 2026 · Internal checks only**
 
+[Zenodo companion](https://zenodo.org/records/25458091) · [Zenodo article](https://zenodo.org/records/25457944)
+
 [Read the record](record.pdf) · [Editable source](record.typ) · [One-bit paper](README.md) · [Corrections and history](../PROVENANCE.md#the-one-bit-paper-and-the-extended-record)
 
 This is the reference for **Theorems 4–6, Propositions 2–3
@@ -242,8 +244,10 @@ already includes all five lists of coefficients used in Appendix H.
 
 ## Earlier versions
 
-Use the title *Extended proof record for five-site entanglement
-distillation*, the path `paper/record.pdf` and the full Git
+Chris Hadad, *Extended proof record for five-site entanglement
+distillation*, technical companion, 19 December 2026,
+[DOI 10.5281/zenodo.25458091](https://doi.org/10.5281/zenodo.25458091).
+For a repository citation use the path `paper/record.pdf` and the full Git
 revision for this corrected companion. For the previous numbered
 preprint use [version 6.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.pdf) and
 [its exact source](https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.typ).

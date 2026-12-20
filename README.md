@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**20 December 2026 UTC · How many answers can help? · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**20 December 2026 UTC · Matching quantum states, different yields · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -20,6 +20,21 @@ each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. [Compare the two
 proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
+## How much can small quantum states tell us?
+
+On 500 saved five-site blocks, even **all of Bob's system plus
+any 55 complete blocks** can have exactly the same density matrix
+for two inputs. Yet in the [specified order of measurements](damping/same-marginals.md)
+the better input gives **over six more ebits per 500 blocks**
+on repetition. Bob can skip his first message there and beat
+every joint conversation on the other input. The difference
+persists across arbitrarily many copies. The unrestricted
+distillation rates remain open.
+
+[Start with eight blocks](damping/matched-small.md#six-words-at-eight)
+· [How the larger example works](damping/matched-long.md)
+· [Run three checks](checks/README.md#matching-quantum-states)
+
 ## New result on feedback
 
 **Can a 449th answer help?** [Yes, on eight saved blocks](damping/how-many.md)
@@ -32,7 +47,7 @@ The [same input must work for all answers](damping/one-preparation.md#one-price-
 * [Why 449](damping/simplex.md) · [What a shorter report loses](damping/shortening.md)
 * [Why the order of limits matters](damping/report-limits.md#a-hard-subexponential-cap)
   · [What a leading tie would require](damping/rms.md)
-* [Run the six new checks](checks/README.md#how-many-answers) with standard-library Python.
+* [Run the six checks](checks/README.md#how-many-answers) with standard-library Python.
 
 This leaves open whether a report of **unrestricted strength**
 can reach the three-rail benchmark at eight blocks.
@@ -41,7 +56,12 @@ can reach the three-rail benchmark at eight blocks.
 
 **[One nonlinear bit versus complete linear reports in entanglement distillation](paper/one-bit.pdf)**
 
-Chris Hadad · 19 December 2026 · Unsubmitted · Internal review only
+Chris Hadad · 19 December 2026 · Public preprint · Internal review only
+
+On Zenodo, cite [the article, DOI 10.5281/zenodo.25457944](https://zenodo.org/records/25457944)
+and [the extended proof record, DOI 10.5281/zenodo.25458091](https://zenodo.org/records/25458091).
+These are the same two PDFs as in this repository. The later
+research notes have their own arguments and checks.
 
 In the five-site experiment, any complete linear syndrome of positive
 rank leaves less entanglement than the optimum with Bob silent. A single nonlinear bit can improve even the best
@@ -375,6 +395,13 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
+For [the matching inputs](damping/same-marginals.md), check the
+quantum matrix entries and the comparison under joint messages.
+
+```sh
+python3 -IBS checks/marginals/verify.py
+```
+
 For [the report-size study](damping/how-many.md) the following
 command checks the finite numbers, including a trial that
 loses to silence when the signal is too strong.
@@ -425,6 +452,11 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 | [After a partition](damping/continuation.md) | For those same pairs, if Bob projects the 64 survivor pairs into at least nine nonempty groups after Alice’s message, even unrestricted joint distillation afterward cannot reach the threshold. |
 
 ## Where to challenge the argument
+
+* For the [two preparations](damping/same-marginals.md),
+  does the [test at the same loss](damping/matched-small.md#a-weighted-compatibility-test)
+  still work if one first message spans many copies? How many
+  more positions could agree at a prescribed gap?
 
 * At eight blocks, what happens beyond the
   [quadratic comparison](damping/simplex.md)? The answer count

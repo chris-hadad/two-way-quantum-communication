@@ -1760,11 +1760,44 @@ earlier numerical programs are unchanged. This revision
 neither establishes a leading improvement over three rails
 nor rules one out for unrestricted reports at eight blocks.
 
+## Matching quantum states
+
+**20 December 2026 UTC.** After the [first-report study](https://github.com/chris-hadad/two-way-quantum-communication/commit/f317c112d8793ef1ab080648bb459920b2fe5dca),
+the [new comparison](damping/same-marginals.md) changes the
+preparation while matching small density matrices. The
+[eight-block example](damping/matched-small.md#six-words-at-eight)
+gives explicit words. The [longer proof](damping/matched-long.md)
+gives existence, including agreement on 55 out of 500 blocks
+with the rest of Bob's system retained. Its high example can
+skip Bob's first message. Its low bound prices **every** first
+report and separating reply of the specified form, including
+joint choices across copies. The optimized unrestricted channel
+rate and the optimal yield on either input under unrestricted
+local operations and classical communication remain undecided.
+
+The [checks](checks/README.md#matching-quantum-states) use
+explicit physical histories, a six-word sum and rational
+inequalities. The two square-root directions in the estimate
+of the zero-word term matter for certification. The programs
+use an upper bound for the mean weight and a lower bound
+for its logarithm when bounding the relative contribution of
+zero. The [AI account](AI-ASSISTANCE.md#matching-quantum-states)
+describes their development. No earlier proof program changed.
+
+The [one-bit article](https://zenodo.org/records/25457944)
+and [extended record](https://zenodo.org/records/25458091)
+are public on Zenodo. Both deposited PDFs agree byte for
+byte with the files in `paper/`. The field in the article's
+online description was corrected to the five-element field
+used in the paper. This was a metadata edit. Neither PDF
+nor its source changed. The new comparison is a separate
+research note.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-20 December 2026 UTC, likelihood diameter and the cost of a first report.
+20 December 2026 UTC, matching quantum states and different yields.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

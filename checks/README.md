@@ -12,9 +12,10 @@ linear bound, the three-block example, the binary projection and
 the all-length limit on a bit. Use `--paper` separately for the
 [extended record](../paper/record.md#reproduce-the-extended-record).
 
-The [seven-block note](#any-finite-report-at-seven) and
+The [matched preparations](#matching-quantum-states),
+[seven-block note](#any-finite-report-at-seven) and
 [first-report study](#how-many-answers) each have a separate
-command. Run both as well for the whole project.
+command. Include all three for the whole project.
 
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
@@ -37,6 +38,34 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## Matching quantum states
+
+For the [two positive inputs](../damping/same-marginals.md)
+keep all four Python files in `checks/marginals/`. Run from
+the repository root with CPython 3.12 or later and assertions
+enabled. The standard library suffices.
+
+```sh
+python3 -IBS checks/marginals/verify.py
+```
+
+The [runner](marginals/verify.py) checks the other three files
+by SHA-256 before and after executing them. Use the intact
+revision to restart after any failure. Allow about ten seconds
+on a recent laptop. Require exit zero and **All three
+matched-preparation checks passed.**
+
+| File | What to check |
+| --- | --- |
+| [physical.py](marginals/physical.py) | The two endpoint traces and a two-block instrument. All 694 positive redraw atoms obey the ratio identity. On 210 the first likelihood would change if evaluated on the second draw. |
+| [words.py](marginals/words.py) | Every initial subset at eight and the low input at ten. Six witnesses times 6,561 patterns give the two integer coefficients. On a small field example 1,056 matrix entries agree with the formula. Replacing the field construction by a linear projection can break the off-diagonal test. |
+| [bounds.py](marginals/bounds.py) | Rational checks of the finite list and the constants in both uniform tails. The minimum at 8 through 35 exceeds .0359 nats per flag. From 36 the separate estimates exceed .0305 through 39 and .0304 thereafter. From 500 the eleven-percent comparison exceeds .0086. |
+
+The proofs supply the [joint-message bound](../damping/matched-small.md)
+and [existence at large lengths](../damping/matched-long.md).
+The script checks finite counts and inequalities. It does not
+construct the large codes or simulate all possible conversations.
 
 ## How many answers?
 
@@ -1640,11 +1669,15 @@ equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
-Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/` and `checks/seven/` intact.
+Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`,
+`checks/seven/`, `checks/reports/` and `checks/marginals/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
-Use the input list in [the runner](replay.py) and the nested
-[balanced-design manifest](balanced.py) with the [seven-block list](seven/verify.py) and [first-report list](reports/verify.py) for the full inventory. The [22](fees22.json), [23](fees23.json)
+The full inventory consists of [the runner](replay.py),
+the nested [balanced-design verifier](balanced.py), the
+[seven-block](seven/verify.py), [first-report](reports/verify.py)
+and [matched-preparation](marginals/verify.py) verifiers,
+and the inputs listed by these programs. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.
 The two npm files in `tools/` are separate build inputs.

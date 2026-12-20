@@ -100,11 +100,12 @@ summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95re
 <p>This is a proof proposed for scrutiny. The mathematics, code and internal checks involved substantial AI work under human direction. The results have no external review or formal certification.</p>
 </div>
 <p class="intro"><a href="#references-joint-and-individual-outputs">Singh and Wilde</a> give the same capacity formula. Their marginal simulation raises a sharper question. What if we want the whole state right? Our <a href="#joint-simulation">joint bound</a> uses one probe output per call plus a square-root supply of extra Bell pairs at fixed accuracy. The <a href="#joint-simulation-lower-bound-and-an-exact-answer">qutrit test</a> shows that order can be necessary.</p>
+<p class="intro"><strong>Could every small quantum state agree while the yields differ?</strong> On 500 saved blocks <a href="#same-marginals">two inputs agree</a> even on all of Bob's system plus any 55 complete blocks. The gap exceeds six ebits per 500 blocks on repetition in the stated measurement order. Try <a href="#matched-small-six-words-at-eight">the eight-block example</a> or <a href="#checks-matching-quantum-states">check the calculation</a>.</p>
 <p class="intro"><strong>Can a 449th answer help?</strong> <a href="#how-many">Yes, on eight saved blocks</a> under a small bound on the spread of the likelihoods. See <a href="#simplex">why 449</a> and <a href="#one-preparation">how to use one input</a>. The <a href="#rms">moment test</a> rules out the leading target for a whole class of reports. On long banks <a href="#rare-columns">a smaller gain survives</a> while the diameter vanishes. <a href="#checks-how-many-answers">Check the numbers</a>.</p>
 <p class="intro"><strong>Can four answers match three rails?</strong> <a href="#reversals">No at any length</a> in the five-site experiment with this order of measurements. Through seven saved blocks, <a href="#noisy-seven">any finite first report</a> falls short. Try <a href="#noisy-seven-where-a-false-gain-comes-from">a one-block example</a> or <a href="#checks-any-finite-report-at-seven">the numerical check</a>. <a href="#shared-edges">At 13–21</a> the replies have to work in different orders on the same state.</p>
 <p class="intro">What can a third answer buy? On <a href="#biased-cycle">two saved blocks</a>, changing the input probabilities lets three answers beat every bit. Even so, <a href="#three-reports">three answers fall short of three rails at every length</a> in this measurement order, even when the laboratories can choose any joint preparation. Check <a href="#three-words">the three missing words</a> or the <a href="#opposite-chains">two opposite orders</a>.</p>
 <p class="intro">Start with <a href="#guide">the five-step argument</a>, inspect <a href="#clock-the-absolute-rotations-cancel">the cancellation at its heart</a> or go straight to <a href="#experiment">the failed three-site test</a>. The <a href="#contributions">contribution account</a> and <a href="#provenance">correction record</a> describe what was checked.</p>
-<p class="intro"><strong>Preprint.</strong> <a href="#preprint">One nonlinear bit versus complete linear reports in entanglement distillation</a> by Chris Hadad remains unsubmitted. The verification is internal. See the <a href="#contributions-the-focused-paper">AI disclosure</a> and <a href="#record">separate proof record</a>. Read the <a href="#threshold">explicit bit</a>, <a href="#density">rank bound</a> or <a href="#sign-words">shorter example</a>. Even with arbitrary joint preparations, <a href="#one-bit">one bit cannot beat three rails</a> to first order in the five-site experiment.</p>
+<p class="intro"><strong>Preprints on Zenodo.</strong> Chris Hadad's <a href="https://zenodo.org/records/25457944">one-bit article</a> and <a href="https://zenodo.org/records/25458091">extended proof record</a> have internal verification. See the <a href="#preprint">paper guide</a>, <a href="#record">companion guide</a> and <a href="#contributions-the-focused-paper">AI disclosure</a>. Read the <a href="#threshold">explicit bit</a>, <a href="#density">rank bound</a> or <a href="#sign-words">shorter example</a>. Even with arbitrary joint preparations, <a href="#one-bit">one bit cannot beat three rails</a> to first order in the five-site experiment.</p>
 <p class="intro">The <a href="#balanced">bound for balanced five-site designs</a> compares with the same three-rail coefficient. It allows arbitrary report size on a narrower class of preparations. The ordinary two-way capacity of the damping channel remains open. See also <a href="#complementary">the December revision of the related preprint</a>.</p>
 
 <p class="intro">This reading copy includes the proof chapters and source listings. The PDFs and editable sources are separate downloads. Links to them in this copy show <a href="#paper-files">where to find the files</a>.</p>
@@ -124,6 +125,9 @@ summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95re
 <a href="#reconstruction"><span>·</span>Checks of the reasoning</a>
 <a href="#joint-simulation"><span>·</span>The price of the whole joint state</a>
 <a href="#damping"><span>·</span>Amplitude damping</a>
+<a href="#same-marginals"><span>·</span>The same small quantum states can give different yields</a>
+<a href="#matched-small"><span>·</span>How to upper-bound every conversation on one input</a>
+<a href="#matched-long"><span>·</span>Matching eleven percent of the blocks</a>
 <a href="#how-many"><span>·</span>How many answers can help?</a>
 <a href="#simplex"><span>·</span>Why a triple sets the answer count</a>
 <a href="#one-preparation"><span>·</span>One preparation for the whole report</a>
@@ -2547,6 +2551,17 @@ gives <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msu
 sharp for <a href="#vacuum">a class of filters that can keep different survivor
 counts coherent</a>. The unrestricted coefficient and
 the exact rate at one half both remain open.</p>
+<h3 id="damping-what-the-small-reductions-miss">What the small reductions miss</h3>
+<p>Given the complete quantum state on every group of up to
+55 of 500 saved blocks, even together with Bob's entire
+system, can we estimate the yield in the ordered experiment?
+<a href="#same-marginals">Two matching inputs</a> differ by more
+than six ebits per 500 blocks on repetition. Every initial
+subset passes a natural entropy test. The
+<a href="#matched-small-six-words-at-eight">eight-block example</a>
+starts with just six binary words. The
+<a href="#matched-long">large construction</a> keeps the loss in the
+silent lower bound to at most four bits over the whole collection.</p>
 <h3 id="damping-first-messages-with-more-than-two-answers">First messages with more than two answers</h3>
 <p>On <strong>eight saved blocks</strong> an additional answer can help at
 every step through 449 under a <a href="#how-many">small bound on likelihood diameter</a>.
@@ -3309,7 +3324,623 @@ Then <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&
 This confines a particular finite certificate. It does not
 exclude other ways to determine the coefficient.</p>
 <p><a href="#cuts">Count cuts</a> · <a href="#parity">Parity and the rate certificate</a> · <a href="#vacuum">High-loss proof</a> · <a href="#references-amplitude-damping">Prior work</a></p>
-<footer><a href="#joint-simulation">← Previous</a><a href="#how-many">Next →</a></footer></article>
+<footer><a href="#joint-simulation">← Previous</a><a href="#same-marginals">Next →</a></footer></article>
+<article id="same-marginals"><header><span>· &nbsp; The same small quantum states can give different yields</span><a href="#contents">Contents ↑</a></header>
+<h2 id="same-marginals-the-same-small-quantum-states-can-give-different-yields">The same small quantum states can give different yields</h2>
+<p>Suppose Bob has 500 saved blocks. A referee can inspect Bob's
+<strong>entire</strong> system and choose any 55 blocks on which to inspect
+Alice and even the inaccessible environment as well. Could
+complete knowledge of all those density matrices tell us how
+much entanglement the two labs can distill in the
+<a href="#counted-what-each-lab-can-do">five-site experiment</a>?</p>
+<p><strong>No.</strong> There are two preparations giving exactly the same
+density matrix for each choice. On one, Bob can stay silent
+at the first step and beat every allowed first measurement
+and reply on the other. The gap is more than .0085 nats
+per saved block, or more than six ebits over the 500 blocks.
+It persists if the laboratories group arbitrarily many
+independent copies before choosing their two messages.</p>
+<p><a href="#matched-small-six-words-at-eight">An example with eight blocks</a>
+· <a href="#matched-long">The construction for large collections</a>
+· <a href="#checks-matching-quantum-states">Run three checks</a>
+· <a href="#references-entanglement-and-reduced-states">Related results</a></p>
+<h3 id="same-marginals-which-optimum-is-being-compared">Which optimum is being compared?</h3>
+<p>Save n five-site blocks, also called flags, in which exactly
+one of two excitations survives. Alice has an orthogonal label
+for each unordered pair of occupied sites. In the announced
+coordinates after <a href="#counted-what-each-lab-can-do">public preparation</a>,
+the word A of these pairs has a specified joint distribution
+in squared amplitudes. All amplitudes in our two preparations
+are strictly positive on the allowed histories. There are
+no phases. A survivor word X at Bob and a loss word E in
+the environment take opposite endpoints in each pair by
+independent fair orientations.</p>
+<p><strong>Fix that preparation.</strong> Bob can send any finite report S
+from the entire survivor word. Alice chooses a reply R from
+the pair word and S. It gives a cut of the five names at
+each position, with the occupied pair on opposite sides.
+One against four and two against three are both allowed.
+Each kernel is complete and may be stochastic, with one
+positive diagonal square root per observed outcome. The reply
+uses the same probabilities on every orientation of A.</p>
+<p>Bob then announces the survivor sides. Alice recovers and
+announces the lost names. Within each loss component the
+sides were already fixed by E and R. Neither lab reads the
+environment. At each label the survivors index distinct
+Schmidt vectors on both sides. The yield on repetitions and
+the upper bound on subsequent collective distillation are</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>Y</mi><mo>=</mo><mi>H</mi><mo stretchy="false">(</mo><mi>X</mi><mo>&#x2223;</mo><mi>E</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>R</mi><mo stretchy="false">)</mo></math></div></div>
+<p>in nats per collection, by <a href="#counted-what-repetition-costs">concentration and the converse</a>.
+A silent Bob skips only S. Write <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ln</mi><mo>&#x2061;</mo><mn>6</mn></math></span> and
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>2</mn><mo stretchy="false">)</mo></math></span>. With S constant, each position's mean log
+size of the survivor side is at most b by fair orientation.
+Uniform pairs and a uniformly chosen balanced separating cut
+attain b per position. Allowing S raises the general information
+ceiling to C. The two inputs below share the same local evidence
+yet allow quite different yields below that ceiling.</p>
+<h3 id="same-marginals-the-comparison">The comparison</h3>
+<p>For each row and each eligible n there are two fixed inputs,
+called high and low. A position means <strong>a whole saved block</strong>
+with Alice's label, Bob's survivor and the loss register.
+For each set of at most t positions the two reduced quantum
+states agree exactly, including all off-diagonal entries.
+One may also keep all of Bob's other registers, or at each
+remaining position choose either Bob's register or the loss
+register. This comparison describes the states a referee
+could see. It gives the labs no extra access.</p>
+<div class="scroll table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Number n of flags</th>
+<th>Matched positions t</th>
+<th style="text-align:right">Strict lower bound on the gap in nats per flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every n from 8</td>
+<td>The larger of 1 and the integer part of n/18</td>
+<td style="text-align:right">.030</td>
+</tr>
+<tr>
+<td>Every n from 500</td>
+<td>The integer part of 11% of n</td>
+<td style="text-align:right">.0085</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rows use different inputs. On <strong>both</strong> inputs the entire
+survivor word and the entire loss word, separately, are
+maximally mixed. On every nonempty subset I the initial
+law of the orientations satisfies</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>H</mi><mo stretchy="false">(</mo><msub><mi>X</mi><mi>I</mi></msub><mo>&#x2223;</mo><msub><mi>E</mi><mi>I</mi></msub><mo stretchy="false">)</mo><mo>&gt;</mo><mo>|</mo><mi>I</mi><mo>|</mo><mi>C</mi><mo>.</mo></math></div></div>
+<p>This is Shannon entropy of the classical history probabilities
+in the indicated basis. The unmeasured quantum system has a
+different conditional entropy. Tracing Alice leaves orthogonal
+symmetric states of the endpoint pairs, mixed according to
+the edge law. Its entropy on I is <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>I</mi><mo>|</mo><mi>ln</mi><mo>&#x2061;</mo><mn>5</mn><mo>+</mo><mi>H</mi><mo stretchy="false">(</mo><msub><mi>Z</mi><mi>I</mi></msub><mo stretchy="false">)</mo></math></span> with
+the bit word Z defined below. Subtracting the entropy of the
+loss gives just <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>H</mi><mo stretchy="false">(</mo><msub><mi>Z</mi><mi>I</mi></msub><mo stretchy="false">)</mo></math></span>. The elementary classical ceiling
+on every subset therefore tests a different quantity.</p>
+<p>Take r independent repetitions of the prepared n flags.
+For every positive integer r, product silence on high beats
+the best joint conversation on low by more than the stated
+gap times <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mi>n</mi></math></span> nats. The lower bounds below have uniform
+slack, so the gap persists on taking the supremum over r.
+The first measurement and reply on low can each span
+<strong>all</strong> the repetitions.</p>
+<p>The bounds concern the inputs after preparation. Changing
+the input, adding an instrument before this order or optimizing
+over unrestricted local operations and classical communication
+would ask a different question. The result leaves the general
+channel capacity open. It is compatible with silence being
+suboptimal on <a href="#gain">other inputs</a>.</p>
+<h3 id="same-marginals-how-one-bit-becomes-a-physical-block">How one bit becomes a physical block</h3>
+<p>Number the names 0 through 4 in a circle. Color an edge by
+its cyclic distance, using bit 0 for distance one and bit 1
+for distance two. The two colors give two five-cycles. Write
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>z</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></math></span> for the bit of an edge a. Lift a logical bit by
+the isometry</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>V</mi><mo>|</mo><mi>j</mi><mo fence="false" stretchy="false">&#x27E9;</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>10</mn></msqrt></mfrac><munder><mo>&#x2211;</mo><mrow><mtable columnspacing="0em" rowspacing="0.1em"><mtr><mtd><mi>x</mi><mo>&#x2260;</mo><mi>e</mi></mtd></mtr><mtr><mtd><mi>z</mi><mo stretchy="false">(</mo><mo fence="false" stretchy="false">{</mo><mi>x</mi><mo>,</mo><mi>e</mi><mo fence="false" stretchy="false">}</mo><mo stretchy="false">)</mo><mo>=</mo><mi>j</mi></mtd></mtr></mtable></mrow></munder><mo>|</mo><mo fence="false" stretchy="false">{</mo><mi>x</mi><mo>,</mo><mi>e</mi><mo fence="false" stretchy="false">}</mo><msub><mo fence="false" stretchy="false">&#x27E9;</mo><mi>A</mi></msub><mo>|</mo><mi>x</mi><msub><mo fence="false" stretchy="false">&#x27E9;</mo><mi>B</mi></msub><mo>|</mo><mi>e</mi><msub><mo fence="false" stretchy="false">&#x27E9;</mo><mi>E</mi></msub><mo>.</mo></math></div></div>
+<p>For a unit vector of positive amplitudes <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mi>z</mi></msub></math></span> on n bits,
+apply this isometry at all positions. The resulting state
+is exactly the public preparation with
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3C0;</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mn>5</mn><mrow><mo>&#x2212;</mo><mi>n</mi></mrow></msup><msubsup><mi>u</mi><mrow><mi>z</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><mn>2</mn></msubsup></math></span> for each edge word a, applying z
+coordinatewise. Alice uses the single filter for the announced
+permutation, with no reading of the colors. We use Z for the
+logical word in the squared law. Its distribution is <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msubsup><mi>u</mi><mi>z</mi><mn>2</mn></msubsup></math></span>.</p>
+<p>Two facts let us work with much smaller objects.</p>
+<ul>
+<li>Tracing out Alice and the loss sends <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>j</mi><mo fence="false" stretchy="false">&#x27E9;</mo><mo fence="false" stretchy="false">&#x27E8;</mo><mi>k</mi><mo stretchy="false">|</mo></math></span>
+to <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>&#x3B4;</mi><mrow><mi>j</mi><mi>k</mi></mrow></msub><msub><mi>I</mi><mn>5</mn></msub><mo>/</mo><mn>5</mn></math></span> on Bob. The edge and loss determine
+the survivor and the bit, and each name occurs twice in
+each cycle. The same holds with the endpoints interchanged.
+At omitted sites the retained endpoint therefore factors as
+an independent maximally mixed state. At the other sites just
+lift the reduced logical density matrix by V.</li>
+<li>Given Z, E is uniform. Given E and Z, each survivor has two
+equiprobable choices in its cycle, independently. Conversely
+X and E recover Z. This proves, on every subset,</li>
+</ul>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>H</mi><mo stretchy="false">(</mo><msub><mi>X</mi><mi>I</mi></msub><mo>&#x2223;</mo><msub><mi>E</mi><mi>I</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mo>|</mo><mi>I</mi><mo>|</mo><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo>+</mo><mi>H</mi><mo stretchy="false">(</mo><msub><mi>Z</mi><mi>I</mi></msub><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>It remains to make <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>H</mi><mo stretchy="false">(</mo><msub><mi>Z</mi><mi>I</mi></msub><mo stretchy="false">)</mo><mo>&gt;</mo><mo>|</mo><mi>I</mi><mo>|</mo><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span> while matching
+the logical matrices. We arrange that on every set of j
+positions up to t the common matrix is</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><msub><mi>I</mi><mrow><msup><mn>2</mn><mi>j</mi></msup></mrow></msub><mo>/</mo><msup><mn>2</mn><mi>j</mi></msup><mo>+</mo><mi>&#x3B7;</mi><mo>|</mo><mo>+</mo><msub><mo fence="false" stretchy="false">&#x27E9;</mo><mi>j</mi></msub><mo fence="false" stretchy="false">&#x27E8;</mo><mo>+</mo><msub><mo>|</mo><mi>j</mi></msub><mo>,</mo></math></div></div>
+<p>where the plus vector has all entries <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>j</mi><mo>/</mo><mn>2</mn></mrow></msup></math></span>. In
+particular both inputs have the same small <strong>positive</strong>
+coherences. Matching only the diagonal would be easier.</p>
+<h3 id="same-marginals-a-silent-lower-bound">A silent lower bound</h3>
+<p>On high take no first report. For each pair choose uniformly
+from the six separating cuts of size two against three,
+independently at different positions. On uniform independent
+edges the conditional survivor is uniform in the box of sides
+opposite E. Under the chosen input the cross entropy against
+this same box distribution is still <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mi>b</mi></math></span>. Each orientation
+remains fair given the edge and cut.</p>
+<p>By the chain rule, divergence of the survivor posteriors
+averaged under the actual loss and cut is at most the divergence
+of the entire experiment from the uniform-edge experiment.
+Only the initial word probabilities changed. This gives</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>Y</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">g</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>&#x2265;</mo><mi>n</mi><mi>b</mi><mo>&#x2212;</mo><mrow><mo minsize="1.2em" maxsize="1.2em">[</mo></mrow><mi>n</mi><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo>&#x2212;</mo><mi>H</mi><mo stretchy="false">(</mo><mi>Z</mi><mo stretchy="false">)</mo><mrow><mo minsize="1.2em" maxsize="1.2em">]</mo></mrow><mo>.</mo></math></div></div>
+<p>At 500 flags our high input pays at most <strong>four bits in the
+entire collection</strong> by this argument. The <a href="#matched-long">large construction</a>
+explains how this is possible with 55 positions matched.
+The <a href="#matched-small">other half of the proof</a> upper-bounds
+the low yield even with feedback.</p>
+<h3 id="same-marginals-operational-costs">Operational costs</h3>
+<p>For one n-flag preparation the public permutation needs at most
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x2308;</mo><mi>n</mi><msub><mi>log</mi><mn>2</mn></msub><mo>&#x2061;</mo><mn>120</mn><mo fence="false" stretchy="false">&#x2309;</mo></math></span> bits, the high reply
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x2308;</mo><mi>n</mi><msub><mi>log</mi><mn>2</mn></msub><mo>&#x2061;</mo><mn>10</mn><mo fence="false" stretchy="false">&#x2309;</mo></math></span>, the sides n and the recovered losses
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x2308;</mo><mi>n</mi><msub><mi>log</mi><mn>2</mn></msub><mo>&#x2061;</mo><mn>5</mn><mo fence="false" stretchy="false">&#x2309;</mo></math></span>. At eight these are 56, 27, 8 and
+19 bits respectively. The low conversation uses the ceilings
+of the binary logarithms of its two alphabet sizes for S and R.
+Include the count records and any concentration messages.
+The comparisons allow free classical communication, no initial
+shared entanglement and no extra observations. The pure rank is
+the number of positive histories at each loss and transcript,
+at most four choices per position. Complete zero-credit aborts
+by legal replies for upper bounds.</p>
+<p>Use the <a href="#counted-two-normalizations">actual count probabilities</a>,
+with shortages and failures weighted by their probabilities.
+On growth require vanishing mean infidelity and vanishing mean
+infidelity times log rank per use, as in the
+<a href="#counted-what-repetition-costs">error account</a>. First take
+repetitions at fixed survival probability. For a gap g in
+nats per flag the corresponding differences of leading channel
+coefficients are at least <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>g</mi><mo>/</mo><mo stretchy="false">(</mo><mn>5</mn><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo stretchy="false">)</mo></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>/</mo><mo stretchy="false">(</mo><mn>4</mn><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo stretchy="false">)</mo></math></span>
+respectively, keeping the other count branches the same. Neither
+comparison identifies the best rate at fixed survival.</p>
+<h3 id="same-marginals-a-finite-error-bound">A finite error bound</h3>
+<p>For the two stated finite families, take a list of independent
+high inputs with N flags in total. Each collection can have
+its own eligible length. The allowance of t retained positions
+applies separately to each collection.</p>
+<p>Each high logical density relative to the uniform cube lies
+between <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mn>24</mn></mrow></msup></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>4</mn></msup></math></span>. The short construction has
+<a href="#matched-small-matching-positive-amplitudes">cube amplitude c</a>
+at least <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi><mo>/</mo><mn>2</mn></math></span> by rationalizing the difference of roots.
+In the <a href="#matched-long-high-input-from-a-field-product">large construction</a>
+the smaller amplitude relative to the cube is at least
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">(</mo><mi>&#x3B7;</mi><mo>&#x2212;</mo><mi>p</mi><mo stretchy="false">)</mo><mo>/</mo><mn>2</mn><mo>&#x2265;</mo><mn>.00025</mn></math></span> by the same argument. The upper
+bound follows from uniformity within the parity classes or
+field fibers. Thus the posterior density relative to the
+uniform box, after normalization, lies between <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mn>28</mn></mrow></msup></math></span>
+and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mn>28</mn></mrow></msup></math></span> for each collection.</p>
+<p>Sample a Schmidt label mathematically. Its surprise in bits
+is the sum of N independent log box sizes and at most N/8
+independent corrections in <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">[</mo><mo>&#x2212;</mo><mn>28</mn><mo>,</mo><mn>28</mn><mo stretchy="false">]</mo></math></span>. The first terms
+take the values 1 and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>log</mi><mn>2</mn></msub><mo>&#x2061;</mo><mn>3</mn></math></span> by fair orientation even
+given all edges and cuts. The corrections are independent
+across collections. Apply the bounded-sum inequality separately
+with slack <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B4;</mi><mi>N</mi><mo>/</mo><mn>2</mn></math></span> on each sum. The probability of
+falling more than <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B4;</mi><mi>N</mi></math></span> below the total mean M is at
+most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>exp</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mo>&#x2212;</mo><msup><mi>&#x3B4;</mi><mn>2</mn></msup><mi>N</mi><mo>/</mo><mn>784</mn><mo stretchy="false">)</mo></math></span> for <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B4;</mi><mo>&gt;</mo><mn>0</mn></math></span>.</p>
+<p>Target <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>K</mi><mo>=</mo><mo fence="false" stretchy="false">&#x230A;</mo><mi>M</mi><mo>&#x2212;</mo><mi>&#x3B4;</mi><mi>N</mi><mo>&#x2212;</mo><mn>1</mn><mo fence="false" stretchy="false">&#x230B;</mo><mo>&#x2265;</mo><mn>0</mn></math></span> Bell pairs.
+At each announced pure label exclude Schmidt probabilities
+above <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>K</mi><mo>&#x2212;</mo><mn>1</mn></mrow></msup></math></span>. Abort if the excluded mass exceeds half
+or if a projection selects that part. Failure costs at most
+twice the mean excluded mass. On success the normalized
+probabilities are at most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>K</mi></mrow></msup></math></span>, enough for exact
+conversion by <a href="https://arxiv.org/abs/quant-ph/9811053">majorization</a>.
+With a product fallback the trace norm error is at most
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>exp</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mo>&#x2212;</mo><msup><mi>&#x3B4;</mi><mn>2</mn></msup><mi>N</mi><mo>/</mo><mn>784</mn><mo stretchy="false">)</mo></math></span> plus twice the flag collection
+failure probability. This bound uses the fixed table
+parameters, before the optional growing-m limit.</p>
+<h3 id="same-marginals-a-place-to-challenge-the-proof">A place to challenge the proof</h3>
+<p>The low bound makes a second <strong>mathematical draw</strong> at the same
+loss and public transcript. This allows a swap of the two
+survivors without any change of probability. The subtle point is
+that the likelihood of the original first answer still belongs
+to the original survivor. Try this on the
+<a href="#listing-marginals-physicalpy" title="Repository file checks/marginals/physical.py">two-position calculation</a>
+before <a href="#matched-small">working through the upper bound</a>.
+A further question is how much of the separation survives if
+a lab may coherently move information between blocks before
+choosing these instruments.</p>
+<footer><a href="#damping">← Previous</a><a href="#matched-small">Next →</a></footer></article>
+<article id="matched-small"><header><span>· &nbsp; How to upper-bound every conversation on one input</span><a href="#contents">Contents ↑</a></header>
+<h2 id="matched-small-how-to-upper-bound-every-conversation-on-one-input">How to upper-bound every conversation on one input</h2>
+<p>At eight flags the <a href="#same-marginals">two matching preparations</a>
+can be specified by two lists of binary words. Use all even-parity
+words on high. On low use just six words, written as integers
+from 0 to 255,</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mn>0</mn><mo>,</mo><mtext>&#xA0;</mtext><mn>252</mn><mo>,</mo><mtext>&#xA0;</mtext><mn>227</mn><mo>,</mo><mtext>&#xA0;</mtext><mn>155</mn><mo>,</mo><mtext>&#xA0;</mtext><mn>86</mn><mo>,</mo><mtext>&#xA0;</mtext><mn>45.</mn></math></div></div>
+<p>In both cases we also put a small amplitude on the entire
+cube. The main difficulty is bounding the low yield with no
+restriction on how Bob groups survivor words into answers.</p>
+<p><a href="#matched-small-six-words-at-eight">The example</a> · <a href="#matched-long">All lengths from 36</a>
+· <a href="#checks-matching-quantum-states">The numerical checks</a></p>
+<h3 id="matched-small-matching-positive-amplitudes">Matching positive amplitudes</h3>
+<p>Let L be a nonempty code in the n-bit cube. Write
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mo>|</mo><mi>L</mi><mo>|</mo><mo>/</mo><msup><mn>2</mn><mi>n</mi></msup></math></span> and use unit vectors <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>L</mi><mo fence="false" stretchy="false">&#x27E9;</mo></math></span> and
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mo>+</mo><mo fence="false" stretchy="false">&#x27E9;</mo></math></span> uniform on the code and the cube respectively.
+For <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn><mo>&lt;</mo><mi>&#x3B7;</mi><mo>&lt;</mo><mn>1</mn><mo>/</mo><mn>2</mn></math></span> take the single vector</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable displaystyle="true" columnalign="right left right left" columnspacing="0em 2em 0em" rowspacing="3pt"><mtr><mtd><mi>u</mi></mtd><mtd><mstyle indentshift="2em"><mi></mi><mo>=</mo><mi>a</mi><mo>|</mo><mi>L</mi><mo fence="false" stretchy="false">&#x27E9;</mo><mo>+</mo><mi>c</mi><mo>|</mo><mo>+</mo><mo fence="false" stretchy="false">&#x27E9;</mo><mo>,</mo></mstyle></mtd><mtd><mi>a</mi></mtd><mtd><mstyle indentshift="2em"><mi></mi><mo>=</mo><msqrt><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi></msqrt><mo>,</mo></mstyle></mtd></mtr><mtr><mtd><mi>c</mi></mtd><mtd><mstyle indentshift="2em"><mi></mi><mo>=</mo><msqrt><mi>&#x3B7;</mi><mo>+</mo><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><mi>p</mi></msqrt><mo>&#x2212;</mo><mi>a</mi><msqrt><mi>p</mi></msqrt><mo>,</mo></mstyle></mtd><mtd><mi>&#x3B2;</mi></mtd><mtd><mstyle indentshift="2em"><mi></mi><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup><mo>.</mo></mstyle></mtd></mtr></mtable></math></div></div>
+<p>Its norm is one since <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>c</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>c</mi><msqrt><mi>p</mi></msqrt><mo>=</mo><mi>&#x3B7;</mi></math></span>. All entries
+are positive. The logical word in squared amplitudes has law</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B2;</mi><mo stretchy="false">)</mo><msub><mi>U</mi><mi>L</mi></msub><mo>+</mo><mi>&#x3B2;</mi><msub><mi>U</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">e</mi></mrow></msub><mo>,</mo><mspace width="2em"></mspace><mn>0</mn><mo>&lt;</mo><mi>&#x3B2;</mi><mo>&lt;</mo><mi>&#x3B7;</mi><mo>.</mo></math></div></div>
+<p>Indeed the interference is uniform on the code. The two
+preparations use the same <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi></math></span> but generally <strong>different</strong>
+values of <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B2;</mi></math></span>.</p>
+<p>Require the code to project uniformly onto every set of up to
+t positions and have minimum distance greater than t. On j such
+positions the code vector has reduced matrix <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi><mo>/</mo><msup><mn>2</mn><mi>j</mi></msup></math></span>.
+Two distinct codewords cannot agree outside those positions.
+This is the <a href="#references-entanglement-and-reduced-states">irredundant array construction</a>.
+Each entry of the partial trace of <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>L</mi><mo fence="false" stretchy="false">&#x27E9;</mo><mo fence="false" stretchy="false">&#x27E8;</mo><mo>+</mo><mo stretchy="false">|</mo></math></span> is
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mi>p</mi></msqrt><mo>/</mo><msup><mn>2</mn><mi>j</mi></msup></math></span>, because each fixed projection has
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>L</mi><mo>|</mo><mo>/</mo><msup><mn>2</mn><mi>j</mi></msup></math></span> completions. Adding the cross terms gives exactly
+the <a href="#same-marginals-how-one-bit-becomes-a-physical-block">required matrix</a>.</p>
+<h3 id="matched-small-an-identity-that-pays-for-the-loss">An identity that pays for the loss</h3>
+<p>Use the <a href="#same-marginals-which-optimum-is-being-compared">ordered experiment</a>
+on N flags, which may include several collections. Let
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>F</mi><mo>=</mo><mo stretchy="false">(</mo><mi>S</mi><mo>,</mo><mi>R</mi><mo stretchy="false">)</mo></math></span> be the two messages. Given E and F draw W independently
+from the same law as X there. Write A for the original pair word
+and B for the pairs of W with E. Use P for the resulting law of
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>R</mi></math></span>. Compare with</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>Q</mi><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>s</mi><mo>,</mo><mi>r</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mn>5</mn><mrow><mo>&#x2212;</mo><mi>N</mi></mrow></msup><msub><mi>b</mi><mi>s</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mi>&#x3C0;</mi><mo stretchy="false">(</mo><mi>b</mi><mo stretchy="false">)</mo><msub><mi>q</mi><mi>s</mi></msub><mo stretchy="false">(</mo><mi>r</mi><mo>&#x2223;</mo><mi>b</mi><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>Here <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>b</mi><mi>s</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></math></span> is the first likelihood on the original word,
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3C0;</mi></math></span> the preparation law on pairs, and q the reply.
+Completeness makes Q a probability law. From x, b and r recover
+w as the endpoints of b on the sides of x, and e as the opposite
+ones. This works under Q even if x is outside b.</p>
+<p>On every positive P atom, writing a for the pairs of x with e,</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mfrac><mi>P</mi><mi>Q</mi></mfrac><mo>=</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>2</mn><msup><mo stretchy="false">)</mo><mi>N</mi></msup><mfrac><mrow><mi>&#x3C0;</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><msub><mi>q</mi><mi>s</mi></msub><mo stretchy="false">(</mo><mi>r</mi><mo>&#x2223;</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><mrow><mi>&#x3C0;</mi><mo stretchy="false">(</mo><mi>b</mi><mo stretchy="false">)</mo><msub><mi>q</mi><mi>s</mi></msub><mo stretchy="false">(</mo><mi>r</mi><mo>&#x2223;</mo><mi>b</mi><mo stretchy="false">)</mo></mrow></mfrac><mi>P</mi><mo stretchy="false">(</mo><mi>w</mi><mo>&#x2223;</mo><mi>e</mi><mo>,</mo><mi>s</mi><mo>,</mo><mi>r</mi><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>The denominator is positive since W comes from that same row.
+The logarithms of the pair and reply factors cancel in the mean
+by exchange of the two draws. With <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>2</mn><mo stretchy="false">)</mo></math></span> this gives</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>N</mi><mi>C</mi><mo>&#x2212;</mo><mi>Y</mi><mo>=</mo><msub><mi>D</mi><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">L</mi></mrow></msub><mo stretchy="false">(</mo><mi>P</mi><mo fence="false" stretchy="false">&#x2016;</mo><mi>Q</mi><mo stretchy="false">)</mo><mo>,</mo><mspace width="2em"></mspace><mi>Y</mi><mo>=</mo><mi>H</mi><mo stretchy="false">(</mo><mi>X</mi><mo>&#x2223;</mo><mi>E</mi><mo>,</mo><mi>F</mi><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>In particular, after dropping the messages the reference is a
+uniform word X independent of a pair word B of law <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3C0;</mi></math></span>.
+We can test their compatibility even if the messages couple
+every position. No laboratory draws W.</p>
+<h3 id="matched-small-a-weighted-compatibility-test">A weighted compatibility test</h3>
+<p>First take the low law <strong>uniform on its logical code</strong> before
+adding the positive component. For a fixed observation x, b
+let v be the bit word of b. At each coordinate try either
+endpoint of the pair as the putative loss, excluding the
+observed x there. Record how the bit of the new edge differs
+from the bit of the pair. Under the reference, for every fixed
+pair there are five equally likely observations.</p>
+<div class="scroll table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Possible bit changes</th>
+<th style="text-align:right">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Endpoint of the pair</td>
+<td>Only 0</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>Third name forcing a change</td>
+<td>Only 1</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Either of the other names</td>
+<td>0 or 1</td>
+<td style="text-align:right">2</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, for the pair 0 and 1, the name 3 forces a change.
+Translating, reflecting and multiplying the names by two modulo
+five covers every pair. Multiplication by two exchanges the
+colors and preserves changes. Under Q the rows of this test
+at different positions are independent conditional on b.</p>
+<p>For each candidate codeword z compatible at every tested
+position, write d for its Hamming distance from v and j for
+the number of positions forcing a change. Give the candidate
+weight <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mi>j</mi><mo>&#x2212;</mo><mi>d</mi><mo>/</mo><mn>2</mn></mrow></msup></math></span>. Let f be the maximum weight, zero if no
+candidate exists.</p>
+<p>Under P the word of A is always a candidate. At a change,
+the original survivor, second survivor and loss are three
+different names. The two edges at the loss have different
+colors. The edge between the survivors has exactly one of
+those colors. Thus one direction forces a change and the
+other permits either value. On exchanging X and W the true
+weight becomes its reciprocal, since j becomes <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>&#x2212;</mo><mi>j</mi></math></span>.
+The true mean log weight is zero. The maximum has nonnegative
+mean log weight.</p>
+<p>Comparing P with the normalized measure proportional to f times
+Q now gives</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>N</mi><mi>C</mi><mo>&#x2212;</mo><mi>Y</mi><mo>&#x2265;</mo><mo>&#x2212;</mo><mi>ln</mi><mo>&#x2061;</mo><msub><mrow><mi mathvariant="normal">E</mi></mrow><mi>Q</mi></msub><mi>f</mi><mo>.</mo></math></div></div>
+<p>The zeros of f are P-null. One can use unit weights throughout,
+or multiply tests on disjoint groups when each true projected
+word is a candidate. The log cancellation only needs a swap
+of the <strong>whole</strong> word. Under Q the expectations factor for
+independent groups of pairs and independent uniform survivors.</p>
+<p>For a binary linear code the changes from v run through the
+code itself. Bounding the maximum by the sum gives</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mrow><mi mathvariant="normal">E</mi></mrow><mi>Q</mi></msub><mi>f</mi><mtext>&#xA0;</mtext><mo>&#x2264;</mo><mtext>&#xA0;</mtext><mi>S</mi><mo stretchy="false">(</mo><mi>L</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>&#x2211;</mo><mrow><mi>u</mi><mo>&#x2208;</mo><mi>L</mi></mrow></munder><mo stretchy="false">(</mo><mn>4</mn><mo>/</mo><mn>5</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo>&#x2212;</mo><mo>|</mo><mi>u</mi><mo>|</mo></mrow></msup><mo stretchy="false">(</mo><msqrt><mn>.32</mn></msqrt><msup><mo stretchy="false">)</mo><mrow><mo>|</mo><mi>u</mi><mo>|</mo></mrow></msup><mo>.</mo></math></div></div>
+<p>Here <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>u</mi><mo stretchy="false">|</mo></math></span> is the number of ones. A zero allows four names
+out of five. A one costs <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>2</mn></msqrt><mo>/</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo>/</mo><mo stretchy="false">(</mo><mn>5</mn><msqrt><mn>2</mn></msqrt><mo stretchy="false">)</mo></math></span> with the
+weights above. The <a href="#matched-long">longer construction</a>
+uses this estimate. The short examples keep the maximum.</p>
+<h3 id="matched-small-restoring-all-positive-entries-and-allowing-joint-messages">Restoring all positive entries and allowing joint messages</h3>
+<p>Let A₀ denote a lower bound on the code deficit for one
+collection from the last test. For analysis of the squared
+law alone adjoin an independent branch bit per collection,
+selecting the cube with probability <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B2;</mi></math></span>. This represents
+the distribution computed from the <strong>one</strong> amplitude vector.
+There is no reading or erasure of these bits.</p>
+<p>For r independent collections let J be the entire vector of
+bits. Given J, the same kernels remain complete on all words.
+Run the identity on all <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi><mo>=</mo><mi>r</mi><mi>n</mi></math></span> flags and multiply f over the
+code collections, using one on the rest. The reference still
+factors on the tested variables after summing both joint
+messages. Each code collection therefore pays at least A₀.
+Going from <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>H</mi><mo stretchy="false">(</mo><mi>X</mi><mo>&#x2223;</mo><mi>E</mi><mo>,</mo><mi>F</mi><mo>,</mo><mi>J</mi><mo stretchy="false">)</mo></math></span> back to the actual yield costs
+at most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>H</mi><mo stretchy="false">(</mo><mi>J</mi><mo stretchy="false">)</mo><mo>=</mo><mi>r</mi><mi>h</mi><mo stretchy="false">(</mo><mi>&#x3B2;</mi><mo stretchy="false">)</mo></math></span>, where h is binary entropy in nats.
+Consequently, for positive A₀,</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>N</mi><mi>C</mi><mo>&#x2212;</mo><msub><mi>Y</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo>&#x2265;</mo><mi>r</mi><mrow><mo minsize="1.2em" maxsize="1.2em">[</mo></mrow><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><msub><mi>A</mi><mn>0</mn></msub><mo>&#x2212;</mo><mi>h</mi><mo stretchy="false">(</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><mrow><mo minsize="1.2em" maxsize="1.2em">]</mo></mrow><mo>.</mo></math></div></div>
+<p>If the high input's logical entropy costs at most B₀ nats
+relative to the cube, <a href="#same-marginals-a-silent-lower-bound">silence</a>
+wins by at least the following number of nats per flag,</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mfrac><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><msub><mi>A</mi><mn>0</mn></msub><mo>&#x2212;</mo><mi>h</mi><mo stretchy="false">(</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><mo>&#x2212;</mo><msub><mi>B</mi><mn>0</mn></msub></mrow><mi>n</mi></mfrac><mo>&#x2212;</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>25</mn><mo>/</mo><mn>24</mn><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>This proves the comparison against every joint kernel on
+all r copies at once. The same proof adds the corresponding
+bank bounds over independent collections of different sizes.</p>
+<h3 id="matched-small-six-words-at-eight">Six words at eight</h3>
+<p>Use the two lists at the top of this page with <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi><mo>=</mo><mn>.001</mn></math></span>.
+The high code has index two and costs at most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>B</mi><mn>0</mn></msub><mo>=</mo><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></math></span>
+by concavity of entropy. On low every column is balanced and
+every pair of words has distance at least four. Thus t is one.
+On any five or more positions all six projections are distinct
+and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>ln</mi><mo>&#x2061;</mo><mn>6</mn><mo>&gt;</mo><mn>8</mn><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span>. On two to four positions even a pair
+of columns has entropy above <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span> since its four counts
+are 2, 2, 1 and 1 in some order. One position is uniform. This
+proves the initial entropy test for every subset by concavity.
+Even parity has uniform projections on every proper subset and
+passes on the whole word too.</p>
+<p>For each of the six values v, use all <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>8</mn></msup></math></span> patterns in the
+table. A pattern with j forced changes represents <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mn>8</mn><mo>&#x2212;</mo><mi>j</mi></mrow></msup></math></span>
+choices of x. Of the compatible candidates take one of smallest
+distance d. Multiply its weight by 16 to clear all denominators.
+The <a href="#listing-marginals-wordspy" title="Repository file checks/marginals/words.py">two integer sums</a> give</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mrow><mi mathvariant="normal">E</mi></mrow><mi>Q</mi></msub><mi>f</mi><mo>=</mo><mfrac><mrow><mn>9183232</mn><mo>+</mo><mn>1878016</mn><msqrt><mn>2</mn></msqrt></mrow><mrow><mn>16</mn><mo>&#x22C5;</mo><mn>6</mn><mo>&#x22C5;</mo><msup><mn>5</mn><mn>8</mn></msup></mrow></mfrac><mo>&lt;</mo><mn>.315711</mn><mo>.</mo></math></div></div>
+<p>Use <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>A</mi><mn>0</mn></msub><mo>=</mo><mo>&#x2212;</mo><mi>ln</mi><mo>&#x2061;</mo><msub><mrow><mi mathvariant="normal">E</mi></mrow><mi>Q</mi></msub><mi>f</mi></math></span>. Even charging .008 for the
+branch entropy gives a gap above <strong>.0359 nats per flag</strong>.</p>
+<h3 id="matched-small-nine-through-thirty-five">Nine through thirty-five</h3>
+<p>Keep even parity high, t equal to one and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi><mo>=</mo><mn>.001</mn></math></span>.
+For ten positions multiply the six-word code by a repeated
+independent bit on the last two positions. At all other
+lengths here repeat <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mo fence="false" stretchy="false">&#x2308;</mo><mi>n</mi><mo>/</mo><mn>3</mn><mo fence="false" stretchy="false">&#x2309;</mo></math></span> independent bits
+in groups of two or three, with <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mi>k</mi><mo>&#x2212;</mo><mi>n</mi></math></span> pairs. Each group
+met by a subset pays a bit of initial entropy on at most
+three positions, and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo>&gt;</mo><mn>3</mn><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span>.</p>
+<p>Use the preceding weighted maximum on the six-word factor
+when present. For a repetition group of size j use the
+unweighted test. It allows no changes or changes everywhere.
+The probability of success under Q is</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo stretchy="false">(</mo><mn>4</mn><mo>/</mo><mn>5</mn><msup><mo stretchy="false">)</mo><mi>j</mi></msup><mo>+</mo><mo stretchy="false">(</mo><mn>3</mn><mo>/</mo><mn>5</mn><msup><mo stretchy="false">)</mo><mi>j</mi></msup><mo>&#x2212;</mo><mo stretchy="false">(</mo><mn>2</mn><mo>/</mo><mn>5</mn><msup><mo stretchy="false">)</mo><mi>j</mi></msup><mo>,</mo></math></div></div>
+<p>subtracting the overlap of entirely free choices. Take A₀
+to be minus the logarithm of the product of the factors.
+<a href="#listing-marginals-boundspy" title="Repository file checks/marginals/bounds.py">Checking the finite list</a>
+gives more than .0359 nats per flag throughout.
+<a href="#matched-long">Continue to the two longer ranges</a>.</p>
+<footer><a href="#same-marginals">← Previous</a><a href="#matched-long">Next →</a></footer></article>
+<article id="matched-long"><header><span>· &nbsp; Matching eleven percent of the blocks</span><a href="#contents">Contents ↑</a></header>
+<h2 id="matched-long-matching-eleven-percent-of-the-blocks">Matching eleven percent of the blocks</h2>
+<p>How can one input look so much like the other and still leave
+nearly the full silent yield? On the low side we use a code
+with few words. On high we use a function of <strong>just a few
+output bits</strong>. Its value is uniform even after fixing any
+small set of input bits. Changing those fixed bits makes its
+old and new values independent. That second property gives the
+right off-diagonal entries.</p>
+<p>This completes the <a href="#same-marginals">rate comparison</a> from
+36 flags onward. The <a href="#matched-small">short examples</a>
+use the same test on a second survivor at the actual loss.
+The choices here are existence results. They require no
+assumption that a large code can be found efficiently.</p>
+<h3 id="matched-long-parameters">Parameters</h3>
+<p>All logarithms are natural. For each row use the indicated
+integer dimension k on low and number m of output bits on
+high. The target t is the number of complete positions
+retained, in addition to Bob's other registers.</p>
+<div class="scroll table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Length</th>
+<th>t</th>
+<th>k</th>
+<th style="text-align:right">m</th>
+<th style="text-align:right">Common amplitude parameter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>&#x2265;</mo><mn>36</mn></math></span></td>
+<td><span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x230A;</mo><mi>n</mi><mo>/</mo><mn>18</mn><mo fence="false" stretchy="false">&#x230B;</mo></math></span></td>
+<td><span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x2308;</mo><mi>n</mi><mo>/</mo><mn>3</mn><mo fence="false" stretchy="false">&#x2309;</mo></math></span></td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">.126</td>
+</tr>
+<tr>
+<td><span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>&#x2265;</mo><mn>500</mn></math></span></td>
+<td><span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x230A;</mo><mn>.11</mn><mi>n</mi><mo fence="false" stretchy="false">&#x230B;</mo></math></span></td>
+<td><span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo fence="false" stretchy="false">&#x2308;</mo><mi>n</mi><mo>/</mo><mn>2</mn><mo fence="false" stretchy="false">&#x2309;</mo><mo>&#x2212;</mo><mn>3</mn></math></span></td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">.063</td>
+</tr>
+</tbody>
+</table></div>
+<p>Write <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi></math></span> for the last column. Put
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><munderover><mo>&#x2211;</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>t</mi></munderover><mrow><mrow><mo minsize="1.2em" maxsize="1.2em">(</mo></mrow><mfrac linethickness="0"><mi>n</mi><mi>j</mi></mfrac><mrow><mo minsize="1.2em" maxsize="1.2em">)</mo></mrow></mrow></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3BC;</mi><mo>=</mo><mn>.4</mn><mo>+</mo><msqrt><mn>.08</mn></msqrt></math></span>.</p>
+<h3 id="matched-long-high-input-from-a-field-product">High input from a field product</h3>
+<p>Take <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>a</mi></math></span> a nearest even integer to <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">(</mo><mi>n</mi><mo>&#x2212;</mo><mi>m</mi><mo stretchy="false">)</mo><mo>/</mo><mn>2</mn></math></span>, so
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>&#x2265;</mo><mi>m</mi></math></span>. Choose <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>a</mi><mo>+</mo><mi>m</mi></math></span> independent binary linear forms
+on n bits. Their values on a word z give two a-bit words U
+and W and an m-bit word T. We need two properties.</p>
+<ol>
+<li>Given any j input bits with <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>j</mi><mo>&#x2264;</mo><mi>t</mi></math></span>, the whole output
+on a uniform completion is uniform. Equivalently the
+span of the forms has no nonzero word of weight at most t.
+A rank loss on the remaining columns would give exactly
+such a word.</li>
+<li>Each nonzero change supported on at most t bits moves U
+or W. This excludes such changes from the common kernel
+of the first <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>a</mi></math></span> forms.</li>
+</ol>
+<p>A uniformly random independent list fails with probability
+at most</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>V</mi><mo stretchy="false">(</mo><msup><mn>2</mn><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mi>m</mi><mo>&#x2212;</mo><mi>n</mi></mrow></msup><mo>+</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mn>2</mn><mi>a</mi></mrow></msup><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>Indeed the span and the indicated kernel are uniform subspaces
+of dimensions <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>a</mi><mo>+</mo><mi>m</mi></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>&#x2212;</mo><mn>2</mn><mi>a</mi></math></span>. A fixed nonzero vector
+belongs to a uniform d-dimensional subspace with probability
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">(</mo><msup><mn>2</mn><mi>d</mi></msup><mo>&#x2212;</mo><mn>1</mn><mo stretchy="false">)</mo><mo>/</mo><mo stretchy="false">(</mo><msup><mn>2</mn><mi>n</mi></msup><mo>&#x2212;</mo><mn>1</mn><mo stretchy="false">)</mo><mo>&#x2264;</mo><msup><mn>2</mn><mrow><mi>d</mi><mo>&#x2212;</mo><mi>n</mi></mrow></msup></math></span>. We check the sum is below one
+<a href="#matched-long-uniform-bounds-and-rounding">below</a>.</p>
+<p>Identify a-bit words with the field of order <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi>a</mi></msup></math></span> in a
+binary basis. For a surjective binary linear projection P to
+m bits use</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>G</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false">(</mo><mi>U</mi><mi>W</mi><mo stretchy="false">)</mo><mo>+</mo><mi>T</mi><mo>.</mo></math></div></div>
+<p>Fix any j positions as above and any two distinct assignments
+there. Use the same uniform completion. The resulting changes
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>u</mi><mo>,</mo><mi>w</mi><mo>,</mo><mi>s</mi></math></span> to U, W and T are fixed, with u or w nonzero. The
+difference of the two outputs is</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>P</mi><mo stretchy="false">(</mo><mi>u</mi><mi>W</mi><mo>+</mo><mi>w</mi><mi>U</mi><mo>+</mo><mi>u</mi><mi>w</mi><mo stretchy="false">)</mo><mo>+</mo><mi>s</mi><mo>.</mo></math></div></div>
+<p>It is uniform since multiplication by a nonzero field element
+is a bijection. And the original output is uniform even at
+fixed U and W, by the independent T. Thus the two outputs
+are independent uniform. This step would fail in general with
+ordinary multiplication modulo a power of two.</p>
+<p>Let <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>m</mi></mrow></msup></math></span>. Use logical amplitudes</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>u</mi><mi>z</mi></msub><mo>=</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>n</mi><mo>/</mo><mn>2</mn></mrow></msup><mrow><mo>(</mo><msqrt><mi>&#x3B7;</mi></msqrt><mo>+</mo><msqrt><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi></msqrt><mspace width="0.167em"></mspace><mfrac><mrow><msub><mrow><mn mathvariant="bold">1</mn></mrow><mrow><mo fence="false" stretchy="false">{</mo><mi>G</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn><mo fence="false" stretchy="false">}</mo></mrow></msub><mo>&#x2212;</mo><mi>p</mi></mrow><msqrt><mi>p</mi><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>p</mi><mo stretchy="false">)</mo></msqrt></mfrac><mo>)</mo></mrow><mo>.</mo></math></div></div>
+<p>The centered factor has zero mean and unit variance under
+uniform completion. Both values of the parentheses are positive
+since <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi><mo>&gt;</mo><mi>p</mi></math></span>. Summing squared amplitudes with j bits fixed
+gives <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>j</mi></mrow></msup></math></span>. For two different assignments, sum the
+products on the common completions. Independence gives
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>j</mi></mrow></msup></math></span>. This is exactly the
+<a href="#same-marginals-how-one-bit-becomes-a-physical-block">common density matrix</a>.</p>
+<p>The actual squared law is uniform within each fiber of G, of
+size <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mi>n</mi><mo>&#x2212;</mo><mi>m</mi></mrow></msup></math></span>. Hence <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>H</mi><mo stretchy="false">(</mo><mi>Z</mi><mo stretchy="false">)</mo><mo>&#x2265;</mo><mo stretchy="false">(</mo><mi>n</mi><mo>&#x2212;</mo><mi>m</mi><mo stretchy="false">)</mo><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></math></span>, costing at
+most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>B</mi><mn>0</mn></msub><mo>=</mo><mi>m</mi><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></math></span> in the silent lower bound. On any subset I,
+the uniform small projections and the entropy chain rule give</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>H</mi><mo stretchy="false">(</mo><msub><mi>Z</mi><mi>I</mi></msub><mo stretchy="false">)</mo><mo>&#x2265;</mo><mo movablelimits="true">max</mo><mo fence="false" stretchy="false">{</mo><mo movablelimits="true">min</mo><mo stretchy="false">(</mo><mi>t</mi><mo>,</mo><mo>|</mo><mi>I</mi><mo>|</mo><mo stretchy="false">)</mo><mo>,</mo><mspace width="0.167em"></mspace><mo>|</mo><mi>I</mi><mo>|</mo><mo>&#x2212;</mo><mi>m</mi><mo fence="false" stretchy="false">}</mo><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo>&#x2265;</mo><mo>|</mo><mi>I</mi><mo>|</mo><mfrac><mi>t</mi><mrow><mi>t</mi><mo>+</mo><mi>m</mi></mrow></mfrac><mi>ln</mi><mo>&#x2061;</mo><mn>2.</mn></math></div></div>
+<p>The last coefficient exceeds <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span> even at
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>2</mn><mo>,</mo><mi>m</mi><mo>=</mo><mn>3</mn></math></span> in the first row. In the second row t is at
+least 55.</p>
+<h3 id="matched-long-low-input-from-three-bases">Low input from three bases</h3>
+<p>Make a binary generator matrix by concatenating three
+independently chosen uniform ordered bases of k-bit columns,
+truncating after n columns. In both rows <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>k</mi><mo>&#x2264;</mo><mi>n</mi><mo>&#x2264;</mo><mn>3</mn><mi>k</mi></math></span>.
+Call its row space L. The first basis gives dimension k.
+Any subset I of columns has rank at least <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">|</mo><mi>I</mi><mo>|</mo><mo>/</mo><mn>3</mn></math></span>, by
+retaining its largest part in one basis. A uniform codeword
+projected onto I therefore has entropy at least
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">(</mo><mo>|</mo><mi>I</mi><mo>|</mo><mo>/</mo><mn>3</mn><mo stretchy="false">)</mo><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn><mo>&gt;</mo><mo>|</mo><mi>I</mi><mo>|</mo><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span>. This remains true for the
+<a href="#matched-small-matching-positive-amplitudes">single positive vector</a>
+by concavity on the squared law.</p>
+<p>Write <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi><mo>=</mo><mn>1.001</mn></math></span>. For a fixed nonzero input to the generator,
+each full block of output is uniform on the nonzero words.
+Even after truncation the point probabilities are at most
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>k</mi></mrow></msup><msup><mo stretchy="false">)</mo><mrow><mo>&#x2212;</mo><mn>3</mn></mrow></msup><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>n</mi></mrow></msup><mo>&lt;</mo><mi>c</mi><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>n</mi></mrow></msup></math></span>. For the dual condition,
+a fixed nonzero choice of columns has zero sum with probability
+at most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>/</mo><mo stretchy="false">(</mo><msup><mn>2</mn><mi>k</mi></msup><mo>&#x2212;</mo><mn>1</mn><mo stretchy="false">)</mo></math></span>. Hold all bases but one with a nonempty
+selection fixed. The remaining sum is uniform nonzero.
+By union bounds, the probability that both code and dual
+have distance greater than t is at least</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>P</mi><mo>&#x2217;</mo></msub><mo>=</mo><mn>1</mn><mo>&#x2212;</mo><mi>c</mi><mi>V</mi><mo stretchy="false">(</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>k</mi></mrow></msup><mo>+</mo><msup><mn>2</mn><mrow><mi>k</mi><mo>&#x2212;</mo><mi>n</mi></mrow></msup><mo stretchy="false">)</mo><mo>.</mo></math></div></div>
+<p>Dual distance ensures the required uniform projections by
+the same rank test used for high. Primal distance rules out
+the unwanted cross entries.</p>
+<p>For the <a href="#matched-small-a-weighted-compatibility-test">weighted sum</a>
+we have</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi mathvariant="normal">E</mi></mrow><mi>S</mi><mo stretchy="false">(</mo><mi>L</mi><mo stretchy="false">)</mo><mo>&#x2264;</mo><mo stretchy="false">(</mo><mn>4</mn><mo>/</mo><mn>5</mn><msup><mo stretchy="false">)</mo><mi>n</mi></msup><mo>+</mo><mi>c</mi><msup><mn>2</mn><mi>k</mi></msup><msup><mi>&#x3BC;</mi><mi>n</mi></msup><mo>.</mo></math></div></div>
+<p>The zero word gives the first term. For each other input use
+the point bound and sum the weights over the whole cube.
+Conditioning on the two distance tests increases this upper
+bound by at most a factor <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>/</mo><msub><mi>P</mi><mo>&#x2217;</mo></msub></math></span>. Thus some <strong>fixed</strong>
+code works against every conversation with</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>A</mi><mn>0</mn></msub><mo>=</mo><mi>ln</mi><mo>&#x2061;</mo><msub><mi>P</mi><mo>&#x2217;</mo></msub><mo>&#x2212;</mo><mi>ln</mi><mo>&#x2061;</mo><mrow><mo minsize="1.2em" maxsize="1.2em">(</mo></mrow><mo stretchy="false">(</mo><mn>4</mn><mo>/</mo><mn>5</mn><msup><mo stretchy="false">)</mo><mi>n</mi></msup><mo>+</mo><mi>c</mi><msup><mn>2</mn><mi>k</mi></msup><msup><mi>&#x3BC;</mi><mi>n</mi></msup><mrow><mo minsize="1.2em" maxsize="1.2em">)</mo></mrow><mo>.</mo></math></div></div>
+<p>We choose it before any conversation. The high and low codes
+need no special relation to each other. The matching of states
+uses the common parameter and the partial traces.</p>
+<h3 id="matched-long-uniform-bounds-and-rounding">Uniform bounds and rounding</h3>
+<p>Here are details of the numerical inequalities. The
+<a href="#listing-marginals-boundspy" title="Repository file checks/marginals/bounds.py">rational calculation</a>
+also checks the endpoints. Let <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>q</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>18</mn><mo>,</mo><mn>.11</mn></math></span>, respectively,
+and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3BB;</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>/</mo><mn>2</mn></math></span>. In each case
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo><mo>&lt;</mo><mi>&#x3BB;</mi><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></math></span> for binary entropy h. From the
+first length <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>n</mi><mn>0</mn></msub></math></span> in each row,</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt"><mtr><mtd><mi>V</mi></mtd><mtd><mstyle indentshift="2em"><mi></mi><mo>&#x2264;</mo><mfrac><mrow><mn>1</mn><mo>&#x2212;</mo><mi>q</mi></mrow><mrow><mn>1</mn><mo>&#x2212;</mo><mn>2</mn><mi>q</mi></mrow></mfrac><munder><mo movablelimits="true">max</mo><mi>j</mi></munder><mo movablelimits="true">Pr</mo><mo fence="false" stretchy="false">{</mo><mrow><mi>Bin</mi></mrow><mo stretchy="false">(</mo><msub><mi>n</mi><mn>0</mn></msub><mo>,</mo><mi>q</mi><mo stretchy="false">)</mo><mo>=</mo><mi>j</mi><mo fence="false" stretchy="false">}</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>n</mi><mi>h</mi><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo></mrow></msup></mstyle></mtd></mtr><mtr><mtd></mtd><mtd><mstyle indentshift="2em"><mi></mi><mo>&lt;</mo><mi>v</mi><mspace width="0.167em"></mspace><msup><mn>2</mn><mrow><mi>&#x3BB;</mi><mi>n</mi></mrow></msup><mo>,</mo><mspace width="2em"></mspace><mi>v</mi><mo>=</mo><mn>.296</mn><mo>,</mo><mtext>&#xA0;</mtext><mn>.065</mn><mspace width="1em"></mspace><mtext>respectively</mtext><mo>.</mo></mstyle></mtd></mtr></mtable></math></div></div>
+<p>The downward binomial ratios from t are at most
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>q</mi><mo>/</mo><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>q</mi><mo stretchy="false">)</mo></math></span>. A particular word of weight t has probability
+at least <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>e</mi><mrow><mo>&#x2212;</mo><mi>n</mi><mi>h</mi><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo></mrow></msup></math></span>. Adding independent Bernoulli variables
+cannot increase the largest atom. The modes used at 36 and
+500 are 2 and 55. These facts give the first inequality and
+the two finite evaluations give the second.</p>
+<p>Rounding <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>a</mi></math></span> costs at most one in either direction. The
+high failure bound is at most
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>2</mn><mo stretchy="false">)</mo><msup><mn>2</mn><mrow><mi>m</mi><mo>/</mo><mn>2</mn></mrow></msup><mi>V</mi><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>n</mi><mo>/</mo><mn>2</mn></mrow></msup></math></span>, since the two rounding factors
+are reciprocal. It is below one in both rows. For the low
+estimate set <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>=</mo><mo>&#x2212;</mo><mi>ln</mi><mo>&#x2061;</mo><mi>&#x3BC;</mi><mo>&#x2212;</mo><mi>&#x3BB;</mi><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></math></span>. In the first row
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>&gt;</mo><mn>.15044</mn></math></span>, in the second <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>&gt;</mo><mn>.03491</mn></math></span>.</p>
+<ul>
+<li>At 36 through 39 evaluate V and A₀ directly. Each gap is
+above .0305 nats per flag.</li>
+<li>From 40 in the first row, <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>k</mi><mo>&#x2212;</mo><mi>n</mi><mo>&#x2264;</mo><mo>&#x2212;</mo><mn>12</mn></math></span>, so
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mo>&#x2217;</mo></msub><mo>&gt;</mo><mn>.70</mn></math></span>. After multiplying the numerator inside the
+code bound by <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>e</mi><mrow><mi>n</mi><mi>g</mi></mrow></msup></math></span>, the zero word contributes less
+than .055, and the other term is at most <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi><msup><mn>2</mn><mrow><mn>2</mn><mo>/</mo><mn>3</mn></mrow></msup></math></span>.
+Dividing by <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mo>&#x2217;</mo></msub></math></span> gives less than 2.4.</li>
+<li>In the second row <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mi>n</mi><mo>/</mo><mn>2</mn><mo>&#x2212;</mo><mi>k</mi></math></span> is 3 or 5/2. In both cases
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mo>&#x2217;</mo></msub><msup><mn>2</mn><mi>d</mi></msup><mo>&#x2265;</mo><msup><mn>2</mn><mi>d</mi></msup><mo>&#x2212;</mo><mn>.065</mn><mi>c</mi><mo stretchy="false">(</mo><msup><mn>2</mn><mrow><mn>2</mn><mi>d</mi></mrow></msup><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>&gt;</mo><mn>3.50</mn></math></span>.
+After multiplication by <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>e</mi><mrow><mi>n</mi><mi>g</mi></mrow></msup></math></span> the zero term is below
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mrow><mo>&#x2212;</mo><mn>6</mn></mrow></msup></math></span> and the other term is <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>d</mi></mrow></msup></math></span>.
+Dividing by <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mo>&#x2217;</mo></msub></math></span> gives less than .287.</li>
+</ul>
+<p>Thus for the two tails take <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>A</mi><mn>0</mn></msub><mo>&#x2265;</mo><mi>n</mi><mi>g</mi><mo>&#x2212;</mo><mi>ln</mi><mo>&#x2061;</mo><mi>K</mi></math></span> with
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>K</mi><mo>=</mo><mn>2.4</mn><mo>,</mo><mn>.287</mn></math></span> respectively. The <a href="#matched-small-restoring-all-positive-entries-and-allowing-joint-messages">gap per flag</a>
+is at least</p>
+<div class="equation"><div class="scroll" tabindex="0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><mi>g</mi><mo>&#x2212;</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>25</mn><mo>/</mo><mn>24</mn><mo stretchy="false">)</mo><mo>&#x2212;</mo><mfrac><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>&#x2212;</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><mi>ln</mi><mo>&#x2061;</mo><mi>K</mi><mo>+</mo><mi>h</mi><mo stretchy="false">(</mo><mi>&#x3B7;</mi><mo stretchy="false">)</mo><mo>+</mo><mi>m</mi><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></mrow><mi>n</mi></mfrac><mo>.</mo></math></div></div>
+<p>The numerator of the last term is positive in each case.
+Use <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo stretchy="false">(</mo><mn>.126</mn><mo stretchy="false">)</mo><mo>&lt;</mo><mn>.379</mn></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo stretchy="false">(</mo><mn>.063</mn><mo stretchy="false">)</mo><mo>&lt;</mo><mn>.236</mn></math></span>. Evaluating at
+40 and 500 gives strict lower bounds of <strong>.0304</strong> and
+<strong>.0086</strong>. The <a href="#same-marginals-the-comparison">stated claims</a>
+leave a little slack.</p>
+<h3 id="matched-long-how-far-can-the-silent-input-go">How far can the silent input go?</h3>
+<p>The cost per flag can tend to zero while a fixed separation
+survives. For either matched fraction above keep k as before,
+let <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mo fence="false" stretchy="false">&#x230A;</mo><msqrt><mi>n</mi></msqrt><mo fence="false" stretchy="false">&#x230B;</mo></math></span> and <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#x3B7;</mi><mo>=</mo><msup><mn>2</mn><mrow><mn>1</mn><mo>&#x2212;</mo><mi>m</mi></mrow></msup></math></span> for
+sufficiently large n. The volume estimate with
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo><mo>&lt;</mo><mi>&#x3BB;</mi><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></math></span> implies exponential decay of the two
+failure bounds even with this extra output length. The field
+still has at least m bits. The low sum costs at least
+<span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mi>g</mi><mo>&#x2212;</mo><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></math></span> in deficit since <span class="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>&lt;</mo><mi>ln</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>5</mn><mo>/</mo><mn>4</mn><mo stretchy="false">)</mo></math></span>.
+Thus the high silent yield per flag approaches its optimum b.
+The lower limits of the gaps exceed <strong>.1300</strong> and <strong>.0145</strong>
+nats per flag respectively. We do not know the largest fraction
+one can match at a prescribed gap.</p>
+<footer><a href="#matched-small">← Previous</a><a href="#how-many">Next →</a></footer></article>
 <article id="how-many"><header><span>· &nbsp; How many answers can help?</span><a href="#contents">Contents ↑</a></header>
 <h2 id="how-many-how-many-answers-can-help">How many answers can help?</h2>
 <p>A detector has 449 possible answers. Can the last one really
@@ -3440,7 +4071,7 @@ calculation conditions on more information than they possess.</li>
 <p>These are internal research results. See the
 <a href="#contributions-how-many-answers">contribution account</a>
 and <a href="#references-likelihoods-and-communication">sources</a>.</p>
-<footer><a href="#damping">← Previous</a><a href="#simplex">Next →</a></footer></article>
+<footer><a href="#matched-long">← Previous</a><a href="#simplex">Next →</a></footer></article>
 <article id="simplex"><header><span>· &nbsp; Why a triple sets the answer count</span><a href="#contents">Contents ↑</a></header>
 <h2 id="simplex-how-three-site-contrasts-determine-the-best-alphabet">How three-site contrasts determine the best alphabet</h2>
 <p>At eight saved flags there are 390,625 possible survivor words.
@@ -51020,7 +51651,8 @@ can order the masks or attain their rate remains open.</p>
 <footer><a href="#adaptive">← Previous</a><a href="#preprint">Next →</a></footer></article>
 <article id="preprint"><header><span>· &nbsp; The one-bit paper</span><a href="#contents">Contents ↑</a></header>
 <h2 id="preprint-one-nonlinear-bit-versus-complete-linear-reports-in-entanglement-distillation">One nonlinear bit versus complete linear reports in entanglement distillation</h2>
-<p><strong>Chris Hadad · 19 December 2026 · Preprint · Unsubmitted</strong></p>
+<p><strong>Chris Hadad · 19 December 2026 · Public preprint · Internal review only</strong></p>
+<p><a href="https://zenodo.org/records/25457944">Zenodo article</a> · <a href="https://zenodo.org/records/25458091">Zenodo companion</a></p>
 <p><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the paper</a> · <a href="#paper-files" title="Repository file paper/one-bit.typ">Editable Typst source</a> · <a href="#preprint-reproduce-the-paper">Check the calculations</a> · <a href="#record">Extended proof record</a></p>
 <p>Bob knows that one excitation survived. How much should he learn about
 where it arrived? A measurement can help Alice choose a cut while
@@ -51135,8 +51767,9 @@ build on Apple silicon reproduced the PDF byte for byte. A different
 engine or platform can change the output.</p>
 <h3 id="preprint-cite-a-specific-version">Cite a specific version</h3>
 <p>Chris Hadad, <em>One nonlinear bit versus complete linear reports in
-entanglement distillation</em>, preprint, 19 December 2026.
-Include the full Git revision and the path <code>paper/one-bit.pdf</code>.
+entanglement distillation</em>, preprint, 19 December 2026,
+<a href="https://doi.org/10.5281/zenodo.25457944">DOI 10.5281/zenodo.25457944</a>.
+For a repository citation include the full Git revision and the path <code>paper/one-bit.pdf</code>.
 The date alone also occurs on an earlier, much longer document.</p>
 <p>The <a href="#record">extended proof record</a> preserves the proofs about
 larger alphabets, fixed-input examples and the historical numbered
@@ -51152,6 +51785,7 @@ counterexample or failing command where applicable.</p>
 <article id="record"><header><span>· &nbsp; Extended proof record</span><a href="#contents">Contents ↑</a></header>
 <h2 id="record-extended-proof-record-for-five-site-entanglement-distillation">Extended proof record for five-site entanglement distillation</h2>
 <p><strong>Chris Hadad · Technical companion · 19 December 2026 · Internal checks only</strong></p>
+<p><a href="https://zenodo.org/records/25458091">Zenodo companion</a> · <a href="https://zenodo.org/records/25457944">Zenodo article</a></p>
 <p><a href="#paper-files" title="Repository file paper/record.pdf">Read the record</a> · <a href="#paper-files" title="Repository file paper/record.typ">Editable source</a> · <a href="#preprint">One-bit paper</a> · <a href="#provenance-the-one-bit-paper-and-the-extended-record">Corrections and history</a></p>
 <p>This is the reference for <strong>Theorems 4–6, Propositions 2–3
 and Appendices D–V</strong>. It keeps the full experiment, shared
@@ -51446,8 +52080,10 @@ revision as this record</strong>. The <a href="https://github.com/chris-hadad/tw
 comparison</a>
 already includes all five lists of coefficients used in Appendix H.</p>
 <h3 id="record-earlier-versions">Earlier versions</h3>
-<p>Use the title <em>Extended proof record for five-site entanglement
-distillation</em>, the path <code>paper/record.pdf</code> and the full Git
+<p>Chris Hadad, <em>Extended proof record for five-site entanglement
+distillation</em>, technical companion, 19 December 2026,
+<a href="https://doi.org/10.5281/zenodo.25458091">DOI 10.5281/zenodo.25458091</a>.
+For a repository citation use the path <code>paper/record.pdf</code> and the full Git
 revision for this corrected companion. For the previous numbered
 preprint use <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.pdf">version 6.0</a> and
 <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/5dad2b6fdbfe84dad82288af8640d1567901ac0b/paper/one-bit.typ">its exact source</a>.
@@ -51474,9 +52110,10 @@ later with assertions enabled and the standard library alone.</p>
 linear bound, the three-block example, the binary projection and
 the all-length limit on a bit. Use <code>--paper</code> separately for the
 <a href="#record-reproduce-the-extended-record">extended record</a>.</p>
-<p>The <a href="#checks-any-finite-report-at-seven">seven-block note</a> and
+<p>The <a href="#checks-matching-quantum-states">matched preparations</a>,
+<a href="#checks-any-finite-report-at-seven">seven-block note</a> and
 <a href="#checks-how-many-answers">first-report study</a> each have a separate
-command. Run both as well for the whole project.</p>
+command. Include all three for the whole project.</p>
 <p>For the general replay run this from the root with Python 3.12 or later, the Python
 <code>lzma</code> module, NumPy and <code>clang++</code> with C++17 and signed 128-bit integers.</p>
 <pre><code class="language-sh">python3 -B checks/replay.py
@@ -51494,6 +52131,44 @@ varies with machine load. The individual checks below can
 be run separately. <a href="#listing-replaypy" title="Repository file checks/replay.py">Replay and input hashes</a></p>
 <p>For a fast check using only the Python standard library, use <code>python3 -BS checks/certify.py</code> for the 252-use lower
 bound and <code>python3 -BS checks/ceiling.py</code> for the partition-bound identities.</p>
+<h3 id="checks-matching-quantum-states">Matching quantum states</h3>
+<p>For the <a href="#same-marginals">two positive inputs</a>
+keep all four Python files in <code>checks/marginals/</code>. Run from
+the repository root with CPython 3.12 or later and assertions
+enabled. The standard library suffices.</p>
+<pre><code class="language-sh">python3 -IBS checks/marginals/verify.py
+</code></pre>
+<p>The <a href="#listing-marginals-verifypy" title="Repository file checks/marginals/verify.py">runner</a> checks the other three files
+by SHA-256 before and after executing them. Use the intact
+revision to restart after any failure. Allow about ten seconds
+on a recent laptop. Require exit zero and <strong>All three
+matched-preparation checks passed.</strong></p>
+<div class="scroll table" tabindex="0"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#listing-marginals-physicalpy" title="Repository file checks/marginals/physical.py">physical.py</a></td>
+<td>The two endpoint traces and a two-block instrument. All 694 positive redraw atoms obey the ratio identity. On 210 the first likelihood would change if evaluated on the second draw.</td>
+</tr>
+<tr>
+<td><a href="#listing-marginals-wordspy" title="Repository file checks/marginals/words.py">words.py</a></td>
+<td>Every initial subset at eight and the low input at ten. Six witnesses times 6,561 patterns give the two integer coefficients. On a small field example 1,056 matrix entries agree with the formula. Replacing the field construction by a linear projection can break the off-diagonal test.</td>
+</tr>
+<tr>
+<td><a href="#listing-marginals-boundspy" title="Repository file checks/marginals/bounds.py">bounds.py</a></td>
+<td>Rational checks of the finite list and the constants in both uniform tails. The minimum at 8 through 35 exceeds .0359 nats per flag. From 36 the separate estimates exceed .0305 through 39 and .0304 thereafter. From 500 the eleven-percent comparison exceeds .0086.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The proofs supply the <a href="#matched-small">joint-message bound</a>
+and <a href="#matched-long">existence at large lengths</a>.
+The script checks finite counts and inequalities. It does not
+construct the large codes or simulate all possible conversations.</p>
 <h3 id="checks-how-many-answers">How many answers?</h3>
 <p>For the <a href="#how-many">likelihood and communication results</a>
 keep just the seven Python files in <code>checks/reports/</code>. Run the
@@ -53332,11 +54007,15 @@ equations and runs no scripts when opened. It includes all the
 chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
-Keep <code>checks/shorter/</code>, <code>checks/line_simplex/</code>, <code>checks/reversals/</code> and <code>checks/seven/</code> intact.
+Keep <code>checks/shorter/</code>, <code>checks/line_simplex/</code>, <code>checks/reversals/</code>,
+<code>checks/seven/</code>, <code>checks/reports/</code> and <code>checks/marginals/</code> intact.
 The <a href="#listing-shared_meanspy" title="Repository file checks/shared_means.py">shared-mean comparison</a> uses
 <a href="#assets" title="Repository file checks/edge_means.json">edge_means.json</a> and <a href="#assets" title="Repository file checks/physical_means.json">physical_means.json</a>.
-Use the input list in <a href="#listing-replaypy" title="Repository file checks/replay.py">the runner</a> and the nested
-<a href="#listing-balancedpy" title="Repository file checks/balanced.py">balanced-design manifest</a> with the <a href="#listing-seven-verifypy" title="Repository file checks/seven/verify.py">seven-block list</a> and <a href="#listing-reports-verifypy" title="Repository file checks/reports/verify.py">first-report list</a> for the full inventory. The <a href="#assets" title="Repository file checks/fees22.json">22</a>, <a href="#assets" title="Repository file checks/fees23.json">23</a>
+The full inventory consists of <a href="#listing-replaypy" title="Repository file checks/replay.py">the runner</a>,
+the nested <a href="#listing-balancedpy" title="Repository file checks/balanced.py">balanced-design verifier</a>, the
+<a href="#listing-seven-verifypy" title="Repository file checks/seven/verify.py">seven-block</a>, <a href="#listing-reports-verifypy" title="Repository file checks/reports/verify.py">first-report</a>
+and <a href="#listing-marginals-verifypy" title="Repository file checks/marginals/verify.py">matched-preparation</a> verifiers,
+and the inputs listed by these programs. The <a href="#assets" title="Repository file checks/fees22.json">22</a>, <a href="#assets" title="Repository file checks/fees23.json">23</a>
 and <a href="#assets" title="Repository file checks/fees24.json">24</a> prices, <a href="#assets" title="Repository file checks/mixed_fees_23.json">mixed cuts at 23</a>
 and <a href="#assets" title="Repository file checks/drift.json">backward comparisons</a> are still required.
 The two npm files in <code>tools/</code> are separate build inputs.
@@ -53375,6 +54054,53 @@ come from <a href="https://arxiv.org/abs/2410.22295v2">Abdelhadi et al.</a>.
 The reply order and the physical accounting in the <a href="#preprint">one-bit paper</a> and <a href="#record">extended record</a> matter when comparing
 with the channel results below. A complete separable list can
 outperform the ordered protocols.</p>
+<h3 id="references-entanglement-and-reduced-states">Entanglement and reduced states</h3>
+<p>The <a href="#same-marginals">matching inputs</a> concern the
+yield of two specified preparations under the same ordered
+measurements. Three nearby questions help locate the claim.</p>
+<ul>
+<li><a href="https://arxiv.org/pdf/0709.3835v3#page=3">Brandão and Eisert, v3, Theorem 1</a>
+characterize the set of states that admit undistillable
+correlations across copies with the same bipartite marginals.
+They identify it with the convex hull of the undistillable
+states and explicitly set rates aside. Here two particular
+inputs agree on whole groups of positions. We compare <strong>rates</strong>
+in a restricted order, including joint messages across
+independent repetitions of these inputs.</li>
+<li><a href="https://arxiv.org/abs/1904.07650v2">Baio, Chruściński, Horodecki, Messina and Sarbicki, v2</a>
+study entanglement given local density matrices, including
+candidates maximizing negativity. <a href="https://arxiv.org/abs/2609.04896v1">Kandpal, Arvind and Dorai, v1</a>
+study inference of multipartite entanglement from reduced
+states on small systems. Our two examples give exactly
+identical data to any method supplied just the indicated
+marginals.</li>
+<li><a href="https://arxiv.org/pdf/2612.29274v1#page=4">Lami, Li, Regula, Wang and Zhu, v1, Theorem 1</a>
+show product optimality for the entanglement cost of forming
+states with prescribed bipartite marginals. Our comparison
+goes in the distillation direction. The state preparation
+here is a public local filter on saved channel outputs.</li>
+</ul>
+<p>For <a href="#matched-small-matching-positive-amplitudes">the code states</a>
+we use the link between uniform projections, minimum distance
+and quantum reductions in <a href="https://arxiv.org/pdf/1404.3586v2#page=5">Goyeneche and Życzkowski, v2,
+p. 5</a>.
+See also <a href="https://arxiv.org/pdf/quant-ph/0409135v1#page=16">Rötteler and Wocjan, Theorem 10</a>
+on dual distance, <a href="https://arxiv.org/abs/2009.12497v2">Shi, Li, Chen and Zhang, v2</a>
+on uniform states and masking, and <a href="https://arxiv.org/pdf/2506.03688v1#page=5">Bajalan and Boyvalenkov,
+Theorem 3</a>
+on irredundant arrays. For random linear distance estimates
+see <a href="https://arxiv.org/abs/1912.12833v2">Hao, Huang, Livshyts and Tikhomirov, v2</a>.
+The <a href="#matched-long-low-input-from-three-bases">three-basis estimate</a>
+uses elementary counts for its particular distribution of
+generator columns.</p>
+<p>The small states in our comparison have positive off-diagonal
+entries in the logical basis. We match their values by including
+the cross terms in one amplitude vector and, at large lengths,
+by a <a href="#matched-long-high-input-from-a-field-product">field product</a>
+on the high side. The <a href="#matched-small-an-identity-that-pays-for-the-loss">swap at a common loss</a>
+and its weighted count turn these constructions into a
+quantitative yield separation. No claim of priority follows
+from these comparisons.</p>
 <h3 id="references-likelihoods-and-communication">Likelihoods and communication</h3>
 <p>The <a href="#how-many">new comparison</a> uses the same
 saved five-site state as the one-bit study. It asks how a
@@ -54994,6 +55720,32 @@ record with access to the material being assessed. These
 are AI checks with shared training, assumptions and notation.
 No result here has been verified by an outside specialist
 or a proof assistant.</p>
+<h3 id="contributions-matching-quantum-states">Matching quantum states</h3>
+<p><strong>20 December 2026 UTC.</strong> Chris Hadad directed the research
+and deposited the <a href="https://zenodo.org/records/25457944">article</a>
+and <a href="https://zenodo.org/records/25458091">companion</a> on Zenodo.
+OpenAI Codex using GPT-6.3 Astra developed the
+<a href="#same-marginals">separate result on two inputs</a>,
+its proofs, examples, verification programs and exposition.</p>
+<p>The first calculations used two complementary cycles to
+encode a bit and compared two different codes. Further
+internal investigations checked the physical reduction and
+coherent cross terms, improved the weighted count at eight
+and tested the use of the same loss on the two draws.
+A later construction <a href="#matched-long">uses a field product</a>
+to keep the cost of matching small reductions bounded in the
+high example. A separate calculation started with that proposed
+construction and parameters. It checked the entropy on every
+subset, joint conversations across copies and the finite
+error bound. It tested a different small field and a failed
+replacement of that field by a ring.</p>
+<p>The <a href="#checks-matching-quantum-states">public checks</a>
+share mathematical inputs with those calculations. They
+include a joint two-position example from the reconstruction,
+with holes in the input and both instruments. Separate Astra
+readings examined the proof and the public presentation.
+These internal checks can share errors. We welcome a
+specialist's challenge to the result.</p>
 <h3 id="contributions-what-changed-under-scrutiny">What changed under scrutiny</h3>
 <p>The initial routing argument needed a tighter error budget when
 passing from a marginal to a purification. A direct singular-value
@@ -56805,10 +57557,39 @@ the separate extended record, their editable sources and the
 earlier numerical programs are unchanged. This revision
 neither establishes a leading improvement over three rails
 nor rules one out for unrestricted reports at eight blocks.</p>
+<h3 id="provenance-matching-quantum-states">Matching quantum states</h3>
+<p><strong>20 December 2026 UTC.</strong> After the <a href="https://github.com/chris-hadad/two-way-quantum-communication/commit/f317c112d8793ef1ab080648bb459920b2fe5dca">first-report study</a>,
+the <a href="#same-marginals">new comparison</a> changes the
+preparation while matching small density matrices. The
+<a href="#matched-small-six-words-at-eight">eight-block example</a>
+gives explicit words. The <a href="#matched-long">longer proof</a>
+gives existence, including agreement on 55 out of 500 blocks
+with the rest of Bob's system retained. Its high example can
+skip Bob's first message. Its low bound prices <strong>every</strong> first
+report and separating reply of the specified form, including
+joint choices across copies. The optimized unrestricted channel
+rate and the optimal yield on either input under unrestricted
+local operations and classical communication remain undecided.</p>
+<p>The <a href="#checks-matching-quantum-states">checks</a> use
+explicit physical histories, a six-word sum and rational
+inequalities. The two square-root directions in the estimate
+of the zero-word term matter for certification. The programs
+use an upper bound for the mean weight and a lower bound
+for its logarithm when bounding the relative contribution of
+zero. The <a href="#contributions-matching-quantum-states">AI account</a>
+describes their development. No earlier proof program changed.</p>
+<p>The <a href="https://zenodo.org/records/25457944">one-bit article</a>
+and <a href="https://zenodo.org/records/25458091">extended record</a>
+are public on Zenodo. Both deposited PDFs agree byte for
+byte with the files in <code>paper/</code>. The field in the article's
+online description was corrected to the five-element field
+used in the paper. This was a metadata edit. Neither PDF
+nor its source changed. The new comparison is a separate
+research note.</p>
 <h3 id="provenance-citing-and-correcting-a-revision">Citing and correcting a revision</h3>
 <p>Identify this work as <em>Two-way quantum communication from one
 optimized probe</em>, research repository directed by Chris Hadad,
-20 December 2026 UTC, likelihood diameter and the cost of a first report.
+20 December 2026 UTC, matching quantum states and different yields.
 For the paper use its <a href="#preprint-cite-a-specific-version">own citation</a>.
 Include the repository name
 <code>chris-hadad/two-way-quantum-communication</code>, the full commit ID and
@@ -56828,7 +57609,7 @@ Remove private information before sharing logs.</p>
 <h2 id="questions-two-way-quantum-communication-from-one-optimized-probe">Two-way quantum communication from one optimized probe</h2>
 <p>Can a sender generate entanglement faster by adjusting each channel input to earlier messages from the receiver?</p>
 <p><strong>Our proof gives a negative answer</strong> for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.</p>
-<p><strong>20 December 2026 UTC · How many answers can help? · Internal research results.</strong> Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. <a href="#contributions">AI contributions</a> · <a href="#provenance">Provenance and corrections</a></p>
+<p><strong>20 December 2026 UTC · Matching quantum states, different yields · Internal research results.</strong> Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. <a href="#contributions">AI contributions</a> · <a href="#provenance">Provenance and corrections</a></p>
 <p><strong><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the one-bit paper</a></strong>   ·   <strong><a href="#guide">Read the channel proof</a></strong>   ·   <strong><a href="#checks">Run a check</a></strong>   ·   <strong><a href="#questions-where-to-challenge-the-argument">Challenge the argument</a></strong></p>
 <p><a href="https://arxiv.org/html/2612.25102v1#S3">Singh and Wilde</a>
 also obtain this capacity formula. Their proof makes each
@@ -56841,6 +57622,18 @@ Their qutrit example pinpoints the difference. At 1,600 calls,
 each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. <a href="#references-joint-and-individual-outputs">Compare the two
 proofs and the key result</a>.</p>
+<h3 id="questions-how-much-can-small-quantum-states-tell-us">How much can small quantum states tell us?</h3>
+<p>On 500 saved five-site blocks, even <strong>all of Bob's system plus
+any 55 complete blocks</strong> can have exactly the same density matrix
+for two inputs. Yet in the <a href="#same-marginals">specified order of measurements</a>
+the better input gives <strong>over six more ebits per 500 blocks</strong>
+on repetition. Bob can skip his first message there and beat
+every joint conversation on the other input. The difference
+persists across arbitrarily many copies. The unrestricted
+distillation rates remain open.</p>
+<p><a href="#matched-small-six-words-at-eight">Start with eight blocks</a>
+· <a href="#matched-long">How the larger example works</a>
+· <a href="#checks-matching-quantum-states">Run three checks</a></p>
 <h3 id="questions-new-result-on-feedback">New result on feedback</h3>
 <p><strong>Can a 449th answer help?</strong> <a href="#how-many">Yes, on eight saved blocks</a>
 when the detector's likelihoods must stay close in a specified
@@ -56852,13 +57645,17 @@ The <a href="#one-preparation-one-price-across-answers">same input must work for
 <li><a href="#simplex">Why 449</a> · <a href="#shortening">What a shorter report loses</a></li>
 <li><a href="#report-limits-a-hard-subexponential-cap">Why the order of limits matters</a>
 · <a href="#rms">What a leading tie would require</a></li>
-<li><a href="#checks-how-many-answers">Run the six new checks</a> with standard-library Python.</li>
+<li><a href="#checks-how-many-answers">Run the six checks</a> with standard-library Python.</li>
 </ul>
 <p>This leaves open whether a report of <strong>unrestricted strength</strong>
 can reach the three-rail benchmark at eight blocks.</p>
 <h3 id="questions-preprint">Preprint</h3>
 <p><strong><a href="#paper-files" title="Repository file paper/one-bit.pdf">One nonlinear bit versus complete linear reports in entanglement distillation</a></strong></p>
-<p>Chris Hadad · 19 December 2026 · Unsubmitted · Internal review only</p>
+<p>Chris Hadad · 19 December 2026 · Public preprint · Internal review only</p>
+<p>On Zenodo, cite <a href="https://zenodo.org/records/25457944">the article, DOI 10.5281/zenodo.25457944</a>
+and <a href="https://zenodo.org/records/25458091">the extended proof record, DOI 10.5281/zenodo.25458091</a>.
+These are the same two PDFs as in this repository. The later
+research notes have their own arguments and checks.</p>
 <p>In the five-site experiment, any complete linear syndrome of positive
 rank leaves less entanglement than the optimum with Bob silent. A single nonlinear bit can improve even the best
 early choice of measurements. The gain is very small. Start
@@ -57192,6 +57989,10 @@ comparison</a> exposes a limit of that proof.</p>
 <p><a href="#clock-the-absolute-rotations-cancel">The key cancellation</a> lets the labs implement only small relative rotations. <a href="#conversion">The conversion</a> accounts for every failure and the additional Bell pairs. It preserves the correlations with a reference for the specified experiment. This still leaves a hard optimization over two-way state distillation.</p>
 <p>For one continuous reading copy, open <a href="#top">reading.html</a>, choose <strong>Download raw file</strong> on GitHub, and open the saved file in a current browser. The equations work offline. The <a href="#guide-reading-order-and-dependencies">Markdown chapters</a> can be read directly here.</p>
 <h3 id="questions-try-to-catch-a-mistake">Try to catch a mistake</h3>
+<p>For <a href="#same-marginals">the matching inputs</a>, check the
+quantum matrix entries and the comparison under joint messages.</p>
+<pre><code class="language-sh">python3 -IBS checks/marginals/verify.py
+</code></pre>
 <p>For <a href="#how-many">the report-size study</a> the following
 command checks the finite numbers, including a trial that
 loses to silence when the signal is too strong.</p>
@@ -57256,6 +58057,12 @@ needed for the other complete results.</p>
 </table></div>
 <h3 id="questions-where-to-challenge-the-argument">Where to challenge the argument</h3>
 <ul>
+<li>
+<p>For the <a href="#same-marginals">two preparations</a>,
+does the <a href="#matched-small-a-weighted-compatibility-test">test at the same loss</a>
+still work if one first message spans many copies? How many
+more positions could agree at a prescribed gap?</p>
+</li>
 <li>
 <p>At eight blocks, what happens beyond the
 <a href="#simplex">quadratic comparison</a>? The answer count
@@ -57397,7 +58204,7 @@ the <a href="#hiding-where-the-cost-returns">delayed announcement</a>.</p>
 </ul>
 <p>To report a discrepancy, open a GitHub issue with the revision, chapter and equation or the command, expected result and actual output. A small example or a reference to earlier work is especially useful.</p>
 <p><a href="#references">Prior work</a> · <a href="#provenance-citing-and-correcting-a-revision">How to cite this revision</a> · <a href="#checks-reading-copy">Rebuild the reading copy</a></p>
-<footer><a href="#provenance">← Previous</a></footer></article><article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header><h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. </p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open <code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>This offline reader includes the supporting proofs and program listings. Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and <code>checks/line_simplex/</code> folders, including their data files. For the first-report note take all seven Python files in <code>checks/reports/</code>. For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. The compressed policy <code>checks/cuts-252.txt.xz</code> is supplied separately there. The extended checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, <code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, <code>fees23.json</code> and <code>fees24.json</code> under <code>checks/</code>. Take <code>checks/drift.json</code> for the backward comparison. For the longer comparisons also take <code>checks/split_prices.json</code> and <code>checks/information_scores.json</code>. The two probability tables <code>checks/triangle-data.txt</code> and <code>checks/triangle-second.txt</code> are also in the repository. For the missing edge download the four-class table <code>checks/late.txt.xz</code>, <code>checks/price-controls.txt</code> and the four earlier JSON files. The ten-edge comparison also needs <code>checks/ten-edges.txt.xz</code> and <code>checks/mark-inputs.json</code>. The balanced comparison uses <code>checks/balanced/one-light.txt.xz</code> and <code>checks/balanced/two-light.txt.xz</code>. The hashes are in <code>checks/replay.py</code> and <code>checks/balanced.py</code>. The build files in <code>tools/</code> are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p><details id="listing-acyclicpy"><summary>checks/acyclic.py</summary><pre><code>&quot;&quot;&quot;Original-basis check of the balanced change, integer tests and bank charges.&quot;&quot;&quot;
+<footer><a href="#provenance">← Previous</a></footer></article><article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header><h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. </p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open <code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>This offline reader includes the supporting proofs and program listings. Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and <code>checks/line_simplex/</code> folders, including their data files. For the first-report note take all seven Python files in <code>checks/reports/</code>. For the two matching inputs take all four Python files in <code>checks/marginals/</code>. For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. The compressed policy <code>checks/cuts-252.txt.xz</code> is supplied separately there. The extended checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, <code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, <code>fees23.json</code> and <code>fees24.json</code> under <code>checks/</code>. Take <code>checks/drift.json</code> for the backward comparison. For the longer comparisons also take <code>checks/split_prices.json</code> and <code>checks/information_scores.json</code>. The two probability tables <code>checks/triangle-data.txt</code> and <code>checks/triangle-second.txt</code> are also in the repository. For the missing edge download the four-class table <code>checks/late.txt.xz</code>, <code>checks/price-controls.txt</code> and the four earlier JSON files. The ten-edge comparison also needs <code>checks/ten-edges.txt.xz</code> and <code>checks/mark-inputs.json</code>. The balanced comparison uses <code>checks/balanced/one-light.txt.xz</code> and <code>checks/balanced/two-light.txt.xz</code>. The hashes are in <code>checks/replay.py</code> and <code>checks/balanced.py</code>. The build files in <code>tools/</code> are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p><details id="listing-acyclicpy"><summary>checks/acyclic.py</summary><pre><code>&quot;&quot;&quot;Original-basis check of the balanced change, integer tests and bank charges.&quot;&quot;&quot;
 
 from collections import Counter
 from itertools import combinations, product
@@ -87964,6 +88771,501 @@ def main():
 
 if __name__ == &quot;__main__&quot;:
     main()
+</code></pre></details>
+<details id="listing-marginals-boundspy"><summary>checks/marginals/bounds.py</summary><pre><code>&quot;&quot;&quot;Verify rates using rational enclosures, with no logarithm library.&quot;&quot;&quot;
+
+from fractions import Fraction as Q
+from math import comb, isqrt
+
+if not __debug__:
+    raise SystemExit(&quot;Use Python with assertions enabled.&quot;)
+
+SCALE = 10**24
+
+
+def series(x):
+    assert 1 &lt;= x &lt;= 2
+    w = (x-1)/(x+1)
+    assert 0 &lt;= w &lt;= Q(1, 3)
+    return sum(2*w**j/j for j in range(1, 54, 2))
+
+
+def ln(x, upper=False):
+    x = Q(x)
+    assert x &gt; 0
+    exponent = x.numerator.bit_length()-x.denominator.bit_length()
+    if x &lt; Q(2)**exponent:
+        exponent -= 1
+    main = exponent*series(Q(2))+series(x/Q(2)**exponent)
+    # The first omitted power is 55. Bound the ratio by 1/9.
+    tail = Q(9, 4*55*3**55)
+    return main+(1+max(0, exponent) if upper else min(0, exponent))*tail
+
+
+def root_hi(q):
+    x = isqrt(q.numerator*SCALE*SCALE//q.denominator)
+    y = Q(x+1, SCALE)
+    assert (y-1/Q(SCALE))**2 &lt;= q &lt; y*y
+    return y
+
+
+def h_hi(p):
+    assert 0 &lt; p &lt; 1
+    return -p*ln(p)-(1-p)*ln(1-p)
+
+
+def lower(x):
+    q, r = divmod(int((10**10*x)//1), 10**10)
+    assert q &gt;= 0
+    return f&quot;{q}.{r:010d}&quot;
+
+
+L2 = ln(2, True)
+DIFF = ln(Q(25, 24), True)/2
+MU = Q(2, 5)+root_hi(Q(2, 25))
+MU_LO = MU-Q(1, SCALE)
+Z0 = ln(Q(5, 4))
+assert DIFF &lt; Q(&quot;.020411&quot;) and Z0 &gt; Q(&quot;.22314&quot;)
+assert ln(2) &gt; 3*ln(Q(5, 4), True)
+assert h_hi(Q(&quot;.001&quot;)) &lt; Q(&quot;.008&quot;)
+assert h_hi(Q(&quot;.126&quot;)) &lt; Q(&quot;.379&quot;)
+assert h_hi(Q(&quot;.063&quot;)) &lt; Q(&quot;.236&quot;)
+
+
+def finite():
+    # Coefficients from the pattern count in words.py. Use a rational upper root.
+    v = (9183232+1878016*root_hi(Q(2)))/(16*6*5**8)
+    assert v &lt; Q(&quot;.315711&quot;)
+
+    def group(j):
+        return Q(4**j+3**j-2**j, 5**j)
+
+    def gap(n, rate):
+        return (Q(&quot;.999&quot;)*(-ln(rate, True))-Q(&quot;.008&quot;)-L2)/n-DIFF
+
+    gaps = {}
+    for n in range(8, 36):
+        if n in (8, 10):
+            cost = v if n == 8 else v*group(2)
+        else:
+            k = (n+2)//3
+            a, b = 3*k-n, n-2*k
+            assert min(a, b) &gt;= 0 and 2*a+3*b == n
+            cost = group(2)**a*group(3)**b
+        assert 0 &lt; cost &lt; 1
+        gaps[n] = gap(n, cost)
+    assert min(gaps, key=gaps.get) == 8
+    assert min(gaps.values()) &gt; Q(&quot;.0359&quot;)
+    print(&quot;8 through 35, minimum at 8, gap above&quot;, lower(gaps[8]))
+    print(&quot;At 10 with a repeated pair, gap above&quot;, lower(gaps[10]))
+
+
+def volume(n, q, fraction, price):
+    assert n*q == int(n*q)
+    j = int((n+1)*q)
+    mode = comb(n, j)*q**j*(1-q)**(n-j)
+    assert (1-q)*mode/(1-2*q) &lt; price
+    assert h_hi(q) &lt; fraction*ln(2)
+    print(&quot;Volume coefficient below&quot;, price, &quot;from&quot;, n, &quot;at fraction&quot;, q)
+
+
+def large():
+    volume(36, Q(1, 18), Q(1, 3), Q(&quot;.296&quot;))
+    volume(500, Q(&quot;.11&quot;), Q(1, 2), Q(&quot;.065&quot;))
+    # Worst rounding of the number of field bits on the high input.
+    assert Q(&quot;.296&quot;)*8/Q(2)**6 &lt; 1
+    assert Q(&quot;.065&quot;)*10 &lt; 1
+    c = Q(&quot;1.001&quot;)
+    assert (1-Q(1, 2**12))**-3 &lt; c
+    g = -ln(MU, True)-L2/3
+    w = -ln(MU, True)-L2/2
+    assert g &gt; Q(&quot;.15044&quot;) and w &gt; Q(&quot;.03491&quot;)
+    assert -ln(MU_LO)-ln(2)/3 &lt; Q(&quot;.151&quot;) &lt; Z0
+    # Use exact volumes at the four short exceptions to the tail estimate.
+    gaps = {}
+    for n in range(36, 40):
+        k = (n+2)//3
+        v = sum(comb(n, j) for j in range(1, n//18+1))
+        p = 1-c*v*(Q(2)**-k + Q(2)**(k-n))
+        a = ln(p)-ln(Q(4, 5)**n+c*2**k*MU**n, True)
+        gaps[n] = (Q(&quot;.874&quot;)*a-Q(&quot;.379&quot;)-3*L2)/n-DIFF
+        assert gaps[n] &gt; Q(&quot;.0305&quot;)
+    print(&quot;36 through 39, minimum at&quot;, min(gaps, key=gaps.get),
+          &quot;gap above&quot;, lower(min(gaps.values())))
+    # At 40 or more, V / 2^(n/3) &lt; .296 and 2k - n &lt;= -12.
+    assert 1-c*Q(&quot;.296&quot;)*(1+Q(1, 4096)) &gt; Q(&quot;.70&quot;)
+    assert Q(&quot;1.588&quot;)**3 &gt; 4
+    # (4/5)^n*exp(n*g) &lt; .055 for n &gt;= 40.
+    assert 40*(Z0+ln(MU_LO)+ln(2)/3) &gt; -ln(Q(&quot;.055&quot;))
+    assert (Q(&quot;.055&quot;)+c*Q(&quot;1.588&quot;))/Q(&quot;.70&quot;) &lt; Q(&quot;2.4&quot;)
+    gap = Q(&quot;.874&quot;)*g-DIFF-(Q(&quot;.874&quot;)*ln(Q(&quot;2.4&quot;), True)+Q(&quot;.379&quot;)+3*L2)/40
+    assert gap &gt; Q(&quot;.0304&quot;)
+    print(&quot;From 40, order floor(n/18), gap above&quot;, lower(gap))
+    # At 500 or more, d = n/2 - k is 3 or 5/2.
+    for lo, hi in ((Q(8), Q(8)), (Q(&quot;5.656&quot;), Q(&quot;5.657&quot;))):
+        assert lo == hi == 8 or lo*lo &lt; 32 &lt; hi*hi
+        p = 1-c*Q(&quot;.065&quot;)*(hi+1/lo)
+        assert p*lo &gt; Q(&quot;3.50&quot;)
+    assert 500*(Z0+ln(MU_LO)+ln(2)/2) &gt; -ln(Q(&quot;1e-6&quot;))
+    # p &gt;= 3.5/8, hence the zero-word term contributes at most 8e-6/3.5.
+    assert (c+8*Q(&quot;1e-6&quot;))/Q(&quot;3.50&quot;) &lt; Q(&quot;.287&quot;)
+    cost = Q(&quot;.937&quot;)*ln(Q(&quot;.287&quot;), True)+Q(&quot;.236&quot;)+4*L2
+    assert cost &gt; 0
+    gap = Q(&quot;.937&quot;)*w-DIFF-cost/500
+    assert gap &gt; Q(&quot;.0085&quot;)
+    print(&quot;From 500, order floor(.11 n), gap above&quot;, lower(gap))
+    assert g-DIFF &gt; Q(&quot;.1300&quot;) and w-DIFF &gt; Q(&quot;.0145&quot;)
+    print(&quot;Limiting lower bounds with growing m, above&quot;, lower(g-DIFF), lower(w-DIFF))
+
+
+if __name__ == &quot;__main__&quot;:
+    finite()
+    large()
+</code></pre></details>
+<details id="listing-marginals-physicalpy"><summary>checks/marginals/physical.py</summary><pre><code>&quot;&quot;&quot;Physical partial traces and a joint instrument with holes in all three laws.&quot;&quot;&quot;
+from collections import Counter, defaultdict
+from fractions import Fraction as F
+from itertools import combinations, permutations, product
+
+if not __debug__:
+    raise SystemExit(&quot;Run with assertions enabled.&quot;)
+
+names = range(5)
+edges = list(combinations(names, 2))
+
+
+def bit(edge):
+    x, y = edge
+    return int((x-y) % 5 in (2,3))
+
+
+def tests(letter, edge):
+    return frozenset(bit((letter, e)) ^ bit(edge) for e in edge if e != letter)
+
+
+def physical():
+    histories = [(a, x, e) for a in edges for x, e in permutations(a)]
+    for keep in [1, 2]:
+        trace = Counter((bit(u[0]), bit(v[0]), u[keep], v[keep])
+                        for u, v in product(histories, repeat=2)
+                        if all(u[t] == v[t] for t in range(3) if t != keep))
+        assert trace == {(j,j,x,x): 2 for j in (0,1) for x in names}
+    # Labels of the orthonormal subspaces for the joint Alice/Bob decoder.
+    assert len({(a,x) for a,x,e in histories}) == len(histories)
+    assert set(Counter((e,bit(a)) for a,x,e in histories).values()) == {2}
+    for a in edges:
+        images = Counter(tuple(sorted((g[a[0]],g[a[1]]))) for g in permutations(names))
+        assert images == {b: 12 for b in edges}
+        assert Counter(tests(x, a) for x in names) == {
+            frozenset({0}): 2, frozenset({1}): 1, frozenset({0,1}): 2}
+    reference = Counter()
+    for a, x, e in histories:
+        options = [side for side in edges if len(set(side) &amp; set(a)) == 1]
+        assert len(options) == 6
+        for side in options:
+            reference[e,side,x] += 1
+    for side in edges:
+        for e in names:
+            for x in names:
+                assert reference[e,side,x] == ((x in side) != (e in side))
+    assert [(q**8-1).bit_length() for q in (120,10,2,5)] == [56,27,8,19]
+    print(&quot;one-site physical traces, public permutations and balanced replies verified&quot;)
+
+
+def side(r, x):
+    return (r &gt;&gt; x) &amp; 1
+
+
+separators = {
+    a: [mask for mask in range(1,16) if side(mask,a[0]) != side(mask,a[1])]
+    for a in edges
+}
+
+
+def reports(x):
+    p = F((x[0]+2*x[1]+x[0]*x[1]) % 5, 4)
+    return {0: 1-p, 1: p}
+
+
+def replies(a, s):
+    # Two correlated cut tuples per edge word. Evaluate also on null inputs.
+    p = F((edges.index(a[0])+3*edges.index(a[1])+s) % 4, 3)
+    return {tuple(separators[t][s] for t in a): p,
+            tuple(separators[t][-1-s] for t in a): 1-p}
+
+
+def edge_word(x,e):
+    return tuple(tuple(sorted(t)) for t in zip(x,e))
+
+
+def changes(x,b):
+    return [tests(i, j) for i,j in zip(x,b)]
+
+
+def power(x,b,z):
+    opts = changes(x,b)
+    u = [old ^ bit(cur) for old,cur in zip(z,b)]
+    if all(v in o for v,o in zip(u,opts)):
+        return 2*sum(o == {1} for o in opts)-sum(u)
+    return None
+
+
+def joint():
+    codes = ((0,0),(1,1))
+    raw = {a: (1+(i*3+i//10)%11 if tuple(map(bit,a)) in codes and i%7 else 0)
+           for i,a in enumerate(product(edges, repeat=2))}
+    prior = {a: F(p,sum(raw.values())) for a,p in raw.items()}
+    assert 0 &lt; sum(bool(t) for t in prior.values()) &lt; 50
+    bank = defaultdict(dict)
+    for a in prior:
+        for x in product(*a):
+            e = tuple(sum(j)-i for i,j in zip(x,a))
+            assert sum(reports(x).values()) == 1
+            for s, ps in reports(x).items():
+                assert sum(replies(a,s).values()) == 1
+                for r, pr in replies(a,s).items():
+                    assert all(side(c,i)!=side(c,j) for c,(i,j) in zip(r,a))
+                    mass = prior[a]*ps*pr/4
+                    if mass:
+                        assert x not in bank[e,s,r]
+                        bank[e,s,r][x] = mass
+    # Q includes off-support X,B combinations, and can place mass on f=0.
+    total = bad = F(0)
+    for b in prior:
+        for x in product(names, repeat=2):
+            for s, ps in reports(x).items():
+                q = ps*prior[b]*sum(replies(b,s).values())/25
+                total += q
+                if all(power(x,b,z) is None for z in codes):
+                    bad += q
+    assert total == 1 and 0 &lt; bad &lt; 1
+    atoms = set()
+    cancellation = Counter()
+    weighted = Counter()
+    P = F(0)
+    changed = faults = tilted = 0
+    for (e,s,r), row in bank.items():
+        Z = sum(row.values())
+        for x, w in product(row, repeat=2):
+            a,b = edge_word(x,e),edge_word(w,e)
+            key = x,b,s,r
+            assert key not in atoms
+            atoms.add(key)
+            recovered = tuple(next(t for t in pair if side(c,t)==side(c,i))
+                              for i,pair,c in zip(x,b,r))
+            assert recovered == w and tuple(sum(j)-i for i,j in zip(w,b)) == e
+            mass = row[x]*row[w]/Z
+            q = reports(x)[s]*prior[b]*replies(b,s)[r]/25
+            old, new = prior[a]*replies(a,s)[r], prior[b]*replies(b,s)[r]
+            assert q &gt; 0 and mass/q == F(25,4)*old/new*row[w]/Z
+            P += mass
+            cancellation[old] += mass
+            cancellation[new] -= mass
+            # Negative test replacing b_s(x) by b_s(w).
+            faults += reports(x)[s] != reports(w)[s]
+            j = power(x,b,tuple(map(bit,a)))
+            k = power(w,a,tuple(map(bit,b)))
+            assert j is not None and k == -j
+            assert max(p for z in codes if (p:=power(x,b,z)) is not None) &gt;= j
+            weighted[j] += mass
+            changed += tuple(map(bit,a)) != tuple(map(bit,b))
+            tilted += j != 0
+    assert P == 1 and not any(cancellation.values())
+    assert all(weighted[j] == weighted[-j] for j in weighted)
+    assert (len(atoms), changed, tilted, faults, bad) == (694, 96, 54, 210, F(4, 25))
+    print(&quot;two-site atoms&quot;, len(atoms), &quot;changed&quot;, changed,
+          &quot;nontrivial tilts&quot;, tilted, &quot;wrong-likelihood failures&quot;, faults,
+          &quot;Q mass on f=0&quot;, bad)
+
+
+if __name__ == &quot;__main__&quot;:
+    physical()
+    joint()
+</code></pre></details>
+<details id="listing-marginals-verifypy"><summary>checks/marginals/verify.py</summary><pre><code>&quot;&quot;&quot;Replay the matched-preparation checks with CPython 3.12 or newer.
+
+From the repository root, run python3 -IBS checks/marginals/verify.py.
+All three calculations use the standard library.
+&quot;&quot;&quot;
+
+from hashlib import sha256
+import os
+from pathlib import Path
+import stat
+import subprocess
+import sys
+
+HERE = Path(__file__).absolute()
+ROOT = HERE.parent
+PINS = {
+    &quot;physical.py&quot;: &quot;8f101d9ccd6f749ed2e8dd400a089088bce23cc9744bd0ce65251ffd03968ded&quot;,
+    &quot;words.py&quot;: &quot;af2fc574fc51df21b55f4f28e240d1e0746eb7b2a58477242990709499d93639&quot;,
+    &quot;bounds.py&quot;: &quot;4e746b63b19e7699b94102fbe839b97e14552f6f85b0f73dad1f5e1450dbca8b&quot;,
+}
+THREAD_CAPS = (
+    &quot;OPENBLAS_NUM_THREADS&quot;,
+    &quot;BLIS_NUM_THREADS&quot;,
+    &quot;MKL_NUM_THREADS&quot;,
+    &quot;OMP_NUM_THREADS&quot;,
+    &quot;OMP_THREAD_LIMIT&quot;,
+    &quot;NUMEXPR_NUM_THREADS&quot;,
+    &quot;VECLIB_MAXIMUM_THREADS&quot;,
+)
+
+
+def verify_inputs():
+    if ROOT.is_symlink() or not ROOT.is_dir():
+        raise SystemExit(&quot;Invalid checks directory.&quot;)
+    if not stat.S_ISREG(HERE.lstat().st_mode):
+        raise SystemExit(&quot;Invalid verifier file.&quot;)
+    for name, expected in PINS.items():
+        path = ROOT / name
+        try:
+            valid = (
+                stat.S_ISREG(path.lstat().st_mode)
+                and sha256(path.read_bytes()).hexdigest() == expected
+            )
+        except OSError:
+            valid = False
+        if not valid:
+            raise SystemExit(f&quot;Missing or altered file {name}&quot;)
+
+
+def main():
+    if (
+        not __debug__
+        or sys.argv[1:]
+        or sys.implementation.name != &quot;cpython&quot;
+        or sys.version_info &lt; (3, 12)
+    ):
+        raise SystemExit(&quot;Use CPython 3.12+ with python3 -IBS checks/marginals/verify.py&quot;)
+    for var in THREAD_CAPS:
+        os.environ[var] = &quot;1&quot;
+    verify_inputs()
+    print(&quot;Verified three input files by SHA-256.&quot;, flush=True)
+    for name in PINS:
+        print(f&quot;Running {name}&quot;, flush=True)
+        result = subprocess.run([sys.executable, &quot;-IBS&quot;, ROOT / name])
+        if result.returncode:
+            raise SystemExit(f&quot;Check failed: {name} (exit {result.returncode})&quot;)
+    verify_inputs()
+    print(&quot;All three matched-preparation checks passed.&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></details>
+<details id="listing-marginals-wordspy"><summary>checks/marginals/words.py</summary><pre><code>&quot;&quot;&quot;Count code projections, the weighted maximum and a small field example.&quot;&quot;&quot;
+
+from collections import Counter
+from fractions import Fraction
+from functools import reduce
+from itertools import combinations, product
+from math import prod
+from operator import xor
+
+if not __debug__:
+    raise SystemExit(&quot;Use Python with assertions enabled.&quot;)
+
+
+SIX = (0, 252, 227, 155, 86, 45)
+
+
+def marginals(code, n):
+    size = len(code)
+    assert min((a ^ b).bit_count() for a, b in combinations(code, 2)) &gt; 1
+    for i in range(n):
+        bit = 1 &lt;&lt; i
+        # Reduced |code&gt;&lt;code| and |code&gt;&lt;cube| before normalization.
+        for u, v in product([0, bit], repeat=2):
+            selected = [a for a in code if a &amp; bit == u]
+            assert len(selected)*2 == size
+            assert sum((a ^ u ^ v) in code for a in selected) == size//2*(u == v)
+    for mask in range(1, 1 &lt;&lt; n):
+        counts = Counter(x &amp; mask for x in code)
+        # After exponentiating size times the entropy, compare with (5/4)^|I|.
+        power = mask.bit_count()*size
+        assert size**size * 4**power &gt; 5**power * prod(c**c for c in counts.values())
+    print(&quot;Length&quot;, n, &quot;words&quot;, size, &quot;initial subset tests&quot;, 2**n-1)
+
+
+def maximum():
+    totals = [0, 0]
+    mass = 0
+    for pattern in product(range(3), repeat=8):
+        # 0 forces no change, 1 forces change, 2 permits either value.
+        force = sum(1 &lt;&lt; i for i, v in enumerate(pattern) if v == 1)
+        fixed = sum(1 &lt;&lt; i for i, v in enumerate(pattern) if v != 2)
+        j = force.bit_count()
+        count = 2**(8-j)
+        mass += count
+        for old in SIX:
+            options = [a ^ old for a in SIX if (a ^ old) &amp; fixed == force]
+            if options:
+                d = min(u.bit_count() for u in options)
+                # Multiply by 16, leaving two integer coefficients in Z[sqrt(2)].
+                totals[d % 2] += count * 2**(4+j-(d+1)//2)
+    assert mass == 5**8 and totals == [9183232, 1878016]
+    for n in (2, 3):
+        success = sum(2**(n-pattern.count(1)) for pattern in product(range(3), repeat=n)
+                      if 0 not in pattern or 1 not in pattern)
+        assert success == 4**n+3**n-2**n
+    print(&quot;Each of six anchors, patterns&quot;, 3**8, &quot;total coefficients&quot;, *totals)
+
+
+def times(x, y):
+    # F_8, reducing by x^3+x+1.
+    result = 0
+    while y:
+        if y &amp; 1:
+            result ^= x
+        y &gt;&gt;= 1
+        x &lt;&lt;= 1
+        if x &gt;= 8:
+            x ^= 11
+    return result
+
+
+def small_field():
+    # The eight binary forms below are given by the twelve columns of their map.
+    cols = [38, 96, 112, 91, 135, 134, 50, 28, 15, 37, 26, 140]
+    words = range(2**12)
+    assert all({times(x, y) for x in range(8)} == set(range(8)) for y in range(1, 8))
+    assert min(sum((z &amp; d).bit_count() % 2 for z in cols) for d in range(1, 256)) == 3
+    assert len({c &amp; 63 for c in cols} - {0}) == 12
+    images = [reduce(xor, (c for i, c in enumerate(cols) if x &gt;&gt; i &amp; 1), 0) for x in words]
+    values = [((times(z &amp; 7, (z &gt;&gt; 3) &amp; 7) &amp; 3) ^ (z &gt;&gt; 6)) for z in images]
+    weights = [5 if value == 0 else 1 for value in values]
+    norm = sum(w*w for w in weights)
+    assert norm == 7 * len(words)
+    count = 0
+    for i, j in combinations(range(12), 2):
+        bits = [0, 1 &lt;&lt; i, 1 &lt;&lt; j, (1 &lt;&lt; i) | (1 &lt;&lt; j)]
+        for u in bits:
+            selected = [x for x in words if x &amp; bits[3] == u]
+            assert set(Counter(images[x] for x in selected).values()) == {4}
+            for v in bits:
+                if u != v:
+                    joint = Counter((values[x], values[x ^ u ^ v]) for x in selected)
+                    assert joint == {pair: 64 for pair in product(range(4), repeat=2)}
+                cell = sum(weights[x]*weights[x ^ u ^ v] for x in selected)
+                assert Fraction(cell, norm) == (Fraction(1, 4) if u == v else Fraction(1, 7))
+                count += 1
+    # Keeping only the last two linear forms gives the correct diagonal, yet
+    # changes no value at all on some single-bit differences.
+    linear = [z &gt;&gt; 6 for z in images]
+    assert Counter(linear) == {v: 1024 for v in range(4)}
+    assert all(linear[x] == linear[x ^ 1] for x in words)
+    assert any(values[x] != values[x ^ 1] for x in words)
+    print(&quot;F_8 example, two-position cells&quot;, count, &quot;diagonal 1/4, off-diagonal 1/7&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    marginals(tuple(x for x in range(256) if x.bit_count() % 2 == 0), 8)
+    marginals(SIX, 8)
+    marginals(tuple(z | u for z in SIX for u in (0, 768)), 10)
+    maximum()
+    small_field()
 </code></pre></details>
 <details id="listing-marked_gainpy"><summary>checks/marked_gain.py</summary><pre><code>&quot;&quot;&quot;Integer checks for the weak five-name protocols. Run Python with assertions.&quot;&quot;&quot;
 
