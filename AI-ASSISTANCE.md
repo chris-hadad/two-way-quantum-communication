@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 20 December 2026 UTC.** Chris Hadad directs this
+**Updated 21 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -886,6 +886,27 @@ with holes in the input and both instruments. Separate Astra
 readings examined the proof and the public presentation.
 These internal checks can share errors. We welcome a
 specialist's challenge to the result.
+
+## The matching paper
+
+Chris Hadad commissioned the [standalone paper](paper/matching.md)
+and chose its question and publication scope. OpenAI Codex using
+GPT-6.3 Astra developed the arguments, calculations, software and
+exposition. An internal reconstruction started with the published
+note. It recovered the eight-block estimate by inclusion and
+exclusion and used the dual weight enumerator to sharpen the
+long-length proof. A different calculation proposed the explicit
+54-block inputs and the general asymptotic comparison. The
+weight count at 54 was checked by enumeration and separately
+by counting closed walks with a transfer matrix.
+
+A separate AI reader examined the whole manuscript. Review
+caught function arguments typeset inside subscripts, including
+a probability factor in the error condition. We corrected them,
+clarified the difference between equal reductions and passing
+the same entropy tests, and distinguished the paper's additions
+from the original note. These checks can share errors. No human
+verification of the proofs or external peer review is claimed.
 
 ## What changed under scrutiny
 

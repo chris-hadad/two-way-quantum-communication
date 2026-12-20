@@ -1,5 +1,10 @@
 # The same small quantum states can give different yields
 
+**Later paper.** [The standalone preprint](../paper/matching.md)
+strengthens both long-range comparisons below and adds an
+explicit example at 54. This note and its calculations give
+the original guarantees.
+
 Suppose Bob has 500 saved blocks. A referee can inspect Bob's
 **entire** system and choose any 55 blocks on which to inspect
 Alice and even the inaccessible environment as well. Could

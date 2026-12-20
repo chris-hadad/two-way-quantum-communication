@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 20 December 2026 UTC.** This is a reading
+**Literature check updated 21 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -18,6 +18,14 @@ with the channel results below. A complete separable list can
 outperform the ordered protocols.
 
 ## Entanglement and reduced states
+
+The [standalone paper](paper/matching.md) adds a construction
+at 54 blocks and uses the [MacWilliams identity](https://doi.org/10.1002/j.1538-7305.1963.tb04003.x)
+to improve the finite bounds at growing lengths. It derives
+the needed binary identity directly. For related results about
+the cost of forming correlated copies see also [Wyderka and
+coauthors](https://arxiv.org/abs/2612.27106v1) and the discussion
+of concurrent work in [Lami and coauthors, Section I.1](https://arxiv.org/html/2612.29274v1#S1.SS1).
 
 The [matching inputs](damping/same-marginals.md) concern the
 yield of two specified preparations under the same ordered

@@ -92,7 +92,7 @@ summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95re
 </head>
 <body>
 <main id="top">
-<header class="mast"><span>Quantum information &nbsp; / &nbsp; Research note</span><time datetime="2026-12-20">20 December 2026 UTC</time></header>
+<header class="mast"><span>Quantum information &nbsp; / &nbsp; Research note</span><time datetime="2026-12-21">21 December 2026 UTC</time></header>
 <h1>Two-way quantum communication from one optimized probe</h1>
 <p class="lead">Can a sender generate entanglement faster by adjusting each channel input to earlier messages from the receiver?</p>
 <div class="result">
@@ -100,7 +100,7 @@ summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95re
 <p>This is a proof proposed for scrutiny. The mathematics, code and internal checks involved substantial AI work under human direction. The results have no external review or formal certification.</p>
 </div>
 <p class="intro"><a href="#references-joint-and-individual-outputs">Singh and Wilde</a> give the same capacity formula. Their marginal simulation raises a sharper question. What if we want the whole state right? Our <a href="#joint-simulation">joint bound</a> uses one probe output per call plus a square-root supply of extra Bell pairs at fixed accuracy. The <a href="#joint-simulation-lower-bound-and-an-exact-answer">qutrit test</a> shows that order can be necessary.</p>
-<p class="intro"><strong>Could every small quantum state agree while the yields differ?</strong> On 500 saved blocks <a href="#same-marginals">two inputs agree</a> even on all of Bob's system plus any 55 complete blocks. The gap exceeds six ebits per 500 blocks on repetition in the stated measurement order. Try <a href="#matched-small-six-words-at-eight">the eight-block example</a> or <a href="#checks-matching-quantum-states">check the calculation</a>.</p>
+<p class="intro"><strong>Could every small quantum state agree while the yields differ?</strong> On 500 saved blocks <a href="#matching-paper">the matching paper</a> gives two inputs agreeing on all of Bob's system plus any 55 complete blocks. The gap exceeds 7.21 ebits per 500 blocks on repetition in the stated measurement order. Try <a href="#matched-small-six-words-at-eight">the eight-block example</a> or <a href="#checks-the-matching-paper">check the new calculations</a>.</p>
 <p class="intro"><strong>Can a 449th answer help?</strong> <a href="#how-many">Yes, on eight saved blocks</a> under a small bound on the spread of the likelihoods. See <a href="#simplex">why 449</a> and <a href="#one-preparation">how to use one input</a>. The <a href="#rms">moment test</a> rules out the leading target for a whole class of reports. On long banks <a href="#rare-columns">a smaller gain survives</a> while the diameter vanishes. <a href="#checks-how-many-answers">Check the numbers</a>.</p>
 <p class="intro"><strong>Can four answers match three rails?</strong> <a href="#reversals">No at any length</a> in the five-site experiment with this order of measurements. Through seven saved blocks, <a href="#noisy-seven">any finite first report</a> falls short. Try <a href="#noisy-seven-where-a-false-gain-comes-from">a one-block example</a> or <a href="#checks-any-finite-report-at-seven">the numerical check</a>. <a href="#shared-edges">At 13–21</a> the replies have to work in different orders on the same state.</p>
 <p class="intro">What can a third answer buy? On <a href="#biased-cycle">two saved blocks</a>, changing the input probabilities lets three answers beat every bit. Even so, <a href="#three-reports">three answers fall short of three rails at every length</a> in this measurement order, even when the laboratories can choose any joint preparation. Check <a href="#three-words">the three missing words</a> or the <a href="#opposite-chains">two opposite orders</a>.</p>
@@ -335,6 +335,7 @@ summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95re
 <a href="#nonlinear"><span>·</span>One-way messages on the orientations</a>
 <a href="#adaptive"><span>·</span>A gain from adapting the checks</a>
 <a href="#packing"><span>·</span>Product codes for coherent alternatives</a>
+<a href="#matching-paper"><span>·</span>Matching marginals and ordered distillation</a>
 <a href="#preprint"><span>·</span>The one-bit paper</a>
 <a href="#record"><span>·</span>Extended proof record</a>
 <a href="#checks"><span>·</span>Reproduction</a>
@@ -2555,8 +2556,10 @@ the exact rate at one half both remain open.</p>
 <p>Given the complete quantum state on every group of up to
 55 of 500 saved blocks, even together with Bob's entire
 system, can we estimate the yield in the ordered experiment?
-<a href="#same-marginals">Two matching inputs</a> differ by more
-than six ebits per 500 blocks on repetition. Every initial
+The <a href="#matching-paper">matching paper</a> gives two inputs
+differing by more than 7.21 ebits per 500 blocks on repetition.
+See <a href="#paper-files" title="Repository file paper/matching.pdf">the explicit pair at 54</a> and the
+<a href="#same-marginals">earlier research note</a>. Every initial
 subset passes a natural entropy test. The
 <a href="#matched-small-six-words-at-eight">eight-block example</a>
 starts with just six binary words. The
@@ -3327,6 +3330,10 @@ exclude other ways to determine the coefficient.</p>
 <footer><a href="#joint-simulation">← Previous</a><a href="#same-marginals">Next →</a></footer></article>
 <article id="same-marginals"><header><span>· &nbsp; The same small quantum states can give different yields</span><a href="#contents">Contents ↑</a></header>
 <h2 id="same-marginals-the-same-small-quantum-states-can-give-different-yields">The same small quantum states can give different yields</h2>
+<p><strong>Later paper.</strong> <a href="#matching-paper">The standalone preprint</a>
+strengthens both long-range comparisons below and adds an
+explicit example at 54. This note and its calculations give
+the original guarantees.</p>
 <p>Suppose Bob has 500 saved blocks. A referee can inspect Bob's
 <strong>entire</strong> system and choose any 55 blocks on which to inspect
 Alice and even the inaccessible environment as well. Could
@@ -51648,11 +51655,137 @@ only on the column branch. The code accounts for the different probabilities of 
 same prefix cannot itself produce an asymptotic separation
 between SEP and PPT. Whether ordinary local operations
 can order the masks or attain their rate remains open.</p>
-<footer><a href="#adaptive">← Previous</a><a href="#preprint">Next →</a></footer></article>
+<footer><a href="#adaptive">← Previous</a><a href="#matching-paper">Next →</a></footer></article>
+<article id="matching-paper"><header><span>· &nbsp; Matching marginals and ordered distillation</span><a href="#contents">Contents ↑</a></header>
+<h2 id="matching-paper-matching-quantum-marginals-and-different-yields-in-ordered-entanglement-distillation">Matching quantum marginals and different yields in ordered entanglement distillation</h2>
+<p><strong>Chris Hadad · 21 December 2026 · Preprint · Internal review only</strong></p>
+<p><a href="#paper-files" title="Repository file paper/matching.pdf">Read the PDF</a> · <a href="#paper-files" title="Repository file paper/matching.typ">Editable Typst source</a> · <a href="#checks-the-matching-paper">Reproduce the numbers</a> · <a href="#contributions-the-matching-paper">Contributions</a></p>
+<p>Take eight saved blocks. Label the five sites of each block
+around a pentagon. A zero selects one of its edges and a one
+selects a diagonal. In both cases sum coherently over every
+choice and over which of the two excitations survives.</p>
+<p>Use all 128 even-parity strings on one input. On the other use</p>
+<pre><code class="language-text">00000000   11111100   11100011   10011011   01010110   00101101
+</code></pre>
+<p>Add a positive amplitude on the whole binary cube as in Eq. (9).
+One observer can keep Bob's entire system and any one complete
+block, even its lost excitation. Every such density matrix agrees
+between the inputs. This includes the coherences. The two
+laboratories themselves have no access to the lost excitation.</p>
+<h3 id="matching-paper-what-the-difference-means">What the difference means</h3>
+<p>Bob can first report on all surviving names. Alice then announces
+a cut separating each occupied pair. Both use one positive diagonal
+operator per outcome, after a fixed preparation. On the first input
+Bob can skip this first report and still beat every such dialogue on
+the second, including dialogues across arbitrarily many independent
+copies. At eight, the gap exceeds <strong>0.41 ebits per copy of the
+eight blocks</strong> on repetition.</p>
+<div class="scroll table" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Saved blocks</th>
+<th>Complete blocks matched in addition to Bob</th>
+<th style="text-align:right">Strict gap in nats per block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">8</td>
+<td>Any one</td>
+<td style="text-align:right">0.0359</td>
+</tr>
+<tr>
+<td style="text-align:right">54</td>
+<td>Any three</td>
+<td style="text-align:right">0.064</td>
+</tr>
+<tr>
+<td style="text-align:right">Every n from 8</td>
+<td>The larger of one and n/18 rounded down</td>
+<td style="text-align:right">0.0359</td>
+</tr>
+<tr>
+<td style="text-align:right">Every n from 500</td>
+<td>11% of n rounded down</td>
+<td style="text-align:right">0.0100</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first two examples are explicit. The long ranges use
+existence proofs and can use different inputs. At 500 the
+comparison gives <strong>over 7.21 ebits per 500 blocks</strong> on repetition.
+An ebit is ln 2 nats. The observer's allowance applies separately
+within each copy. The result leaves unrestricted distillable
+entanglement and ordinary channel capacity open.</p>
+<h3 id="matching-paper-where-to-challenge-the-proof">Where to challenge the proof</h3>
+<ol>
+<li><strong>Can the off-diagonal entries differ?</strong> Section 3 calculates
+the cross terms of a single vector. Comparing the probabilities
+alone would miss them. In Section 6.1 a field product makes the
+two outputs on the same completion independent.</li>
+<li><strong>Can joint messages remove the loss?</strong> Section 4 makes a
+second mathematical draw only after fixing the actual loss
+and both reports. In the definition of Q just before Eq. (13),
+Bob's first likelihood is evaluated on the original survivor.
+Check how it cancels against Eq. (4) in the ratio in Eq. (14).
+Section 4.3 conditions on every mixture bit before the draw
+and pays for removing those bits.</li>
+<li><strong>Does conditioning on distance cost too much?</strong> In Eq. (27)
+the first term of the dual weight enumerator is fixed. Only
+the excess needs the penalty in Eq. (35). Theorem 2 gives
+a tradeoff at growing length. Section 7.1 bounds what that
+particular estimate can prove.</li>
+<li><strong>Do the rates count failures?</strong> Use the weighted error condition
+following Eq. (5) and the finite concentration calculation in
+Section 8. The fixed-parameter bound is separate from the
+growing-parameter limit.</li>
+</ol>
+<h3 id="matching-paper-from-note-to-paper">From note to paper</h3>
+<p>The <a href="#same-marginals">earlier research note</a> gives
+the <a href="#matched-small">same six words</a>, the
+<a href="#matched-long">three-basis construction</a> and
+<a href="#checks-matching-quantum-states">its own checks</a>.
+The paper adds the explicit 54-block states, improves the two
+long-range guarantees, and gives a limiting curve and a bound
+on the counting method. Use the paper for those statements.
+The earlier one-bit article and extended proof record establish
+the experimental context. They are separate preprints on Zenodo,
+<a href="https://zenodo.org/records/25457944">10.5281/zenodo.25457944</a>
+and <a href="https://zenodo.org/records/25458091">10.5281/zenodo.25458091</a>.</p>
+<h3 id="matching-paper-rebuild-the-paper">Rebuild the paper</h3>
+<p>The <a href="#paper-files" title="Repository file paper/matching.typ">source</a> includes the bibliography, tables
+and all proofs. The <a href="#checks-the-matching-paper">three-file calculation</a>
+uses only standard-library Python. To rebuild the PDF, install
+the Python package <code>typst==0.15.2</code> and run from the repository root
+in a fresh checkout.</p>
+<pre><code class="language-sh">python3 -B - &lt;&lt;'PY'
+import typst
+typst.compile(
+    &quot;paper/matching.typ&quot;,
+    root=&quot;paper&quot;,
+    output=&quot;rebuilt.pdf&quot;,
+    ignore_system_fonts=True,
+    timestamp=1797811200,
+)
+PY
+cmp paper/matching.pdf rebuilt.pdf
+</code></pre>
+<p>For an exact citation use Chris Hadad, <em>Matching quantum marginals
+and different yields in ordered entanglement distillation</em>,
+21 December 2026, the full Git commit and <code>paper/matching.pdf</code>.
+AI systems developed the mathematics, software and text under
+Chris Hadad's direction. Internal review can share mistakes.
+See the <a href="#provenance-the-matching-paper">history</a> and
+<a href="#references-entanglement-and-reduced-states">related work</a>.</p>
+<footer><a href="#packing">← Previous</a><a href="#preprint">Next →</a></footer></article>
 <article id="preprint"><header><span>· &nbsp; The one-bit paper</span><a href="#contents">Contents ↑</a></header>
 <h2 id="preprint-one-nonlinear-bit-versus-complete-linear-reports-in-entanglement-distillation">One nonlinear bit versus complete linear reports in entanglement distillation</h2>
+<p><a href="#matching-paper">Separate paper on matching quantum marginals</a> · <a href="#questions">All research results</a></p>
 <p><strong>Chris Hadad · 19 December 2026 · Public preprint · Internal review only</strong></p>
-<p><a href="https://zenodo.org/records/25457944">Zenodo article</a> · <a href="https://zenodo.org/records/25458091">Zenodo companion</a></p>
+<p><a href="https://zenodo.org/records/25457944">Zenodo article</a> · <a href="https://zenodo.org/records/25458091">Zenodo companion</a> · <a href="https://hexagonmath.org/abs/2612.05074v1">Hexagon article</a></p>
+<p>The Zenodo PDF matches the file here. Hexagon uses a separate
+pdfLaTeX build with 30 pages. The section and equation numbers
+are shared. Page references here use the 27-page version.</p>
 <p><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the paper</a> · <a href="#paper-files" title="Repository file paper/one-bit.typ">Editable Typst source</a> · <a href="#preprint-reproduce-the-paper">Check the calculations</a> · <a href="#record">Extended proof record</a></p>
 <p>Bob knows that one excitation survived. How much should he learn about
 where it arrived? A measurement can help Alice choose a cut while
@@ -51781,7 +51914,7 @@ protocols, verification programs and manuscript. The review is internal.
 See <a href="#contributions-the-focused-paper">AI contributions and limitations</a>.
 To flag an error please give the revision, passage, equation and a
 counterexample or failing command where applicable.</p>
-<footer><a href="#packing">← Previous</a><a href="#record">Next →</a></footer></article>
+<footer><a href="#matching-paper">← Previous</a><a href="#record">Next →</a></footer></article>
 <article id="record"><header><span>· &nbsp; Extended proof record</span><a href="#contents">Contents ↑</a></header>
 <h2 id="record-extended-proof-record-for-five-site-entanglement-distillation">Extended proof record for five-site entanglement distillation</h2>
 <p><strong>Chris Hadad · Technical companion · 19 December 2026 · Internal checks only</strong></p>
@@ -52102,6 +52235,9 @@ or command. The repository keeps older editions in its history.</p>
 <footer><a href="#preprint">← Previous</a><a href="#checks">Next →</a></footer></article>
 <article id="checks"><header><span>· &nbsp; Reproduction</span><a href="#contents">Contents ↑</a></header>
 <h2 id="checks-reproduce-the-checks">Reproduce the checks</h2>
+<p>For the <a href="#matching-paper">paper on matching marginals</a>
+use the <a href="#checks-the-matching-paper">three files below</a>. The original
+note has a different command.</p>
 <p>For the <a href="#preprint">one-bit paper</a> use Python 3.12 or
 later with assertions enabled and the standard library alone.</p>
 <pre><code class="language-sh">python3 -IBS checks/replay.py --one-bit
@@ -52113,7 +52249,7 @@ the all-length limit on a bit. Use <code>--paper</code> separately for the
 <p>The <a href="#checks-matching-quantum-states">matched preparations</a>,
 <a href="#checks-any-finite-report-at-seven">seven-block note</a> and
 <a href="#checks-how-many-answers">first-report study</a> each have a separate
-command. Include all three for the whole project.</p>
+command. Include all three and the matching paper for the whole project.</p>
 <p>For the general replay run this from the root with Python 3.12 or later, the Python
 <code>lzma</code> module, NumPy and <code>clang++</code> with C++17 and signed 128-bit integers.</p>
 <pre><code class="language-sh">python3 -B checks/replay.py
@@ -52131,6 +52267,39 @@ varies with machine load. The individual checks below can
 be run separately. <a href="#listing-replaypy" title="Repository file checks/replay.py">Replay and input hashes</a></p>
 <p>For a fast check using only the Python standard library, use <code>python3 -BS checks/certify.py</code> for the 252-use lower
 bound and <code>python3 -BS checks/ceiling.py</code> for the partition-bound identities.</p>
+<h3 id="checks-the-matching-paper">The matching paper</h3>
+<p>For the <a href="#paper-files" title="Repository file paper/matching.pdf">new paper</a>, keep all three
+files of <code>checks/matching/</code> together. Use CPython 3.12 or
+later with assertions enabled. No external package or data
+file is needed. Run from the repository root.</p>
+<pre><code class="language-sh">python3 -IBS checks/matching/verify.py
+</code></pre>
+<p>Require exit zero and <strong>Both ordered-yield paper checks passed.</strong>
+Allow a few seconds. The <a href="#listing-matching-verifypy" title="Repository file checks/matching/verify.py">runner</a> verifies
+both source hashes before and after the calculations.</p>
+<div class="scroll table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Program</th>
+<th>Compare with the <a href="#matching-paper-where-to-challenge-the-proof">manuscript</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#listing-matching-examplepy" title="Repository file checks/matching/example.py">example.py</a></td>
+<td>Eq. (19) by 378 intersections. At 54, Eqs. (28)–(30) by three bases, direct enumeration of 262,144 words, both high-input tests and polynomial division.</td>
+</tr>
+<tr>
+<td><a href="#listing-matching-ratespy" title="Repository file checks/matching/rates.py">rates.py</a></td>
+<td>Lower bounds at 8 and 54, all lengths through 35, the padded transition at 36–39, both long ranges and the three limiting estimates.</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are finite and one-sided arithmetic checks. The operation
+order, matching reductions, counting bounds and proof of
+existence at unbounded lengths require the arguments in the
+paper. The earlier four-file calculation below tests the
+physical law and provides a separate enumeration at eight.</p>
 <h3 id="checks-matching-quantum-states">Matching quantum states</h3>
 <p>For the <a href="#same-marginals">two positive inputs</a>
 keep all four Python files in <code>checks/marginals/</code>. Run from
@@ -54008,13 +54177,14 @@ chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
 Keep <code>checks/shorter/</code>, <code>checks/line_simplex/</code>, <code>checks/reversals/</code>,
-<code>checks/seven/</code>, <code>checks/reports/</code> and <code>checks/marginals/</code> intact.
+<code>checks/seven/</code>, <code>checks/reports/</code>, <code>checks/marginals/</code> and
+<code>checks/matching/</code> intact.
 The <a href="#listing-shared_meanspy" title="Repository file checks/shared_means.py">shared-mean comparison</a> uses
 <a href="#assets" title="Repository file checks/edge_means.json">edge_means.json</a> and <a href="#assets" title="Repository file checks/physical_means.json">physical_means.json</a>.
 The full inventory consists of <a href="#listing-replaypy" title="Repository file checks/replay.py">the runner</a>,
 the nested <a href="#listing-balancedpy" title="Repository file checks/balanced.py">balanced-design verifier</a>, the
-<a href="#listing-seven-verifypy" title="Repository file checks/seven/verify.py">seven-block</a>, <a href="#listing-reports-verifypy" title="Repository file checks/reports/verify.py">first-report</a>
-and <a href="#listing-marginals-verifypy" title="Repository file checks/marginals/verify.py">matched-preparation</a> verifiers,
+<a href="#listing-seven-verifypy" title="Repository file checks/seven/verify.py">seven-block</a>, <a href="#listing-reports-verifypy" title="Repository file checks/reports/verify.py">first-report</a>,
+<a href="#listing-marginals-verifypy" title="Repository file checks/marginals/verify.py">matching note</a> and <a href="#listing-matching-verifypy" title="Repository file checks/matching/verify.py">matching paper</a> verifiers,
 and the inputs listed by these programs. The <a href="#assets" title="Repository file checks/fees22.json">22</a>, <a href="#assets" title="Repository file checks/fees23.json">23</a>
 and <a href="#assets" title="Repository file checks/fees24.json">24</a> prices, <a href="#assets" title="Repository file checks/mixed_fees_23.json">mixed cuts at 23</a>
 and <a href="#assets" title="Repository file checks/drift.json">backward comparisons</a> are still required.
@@ -54039,7 +54209,7 @@ optional build tools.</p>
 <footer><a href="#record">← Previous</a><a href="#references">Next →</a></footer></article>
 <article id="references"><header><span>· &nbsp; Prior work</span><a href="#contents">Contents ↑</a></header>
 <h2 id="references-prior-work-and-the-comparisons-it-supports">Prior work and the comparisons it supports</h2>
-<p><strong>Literature check updated 20 December 2026 UTC.</strong> This is a reading
+<p><strong>Literature check updated 21 December 2026 UTC.</strong> This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -54055,6 +54225,13 @@ The reply order and the physical accounting in the <a href="#preprint">one-bit p
 with the channel results below. A complete separable list can
 outperform the ordered protocols.</p>
 <h3 id="references-entanglement-and-reduced-states">Entanglement and reduced states</h3>
+<p>The <a href="#matching-paper">standalone paper</a> adds a construction
+at 54 blocks and uses the <a href="https://doi.org/10.1002/j.1538-7305.1963.tb04003.x">MacWilliams identity</a>
+to improve the finite bounds at growing lengths. It derives
+the needed binary identity directly. For related results about
+the cost of forming correlated copies see also <a href="https://arxiv.org/abs/2612.27106v1">Wyderka and
+coauthors</a> and the discussion
+of concurrent work in <a href="https://arxiv.org/html/2612.29274v1#S1.SS1">Lami and coauthors, Section I.1</a>.</p>
 <p>The <a href="#same-marginals">matching inputs</a> concern the
 yield of two specified preparations under the same ordered
 measurements. Three nearby questions help locate the claim.</p>
@@ -54941,7 +55118,7 @@ by a version and a theorem or protocol that can be compared directly.</p>
 <footer><a href="#checks">← Previous</a><a href="#contributions">Next →</a></footer></article>
 <article id="contributions"><header><span>· &nbsp; Human and AI contributions</span><a href="#contents">Contents ↑</a></header>
 <h2 id="contributions-how-this-research-was-made">How this research was made</h2>
-<p><strong>Updated 20 December 2026 UTC.</strong> Chris Hadad directs this
+<p><strong>Updated 21 December 2026 UTC.</strong> Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -55746,6 +55923,24 @@ with holes in the input and both instruments. Separate Astra
 readings examined the proof and the public presentation.
 These internal checks can share errors. We welcome a
 specialist's challenge to the result.</p>
+<h3 id="contributions-the-matching-paper">The matching paper</h3>
+<p>Chris Hadad commissioned the <a href="#matching-paper">standalone paper</a>
+and chose its question and publication scope. OpenAI Codex using
+GPT-6.3 Astra developed the arguments, calculations, software and
+exposition. An internal reconstruction started with the published
+note. It recovered the eight-block estimate by inclusion and
+exclusion and used the dual weight enumerator to sharpen the
+long-length proof. A different calculation proposed the explicit
+54-block inputs and the general asymptotic comparison. The
+weight count at 54 was checked by enumeration and separately
+by counting closed walks with a transfer matrix.</p>
+<p>A separate AI reader examined the whole manuscript. Review
+caught function arguments typeset inside subscripts, including
+a probability factor in the error condition. We corrected them,
+clarified the difference between equal reductions and passing
+the same entropy tests, and distinguished the paper's additions
+from the original note. These checks can share errors. No human
+verification of the proofs or external peer review is claimed.</p>
 <h3 id="contributions-what-changed-under-scrutiny">What changed under scrutiny</h3>
 <p>The initial routing argument needed a tighter error budget when
 passing from a marginal to a purification. A direct singular-value
@@ -55764,7 +55959,7 @@ describe contributions from the literature.</p>
 <footer><a href="#references">← Previous</a><a href="#provenance">Next →</a></footer></article>
 <article id="provenance"><header><span>· &nbsp; Evidence and corrections</span><a href="#contents">Contents ↑</a></header>
 <h2 id="provenance-contributions-evidence-and-revisions">Contributions, evidence and revisions</h2>
-<p><strong>Updated 20 December 2026 UTC.</strong> These results were developed
+<p><strong>Updated 21 December 2026 UTC.</strong> These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the <a href="#contributions">AI account</a>
 for the division of labor and the limits of the internal checks.
@@ -57586,11 +57781,30 @@ online description was corrected to the five-element field
 used in the paper. This was a metadata edit. Neither PDF
 nor its source changed. The new comparison is a separate
 research note.</p>
+<h3 id="provenance-the-matching-paper">The matching paper</h3>
+<p><strong>21 December 2026 UTC.</strong> The <a href="#matching-paper">new preprint</a>
+builds on the <a href="https://github.com/chris-hadad/two-way-quantum-communication/blob/fce3de7f6733b2ef9b81e63da556cabcd11ea72e/damping/same-marginals.md">20 December research note</a>.
+The six words and the prior results through 35 are unchanged.
+The proof now conditions only the excess over a fixed term of
+the dual weight enumerator on two distance tests. This improves
+the guarantees at growing lengths. A construction at 54 uses
+three circulants and a separate field product. Its <a href="#listing-matching-examplepy" title="Repository file checks/matching/example.py">enumeration</a>
+uses every message. At 500 or more the code existence proof
+still leaves efficient construction open.</p>
+<p>The <a href="#listing-matching-ratespy" title="Repository file checks/matching/rates.py">rate checks</a> concern the parameters
+and rounding of this paper. The <a href="#checks-matching-quantum-states">earlier calculation</a>
+retains its own parameters, programs and claims. All comparisons
+use the specified measurement order on two fixed inputs.
+Theorem 2 adds a tradeoff for a continuum of matched fractions.
+The limitation in Section 7.1 concerns the sum estimate in that
+proof. The earlier one-bit and extended PDFs and their sources
+retain their original bytes.</p>
 <h3 id="provenance-citing-and-correcting-a-revision">Citing and correcting a revision</h3>
 <p>Identify this work as <em>Two-way quantum communication from one
 optimized probe</em>, research repository directed by Chris Hadad,
-20 December 2026 UTC, matching quantum states and different yields.
-For the paper use its <a href="#preprint-cite-a-specific-version">own citation</a>.
+21 December 2026 UTC, matching marginals and ordered distillation.
+Use the individual citations for the <a href="#matching-paper-rebuild-the-paper">matching paper</a>
+and the <a href="#preprint-cite-a-specific-version">one-bit paper</a>.
 Include the repository name
 <code>chris-hadad/two-way-quantum-communication</code>, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with
@@ -57609,8 +57823,8 @@ Remove private information before sharing logs.</p>
 <h2 id="questions-two-way-quantum-communication-from-one-optimized-probe">Two-way quantum communication from one optimized probe</h2>
 <p>Can a sender generate entanglement faster by adjusting each channel input to earlier messages from the receiver?</p>
 <p><strong>Our proof gives a negative answer</strong> for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.</p>
-<p><strong>20 December 2026 UTC · Matching quantum states, different yields · Internal research results.</strong> Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. <a href="#contributions">AI contributions</a> · <a href="#provenance">Provenance and corrections</a></p>
-<p><strong><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the one-bit paper</a></strong>   ·   <strong><a href="#guide">Read the channel proof</a></strong>   ·   <strong><a href="#checks">Run a check</a></strong>   ·   <strong><a href="#questions-where-to-challenge-the-argument">Challenge the argument</a></strong></p>
+<p><strong>21 December 2026 UTC · New paper on matching marginals · Internal research results.</strong> Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. <a href="#contributions">AI contributions</a> · <a href="#provenance">Provenance and corrections</a></p>
+<p><strong><a href="#paper-files" title="Repository file paper/matching.pdf">Read the matching paper</a></strong>   ·   <strong><a href="#paper-files" title="Repository file paper/one-bit.pdf">Read the one-bit paper</a></strong>   ·   <strong><a href="#guide">Read the channel proof</a></strong>   ·   <strong><a href="#checks">Run a check</a></strong>   ·   <strong><a href="#questions-where-to-challenge-the-argument">Challenge the argument</a></strong></p>
 <p><a href="https://arxiv.org/html/2612.25102v1#S3">Singh and Wilde</a>
 also obtain this capacity formula. Their proof makes each
 individual output accurate. <strong>What does it cost to get the whole
@@ -57625,15 +57839,20 @@ proofs and the key result</a>.</p>
 <h3 id="questions-how-much-can-small-quantum-states-tell-us">How much can small quantum states tell us?</h3>
 <p>On 500 saved five-site blocks, even <strong>all of Bob's system plus
 any 55 complete blocks</strong> can have exactly the same density matrix
-for two inputs. Yet in the <a href="#same-marginals">specified order of measurements</a>
-the better input gives <strong>over six more ebits per 500 blocks</strong>
+for two inputs. In the <a href="#matching-paper">ordered experiment</a>
+the better input gives <strong>over 7.21 more ebits per 500 blocks</strong>
 on repetition. Bob can skip his first message there and beat
 every joint conversation on the other input. The difference
 persists across arbitrarily many copies. The unrestricted
 distillation rates remain open.</p>
-<p><a href="#matched-small-six-words-at-eight">Start with eight blocks</a>
-· <a href="#matched-long">How the larger example works</a>
-· <a href="#checks-matching-quantum-states">Run three checks</a></p>
+<p><strong><a href="#paper-files" title="Repository file paper/matching.pdf">Matching quantum marginals and different yields in ordered entanglement distillation</a></strong></p>
+<p>The <a href="#matching-paper">new preprint</a> starts with six words at
+eight blocks and gives a second explicit construction at 54.
+The claim at 500 is an existence theorem. The <a href="#same-marginals">previous note</a>
+gives a weaker guarantee on the long examples.</p>
+<p><a href="#paper-files" title="Repository file paper/matching.typ">Editable source</a> · <a href="#matching-paper-where-to-challenge-the-proof">Check the proof</a>
+· <a href="#checks-the-matching-paper">Run the calculations</a>
+· <a href="#contributions-the-matching-paper">AI use</a></p>
 <h3 id="questions-new-result-on-feedback">New result on feedback</h3>
 <p><strong>Can a 449th answer help?</strong> <a href="#how-many">Yes, on eight saved blocks</a>
 when the detector's likelihoods must stay close in a specified
@@ -57654,8 +57873,10 @@ can reach the three-rail benchmark at eight blocks.</p>
 <p>Chris Hadad · 19 December 2026 · Public preprint · Internal review only</p>
 <p>On Zenodo, cite <a href="https://zenodo.org/records/25457944">the article, DOI 10.5281/zenodo.25457944</a>
 and <a href="https://zenodo.org/records/25458091">the extended proof record, DOI 10.5281/zenodo.25458091</a>.
-These are the same two PDFs as in this repository. The later
-research notes have their own arguments and checks.</p>
+These are the same two PDFs as in this repository. The
+<a href="https://hexagonmath.org/abs/2612.05074v1">Hexagon version of the article</a>
+is typeset from LaTeX and has different pagination.
+The later studies have their own arguments and checks.</p>
 <p>In the five-site experiment, any complete linear syndrome of positive
 rank leaves less entanglement than the optimum with Bob silent. A single nonlinear bit can improve even the best
 early choice of measurements. The gain is very small. Start
@@ -57989,7 +58210,11 @@ comparison</a> exposes a limit of that proof.</p>
 <p><a href="#clock-the-absolute-rotations-cancel">The key cancellation</a> lets the labs implement only small relative rotations. <a href="#conversion">The conversion</a> accounts for every failure and the additional Bell pairs. It preserves the correlations with a reference for the specified experiment. This still leaves a hard optimization over two-way state distillation.</p>
 <p>For one continuous reading copy, open <a href="#top">reading.html</a>, choose <strong>Download raw file</strong> on GitHub, and open the saved file in a current browser. The equations work offline. The <a href="#guide-reading-order-and-dependencies">Markdown chapters</a> can be read directly here.</p>
 <h3 id="questions-try-to-catch-a-mistake">Try to catch a mistake</h3>
-<p>For <a href="#same-marginals">the matching inputs</a>, check the
+<p>For <a href="#matching-paper">the matching paper</a>, check the explicit
+matrices, weight enumerator and both rate guarantees.</p>
+<pre><code class="language-sh">python3 -IBS checks/matching/verify.py
+</code></pre>
+<p>For <a href="#same-marginals">the earlier note</a>, check the
 quantum matrix entries and the comparison under joint messages.</p>
 <pre><code class="language-sh">python3 -IBS checks/marginals/verify.py
 </code></pre>
@@ -58204,7 +58429,7 @@ the <a href="#hiding-where-the-cost-returns">delayed announcement</a>.</p>
 </ul>
 <p>To report a discrepancy, open a GitHub issue with the revision, chapter and equation or the command, expected result and actual output. A small example or a reference to earlier work is especially useful.</p>
 <p><a href="#references">Prior work</a> · <a href="#provenance-citing-and-correcting-a-revision">How to cite this revision</a> · <a href="#checks-reading-copy">Rebuild the reading copy</a></p>
-<footer><a href="#provenance">← Previous</a></footer></article><article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header><h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. </p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open <code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>This offline reader includes the supporting proofs and program listings. Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and <code>checks/line_simplex/</code> folders, including their data files. For the first-report note take all seven Python files in <code>checks/reports/</code>. For the two matching inputs take all four Python files in <code>checks/marginals/</code>. For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. The compressed policy <code>checks/cuts-252.txt.xz</code> is supplied separately there. The extended checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, <code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, <code>fees23.json</code> and <code>fees24.json</code> under <code>checks/</code>. Take <code>checks/drift.json</code> for the backward comparison. For the longer comparisons also take <code>checks/split_prices.json</code> and <code>checks/information_scores.json</code>. The two probability tables <code>checks/triangle-data.txt</code> and <code>checks/triangle-second.txt</code> are also in the repository. For the missing edge download the four-class table <code>checks/late.txt.xz</code>, <code>checks/price-controls.txt</code> and the four earlier JSON files. The ten-edge comparison also needs <code>checks/ten-edges.txt.xz</code> and <code>checks/mark-inputs.json</code>. The balanced comparison uses <code>checks/balanced/one-light.txt.xz</code> and <code>checks/balanced/two-light.txt.xz</code>. The hashes are in <code>checks/replay.py</code> and <code>checks/balanced.py</code>. The build files in <code>tools/</code> are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p><details id="listing-acyclicpy"><summary>checks/acyclic.py</summary><pre><code>&quot;&quot;&quot;Original-basis check of the balanced change, integer tests and bank charges.&quot;&quot;&quot;
+<footer><a href="#provenance">← Previous</a></footer></article><article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header><h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. </p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open <code>paper/matching.pdf</code> and <code>paper/matching.typ</code> for the <a href="#matching-paper">matching paper</a>. Use <code>paper/one-bit.pdf</code> and <code>paper/one-bit.typ</code> for the one-bit article. For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>This offline reader includes the supporting proofs and program listings. Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and <code>checks/line_simplex/</code> folders, including their data files. For the first-report note take all seven Python files in <code>checks/reports/</code>. For the matching paper take all three Python files in <code>checks/matching/</code>, and for the earlier note the four Python files in <code>checks/marginals/</code>. For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. The compressed policy <code>checks/cuts-252.txt.xz</code> is supplied separately there. The extended checks also use <code>cube.cpp</code>, <code>linear_prices.cpp</code>, <code>adaptive33.json</code>, <code>mixed_fees_23.json</code>, <code>fees22.json</code>, <code>fees23.json</code> and <code>fees24.json</code> under <code>checks/</code>. Take <code>checks/drift.json</code> for the backward comparison. For the longer comparisons also take <code>checks/split_prices.json</code> and <code>checks/information_scores.json</code>. The two probability tables <code>checks/triangle-data.txt</code> and <code>checks/triangle-second.txt</code> are also in the repository. For the missing edge download the four-class table <code>checks/late.txt.xz</code>, <code>checks/price-controls.txt</code> and the four earlier JSON files. The ten-edge comparison also needs <code>checks/ten-edges.txt.xz</code> and <code>checks/mark-inputs.json</code>. The balanced comparison uses <code>checks/balanced/one-light.txt.xz</code> and <code>checks/balanced/two-light.txt.xz</code>. The hashes are in <code>checks/replay.py</code> and <code>checks/balanced.py</code>. The build files in <code>tools/</code> are needed only to <a href="#checks-reading-copy">rebuild this note</a>.</p><details id="listing-acyclicpy"><summary>checks/acyclic.py</summary><pre><code>&quot;&quot;&quot;Original-basis check of the balanced change, integer tests and bank charges.&quot;&quot;&quot;
 
 from collections import Counter
 from itertools import combinations, product
@@ -90022,6 +90247,372 @@ def main():
         )
     print(&quot;omission&quot;, outward(*omitted, 11))
     return (plus, minus), q
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></details>
+<details id="listing-matching-examplepy"><summary>checks/matching/example.py</summary><pre><code>&quot;&quot;&quot;The six-word maximum and the explicit 54-position construction.&quot;&quot;&quot;
+
+from collections import Counter
+from fractions import Fraction as Q
+from itertools import combinations
+from math import isqrt
+import sys
+
+SIX = (0, 252, 227, 155, 86, 45)
+ROOT_UP = Q(14142135623730951, 10**16)
+
+
+def six_words():
+    assert min((x ^ y).bit_count() for x, y in combinations(SIX, 2)) == 4
+    for i in range(8):
+        assert sum(x &gt;&gt; i &amp; 1 for x in SIX) == 3
+        for j in range(i):
+            counts = Counter(x &amp; ((1 &lt;&lt; i) | (1 &lt;&lt; j)) for x in SIX)
+            assert sorted(counts.values()) == [1, 1, 2, 2]
+    # The two nontrivial subset entropy comparisons after exponentiation.
+    assert 6**6 * 4**24 &gt; 2**4 * 5**24
+    assert 6 * 4**8 &gt; 5**8
+
+    # For each old word, integrate the union of upper level sets.
+    # Store a+b*sqrt(2) as two rationals.
+    rows = Counter()
+    for v in SIX:
+        total = [Q(0), Q(0)]
+        for size in range(1, 7):
+            for part in combinations(SIX, size):
+                varying = 0
+                for z in part:
+                    varying |= z ^ part[0]
+                d = max((v ^ z).bit_count() for z in part)
+                denom = 2 ** (varying.bit_count() + (d + 1) // 2)
+                total[d % 2] += Q((-1) ** (size - 1), denom)
+        rows[tuple(total)] += 1
+    assert rows == {(Q(805, 512), Q(115, 512)): 4, (Q(79, 64), Q(457, 1024)): 2}
+    bound = Q(4, 5) ** 8 * sum(n * (a + ROOT_UP * b) for (a, b), n in rows.items()) / 6
+    assert bound &lt; Q(&quot;.315711&quot;)
+    print(&quot;Six words: 28 column pairs, 378 nonempty intersections, mean &lt; .315711&quot;)
+
+
+def orbit(seed, n):
+    mask = (1 &lt;&lt; n) - 1
+    assert 0 &lt; seed &lt;= mask
+    return [((seed &lt;&lt; j) | (seed &gt;&gt; (n - j))) &amp; mask for j in range(n)]
+
+
+def rank(rows):
+    basis = {}
+    for w in rows:
+        while w:
+            i = w.bit_length()
+            if i not in basis:
+                basis[i] = w
+                break
+            w ^= basis[i]
+    return len(basis)
+
+
+def columns(rows, n):
+    return [sum(((r &gt;&gt; i) &amp; 1) &lt;&lt; j for j, r in enumerate(rows)) for i in range(n)]
+
+
+def no_short_sum(cols):
+    assert len(set(cols)) == len(cols)
+    assert all(v.bit_count() % 2 for v in cols)
+    for t in (1, 2, 3):
+        for selection in combinations(cols, t):
+            s = 0
+            for v in selection:
+                s ^= v
+            assert s
+
+
+def low():
+    # Concatenate the three circulants horizontally. Bit zero comes first.
+    blocks = [orbit(v, 18) for v in (1, 31, 341)]
+    assert all(rank(b) == 18 for b in blocks)
+    rows = [u | v &lt;&lt; 18 | w &lt;&lt; 36 for u, v, w in zip(*blocks, strict=True)]
+    no_short_sum(columns(rows, 54))
+    hist = Counter()
+    word = 0
+    # Consecutive reflected Gray words change at the lowest set bit of i.
+    for i in range(1 &lt;&lt; 18):
+        if i:
+            word ^= rows[(i &amp; -i).bit_length() - 1]
+        hist[word.bit_count()] += 1
+    assert hist[0] == 1 and min(d for d in hist if d) == 8
+    assert (
+        sum(hist.values()) == 2**18
+        and sum(d * m for d, m in hist.items()) == 54 * 2**17
+    )
+    a, b = (
+        sum(Q(m, 2 ** ((d + 1) // 2)) for d, m in hist.items() if d % 2 == j)
+        for j in (0, 1)
+    )
+    assert Q(4, 5) ** 54 * (a + ROOT_UP * b) &lt; Q(&quot;.00032&quot;)
+    print(&quot;Low: three bases, 262144 words, distance 8, dual distance &gt; 3&quot;)
+    print(&quot;Weighted sum divided by (4/5)^54 has coefficients&quot;, a, b)
+
+
+def high():
+    # Rows of [I | C], followed by the specified triangular row change.
+    full = [(1 &lt;&lt; j) | (b &lt;&lt; 27) for j, b in enumerate(orbit(11, 27))]
+    assert rank(full) == 27 and all(v.bit_count() == 4 for v in full)
+    assert min((a ^ b).bit_count() for a, b in combinations(full, 2)) &gt;= 4
+    # Every nonzero sum is even, and its first 27 bits count the rows used.
+    mixed = full.copy()
+    for j in range(3):
+        for i in (j, j + 4, j + 8):
+            mixed[i] ^= full[24 + j]
+    assert rank(mixed) == 27
+    no_short_sum(columns(mixed[:24], 54))
+    # Polynomial division over the two-element field.
+    modulus = 2**12 + 2**6 + 2**4 + 2 + 1
+    for divisor in range(2, 2**7):
+        x = modulus
+        while x.bit_length() &gt;= divisor.bit_length():
+            x ^= divisor &lt;&lt; (x.bit_length() - divisor.bit_length())
+        assert x
+    print(&quot;High: rank 27, both distance tests through 3, 126 trial divisors&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    if not __debug__ or sys.argv[1:]:
+        raise SystemExit(&quot;Run with assertions enabled and no arguments.&quot;)
+    assert isqrt(2 * 10**32) + 1 == ROOT_UP * 10**16
+    assert ROOT_UP**2 &gt; 2
+    six_words()
+    low()
+    high()
+</code></pre></details>
+<details id="listing-matching-ratespy"><summary>checks/matching/rates.py</summary><pre><code>&quot;&quot;&quot;One-sided checks for the error estimates and rate bounds in the paper.&quot;&quot;&quot;
+
+from fractions import Fraction as Q
+from math import comb
+import sys
+
+
+def log_floor(x):
+    &quot;&quot;&quot;Lower bound on ln(x), with a rational geometric tail for ln(2).&quot;&quot;&quot;
+    x = Q(x)
+    assert x &gt; 0
+    k = x.numerator.bit_length() - x.denominator.bit_length()
+    if x &lt; Q(2) ** k:
+        k -= 1
+
+    def series(y):
+        assert 1 &lt;= y &lt;= 2
+        z = (y - 1) / (y + 1)
+        return sum(2 * z**i / i for i in range(1, 34, 2))
+
+    # The first omitted term is at most 2/(35*3^35), ratio at most 1/9.
+    tail = Q(9, 4 * 35 * 3**35)
+    return series(x / Q(2) ** k) + k * series(Q(2)) + min(k, 0) * tail
+
+
+def log_ceil(x):
+    return -log_floor(1 / Q(x))
+
+
+def h_up(x):
+    return -x * log_floor(x) - (1 - x) * log_floor(1 - x)
+
+
+def show(x):
+    assert x &gt; 0
+    return f&quot;{int(x)}.{(x % 1) * 10**9 // 1:09d}&quot;
+
+
+L2 = log_ceil(2)
+D = Q(&quot;.02042&quot;)
+MU = Q(&quot;.68284271247462&quot;)
+
+
+def short():
+    assert Q(1, 1000) / 2 &gt;= Q(1, 4000)
+    assert log_floor(2) &gt; 3 * log_ceil(Q(5, 4))
+    assert h_up(Q(&quot;.001&quot;)) &lt; Q(&quot;.008&quot;)
+
+    def gap(n, p):
+        return (-Q(&quot;.999&quot;) * log_ceil(p) - Q(&quot;.008&quot;) - L2) / n - D
+
+    six = Q(&quot;.315711&quot;)
+    pair, triple = [Q(4**j + 3**j - 2**j, 5**j) for j in (2, 3)]
+    assert (pair, triple) == (Q(&quot;.84&quot;), Q(&quot;.664&quot;))
+    table = {}
+    for n in range(8, 36):
+        if n == 8:
+            p = six
+        elif n == 10:
+            p = six * pair
+        else:
+            k = (n + 2) // 3
+            u, v = 3 * k - n, n - 2 * k
+            assert min(u, v) &gt;= 0 and 2 * u + 3 * v == n
+            p = pair**u * triple**v
+        table[n] = gap(n, p)
+    assert min(table, key=table.get) == 8
+    assert table[8] &gt; Q(&quot;.0359&quot;) and table[10] &gt; Q(&quot;.042&quot;)
+    assert -Q(&quot;.999&quot;) * log_ceil(triple) / 3 - D &gt; Q(&quot;.115&quot;)
+    print(&quot;8 to 35, minimum at 8, gap above&quot;, show(table[8]))
+    for n in (9, 10, 11, 13):
+        print(n, &quot;gap above&quot;, show(table[n]))
+    x = (-Q(&quot;.874&quot;) * log_ceil(Q(&quot;.00032&quot;)) - Q(&quot;.38&quot;) - 3 * L2) / 54 - D
+    assert x &gt; Q(&quot;.064&quot;)
+    print(&quot;Explicit 54, gap above&quot;, show(x))
+
+
+def long(n, q, lam, vol, m, eta, h, prob, zero, cap, g):
+    t = int((n + 1) * q)
+    assert t == n * q and 2 &lt;= t &lt; n / 2
+    assert h_up(q) &lt; lam * log_floor(2)
+    atom = comb(n, t) * q**t * (1 - q) ** (n - t)
+    assert (1 - q) * atom / (1 - 2 * q) &lt; vol
+    # The bound on the bad high maps decreases with n.
+    assert ((Q(5, 2) * vol) ** 2) * 2**m &lt; 2 ** int((1 - 2 * lam) * n)
+    assert 2 * lam * n == int(2 * lam * n)
+    assert (eta - Q(1, 2**m)) / 2 &gt;= Q(1, 4000)
+    assert Q(t, t + m) * log_floor(2) &gt; log_ceil(Q(5, 4))
+    assert h_up(eta) &lt; h
+    c = Q(&quot;1.01&quot;)
+    assert (1 - Q(1, 2**12)) ** -3 &lt; c
+    if n == 36:
+        assert (q, lam, m) == (Q(1, 18), Q(1, 3), 3)
+        assert 1 - c * vol * (1 + Q(1, 4096)) &gt; prob
+        factor = 1
+    else:
+        assert (n, q, lam, m) == (500, Q(&quot;.11&quot;), Q(1, 2), 4)
+        assert Q(&quot;11.314&quot;) ** 2 &gt; 2**7
+        assert 1 - c * vol * (Q(&quot;11.314&quot;) + Q(1, 8)) &gt; prob
+        factor = Q(1, 8)
+
+    assert -log_ceil(MU) - lam * L2 &gt; g
+    # Check the zero-word factor by raising to an integer power.
+    mu_lo = MU - Q(1, 10**14)
+    assert (mu_lo - Q(&quot;.4&quot;)) ** 2 &lt; Q(&quot;.08&quot;) &lt; (MU - Q(&quot;.4&quot;)) ** 2
+    assert Q(4, 5) ** n &lt; zero * mu_lo**n * 2 ** int(n * lam)
+    assert factor + c * zero / prob &lt; cap
+    charge = (1 - eta) * log_ceil(cap) + h + m * L2
+    assert (1 - eta) * log_floor(cap) + h + m * log_floor(2) &gt; 0
+    active = (1 - eta) * g - D - charge / n
+    print(&quot;From&quot;, n, &quot;active gap above&quot;, show(active))
+    if n == 36:
+        for size in range(36, 40):
+            a = size - size % 3
+            assert size // 18 == a // 18
+            x = Q(a, size) * ((1 - eta) * g - charge / a) - D
+            print(size, &quot;gap above&quot;, show(x))
+        assert Q(36, 38) * (active + D) - D &gt; Q(&quot;.03665&quot;)
+    else:
+        assert active &gt; Q(&quot;.0100&quot;)
+        assert 5 / L2 &gt; Q(&quot;7.21&quot;)
+
+
+def limits():
+    for q in (Q(1, 18), Q(&quot;.11&quot;)):
+        r = max(log_ceil(Q(5, 4)), h_up(q))
+        x = -log_ceil(MU) - r - log_ceil(Q(25, 24)) / 2
+        assert x &gt; (Q(&quot;.1379&quot;) if q == Q(1, 18) else Q(&quot;.01456&quot;))
+        print(&quot;Limiting gap at&quot;, q, &quot;above&quot;, show(x))
+    assert -log_ceil(MU) - L2 / 2 - log_ceil(Q(25, 24)) / 2 &gt; Q(&quot;.0145&quot;)
+    assert h_up(Q(1, 18)) &lt; log_floor(Q(5, 4))
+    # Finite, fixed-parameter surprise comparison, in bits.
+    assert Q(1, 4000) ** 2 &gt; Q(1, 2**24)
+    assert 2**4 / Q(1, 2**24) == 2**28
+    assert 2 * 8 * 784 == 4 * 56**2
+
+
+if __name__ == &quot;__main__&quot;:
+    if not __debug__ or sys.argv[1:]:
+        raise SystemExit(&quot;Run with assertions enabled and no arguments.&quot;)
+    assert log_ceil(Q(25, 24)) / 2 &lt; D
+    short()
+    long(
+        36,
+        *map(Q, [&quot;1/18&quot;, &quot;1/3&quot;, &quot;.30&quot;]),
+        3,
+        *map(Q, [&quot;.126&quot;, &quot;.38&quot;, &quot;.69&quot;, &quot;.075&quot;, &quot;1.11&quot;, &quot;.15&quot;]),
+    )
+    long(
+        500,
+        Q(&quot;.11&quot;),
+        Q(&quot;1/2&quot;),
+        Q(&quot;.07&quot;),
+        4,
+        *map(Q, [&quot;.063&quot;, &quot;.24&quot;, &quot;.19&quot;, &quot;.0001&quot;, &quot;.13&quot;, &quot;.0349&quot;]),
+    )
+    limits()
+</code></pre></details>
+<details id="listing-matching-verifypy"><summary>checks/matching/verify.py</summary><pre><code>&quot;&quot;&quot;Replay the ordered-yield paper checks with CPython 3.12 or newer.
+
+From the repository root, run python3 -IBS checks/matching/verify.py.
+Both calculations use the standard library.
+&quot;&quot;&quot;
+
+from hashlib import sha256
+import os
+from pathlib import Path
+import stat
+import subprocess
+import sys
+
+HERE = Path(__file__).absolute()
+ROOT = HERE.parent
+PINS = {
+    &quot;example.py&quot;: &quot;fa0da90a51b2cb02568410cc3d07fb6122a694ff2adfe6ef2f2e60d85d1e005b&quot;,
+    &quot;rates.py&quot;: &quot;684fadc381939b5240e21d4ffb1044f9d41764eb51792f23d300d5805cbda27e&quot;,
+}
+THREAD_CAPS = (
+    &quot;OPENBLAS_NUM_THREADS&quot;,
+    &quot;BLIS_NUM_THREADS&quot;,
+    &quot;MKL_NUM_THREADS&quot;,
+    &quot;OMP_NUM_THREADS&quot;,
+    &quot;OMP_THREAD_LIMIT&quot;,
+    &quot;NUMEXPR_NUM_THREADS&quot;,
+    &quot;VECLIB_MAXIMUM_THREADS&quot;,
+)
+
+
+def verify_inputs():
+    if ROOT.is_symlink() or not ROOT.is_dir():
+        raise SystemExit(&quot;Invalid checks directory.&quot;)
+    if not stat.S_ISREG(HERE.lstat().st_mode):
+        raise SystemExit(&quot;Invalid verifier file.&quot;)
+    for name, expected in PINS.items():
+        path = ROOT / name
+        try:
+            valid = (
+                stat.S_ISREG(path.lstat().st_mode)
+                and sha256(path.read_bytes()).hexdigest() == expected
+            )
+        except OSError:
+            valid = False
+        if not valid:
+            raise SystemExit(f&quot;Missing or altered file {name}&quot;)
+
+
+def main():
+    if (
+        not __debug__
+        or sys.argv[1:]
+        or sys.implementation.name != &quot;cpython&quot;
+        or sys.version_info &lt; (3, 12)
+    ):
+        raise SystemExit(
+            &quot;Use CPython 3.12+ with python3 -IBS checks/matching/verify.py&quot;
+        )
+    for var in THREAD_CAPS:
+        os.environ[var] = &quot;1&quot;
+    verify_inputs()
+    print(&quot;Verified two input files by SHA-256.&quot;, flush=True)
+    for name in PINS:
+        print(f&quot;Running {name}&quot;, flush=True)
+        result = subprocess.run([sys.executable, &quot;-IBS&quot;, ROOT / name])
+        if result.returncode:
+            raise SystemExit(f&quot;Check failed: {name} (exit {result.returncode})&quot;)
+    verify_inputs()
+    print(&quot;Both ordered-yield paper checks passed.&quot;)
 
 
 if __name__ == &quot;__main__&quot;:

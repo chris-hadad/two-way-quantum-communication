@@ -1,8 +1,14 @@
 # One nonlinear bit versus complete linear reports in entanglement distillation
 
+[Separate paper on matching quantum marginals](matching.md) · [All research results](../README.md)
+
 **Chris Hadad · 19 December 2026 · Public preprint · Internal review only**
 
-[Zenodo article](https://zenodo.org/records/25457944) · [Zenodo companion](https://zenodo.org/records/25458091)
+[Zenodo article](https://zenodo.org/records/25457944) · [Zenodo companion](https://zenodo.org/records/25458091) · [Hexagon article](https://hexagonmath.org/abs/2612.05074v1)
+
+The Zenodo PDF matches the file here. Hexagon uses a separate
+pdfLaTeX build with 30 pages. The section and equation numbers
+are shared. Page references here use the 27-page version.
 
 [Read the paper](one-bit.pdf) · [Editable Typst source](one-bit.typ) · [Check the calculations](#reproduce-the-paper) · [Extended proof record](record.md)
 

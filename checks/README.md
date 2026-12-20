@@ -1,5 +1,9 @@
 # Reproduce the checks
 
+For the [paper on matching marginals](../paper/matching.md)
+use the [three files below](#the-matching-paper). The original
+note has a different command.
+
 For the [one-bit paper](../paper/README.md) use Python 3.12 or
 later with assertions enabled and the standard library alone.
 
@@ -15,7 +19,7 @@ the all-length limit on a bit. Use `--paper` separately for the
 The [matched preparations](#matching-quantum-states),
 [seven-block note](#any-finite-report-at-seven) and
 [first-report study](#how-many-answers) each have a separate
-command. Include all three for the whole project.
+command. Include all three and the matching paper for the whole project.
 
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
@@ -38,6 +42,32 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## The matching paper
+
+For the [new paper](../paper/matching.pdf), keep all three
+files of `checks/matching/` together. Use CPython 3.12 or
+later with assertions enabled. No external package or data
+file is needed. Run from the repository root.
+
+```sh
+python3 -IBS checks/matching/verify.py
+```
+
+Require exit zero and **Both ordered-yield paper checks passed.**
+Allow a few seconds. The [runner](matching/verify.py) verifies
+both source hashes before and after the calculations.
+
+| Program | Compare with the [manuscript](../paper/matching.md#where-to-challenge-the-proof) |
+| --- | --- |
+| [example.py](matching/example.py) | Eq. (19) by 378 intersections. At 54, Eqs. (28)–(30) by three bases, direct enumeration of 262,144 words, both high-input tests and polynomial division. |
+| [rates.py](matching/rates.py) | Lower bounds at 8 and 54, all lengths through 35, the padded transition at 36–39, both long ranges and the three limiting estimates. |
+
+These are finite and one-sided arithmetic checks. The operation
+order, matching reductions, counting bounds and proof of
+existence at unbounded lengths require the arguments in the
+paper. The earlier four-file calculation below tests the
+physical law and provides a separate enumeration at eight.
 
 ## Matching quantum states
 
@@ -1670,13 +1700,14 @@ chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
 Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`,
-`checks/seven/`, `checks/reports/` and `checks/marginals/` intact.
+`checks/seven/`, `checks/reports/`, `checks/marginals/` and
+`checks/matching/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 The full inventory consists of [the runner](replay.py),
 the nested [balanced-design verifier](balanced.py), the
-[seven-block](seven/verify.py), [first-report](reports/verify.py)
-and [matched-preparation](marginals/verify.py) verifiers,
+[seven-block](seven/verify.py), [first-report](reports/verify.py),
+[matching note](marginals/verify.py) and [matching paper](matching/verify.py) verifiers,
 and the inputs listed by these programs. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.

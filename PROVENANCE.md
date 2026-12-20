@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 20 December 2026 UTC.** These results were developed
+**Updated 21 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1793,12 +1793,34 @@ used in the paper. This was a metadata edit. Neither PDF
 nor its source changed. The new comparison is a separate
 research note.
 
+## The matching paper
+
+**21 December 2026 UTC.** The [new preprint](paper/matching.md)
+builds on the [20 December research note](https://github.com/chris-hadad/two-way-quantum-communication/blob/fce3de7f6733b2ef9b81e63da556cabcd11ea72e/damping/same-marginals.md).
+The six words and the prior results through 35 are unchanged.
+The proof now conditions only the excess over a fixed term of
+the dual weight enumerator on two distance tests. This improves
+the guarantees at growing lengths. A construction at 54 uses
+three circulants and a separate field product. Its [enumeration](checks/matching/example.py)
+uses every message. At 500 or more the code existence proof
+still leaves efficient construction open.
+
+The [rate checks](checks/matching/rates.py) concern the parameters
+and rounding of this paper. The [earlier calculation](checks/README.md#matching-quantum-states)
+retains its own parameters, programs and claims. All comparisons
+use the specified measurement order on two fixed inputs.
+Theorem 2 adds a tradeoff for a continuum of matched fractions.
+The limitation in Section 7.1 concerns the sum estimate in that
+proof. The earlier one-bit and extended PDFs and their sources
+retain their original bytes.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-20 December 2026 UTC, matching quantum states and different yields.
-For the paper use its [own citation](paper/README.md#cite-a-specific-version).
+21 December 2026 UTC, matching marginals and ordered distillation.
+Use the individual citations for the [matching paper](paper/matching.md#rebuild-the-paper)
+and the [one-bit paper](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with

@@ -4,9 +4,9 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**20 December 2026 UTC · Matching quantum states, different yields · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**21 December 2026 UTC · New paper on matching marginals · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
-**[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
+**[Read the matching paper](paper/matching.pdf)** &nbsp; · &nbsp; **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
 [Singh and Wilde](https://arxiv.org/html/2612.25102v1#S3)
 also obtain this capacity formula. Their proof makes each
@@ -24,16 +24,23 @@ proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
 On 500 saved five-site blocks, even **all of Bob's system plus
 any 55 complete blocks** can have exactly the same density matrix
-for two inputs. Yet in the [specified order of measurements](damping/same-marginals.md)
-the better input gives **over six more ebits per 500 blocks**
+for two inputs. In the [ordered experiment](paper/matching.md)
+the better input gives **over 7.21 more ebits per 500 blocks**
 on repetition. Bob can skip his first message there and beat
 every joint conversation on the other input. The difference
 persists across arbitrarily many copies. The unrestricted
 distillation rates remain open.
 
-[Start with eight blocks](damping/matched-small.md#six-words-at-eight)
-· [How the larger example works](damping/matched-long.md)
-· [Run three checks](checks/README.md#matching-quantum-states)
+**[Matching quantum marginals and different yields in ordered entanglement distillation](paper/matching.pdf)**
+
+The [new preprint](paper/matching.md) starts with six words at
+eight blocks and gives a second explicit construction at 54.
+The claim at 500 is an existence theorem. The [previous note](damping/same-marginals.md)
+gives a weaker guarantee on the long examples.
+
+[Editable source](paper/matching.typ) · [Check the proof](paper/matching.md#where-to-challenge-the-proof)
+· [Run the calculations](checks/README.md#the-matching-paper)
+· [AI use](AI-ASSISTANCE.md#the-matching-paper)
 
 ## New result on feedback
 
@@ -60,8 +67,10 @@ Chris Hadad · 19 December 2026 · Public preprint · Internal review only
 
 On Zenodo, cite [the article, DOI 10.5281/zenodo.25457944](https://zenodo.org/records/25457944)
 and [the extended proof record, DOI 10.5281/zenodo.25458091](https://zenodo.org/records/25458091).
-These are the same two PDFs as in this repository. The later
-research notes have their own arguments and checks.
+These are the same two PDFs as in this repository. The
+[Hexagon version of the article](https://hexagonmath.org/abs/2612.05074v1)
+is typeset from LaTeX and has different pagination.
+The later studies have their own arguments and checks.
 
 In the five-site experiment, any complete linear syndrome of positive
 rank leaves less entanglement than the optimum with Bob silent. A single nonlinear bit can improve even the best
@@ -395,7 +404,14 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
-For [the matching inputs](damping/same-marginals.md), check the
+For [the matching paper](paper/matching.md), check the explicit
+matrices, weight enumerator and both rate guarantees.
+
+```sh
+python3 -IBS checks/matching/verify.py
+```
+
+For [the earlier note](damping/same-marginals.md), check the
 quantum matrix entries and the comparison under joint messages.
 
 ```sh

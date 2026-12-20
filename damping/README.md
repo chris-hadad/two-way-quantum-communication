@@ -36,8 +36,10 @@ the exact rate at one half both remain open.
 Given the complete quantum state on every group of up to
 55 of 500 saved blocks, even together with Bob's entire
 system, can we estimate the yield in the ordered experiment?
-[Two matching inputs](same-marginals.md) differ by more
-than six ebits per 500 blocks on repetition. Every initial
+The [matching paper](../paper/matching.md) gives two inputs
+differing by more than 7.21 ebits per 500 blocks on repetition.
+See [the explicit pair at 54](../paper/matching.pdf) and the
+[earlier research note](same-marginals.md). Every initial
 subset passes a natural entropy test. The
 [eight-block example](matched-small.md#six-words-at-eight)
 starts with just six binary words. The

@@ -229,6 +229,7 @@ const chapters = [
   ['nonlinear', 'damping/nonlinear.md', 'One-way messages on the orientations'],
   ['adaptive', 'damping/adaptive.md', 'A gain from adapting the checks'],
   ['packing', 'damping/packing.md', 'Product codes for coherent alternatives'],
+  ['matching-paper', 'paper/matching.md', 'Matching marginals and ordered distillation'],
   ['preprint', 'paper/README.md', 'The one-bit paper'],
   ['record', 'paper/record.md', 'Extended proof record'],
   ['checks', 'checks/README.md', 'Reproduction'],
@@ -395,13 +396,15 @@ function render(mj) {
   const appendix = '<article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header>' +
     '<h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. ' +
     '</p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open ' +
-    '<code>paper/one-bit.pdf</code> for the paper and <code>paper/one-bit.typ</code> for the editable source. ' +
+    '<code>paper/matching.pdf</code> and <code>paper/matching.typ</code> for the <a href="#matching-paper">matching paper</a>. ' +
+    'Use <code>paper/one-bit.pdf</code> and <code>paper/one-bit.typ</code> for the one-bit article. ' +
     'For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>' +
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
     'For the first-report note take all seven Python files in <code>checks/reports/</code>. ' +
-    'For the two matching inputs take all four Python files in <code>checks/marginals/</code>. ' +
+    'For the matching paper take all three Python files in <code>checks/matching/</code>, ' +
+    'and for the earlier note the four Python files in <code>checks/marginals/</code>. ' +
     'For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. ' +
     'The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. ' +
     'The compressed policy ' +
