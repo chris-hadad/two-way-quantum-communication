@@ -1,5 +1,11 @@
 # Three is the optimal length for a single weak report
 
+Here one bounds the **maximum** deviation on every survivor
+word. Under a [uniform RMS diameter bound](how-many.md), the
+optimal alphabet at second order instead grows with the length
+and the [order of limits](report-limits.md#a-hard-subexponential-cap)
+matters.
+
 Use the [ordered five-site protocol](counted.md).
 Let $`B=\ln6/2`$ and
 

@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**19 December 2026 UTC · Seven saved blocks, any finite first report · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**20 December 2026 UTC · How many answers can help? · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -19,6 +19,23 @@ Their qutrit example pinpoints the difference. At 1,600 calls,
 each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. [Compare the two
 proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
+
+## New result on feedback
+
+**Can a 449th answer help?** [Yes, on eight saved blocks](damping/how-many.md)
+when the detector's likelihoods must stay close in a specified
+root-mean-square distance. At sufficiently small positive bounds,
+every extra answer up to 449 improves on the best shorter
+experiment, even with the input reoptimized. The gain is tiny.
+The [same input must work for all answers](damping/one-preparation.md#one-price-across-answers).
+
+* [Why 449](damping/simplex.md) · [What a shorter report loses](damping/shortening.md)
+* [Why the order of limits matters](damping/report-limits.md#a-hard-subexponential-cap)
+  · [What a leading tie would require](damping/rms.md)
+* [Run the six new checks](checks/README.md#how-many-answers) with standard-library Python.
+
+This leaves open whether a report of **unrestricted strength**
+can reach the three-rail benchmark at eight blocks.
 
 ## Preprint
 
@@ -40,7 +57,7 @@ python3 -IBS checks/replay.py --one-bit
 
 The paper needs only standard-library Python for its calculations.
 The [extended proof record](paper/record.md) contains the work on
-larger alphabets through the four-answer theorem. The new
+larger alphabets through the four-answer theorem. The
 [seven-block note](damping/noisy-seven.md) has its own proof
 and numerical check.
 
@@ -358,10 +375,18 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
+For [the report-size study](damping/how-many.md) the following
+command checks the finite numbers, including a trial that
+loses to silence when the signal is too strong.
+
+```sh
+python3 -IBS checks/reports/verify.py
+```
+
 For the [one-bit paper](paper/README.md), use the six checks above.
 For the [seven-block note](checks/README.md#any-finite-report-at-seven)
 use standard-library Python with LZMA and a C++20 clang++ compiler.
-The new check takes about half a minute on the development machine.
+That check takes about half a minute on the development machine.
 
 ```sh
 python3 -IBS checks/seven/verify.py
@@ -400,6 +425,12 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 | [After a partition](damping/continuation.md) | For those same pairs, if Bob projects the 64 survivor pairs into at least nine nonempty groups after Alice’s message, even unrestricted joint distillation afterward cannot reach the threshold. |
 
 ## Where to challenge the argument
+
+* At eight blocks, what happens beyond the
+  [quadratic comparison](damping/simplex.md)? The answer count
+  stops helping at that order. Could higher orders distinguish
+  still larger alphabets? In the [communication proof](damping/report-cost.md)
+  does empirical accuracy suffice to retain the stated yield?
 
 * At [seven blocks](damping/noisy-lines.md#matching-the-prices),
   can different answers share a price at each name without

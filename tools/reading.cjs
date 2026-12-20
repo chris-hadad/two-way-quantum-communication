@@ -19,6 +19,14 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['how-many', 'damping/how-many.md', 'How many answers can help?'],
+  ['simplex', 'damping/simplex.md', 'Why a triple sets the answer count'],
+  ['one-preparation', 'damping/one-preparation.md', 'One preparation for the whole report'],
+  ['shortening', 'damping/shortening.md', 'Shortening a given measurement'],
+  ['rms', 'damping/rms.md', 'A test using two moments'],
+  ['report-cost', 'damping/report-cost.md', 'The cost of a usable report'],
+  ['report-limits', 'damping/report-limits.md', 'Two limits that disagree'],
+  ['rare-columns', 'damping/rare-columns.md', 'A gain at vanishing diameter'],
   ['noisy-seven', 'damping/noisy-seven.md', 'Seven blocks, any finite report'],
   ['noisy-lines', 'damping/noisy-lines.md', 'Charging a word on all seven lines'],
   ['reversals', 'damping/reversals.md', 'Four answers at every length'],
@@ -232,6 +240,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  simplex: 3, 'one-preparation': 4, rms: 3, 'report-cost': 2, 'report-limits': 2,
   'four-columns': 2, 'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
   'five-letter': 6, 'ten-edges': 5, 'variable': 3, 'join': 3, 'response': 3, 'marked-pairs': 3,
@@ -364,7 +373,7 @@ function render(mj) {
   }).join('\n');
   // The shorter proofs import several additional routines, including
   // arithmetic modules that have no separate chapter link.
-  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven']) {
+  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports']) {
     const base = path.join(root, 'checks', group);
     for (const file of fs.readdirSync(base, {recursive:true})) {
       if (!/\.(py|cpp|hpp|h)$/.test(file)) continue;
@@ -388,6 +397,7 @@ function render(mj) {
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
+    'For the first-report note take all seven Python files in <code>checks/reports/</code>. ' +
     'For the seven-block note use <code>checks/seven/verify.py</code> and all eight inputs in that folder, including <code>family.tree.xz</code>. ' +
     'The separate shared-means diagnostic uses <code>edge_means.json</code> and <code>physical_means.json</code>. ' +
     'The compressed policy ' +

@@ -1,5 +1,10 @@
 # What survives after Alice answers?
 
+This chapter starts with a prescribed fine word that Alice must
+recover. If reproducing the empirical frequencies of the decisions
+is enough, a [different coding calculation](report-cost.md)
+controls both the first alphabet and the likelihoods.
+
 Bob has a noisy hint about the survivor. Alice has the occupied
 pair, so sending part of the hint can suffice for her to recover
 all of it. If the missing part remains uncertain even with the

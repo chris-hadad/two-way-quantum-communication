@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 19 December 2026 UTC.** Chris Hadad directs this
+**Updated 20 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -826,6 +826,36 @@ measurement. The separate AI readers of the proposed work
 saw the arguments and evidence. See the [revision record](PROVENANCE.md#seven-saved-blocks)
 for limits and corrections. There has been no independent
 human validation or formal proof check.
+
+## How many answers?
+
+**20 December 2026 UTC.** Chris Hadad directed the research
+program and its publication strategy. OpenAI Codex using
+GPT-6.3 Astra developed the questions about likelihood
+diameter, the [weak-report law](damping/simplex.md), the
+[moment test](damping/rms.md), the [coding argument](damping/report-cost.md)
+and the examples. It wrote the mathematics, software and
+reader guidance. GPT-6.2 Sol helped turn the numerical inputs
+and controls into the standalone verification programs.
+
+For the fixed-length comparison a separate Astra investigation
+began with the physical law, the proposed metric and the
+question. It derived the dimension, constant, simplex comparison
+and common preparation separately. Its [physical calculation](checks/reports/physical.py)
+uses explicit branches. For the coding argument another
+investigation began with the task definition, prior to seeing
+the proposed proof. It gave a different way to control the
+mass of each message and contributed the
+[boundary example](damping/report-limits.md#what-happens-exactly-at-zero-exponent).
+The proposed moment inequalities and parameters were shared
+before an additional calculation with different arithmetic.
+The retuned triple uses earlier coefficients.
+
+Separate Astra readers checked the proofs and proposed public
+record with access to the material being assessed. These
+are AI checks with shared training, assumptions and notation.
+No result here has been verified by an outside specialist
+or a proof assistant.
 
 ## What changed under scrutiny
 

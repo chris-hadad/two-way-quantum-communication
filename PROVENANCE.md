@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 19 December 2026 UTC.** These results were developed
+**Updated 20 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1722,11 +1722,49 @@ versions. Cite this note separately for seven blocks. Neither
 the minimum of eight saved blocks nor the minimum of five first
 answers is known to be sufficient for a leading tie.
 
+## How many answers?
+
+**20 December 2026 UTC.** The [seven-block edition](https://github.com/chris-hadad/two-way-quantum-communication/commit/5fce9fc76b868298ae5184202bc84144affdf10f)
+covered every finite first report at seven. This revision asks
+what more answers can buy when the **strength** of the report
+is limited. The [experiment and results](damping/how-many.md)
+come with a [separate standard-library check](checks/README.md#how-many-answers).
+See the [classical ingredients and related quantum problems](REFERENCES.md#likelihoods-and-communication)
+and the [division of labor](AI-ASSISTANCE.md#how-many-answers).
+
+The fixed-length law optimizes the preparation and every legal
+reply under the normalized RMS diameter bound. The number 449
+at eight is the end of a strict sequence of improvements for
+sufficiently small positive bounds. It is a statement about
+the leading quadratic term. The proof gives no exact finite
+plateau at 449. [Measuring a summary](damping/shortening.md)
+and designing a new bit can give very different yields.
+
+On longer banks the [sum over boxes](damping/rms.md) requires
+a likelihood spread that grows exponentially for a leading
+tie. Yet a [gated example](damping/rare-columns.md) preserves
+a smaller advantage over silence while its RMS diameter shrinks.
+The checks include a failed attempt to use a separate rejection
+message. The [coding construction](damping/report-cost.md) and
+[rate characterization](damping/report-limits.md) give the
+cost of approximating empirical decisions. They leave the
+choice of an optimal finite target open.
+
+During internal checking we qualified the role of changing
+replies at zero gain and the lengths at which the gated
+columns are distinct. The numerical tests distinguish the
+first expansion coefficient from an actual gain and count
+the null inputs in the uniform reference. The one-bit paper,
+the separate extended record, their editable sources and the
+earlier numerical programs are unchanged. This revision
+neither establishes a leading improvement over three rails
+nor rules one out for unrestricted reports at eight blocks.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-19 December 2026 UTC, seven saved blocks and any finite first report.
+20 December 2026 UTC, likelihood diameter and the cost of a first report.
 For the paper use its [own citation](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and

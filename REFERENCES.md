@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 19 December 2026 UTC.** This is a reading
+**Literature check updated 20 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -17,13 +17,55 @@ The reply order and the physical accounting in the [one-bit paper](paper/README.
 with the channel results below. A complete separable list can
 outperform the ordered protocols.
 
+## Likelihoods and communication
+
+The [new comparison](damping/how-many.md) uses the same
+saved five-site state as the one-bit study. It asks how a
+bound on the spread of a detector's likelihoods changes the
+usefulness of another answer.
+
+* [Lim and McCann](https://arxiv.org/abs/2001.11851v1) characterize
+  maximum variance under a diameter constraint. We use that
+  classical simplex bound after deriving the dimension and
+  norm of the profitable directions from the measurement.
+  The nearest-mean argument for [a shorter list](damping/shortening.md)
+  is the usual squared-error principle. See [Lloyd](https://doi.org/10.1109/TIT.1982.1056489).
+* For the [asymptotic question](damping/report-cost.md),
+  [Wyner and Ziv](https://doi.org/10.1109/TIT.1976.1055508)
+  provide the source coding setting with information at the
+  decoder. [Cuff, Permuter and Cover, Lemma 14](https://arxiv.org/pdf/0909.2408v2#page=18)
+  give the empirical coordination construction with side
+  information. We use that mechanism. Our comparison requires
+  the same table to preserve entanglement yield and control
+  the likelihoods on the full uniform word space, even when
+  their normalized distance has a negative exponential rate.
+* For the norm sum and its limiting maximum see
+  [Esposito, Gastpar and Issa, Theorem 3.1](https://arxiv.org/pdf/2405.08352v3#page=7)
+  and [Issa, Wagner and Kamath](https://arxiv.org/abs/1807.07878v1).
+  We state the input distribution whenever using this measure.
+  The diameter of the normalized columns is a separate quantity.
+* [Wilde, Hayden, Buscemi and Hsieh](https://arxiv.org/abs/1206.4121v2)
+  study quantum measurement simulation, including quantum side
+  information. Here it suffices to reproduce empirical frequencies
+  and retain at least the specified conditional entropy. The
+  labs may change the measurement. [Wilde's two-round weak
+  measurement](https://arxiv.org/abs/2610.04831v1) compares
+  randomness distillation on isotropic states. Our output is
+  entanglement in the ordered five-site experiment.
+
+The [earlier weak bound](damping/weak-length.md) controls the
+maximum on every word. The [new limit](damping/report-limits.md)
+uses uniform averages. In [the earlier decoding task](damping/coding.md)
+Alice has to recover a specified fine record. The different
+requirements matter to both the statements and the proofs.
+
 ## Seven blocks and erasure
 
 [Abdelhadi et al., Sections 2.2 and 2.4](https://arxiv.org/html/2410.22295v2#S2.SS2)
 give the three-rail rate and study weight-two encodings.
 [Pirandola, v2](https://arxiv.org/html/2611.29650v2)
 analyzes the sectors and the different assistance classes.
-The [new comparison](damping/noisy-seven.md) fixes the order
+The [seven-block comparison](damping/noisy-seven.md) fixes the order
 after saving seven five-site successes. It excludes an arbitrary
 finite noisy first report in that experiment. It does not give
 a general LOCC converse matching the three-rail lower bound.

@@ -33,6 +33,19 @@ the exact rate at one half both remain open.
 
 ## First messages with more than two answers
 
+On **eight saved blocks** an additional answer can help at
+every step through 449 under a [small bound on likelihood diameter](how-many.md).
+The proof allows the choice of input to change with the experiment.
+The sharp number comes from [three positions at a time](simplex.md).
+Compare [shortening a fixed list](shortening.md) with [compressing
+a sequence of decisions](report-cost.md) while retaining its yield.
+
+At **any length from eight** a tie with the three-rail coefficient
+requires the sum of the uniform RMS norms of the first likelihoods
+to exceed 1.28373. The [moment proof](rms.md) includes arbitrarily
+rare answers. Its test is consistent with a [strict gain over
+silence](rare-columns.md) even while diameter tends to zero.
+
 For [one fixed preparation](permutations.md) of three flags
 the exact yields with one, two, three and at least four
 possible first answers are **2.25, 2.5, 2.75 and 2.875 ebits**

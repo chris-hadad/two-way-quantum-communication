@@ -1,5 +1,10 @@
 # Seven saved blocks, any finite first report
 
+For a test starting at the next length see the
+[sum of RMS norms](rms.md). It excludes a bounded class of
+likelihoods at any length from eight and leaves the general
+eight-block case open.
+
 Bob is allowed to describe all seven surviving sites at once. His
 answer can be noisy, with as many different outcomes as he likes.
 Can Alice use that information to choose seven separating cuts

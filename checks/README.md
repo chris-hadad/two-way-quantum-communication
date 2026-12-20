@@ -12,8 +12,9 @@ linear bound, the three-block example, the binary projection and
 the all-length limit on a bit. Use `--paper` separately for the
 [extended record](../paper/record.md#reproduce-the-extended-record).
 
-The [new seven-block note](#any-finite-report-at-seven) has a
-separate command. Run that check as well for the whole project.
+The [seven-block note](#any-finite-report-at-seven) and
+[first-report study](#how-many-answers) each have a separate
+command. Run both as well for the whole project.
 
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
@@ -36,6 +37,37 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## How many answers?
+
+For the [likelihood and communication results](../damping/how-many.md)
+keep just the seven Python files in `checks/reports/`. Run the
+following from the repository root with CPython 3.12 or later
+and assertions enabled. Only the standard library is needed.
+
+```sh
+python3 -IBS checks/reports/verify.py
+```
+
+The [runner](reports/verify.py) checks the other six files by
+SHA-256 before and after executing them. Missing, linked or
+changed inputs stop the comparison. Start again from the intact
+revision. Require exit zero and **All six first-report checks
+passed.** Allow a minute and 512 MiB for this selection on a
+recent laptop. It is separate from the historical replays.
+
+| File | Check and limit |
+| --- | --- |
+| [simplex.py](reports/simplex.py) | Rational bounds on the eigenvalue, constants, 100,576 distances and the strict steps through 449 answers at eight blocks. The [proof](../damping/simplex.md) gives the result at general length. |
+| [boxes.py](reports/boxes.py) | Integer and rational checks of 12,082,455 count classes at lengths 8 through 128. At eight the squared sum of RMS norms must exceed 1.64817669 for a leading tie. See [the two moments](../damping/rms.md) for the analytic tail and physical weights. |
+| [groups.py](reports/groups.py) | Interval partitions through 65 points, all 7,776 five-control inputs and each of their 32 orientations. The [18-answer example](../damping/shortening.md#eighteen-answers-outside-the-small-maximum-test) restricts the support of the five control pairs. |
+| [physical.py](reports/physical.py) | Original Schmidt lists at two and three answers. Equal suffix classes are grouped at eight flags. A 65-digit decimal test, including an example that loses at the larger strength. The upper bound on all protocols comes from the proof. |
+| [compression.py](reports/compression.py) | Counts and numerical controls for the [communication proof](../damping/report-cost.md). They include 4,800 squared amplitudes on a small code, unequal row probabilities, two cut shapes, disconnected support and a boundary where the error criterion matters. The code limit is analytic. |
+| [triple.py](reports/triple.py) | The [retuned triple on longer banks](../damping/rare-columns.md) from the original integer allocations. Check the two replies at the same input, conditional entropy, orientation information, concentration estimates for the likelihood ratio and the effect of a separate rejection. |
+
+Use these controls to challenge the calculations. A replay alone
+cannot establish the common-input argument, the empirical coding
+theorem or the physical interpretation of an instrument.
 
 ## Joint error at exact probe supply
 
@@ -1612,7 +1644,7 @@ Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/` and `checks/
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 Use the input list in [the runner](replay.py) and the nested
-[balanced-design manifest](balanced.py) together with the [seven-block list](seven/verify.py) for the full inventory. The [22](fees22.json), [23](fees23.json)
+[balanced-design manifest](balanced.py) with the [seven-block list](seven/verify.py) and [first-report list](reports/verify.py) for the full inventory. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.
 The two npm files in `tools/` are separate build inputs.

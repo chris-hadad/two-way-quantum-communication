@@ -1,5 +1,10 @@
 # How many bits should Bob spend on the first message?
 
+This is a rate curve for a particular source. See also the
+[general empirical coordination result](report-cost.md) and
+the [regularized comparison](report-limits.md) over all
+finite input designs.
+
 Take k independent copies of the [missing-color triple](permutations.md).
 Let Bob send one answer about all the survivors, then let
 Alice use all her pairs to choose the separating cuts. With one
