@@ -2,7 +2,10 @@
 
 **Chris Hadad · Technical companion · 19 December 2026 · Internal checks only**
 
-[Zenodo companion](https://zenodo.org/records/25458091) · [Zenodo article](https://zenodo.org/records/25457944)
+[Zenodo companion](https://zenodo.org/records/25458091) · [Zenodo article](https://zenodo.org/records/25457944) · [Hexagon companion](https://hexagonmath.org/abs/2612.05075v1)
+
+Page references below use the repository and Zenodo PDF.
+Hexagon has a separate LaTeX edition.
 
 [Read the record](record.pdf) · [Editable source](record.typ) · [One-bit paper](README.md) · [Corrections and history](../PROVENANCE.md#the-one-bit-paper-and-the-extended-record)
 

@@ -908,6 +908,39 @@ the same entropy tests, and distinguished the paper's additions
 from the original note. These checks can share errors. No human
 verification of the proofs or external peer review is claimed.
 
+## First measurements
+
+Chris Hadad set the question about feedback and the standard
+of checking an optimized rival. OpenAI Codex using GPT-6.3 Astra
+developed the new [arguments](damping/first-tests.md), the
+examples, programs and exposition. GPT-6.2 Sol helped identify
+related literature. Separate Astra contexts worked out two
+integer proofs of the deterministic two-block bound. They
+share the forecast idea and use different first weights. The
+[public program](checks/detectors/rectangles.cpp) uses the one
+with six corner patterns. The noisy predicate proof adds
+an analytic small-bias estimate, an interval calculation and
+a separate price near zero.
+
+An independent internal reviewer found that an early integer
+check of the asymmetric case counted each line twice. We
+withdrew that calculation, summed the four lines directly,
+added an independent check on a marked corner, and reran the
+entire calculation. The reviewer confirmed the
+repair in a second reading, before publication.
+
+The [list comparison](damping/word-lists.md) grew from several
+calculations about the second survivor. A guided reconstruction
+tested the proposed inequality and improved its coefficient.
+Another investigation obtained the test by [reversing one
+letter](damping/detector-noise.md). The [simulation question](damping/weak-simulation.md)
+arose when comparing the three-block instrument with work on
+projective measurements. One internal reader found a separating
+example. A further calculation added a narrower bound using
+rotations and trace norms. These results have had internal AI
+readings and replays. They have no external validation or formal
+verification.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

@@ -1814,11 +1814,50 @@ The limitation in Section 7.1 concerns the sum estimate in that
 proof. The earlier one-bit and extended PDFs and their sources
 retain their original bytes.
 
+## First measurements
+
+**21 December 2026 UTC.** This research note follows the
+[matching paper](https://github.com/chris-hadad/two-way-quantum-communication/commit/4970799fe05369908708c7b24031196973b18def).
+The three Zenodo PDFs agree with the corresponding repository
+files. The [matching paper](paper/matching.md), [one-bit article](paper/README.md)
+and [extended record](paper/record.md) now each have a Hexagon
+version typeset from LaTeX. No earlier preprint, editable source
+or existing calculation changes in this note.
+
+* [Two saved blocks](damping/two-saved.md). A five-by-five
+  grid exposes a failure of the initial rank count. One set of
+  100 integer weights works across every occupied rectangle
+  of each coloring. [Noisy binary properties](damping/two-noisy.md)
+  need a different proof. At a fixed pair word the two signs
+  can pay for one another even when their strengths differ.
+  The [weak estimate](damping/weak-inputs.md) retains the actual
+  change in the input distribution at each reply.
+* [Eight saved blocks](damping/word-lists.md). Orient the pairs
+  afresh after conditioning on Bob's answer. The count uses
+  those new coins and the law of the original pairs. A
+  [second comparison](damping/detector-noise.md) keeps the
+  reply fixed when reversing one letter. The example with
+  198 labels combines both tests in one probability budget.
+* [A weak instrument](damping/weak-simulation.md). Matching
+  the number of eigenvalues can give the wrong threshold
+  for simulation of the full output. This is a separate
+  test of the [three-block measurement](damping/gain.md).
+  It carries no claim of a new distillation rate.
+
+The [seven new verification files](checks/README.md#first-measurements)
+are independent of the earlier runners. The [AI account](AI-ASSISTANCE.md#first-measurements)
+records the correction in the asymmetric comparison. Only the
+corrected integer test supports that proof. At strength 1/16,
+sign 1 and only the top-left cell marked, the four distinct
+lines of the upper-left rectangle sum to 19 in unscaled units.
+Summing both lines at every corner would give 38. The new test
+compares the two counts at every word.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-21 December 2026 UTC, matching marginals and ordered distillation.
+21 December 2026 UTC, first measurements on two and eight blocks.
 Use the individual citations for the [matching paper](paper/matching.md#rebuild-the-paper)
 and the [one-bit paper](paper/README.md#cite-a-specific-version).
 Include the repository name

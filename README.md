@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**21 December 2026 UTC · New paper on matching marginals · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**21 December 2026 UTC · New bounds on first measurements · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the matching paper](paper/matching.pdf)** &nbsp; · &nbsp; **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -20,6 +20,29 @@ each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. [Compare the two
 proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
+## Can feedback already help on two blocks?
+
+Alice sends two excitations across five sites. Bob counts one
+survivor. Save two such blocks. If Bob tells Alice **any
+deterministic function** of the two surviving names, even with
+25 possible answers, they cannot beat the best yield with Bob
+silent in [this order of measurements](damping/first-tests.md).
+The exact optimum is log₂ 6 ebits per two blocks on repetition.
+
+The bound also holds for [any noisy report of one yes or no
+property](damping/two-noisy.md), including asymmetric errors and
+any number of outcomes. A single output bit can still use three
+or more different probabilities. That case is open in general.
+[Three blocks give a tiny gain](damping/gain.md#a-weak-test-of-three-survivors).
+
+* [Try the five-by-five grid](damping/two-saved.md#a-grid-that-defeats-the-first-count)
+  · [Run the checks](checks/README.md#first-measurements)
+  · [Can a projective measurement simulate the weak test?](damping/weak-simulation.md)
+* The higher three-rail target at **eight blocks** needs
+  [more than 2,081 possibilities](damping/word-lists.md)
+  per answer on average. [Uniform replacement noise](damping/detector-noise.md)
+  can rule it out even when every word remains possible.
+
 ## How much can small quantum states tell us?
 
 On 500 saved five-site blocks, even **all of Bob's system plus
@@ -33,16 +56,18 @@ distillation rates remain open.
 
 **[Matching quantum marginals and different yields in ordered entanglement distillation](paper/matching.pdf)**
 
-The [new preprint](paper/matching.md) starts with six words at
+The [matching preprint](paper/matching.md) starts with six words at
 eight blocks and gives a second explicit construction at 54.
 The claim at 500 is an existence theorem. The [previous note](damping/same-marginals.md)
 gives a weaker guarantee on the long examples.
 
-[Editable source](paper/matching.typ) · [Check the proof](paper/matching.md#where-to-challenge-the-proof)
+[Zenodo, DOI 10.5281/zenodo.25471898](https://zenodo.org/records/25471898)
+· [Hexagon, 2612.05267v1](https://hexagonmath.org/abs/2612.05267v1)
+· [Editable source](paper/matching.typ) · [Check the proof](paper/matching.md#where-to-challenge-the-proof)
 · [Run the calculations](checks/README.md#the-matching-paper)
 · [AI use](AI-ASSISTANCE.md#the-matching-paper)
 
-## New result on feedback
+## How much does an extra answer help?
 
 **Can a 449th answer help?** [Yes, on eight saved blocks](damping/how-many.md)
 when the detector's likelihoods must stay close in a specified
@@ -69,7 +94,8 @@ On Zenodo, cite [the article, DOI 10.5281/zenodo.25457944](https://zenodo.org/re
 and [the extended proof record, DOI 10.5281/zenodo.25458091](https://zenodo.org/records/25458091).
 These are the same two PDFs as in this repository. The
 [Hexagon version of the article](https://hexagonmath.org/abs/2612.05074v1)
-is typeset from LaTeX and has different pagination.
+and [the Hexagon companion](https://hexagonmath.org/abs/2612.05075v1)
+are typeset from LaTeX. Use the files here for page references.
 The later studies have their own arguments and checks.
 
 In the five-site experiment, any complete linear syndrome of positive
@@ -404,6 +430,15 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
+For the [first measurements](damping/first-tests.md), check
+all deterministic reports on two blocks, the continuous noise
+comparison and the two tests at eight. Use CPython 3.12+ with
+C++20 `clang++`, signed 128-bit integers and `-ftrapv`.
+
+```sh
+python3 -IBS checks/detectors/verify.py
+```
+
 For [the matching paper](paper/matching.md), check the explicit
 matrices, weight enumerator and both rate guarantees.
 
@@ -468,6 +503,12 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 | [After a partition](damping/continuation.md) | For those same pairs, if Bob projects the 64 survivor pairs into at least nine nonempty groups after Alice’s message, even unrestricted joint distillation afterward cannot reach the threshold. |
 
 ## Where to challenge the argument
+
+* Could a bit with **three** distinct likelihoods on the 25
+  survivor words beat silence at two blocks? The [two-row
+  proof](damping/two-noisy.md#opposite-biases-are-enough)
+  pairs opposite biases of one fixed predicate. A third row
+  need not admit that description.
 
 * For the [two preparations](damping/same-marginals.md),
   does the [test at the same loss](damping/matched-small.md#a-weighted-compatibility-test)

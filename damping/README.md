@@ -31,6 +31,27 @@ sharp for [a class of filters that can keep different survivor
 counts coherent](vacuum.md). The unrestricted coefficient and
 the exact rate at one half both remain open.
 
+## New tests of the first measurement
+
+On [two saved blocks](first-tests.md), any [deterministic report](two-saved.md)
+or [noisy report of a binary property](two-noisy.md) leaves at
+most log₂ 6 ebits per pair on repetition. Alice can optimize
+the initial pair distribution and her joint separating cuts.
+This answers a different question from comparing two replies
+to a [compulsory measurement](timing.md).
+
+A weak three-block instrument [does beat silence](gain.md).
+Its [projective simulation](weak-simulation.md) depends on how
+often its eigenvalues repeat. That calculation asks for the full
+instrument on every input.
+
+For the leading coefficient at eight blocks, try [the list
+test](word-lists.md) if Bob's answer leaves few words possible,
+or [the noise test](detector-noise.md) if its likelihoods are
+averaged over possible replacements of the names. Even [different
+answers in one measurement](detector-noise.md#different-tests-for-different-answers)
+can qualify in different ways.
+
 ## What the small reductions miss
 
 Given the complete quantum state on every group of up to

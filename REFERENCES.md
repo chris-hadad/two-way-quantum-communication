@@ -17,6 +17,42 @@ The reply order and the physical accounting in the [one-bit paper](paper/README.
 with the channel results below. A complete separable list can
 outperform the ordered protocols.
 
+## First measurements
+
+* [Abdelhadi, Jochym-O'Connor, Siddhu and Smolin, v2, §2.4,
+  Eq. (7)](https://arxiv.org/html/2410.22295v2#S2.SS4) give
+  the one-loss mixture for weight two. Keeping a register for
+  the lost name purifies that mixture in [our experiment](damping/first-tests.md).
+  Their Eq. (3) gives the three-rail reference. Our additional
+  restrictions concern the order of local filters and the final
+  readout. See [the capacity comparison](#december-revision-on-amplitude-damping).
+* Using a positive vector to bound a monotone homogeneous
+  map is classical. See [Akian, Gaubert, Grand-Clément and
+  Guillaud, v1, Theorem 12](https://arxiv.org/pdf/1904.05151v1#page=13)
+  for nonlinear Collatz–Wielandt formulas and credit. The
+  [grid proof](damping/two-saved.md) only needs the directly
+  verified inequality on all rectangles. [The noisy
+  calculation](damping/two-noisy.md) uses a line price related
+  to [our earlier expansion](damping/variation.md).
+* For list decoding see [Sason, v1, Corollary 2, Eq. (193)](https://arxiv.org/pdf/1911.02436v1#page=32)
+  and the earlier sources cited there. The usual Fano bound
+  uses the alphabet, list size and error probability. The
+  [support comparison](damping/word-lists.md) also uses the
+  orientations and the same physical preparation at every answer.
+* [Leppäjärvi and Sedlák, v1, Definition 4](https://arxiv.org/html/2010.15816v1#S4)
+  describe postprocessing a quantum instrument. For our
+  [replacement calculation](damping/detector-noise.md) the
+  probabilities are combined before the positive roots are
+  taken. No finer measurement is required.
+* [Khandelwal and Tavakoli, v2, Eq. (1)](https://arxiv.org/html/2503.00956v2#S2)
+  define simulation by projective measurements and processing
+  of both outputs. Their [mixture convention](https://arxiv.org/html/2503.00956v2#S4.SS1)
+  includes noise chosen to help the simulator. They also
+  study [unsharp measurements of a basis](https://arxiv.org/html/2503.00956v2#S5).
+  We use the definition directly to test a [different binary
+  instrument](damping/weak-simulation.md) with three eigenspaces.
+  Its number of classical outcomes stays two in both dimensions.
+
 ## Entanglement and reduced states
 
 The [standalone paper](paper/matching.md) adds a construction

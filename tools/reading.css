@@ -42,10 +42,10 @@ article{padding-top:4.1rem}
 article h2{margin-top:.85em}
 .scroll,pre{max-width:100%;min-width:0;overflow:auto}
 .equation{display:flex;align-items:center;gap:.8em;max-width:100%;margin:1rem 0;break-inside:avoid}
-.equation .scroll{flex:1;padding:.5em .16em}
+.equation .scroll{display:flex;flex:1;padding:.5em .16em}
 math{font-family:"STIX Two Math","Latin Modern Math","Cambria Math",math;font-size:1em;line-height:normal}
 .inline{display:contents}
-math[display=block]{margin:0 auto;width:max-content;min-width:min-content}
+math[display=block]{margin:0 auto;flex:none}
 menclose{padding:.26em .45em;border:1px solid var(--accent)}
 .note,.tag{color:var(--muted)}
 pre{background:#eff3f2;padding:1rem;border:1px solid var(--line);line-height:1.4}

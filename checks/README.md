@@ -1,5 +1,8 @@
 # Reproduce the checks
 
+For the [new note](../damping/first-tests.md), start at
+[first measurements](#first-measurements).
+
 For the [paper on matching marginals](../paper/matching.md)
 use the [three files below](#the-matching-paper). The original
 note has a different command.
@@ -19,7 +22,8 @@ the all-length limit on a bit. Use `--paper` separately for the
 The [matched preparations](#matching-quantum-states),
 [seven-block note](#any-finite-report-at-seven) and
 [first-report study](#how-many-answers) each have a separate
-command. Include all three and the matching paper for the whole project.
+command. Include all three, the matching paper and the first-measurement
+note for the whole project.
 
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
@@ -43,9 +47,51 @@ be run separately. [Replay and input hashes](replay.py)
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
 
+## First measurements
+
+Keep the seven files of `checks/detectors/` together. From the
+repository root use CPython 3.12 or newer, assertions enabled,
+and `clang++` on the path with C++20, signed 128-bit integers and
+signed overflow traps. The temporary directory must allow execution.
+The check uses no network or third-party Python libraries.
+
+```sh
+python3 -IBS checks/detectors/verify.py
+```
+
+Require exit zero and **All first-measurement checks passed.**
+The [runner](detectors/verify.py) checks the six input digests
+before and after the run. Allow several minutes and 512 MiB on
+a recent laptop. The C++ programs use
+`-std=c++20 -O3 -Wall -Wextra -Werror -ftrapv`. To check only the list and noise
+constants, run the two Python files individually with `python3 -IBS`.
+The earlier replay commands do not include this folder.
+
+| File | What to check |
+| --- | --- |
+| [rectangles.cpp](detectors/rectangles.cpp) | All 114,528,672 distinguished cases in [the deterministic proof](../damping/two-saved.md#exhaustion-on-the-grid). Only the final weights suffice in the opening control. |
+| [binary.cpp](detectors/binary.cpp) | [Any finite channel from a binary predicate](../damping/two-noisy.md). Of 1,507 classes, 1,505 use 1,193,300 signed knot pairs altogether. Require zero uncovered cases. Trial weights are floating proposals. A successful certificate uses integer comparisons. |
+| [corners.py](detectors/corners.py) | The unweighted product 1,440, an independent Burnside count, [the small-bias bounds](../damping/weak-inputs.md), the four-line charge, endpoint ties and the original three-answer example. |
+| [lists.py](detectors/lists.py) | [List sizes](../damping/word-lists.md) for both choices of the coefficient, 44 binomial comparisons, 1,650 intervals per coefficient, the elementary tail minima, error allowance and ordinary entropy control. All acceptance tests are rational. |
+| [noise.py](detectors/noise.py) | The [replacement experiment](../damping/detector-noise.md), three sets of 75 inequalities, a failed single-letter extension and a rule with 198 answers on 390,625 words. |
+| [visibility.py](detectors/visibility.py) | Rational rotations, the qutrit witness and the two scalar bounds for [projective simulation](../damping/weak-simulation.md). |
+
+For the list comparisons, a degree-fourteen Taylor polynomial
+uses a remainder at most three times the first omitted absolute
+term on the unit interval about zero. Larger arguments use
+halving and squaring. For the noise comparisons the series
+through degree 22 uses twice the next absolute term on that
+interval. The logarithms use the odd series in the argument
+`(x-1)/(x+1)` with a geometric tail bound. For C++ rounding
+see [the arithmetic](../damping/two-noisy.md#arithmetic-and-verification).
+An unsuccessful search or interrupted calculation verifies
+no claim. Restart from the beginning with the original sources.
+The physical reductions, interpolation and infinite families
+require reading the proofs.
+
 ## The matching paper
 
-For the [new paper](../paper/matching.pdf), keep all three
+For the [matching paper](../paper/matching.pdf), keep all three
 files of `checks/matching/` together. Use CPython 3.12 or
 later with assertions enabled. No external package or data
 file is needed. Run from the repository root.
@@ -1700,14 +1746,15 @@ chapters, a guide to the checks, the disclosure pages and the Python
 and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
 Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`,
-`checks/seven/`, `checks/reports/`, `checks/marginals/` and
-`checks/matching/` intact.
+`checks/seven/`, `checks/reports/`, `checks/marginals/`,
+`checks/matching/` and `checks/detectors/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 The full inventory consists of [the runner](replay.py),
 the nested [balanced-design verifier](balanced.py), the
 [seven-block](seven/verify.py), [first-report](reports/verify.py),
-[matching note](marginals/verify.py) and [matching paper](matching/verify.py) verifiers,
+[matching note](marginals/verify.py), [matching paper](matching/verify.py)
+and [first-measurement](detectors/verify.py) verifiers,
 and the inputs listed by these programs. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.

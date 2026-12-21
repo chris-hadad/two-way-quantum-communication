@@ -2,6 +2,13 @@
 
 **Chris Hadad · 21 December 2026 · Preprint · Internal review only**
 
+[Zenodo, DOI 10.5281/zenodo.25471898](https://zenodo.org/records/25471898)
+· [Hexagon, 2612.05267v1](https://hexagonmath.org/abs/2612.05267v1)
+
+The PDF here matches the Zenodo file. Hexagon provides editable
+LaTeX and its own typeset PDF. The [later first-measurement
+note](../damping/first-tests.md) is separate.
+
 [Read the PDF](matching.pdf) · [Editable Typst source](matching.typ) · [Reproduce the numbers](../checks/README.md#the-matching-paper) · [Contributions](../AI-ASSISTANCE.md#the-matching-paper)
 
 Take eight saved blocks. Label the five sites of each block

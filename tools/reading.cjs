@@ -19,6 +19,13 @@ const chapters = [
   ['reconstruction', 'proof/reconstruction.md', 'Checks of the reasoning'],
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
+  ['first-tests', 'damping/first-tests.md', 'What can Bob learn?'],
+  ['two-saved', 'damping/two-saved.md', 'Every deterministic report on two blocks'],
+  ['two-noisy', 'damping/two-noisy.md', 'A noisy report of a binary property'],
+  ['weak-inputs', 'damping/weak-inputs.md', 'The two-block comparison at small bias'],
+  ['word-lists', 'damping/word-lists.md', 'How long a list must the answer leave?'],
+  ['detector-noise', 'damping/detector-noise.md', 'Uniform replacements before reporting'],
+  ['weak-simulation', 'damping/weak-simulation.md', 'Simulating the weak three-block measurement'],
   ['same-marginals', 'damping/same-marginals.md', 'The same small quantum states can give different yields'],
   ['matched-small', 'damping/matched-small.md', 'How to upper-bound every conversation on one input'],
   ['matched-long', 'damping/matched-long.md', 'Matching eleven percent of the blocks'],
@@ -244,6 +251,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
+  'two-noisy': 2, 'weak-inputs': 2, 'word-lists': 3, 'weak-simulation': 4,
   simplex: 3, 'one-preparation': 4, rms: 3, 'report-cost': 2, 'report-limits': 2,
   'four-columns': 2, 'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
@@ -377,7 +385,7 @@ function render(mj) {
   }).join('\n');
   // The shorter proofs import several additional routines, including
   // arithmetic modules that have no separate chapter link.
-  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports', 'marginals']) {
+  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports', 'marginals', 'detectors']) {
     const base = path.join(root, 'checks', group);
     for (const file of fs.readdirSync(base, {recursive:true})) {
       if (!/\.(py|cpp|hpp|h)$/.test(file)) continue;
@@ -402,6 +410,7 @@ function render(mj) {
     'This offline reader includes the supporting proofs and program listings. ' +
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
+    'For the first-measurement note take all seven files in <code>checks/detectors/</code>. ' +
     'For the first-report note take all seven Python files in <code>checks/reports/</code>. ' +
     'For the matching paper take all three Python files in <code>checks/matching/</code>, ' +
     'and for the earlier note the four Python files in <code>checks/marginals/</code>. ' +
