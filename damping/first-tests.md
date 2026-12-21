@@ -12,12 +12,19 @@ the preparation to suit Bob's proposed measurement.
 | ---: | --- | --- |
 | 2 | Can a deterministic report beat optimized silence? | [No, even with any number of answers.](two-saved.md) The optimum over such reports is log₂ 6 ebits per two blocks. |
 | 2 | What if only a yes or no property affects the reporting probabilities? | [Any finite noisy readout of it](two-noisy.md) still cannot beat silence, including when the two error rates differ. |
-| 8 | Can a first report keep the leading rate of three rails within reach? | Any tie requires [more than 2,081 possible survivor words per answer on average](word-lists.md). [Sufficient noise](detector-noise.md) rules out a tie even with long lists. |
+| 2 | What if Bob flips a coin on part of the table? | [A bit with one common bias on those cells](ternary.md) cannot beat silence when all other cells are deterministic. A [general channel on four quadrants](quadrant-table.md) also falls short or ties. |
+| 8 | Can a first report keep the leading rate of three rails within reach? | A tie requires [over 2,330 effective words left](eight-tests.md) and a [detectable signal on one or two positions](eight-signal.md). See also the [list](word-lists.md) and [noise](detector-noise.md) tests. |
 
 The two-block statement is stronger than an upper bound by the
 three-rail rate. The eight-block question is open for a general
 measurement. The [checks](../checks/README.md#first-measurements)
 include a five-by-five grid on which a natural proof fails.
+
+The [compulsory bit](moving-support.md) illustrates what Alice
+can gain by waiting at two blocks. At a fixed preparation, a
+[rare binary signal](extracting-a-bit.md) can already detect
+whether any first report helps. At every length an
+[additive class](additive-reports.md) obeys the silent ceiling.
 
 ## Which measurement is being tested?
 

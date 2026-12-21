@@ -1,7 +1,10 @@
 # Reproduce the checks
 
-For the [new note](../damping/first-tests.md), start at
-[first measurements](#first-measurements).
+For the new work, choose [qubit instruments](#qubit-instruments),
+[short-bank checks](#short-bank), [one bit with three probability
+levels](#ternary) or [eight-block tests](#eight-tests).
+The grid result also uses the [earlier detector checks](#first-measurements).
+Each group below has its own command.
 
 For the [paper on matching marginals](../paper/matching.md)
 use the [three files below](#the-matching-paper). The original
@@ -23,7 +26,7 @@ The [matched preparations](#matching-quantum-states),
 [seven-block note](#any-finite-report-at-seven) and
 [first-report study](#how-many-answers) each have a separate
 command. Include all three, the matching paper and the first-measurement
-note for the whole project.
+note, together with the four groups below, for the whole project.
 
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
@@ -46,6 +49,134 @@ be run separately. [Replay and input hashes](replay.py)
 
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+
+## Qubit instruments
+
+From the repository root use CPython 3.12+ with assertions.
+Keep the three files in `checks/instruments/` together. Only
+the standard library is required. Allow a few seconds and
+128 MiB. No network or data download.
+
+```sh
+python3 -IBS checks/instruments/verify.py
+```
+
+Require exit zero and **All qubit instrument checks passed.**
+The [runner](instruments/verify.py) checks both file and output
+hashes. [The geometric calculation](instruments/flags.py) checks
+the tetrahedron, six edges, three-vertex tests, both sets of
+eight effects at the respective thresholds, and two rational
+witnesses. [The polynomial calculation](instruments/pauli.py)
+checks the determinant identity on a 25 by 49 interpolation
+grid and the coefficient signs, endpoint and interior controls.
+At sharpness 4/5, the physical root is strictly between .70213448
+and .70213449. A further positive root exceeds one.
+
+Read [the simulation definition and counterexample](../instruments/shared-choice.md)
+first. The checks support the calculations. The arguments about
+all simulators, [sharpness](../instruments/sharp-bounds.md),
+[equality](../instruments/equality.md), [convexity](../instruments/white-noise.md)
+and [the physical root](../instruments/pauli.md) require the proofs.
+
+## Short bank
+
+Keep the seven files of `checks/short-bank/` together. Use
+CPython 3.12+ with assertions, the standard library and
+`clang++` on the path, with C++20, signed 128-bit integers
+and overflow traps. The temporary directory must allow
+execution. Allow a minute and 512 MiB on a recent laptop.
+
+```sh
+python3 -IBS checks/short-bank/verify.py
+```
+
+Require exit zero and **All short-bank checks passed.**
+The [runner](short-bank/verify.py) checks six digests before
+working on copies. Its compiler flags are
+`-std=c++20 -O3 -Wall -Wextra -Werror -ftrapv`.
+
+* [Columns and extraction](short-bank/columns.py). All 24
+  comparisons for [the biased cycle](../damping/extracting-a-bit.md),
+  four scales down to one part in a trillion, a [change in column
+  count](../damping/column-scales.md) and the off-diagonal test
+  in both orders.
+* [Early and late choices](short-bank/optimize.py) with the
+  [integer weights](short-bank/weights.json). The [bit on a strip](../damping/moving-support.md)
+  has 31 and 203 occupied final rows for the two explicit protocols.
+  [Global bounds](../damping/optimizing-input.md) use 9,640
+  attainable rows. The upper bound at the second position does
+  not certify zero exceptional mass.
+* [Additive reports](short-bank/additive.py). The [box proof](../damping/additive-reports.md)
+  includes 826 subdivisions and a failed extension. The physical
+  tests include 76,800 locations per experiment.
+* [Quadrant proof](../damping/quadrant-table.md). The
+  [integer check](short-bank/quadrants.cpp) covers three sizes
+  and three modes each. The [separate check](short-bank/quadrants.py)
+  reads its coefficients and verifies 542 moment tests, original
+  histories and a counterexample to using one price on every
+  answer. Floating weights are proposals. Require success at
+  every integer comparison. Counts of trial steps can depend
+  on the compiler.
+
+## Ternary
+
+Use CPython 3.12+ with assertions, the standard library and
+a **little-endian ARM64** host with NEON. The five files of
+`checks/ternary/` require an executable temporary directory
+and the same C++20 compiler and flags as the short-bank group.
+The full calculation takes about 35 minutes on our test machine,
+excluding the prerequisite groups. Allow an hour and 512 MiB
+on a recent Apple silicon Mac. A different processor would
+require a verified port of the packed integer operations.
+
+```sh
+python3 -IBS checks/ternary/verify.py
+```
+
+For [the three-level bit theorem](../damping/ternary.md) also
+run the [short-bank](#short-bank) and [first-measurement](#first-measurements)
+commands. These cover the quadrants and binary predicates
+excluded from the main enumeration.
+
+The [runner](ternary/verify.py) starts by authenticating all
+four sources. It checks a [separate orbit count and the entropy
+bounds](ternary/controls.py) and compiles a [scalar comparison](ternary/scalar.cpp)
+in place of the [sweep's](ternary/sweep.cpp) main function.
+The scalar file is a source fragment. There are 6,912,000
+comparisons. The [second program](ternary/fallback.cpp) checks
+the deterministic gap on 1,501 classes and detects six neutral
+classes. The sweep covers all 16,233,870 classes at each of
+ten stages, including the endpoint classification. All streams
+are regenerated and checked against their individual SHA-256
+values before the final union is accepted.
+
+Require 28,436 profiles in that union, 21,975 special endpoints,
+zero unresolved, exit zero and **All ternary checks passed.**
+See [why the subdivisions cover the continuum](../damping/ternary-intervals.md).
+For a quick diagnostic append `--sample`. It leaves 74 profiles
+to the last calculation and provides **incomplete** coverage.
+After any failed, altered or interrupted run, restart the full
+command on the original files.
+
+## Eight tests
+
+Keep the four files of `checks/eight-tests/` together.
+Use CPython 3.12+ with assertions and the standard library.
+Allow ten seconds and 128 MiB on a recent laptop.
+
+```sh
+python3 -IBS checks/eight-tests/verify.py
+```
+
+Require exit zero and **All eight-block checks passed.**
+The [runner](eight-tests/verify.py) authenticates all three
+sources. [The prefix test](eight-tests/prefixes.py) includes the
+2,005 tail intervals. [The swap calculation](eight-tests/swap.py)
+raises the effective size requirement to more than 2,330 and
+includes the three-name test. [The uniform signal](eight-tests/signal.py)
+checks 2,816 orientations and two nonuniform profiles. Its score
+must exceed .07383. Read [why these requirements use different
+probability laws](../damping/eight-tests.md) before applying them.
 
 ## First measurements
 
@@ -1747,14 +1878,17 @@ and C++ source listings. Use
 the complete checkout for executable files and numerical tables.
 Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`,
 `checks/seven/`, `checks/reports/`, `checks/marginals/`,
-`checks/matching/` and `checks/detectors/` intact.
+`checks/matching/`, `checks/detectors/`, `checks/instruments/`,
+`checks/short-bank/`, `checks/ternary/` and `checks/eight-tests/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 The full inventory consists of [the runner](replay.py),
 the nested [balanced-design verifier](balanced.py), the
 [seven-block](seven/verify.py), [first-report](reports/verify.py),
-[matching note](marginals/verify.py), [matching paper](matching/verify.py)
-and [first-measurement](detectors/verify.py) verifiers,
+[matching note](marginals/verify.py), [matching paper](matching/verify.py),
+[first-measurement](detectors/verify.py), [qubit](instruments/verify.py),
+[short-bank](short-bank/verify.py), [ternary](ternary/verify.py)
+and [eight-block](eight-tests/verify.py) verifiers,
 and the inputs listed by these programs. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.

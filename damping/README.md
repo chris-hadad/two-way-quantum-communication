@@ -37,20 +37,39 @@ On [two saved blocks](first-tests.md), any [deterministic report](two-saved.md)
 or [noisy report of a binary property](two-noisy.md) leaves at
 most log₂ 6 ebits per pair on repetition. Alice can optimize
 the initial pair distribution and her joint separating cuts.
-This answers a different question from comparing two replies
-to a [compulsory measurement](timing.md).
+The same ceiling holds for [a bit with probabilities zero, t and
+one](ternary.md) at any common t, and for [any table on four
+quadrants](quadrant-table.md).
+
+**Why optimize the input?** A gain over silence on the *same*
+input always has [a binary witness](extracting-a-bit.md). For
+a [particular bit](moving-support.md), Alice must shift over
+27% of the first pair's mass off the original cut to attain
+the late optimum, which still falls short of optimized silence.
+[Pricing that change](optimizing-input.md) distinguishes the
+claim from a [comparison of two fixed replies](timing.md).
+[Twenty-five answers](column-scales.md) suffice for the
+unrestricted first measurement at two blocks.
+
+At every length the [additive calculation](additive-reports.md)
+covers some reports using many different probabilities, without
+assuming that Bob measured which position supplied his signal.
 
 A weak three-block instrument [does beat silence](gain.md).
 Its [projective simulation](weak-simulation.md) depends on how
 often its eigenvalues repeat. That calculation asks for the full
-instrument on every input.
+instrument on every input. A related [qubit example](../instruments/shared-choice.md)
+distinguishes a condition on ranks from a simulation.
 
 For the leading coefficient at eight blocks, try [the list
 test](word-lists.md) if Bob's answer leaves few words possible,
 or [the noise test](detector-noise.md) if its likelihoods are
 averaged over possible replacements of the names. Even [different
 answers in one measurement](detector-noise.md#different-tests-for-different-answers)
-can qualify in different ways.
+can qualify in different ways. The [effective number of words](eight-tests.md)
+must exceed 2,330 at a tie. At the same time, a [test of one and
+two positions](eight-signal.md) must detect a signal under a
+uniform input law.
 
 ## What the small reductions miss
 

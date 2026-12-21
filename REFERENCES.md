@@ -53,6 +53,42 @@ outperform the ordered protocols.
   instrument](damping/weak-simulation.md) with three eigenspaces.
   Its number of classical outcomes stays two in both dimensions.
 
+## Qubit instruments
+
+Our [example and repair](instruments/shared-choice.md) refer
+to [Shishir Khandelwal and Armin Tavakoli, *Simulating Quantum
+Instruments with Projective Measurements and Quantum Postprocessing*](https://journals.aps.org/prl/pdf/10.1103/bhr5-g71p),
+Eq. (1), Theorems 1 and 2, and [Supplement C, after Eq. (16)](https://journals.aps.org/prl/supplemental/10.1103/bhr5-g71p/SuppMat.pdf#page=3).
+The [preprint v2](https://arxiv.org/abs/2503.00956v2) also
+gives the [four-label example](https://arxiv.org/pdf/2503.00956v2#page=3).
+We state the noise channel explicitly in [our calculation](instruments/white-noise.md).
+The [Pauli thresholds](instruments/pauli.md) are results of
+Khandelwal and Tavakoli. We give independent arguments for the
+three stated noise models. We have not audited all applications
+of the rank conditions.
+
+The underlying four-outcome **measurement** and its noise
+threshold are established results. Our question is what one
+can conclude for an instrument that also retains a quantum output.
+
+* [Hirsch and coauthors, Lemma 2 and Appendix D](https://arxiv.org/pdf/1609.06114v4#page=6)
+  give the guarantee for all noisy qubit measurements.
+  [Oszmaniec and coauthors](https://arxiv.org/pdf/1609.06139v2#page=3)
+  give the tetrahedral threshold. For the normalized directions
+  compare [Rout, Horodecki and Bhattacharya](https://arxiv.org/pdf/2611.33559v1#page=13).
+  [Guerini and coauthors](https://arxiv.org/pdf/1705.06343v2#page=18)
+  relate simulation of qubit measurements to joint measurability
+  with the antipodal measurement.
+* The [proof with intersecting balls](instruments/sharp-bounds.md#expanding-balls)
+  uses the Euclidean expansion constant in
+  [Grünbaum, Theorem 3](https://faculty.washington.edu/moishe/branko/BG13.Covering.intersection.Minkow.pdf).
+  We include the geometry to track [all equality cases](instruments/equality.md).
+* For related questions about the most noise-tolerant
+  nonprojective measurements see [Cobucci and coauthors](https://arxiv.org/html/2508.03652v2).
+  [Strömberg's 2026 thesis record](https://lup.lub.lu.se/student-papers/search/publication/9229631)
+  also addresses simulation of measurements and instruments.
+  We make no priority claim.
+
 ## Entanglement and reduced states
 
 The [standalone paper](paper/matching.md) adds a construction

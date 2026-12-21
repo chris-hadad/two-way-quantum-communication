@@ -4,7 +4,7 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**21 December 2026 UTC · New bounds on first measurements · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**21 December 2026 UTC · Qubit instruments and feedback on saved blocks · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
 **[Read the matching paper](paper/matching.pdf)** &nbsp; · &nbsp; **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
@@ -20,6 +20,23 @@ each pair can be within 0.5% of its target while the joint
 error is over 47%, in half trace norm. [Compare the two
 proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
+## Can a bit and a qubit hide a four-outcome measurement?
+
+**Yes.** Encode two tetrahedron vertices under each classical
+label. A binary reading of the output qubit recovers a measurement
+that no random projective measurement on the input can simulate.
+[The example](instruments/shared-choice.md) passes every stated
+rank condition in [Khandelwal and Tavakoli, Theorem 1](https://journals.aps.org/prl/pdf/10.1103/bhr5-g71p#page=3).
+It gives a counterexample to the sufficiency direction of their
+Theorem 2 under [their simulation rule](instruments/shared-choice.md#the-simulation-model).
+The [preprint version](https://arxiv.org/html/2503.00956v2#S3)
+also states the theorem. We give a [replacement condition](instruments/shared-choice.md#a-replacement-for-the-missing-condition)
+and [sharp error bounds](instruments/sharp-bounds.md).
+
+* [Try the four-label example at visibility 3/4](instruments/white-noise.md)
+  · [Why the authors' Pauli thresholds survive](instruments/pauli.md)
+  · [Run the checks](checks/README.md#qubit-instruments)
+
 ## Can feedback already help on two blocks?
 
 Alice sends two excitations across five sites. Bob counts one
@@ -31,16 +48,20 @@ The exact optimum is log₂ 6 ebits per two blocks on repetition.
 
 The bound also holds for [any noisy report of one yes or no
 property](damping/two-noisy.md), including asymmetric errors and
-any number of outcomes. A single output bit can still use three
-or more different probabilities. That case is open in general.
+any number of outcomes. It extends to a bit with probabilities
+[zero, one and any common middle value](damping/ternary.md) in
+**any** arrangement. A bit with arbitrary probabilities remains open.
 [Three blocks give a tiny gain](damping/gain.md#a-weak-test-of-three-survivors).
 
 * [Try the five-by-five grid](damping/two-saved.md#a-grid-that-defeats-the-first-count)
   · [Run the checks](checks/README.md#first-measurements)
   · [Can a projective measurement simulate the weak test?](damping/weak-simulation.md)
+* [A rare bit can witness a gain on a fixed input](damping/extracting-a-bit.md)
+  · [Why the best input can change when Alice waits](damping/moving-support.md)
 * The higher three-rail target at **eight blocks** needs
-  [more than 2,081 possibilities](damping/word-lists.md)
-  per answer on average. [Uniform replacement noise](damping/detector-noise.md)
+  [more than 2,330 effective survivor words](damping/eight-tests.md)
+  after the answer, alongside a detectable signal under uniform
+  testing. [Uniform replacement noise](damping/detector-noise.md)
   can rule it out even when every word remains possible.
 
 ## How much can small quantum states tell us?
@@ -430,13 +451,29 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
-For the [first measurements](damping/first-tests.md), check
-all deterministic reports on two blocks, the continuous noise
-comparison and the two tests at eight. Use CPython 3.12+ with
+For the [qubit instruments](instruments/shared-choice.md) and
+[necessary tests at eight](damping/eight-tests.md) use CPython
+3.12+ with the standard library.
+
+```sh
+python3 -IBS checks/instruments/verify.py
+python3 -IBS checks/eight-tests/verify.py
+```
+
+For [one bit with three levels](damping/ternary.md), also run
+the [short-bank checks](checks/README.md#short-bank) and
+the earlier [first measurements](damping/first-tests.md). The
+[full grid calculation](checks/README.md#ternary) requires a
+little-endian ARM64 target with NEON. Use CPython 3.12+ with
 C++20 `clang++`, signed 128-bit integers and `-ftrapv`.
 
 ```sh
 python3 -IBS checks/detectors/verify.py
+```
+
+```sh
+python3 -IBS checks/short-bank/verify.py
+python3 -IBS checks/ternary/verify.py
 ```
 
 For [the matching paper](paper/matching.md), check the explicit
@@ -504,11 +541,18 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 
 ## Where to challenge the argument
 
-* Could a bit with **three** distinct likelihoods on the 25
-  survivor words beat silence at two blocks? The [two-row
-  proof](damping/two-noisy.md#opposite-biases-are-enough)
-  pairs opposite biases of one fixed predicate. A third row
-  need not admit that description.
+* Can the simulator use an identity projector and an arbitrary
+  channel to beat [the qubit witness](instruments/shared-choice.md#the-two-bit-test)?
+  Check exactly when the first label is determined and why
+  reading a second bit yields only a binary measurement at
+  that setting. Try the [visibility test](instruments/white-noise.md#a-short-way-to-test-the-discrepancy)
+  with the output noise specified there.
+* Could a bit with **three strictly interior probabilities** on
+  the 25 survivor words beat silence at two blocks? The
+  [three-level calculation](damping/ternary.md) assumes that
+  the extreme probabilities are zero and one when all three
+  levels occur. [Moving the input](damping/moving-support.md)
+  can matter even for a single fixed table.
 
 * For the [two preparations](damping/same-marginals.md),
   does the [test at the same loss](damping/matched-small.md#a-weighted-compatibility-test)

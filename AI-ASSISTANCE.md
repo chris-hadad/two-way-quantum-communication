@@ -941,6 +941,49 @@ rotations and trace norms. These results have had internal AI
 readings and replays. They have no external validation or formal
 verification.
 
+## Qubit instruments
+
+While studying [a different instrument](damping/weak-simulation.md),
+a Codex investigation identified a problem in moving from two
+separate decompositions to one random basis. Chris Hadad directed
+the follow-up and asked to include the technical note. Codex
+using GPT-6.3 Astra developed the [binary example](instruments/shared-choice.md),
+the joint condition, the sharp bounds and their equality cases.
+A separate Astra calculation started from the public model and
+noise questions. It recovered the tetrahedral obstruction and
+the two four-label thresholds. The main investigation extended
+that calculation to the full two-parameter region, supplied the
+Pauli argument and wrote the [verification code](checks/README.md#qubit-instruments).
+
+An internal reviewer caught an incorrect geometric justification
+for one point on the boundary. The [corrected construction](instruments/white-noise.md#a-slice-that-distinguishes-the-two-tests)
+takes a convex combination of an ellipse point and a segment
+endpoint. The code checks this distinction. The paper's authors
+are credited for their model and the Pauli thresholds. The
+[ordinary measurement threshold](REFERENCES.md#qubit-instruments)
+also predates this work.
+
+## Feedback on saved blocks
+
+Codex using GPT-6.3 Astra developed the arguments, numerical
+certificates and exposition. A separate physical investigation
+began with the laboratory rules and rate questions. Different
+Astra contexts worked on the [three-level bit](damping/ternary.md),
+[quadrants](damping/quadrant-table.md), [additive reports](damping/additive-reports.md)
+and [comparisons at eight blocks](damping/eight-tests.md).
+The main investigation derived the [extraction bound](damping/extracting-a-bit.md)
+and used a weighted optimization to price changes to the
+preparation. An independent calculation bounded the same
+[early and late optima](damping/moving-support.md) by working
+on the original pair words.
+
+Additional AI work helped with literature, reproduction and
+presentation. Different internal readers checked the arguments
+and programs. The [revision record](PROVENANCE.md#qubit-instruments-and-feedback-on-saved-blocks)
+identifies failed calculations and corrections. Separate AI
+contexts can share errors. There is no claim of external review,
+formal verification or independent human verification.
+
 ## What changed under scrutiny
 
 The initial routing argument needed a tighter error budget when

@@ -1853,11 +1853,54 @@ lines of the upper-left rectangle sum to 19 in unscaled units.
 Summing both lines at every corner would give 38. The new test
 compares the two counts at every word.
 
+## Qubit instruments and feedback on saved blocks
+
+**21 December 2026 UTC.** This note follows [first measurements](https://github.com/chris-hadad/two-way-quantum-communication/commit/06f296627105b48ddf2c00fdb9b4ef4bb6cb5925).
+The manuscripts, existing proofs and earlier numerical kits
+retain their original scope. New tests have separate commands.
+
+* [Qubit instruments](instruments/shared-choice.md). A binary
+  projective test of the output exposes an obstruction missed
+  by separability checks taken one at a time. We distinguish the
+  general theorem from a [numerical illustration in the preprint](instruments/white-noise.md)
+  and state the precise noise map. [One convex-hull argument](AI-ASSISTANCE.md#qubit-instruments)
+  was corrected in review. We also corrected a sentence in the
+  [equality argument](instruments/equality.md#a-label-must-keep-different-rays-distinguishable).
+  The centered score is nonpositive on projective simulations
+  with the stated supports. The target itself scores above zero.
+  The older weak-measurement calculation uses the simulation
+  definition directly.
+* [Three levels on two blocks](damping/ternary.md). The first
+  partition of the moving probability left 88 cases just inside
+  a deterministic endpoint. Finer bisection covered them. A
+  screening trial that reused insufficient endpoint credits was
+  discarded. [The final verifier](checks/ternary/verify.py)
+  requires full credits on both sides of a skipped interval.
+  When reversing the two extreme labels, reverse the knot too.
+* [Four quadrants](damping/quadrant-table.md). An earlier table
+  and a separate check had a zero where the integer program
+  used −8 thousandths. The table and checks now agree with
+  the program. The [checks of individual histories](checks/short-bank/quadrants.py)
+  compare all the coefficients.
+* [Changing the preparation](damping/moving-support.md) and
+  [extracting a useful bit](damping/extracting-a-bit.md) separate
+  two different optimizations. The [additive proof](damping/additive-reports.md)
+  deals directly with the likelihood of each reported result.
+* [Eight blocks](damping/eight-tests.md). A posterior entropy
+  bound uses the actual first report. A different test uses
+  uniform words. The examples point out the cost of changing
+  the probability law. Neither comparison establishes existence
+  of a report meeting the target.
+
+See the [AI account](AI-ASSISTANCE.md#feedback-on-saved-blocks),
+[prior work](REFERENCES.md#qubit-instruments) and
+[reproduction guide](checks/README.md).
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-21 December 2026 UTC, first measurements on two and eight blocks.
+21 December 2026 UTC, qubit instruments and feedback on saved blocks.
 Use the individual citations for the [matching paper](paper/matching.md#rebuild-the-paper)
 and the [one-bit paper](paper/README.md#cite-a-specific-version).
 Include the repository name

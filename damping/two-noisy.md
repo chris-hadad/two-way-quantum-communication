@@ -44,6 +44,8 @@ The challenge is to pay for a large change in one column
 with an arbitrarily weak opposite bias in another. The conclusion
 concerns the number of distinct input rows. Even a binary **output**
 with three or more distinct input rows is outside this result.
+See also the [three-level theorem](ternary.md) for arbitrary
+placements of zero, one and one common intermediate probability.
 
 ## Opposite biases are enough
 
@@ -377,9 +379,10 @@ bias. It also rebuilds the three special endpoint comparisons with
 explicit sets. Each mask has 36 anchors and the three largest
 reference products are 4, 6 and 9.
 
-This restriction concerns the channel from the predicate.
-Arbitrary stochastic first measurements on two blocks remain
-open. For example, a binary outcome with probabilities 0, 1/2
-and 1 on different words need not be a noisy report of one
-binary property. The [three-block gain](gain.md#a-weak-test-of-three-survivors)
+A bit using 0, 1/2 and 1 needs three input rows. The
+[three-level theorem](ternary.md) covers every such arrangement,
+even if the middle probability changes to any one common value.
+The general question remains open for three strictly interior
+probabilities, for instance 1/10, 1/2 and 9/10 in arbitrary
+positions. The [three-block gain](gain.md#a-weak-test-of-three-survivors)
 uses three different probabilities on a larger system.

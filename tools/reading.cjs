@@ -22,10 +22,38 @@ const chapters = [
   ['first-tests', 'damping/first-tests.md', 'What can Bob learn?'],
   ['two-saved', 'damping/two-saved.md', 'Every deterministic report on two blocks'],
   ['two-noisy', 'damping/two-noisy.md', 'A noisy report of a binary property'],
+  ['ternary', 'damping/ternary.md', 'One bit with three possible probabilities'],
+  ['ternary-intervals', 'damping/ternary-intervals.md', 'Covering the whole interval'],
+  ['ternary-forecasts', 'damping/ternary-forecasts.md', 'Forecasts on the original rows'],
+  ['ternary-endpoints', 'damping/ternary-endpoints.md', 'When an endpoint can tie'],
+  ['ternary-checks', 'damping/ternary-checks.md', 'Counting and checking the grids'],
+  ['quadrant-table', 'damping/quadrant-table.md', 'Four arbitrary distributions on two saved blocks'],
+  ['quadrant-prices', 'damping/quadrant-prices.md', 'Why the adjustments cancel'],
+  ['quadrant-small', 'damping/quadrant-small.md', 'Forecasts when some probabilities are small'],
+  ['quadrant-singleton', 'damping/quadrant-singleton.md', 'Forecasts for a rare singleton color'],
+  ['quadrant-checks', 'damping/quadrant-checks.md', 'Covering all four likelihoods'],
+  ['moving-support', 'damping/moving-support.md', 'When the best preparation has to change'],
+  ['optimizing-input', 'damping/optimizing-input.md', 'Pricing a change in the preparation'],
+  ['extracting-a-bit', 'damping/extracting-a-bit.md', 'Extracting a useful bit from any number of answers'],
+  ['column-scales', 'damping/column-scales.md', 'How many first answers are necessary?'],
+  ['additive-reports', 'damping/additive-reports.md', 'A bit with a different bias on every word'],
+  ['additive-boxes', 'damping/additive-boxes.md', 'An entropy bound on the whole box'],
+  ['additive-grid', 'damping/additive-grid.md', 'The remaining two-by-three box'],
+  ['additive-ties', 'damping/additive-ties.md', 'Which reports can tie silence?'],
   ['weak-inputs', 'damping/weak-inputs.md', 'The two-block comparison at small bias'],
   ['word-lists', 'damping/word-lists.md', 'How long a list must the answer leave?'],
   ['detector-noise', 'damping/detector-noise.md', 'Uniform replacements before reporting'],
+  ['eight-tests', 'damping/eight-tests.md', 'What the first report must leave at eight blocks'],
+  ['eight-prefixes', 'damping/eight-prefixes.md', 'A bound using earlier positions'],
+  ['eight-swap', 'damping/eight-swap.md', 'Exchanging two survivors'],
+  ['eight-signal', 'damping/eight-signal.md', 'A signal on one or two positions'],
+  ['eight-boxes', 'damping/eight-boxes.md', 'One pair law for every orientation'],
   ['weak-simulation', 'damping/weak-simulation.md', 'Simulating the weak three-block measurement'],
+  ['shared-choice', 'instruments/shared-choice.md', 'A qubit instrument and a missing shared choice'],
+  ['sharp-bounds', 'instruments/sharp-bounds.md', 'How far can the rank test be from simulation?'],
+  ['equality', 'instruments/equality.md', 'The equality cases'],
+  ['white-noise', 'instruments/white-noise.md', 'A tetrahedron under white noise'],
+  ['pauli', 'instruments/pauli.md', 'Why the unsharp Pauli thresholds survive'],
   ['same-marginals', 'damping/same-marginals.md', 'The same small quantum states can give different yields'],
   ['matched-small', 'damping/matched-small.md', 'How to upper-bound every conversation on one input'],
   ['matched-long', 'damping/matched-long.md', 'Matching eleven percent of the blocks'],
@@ -251,7 +279,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
-  'two-noisy': 2, 'weak-inputs': 2, 'word-lists': 3, 'weak-simulation': 4,
+  'extracting-a-bit': 1, 'optimizing-input': 2, 'two-noisy': 2, 'weak-inputs': 2, 'word-lists': 3, 'weak-simulation': 4,
   simplex: 3, 'one-preparation': 4, rms: 3, 'report-cost': 2, 'report-limits': 2,
   'four-columns': 2, 'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
@@ -385,7 +413,7 @@ function render(mj) {
   }).join('\n');
   // The shorter proofs import several additional routines, including
   // arithmetic modules that have no separate chapter link.
-  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports', 'marginals', 'detectors']) {
+  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports', 'marginals', 'detectors', 'instruments', 'short-bank', 'ternary', 'eight-tests']) {
     const base = path.join(root, 'checks', group);
     for (const file of fs.readdirSync(base, {recursive:true})) {
       if (!/\.(py|cpp|hpp|h)$/.test(file)) continue;
@@ -411,6 +439,9 @@ function render(mj) {
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
     'For the first-measurement note take all seven files in <code>checks/detectors/</code>. ' +
+    'For the qubit and feedback notes use the complete <code>checks/instruments/</code>, <code>checks/short-bank/</code> ' +
+    '(including <code>weights.json</code>), <code>checks/ternary/</code> and <code>checks/eight-tests/</code> folders. ' +
+    'See the <a href="#checks-ternary">hardware and prerequisite checks</a> for the grid theorem. ' +
     'For the first-report note take all seven Python files in <code>checks/reports/</code>. ' +
     'For the matching paper take all three Python files in <code>checks/matching/</code>, ' +
     'and for the earlier note the four Python files in <code>checks/marginals/</code>. ' +

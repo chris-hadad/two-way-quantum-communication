@@ -28,7 +28,10 @@ quantum channels and classical remapping. Let v be the greatest
 coefficient of the target instrument in a simulable mixture
 with an arbitrary two-outcome noise instrument. This is their
 [optimized noise convention](https://arxiv.org/html/2503.00956v2#S4.SS1).
-We use the simulation definition directly. The set of simulations
+We use the simulation definition directly. A [separate qubit
+example](../instruments/shared-choice.md) shows why one must keep
+the random measurement setting common to all its outputs.
+The set of simulations
 is compact by the finite ranks and outcomes,
 compact parameter sets and the finite-dimensional convex hull.
 Then
