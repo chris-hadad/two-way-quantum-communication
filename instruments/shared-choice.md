@@ -1,5 +1,8 @@
 # Two classical labels, one quantum output and a shared choice
 
+[Read the standalone draft](../paper/qubit-instruments.pdf) ·
+[What changes with nonorthogonal outputs?](../paper/qubit-instruments.md)
+
 A device returns a bit and a qubit. The statistics of the bit
 alone are easy to simulate with a projective measurement. Now
 read the qubit in a fixed basis. The two bits together can

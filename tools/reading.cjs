@@ -20,6 +20,11 @@ const chapters = [
   ['joint-simulation', 'proof/joint-simulation.md', 'The price of the whole joint state'],
   ['damping', 'damping/README.md', 'Amplitude damping'],
   ['first-tests', 'damping/first-tests.md', 'What can Bob learn?'],
+  ['two-crossings', 'damping/two-crossings.md', 'A free choice of 63 weights'],
+  ['row-certificate', 'damping/row-certificate.md', 'An entropy bound on every row'],
+  ['three-choices', 'damping/three-choices.md', 'Three answers with a changing input'],
+  ['bit-price', 'damping/bit-price.md', 'What every bit loses'],
+  ['three-trial', 'damping/three-trial.md', 'Erasing the reported answer'],
   ['two-saved', 'damping/two-saved.md', 'Every deterministic report on two blocks'],
   ['two-noisy', 'damping/two-noisy.md', 'A noisy report of a binary property'],
   ['ternary', 'damping/ternary.md', 'One bit with three possible probabilities'],
@@ -49,6 +54,7 @@ const chapters = [
   ['eight-signal', 'damping/eight-signal.md', 'A signal on one or two positions'],
   ['eight-boxes', 'damping/eight-boxes.md', 'One pair law for every orientation'],
   ['weak-simulation', 'damping/weak-simulation.md', 'Simulating the weak three-block measurement'],
+  ['qubit-paper', 'paper/qubit-instruments.md', 'Qubit instruments and the limits of classical readout'],
   ['shared-choice', 'instruments/shared-choice.md', 'A qubit instrument and a missing shared choice'],
   ['sharp-bounds', 'instruments/sharp-bounds.md', 'How far can the rank test be from simulation?'],
   ['equality', 'instruments/equality.md', 'The equality cases'],
@@ -279,7 +285,7 @@ const destinations = new Set();
 const programs = new Map();
 const numbers = [];
 const dampingNumbers = new Map(Object.entries({
-  'extracting-a-bit': 1, 'optimizing-input': 2, 'two-noisy': 2, 'weak-inputs': 2, 'word-lists': 3, 'weak-simulation': 4,
+  'three-choices': 1, 'extracting-a-bit': 1, 'optimizing-input': 2, 'two-noisy': 2, 'weak-inputs': 2, 'word-lists': 3, 'weak-simulation': 4,
   simplex: 3, 'one-preparation': 4, rms: 3, 'report-cost': 2, 'report-limits': 2,
   'four-columns': 2, 'biased-cycle': 3, 'long-flags': 1, permutations: 3, 'answer-rate': 1, 'three-answers': 4,
   'mask-prices': 3,
@@ -413,7 +419,7 @@ function render(mj) {
   }).join('\n');
   // The shorter proofs import several additional routines, including
   // arithmetic modules that have no separate chapter link.
-  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports', 'marginals', 'detectors', 'instruments', 'short-bank', 'ternary', 'eight-tests']) {
+  for (const group of ['shorter', 'line_simplex', 'reversals', 'seven', 'reports', 'marginals', 'detectors', 'instruments', 'readouts', 'preparation', 'short-bank', 'ternary', 'eight-tests']) {
     const base = path.join(root, 'checks', group);
     for (const file of fs.readdirSync(base, {recursive:true})) {
       if (!/\.(py|cpp|hpp|h)$/.test(file)) continue;
@@ -432,6 +438,7 @@ function render(mj) {
   const appendix = '<article id="assets"><header>Appendix <a href="#contents">Contents ↑</a></header>' +
     '<h2>Program listings and data</h2><p>Expand a filename to inspect the source used for this edition. ' +
     '</p><p id="paper-files"><strong>Manuscript files.</strong> In the <a href="https://github.com/chris-hadad/two-way-quantum-communication">project repository</a>, open ' +
+    '<code>paper/qubit-instruments.pdf</code> and <code>paper/qubit-instruments.typ</code> for the <a href="#qubit-paper">qubit draft</a>. Use ' +
     '<code>paper/matching.pdf</code> and <code>paper/matching.typ</code> for the <a href="#matching-paper">matching paper</a>. ' +
     'Use <code>paper/one-bit.pdf</code> and <code>paper/one-bit.typ</code> for the one-bit article. ' +
     'For the larger alphabets see <code>paper/record.pdf</code> and <code>paper/record.typ</code>. Use the revision that supplied this file. See the <a href="#preprint">paper guide</a> and <a href="#record">record guide</a>.</p><p>' +
@@ -439,6 +446,8 @@ function render(mj) {
     'Run the files from a checkout of the repository. Take the full <code>checks/shorter/</code>, <code>checks/reversals/</code> and ' +
     '<code>checks/line_simplex/</code> folders, including their data files. ' +
     'For the first-measurement note take all seven files in <code>checks/detectors/</code>. ' +
+    'For the <a href="#checks-the-qubit-draft">qubit draft</a> keep <code>checks/readouts/</code> and <code>checks/instruments/</code>. ' +
+    'For the two input comparisons use <code>checks/preparation/</code> with <code>prices.txt</code> and <code>anchors.txt</code>. ' +
     'For the qubit and feedback notes use the complete <code>checks/instruments/</code>, <code>checks/short-bank/</code> ' +
     '(including <code>weights.json</code>), <code>checks/ternary/</code> and <code>checks/eight-tests/</code> folders. ' +
     'See the <a href="#checks-ternary">hardware and prerequisite checks</a> for the grid theorem. ' +

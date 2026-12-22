@@ -1,6 +1,6 @@
 # How this research was made
 
-**Updated 21 December 2026 UTC.** Chris Hadad directs this
+**Updated 22 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
 includes posing intermediate questions, finding constructions,
@@ -983,6 +983,52 @@ and programs. The [revision record](PROVENANCE.md#qubit-instruments-and-feedback
 identifies failed calculations and corrections. Separate AI
 contexts can share errors. There is no claim of external review,
 formal verification or independent human verification.
+
+## The qubit draft
+
+Chris Hadad commissioned a self-contained paper and set the
+requirements for verification and disclosure. OpenAI Codex using
+GPT-6.3 Astra developed the mathematics, searched for nearby work,
+wrote the paper and checks and prepared the typesetting. The
+[earlier analysis](#qubit-instruments) is part of this history.
+A fresh Codex investigator started from the model and source
+paper and reconstructed the example, correction and quantitative
+claims. Another started with the two states, maps and question
+about the limiting visibility and derived a second conic
+description. Both are internal reconstructions.
+
+A first argument for binary readouts gave a direct simulation by
+subtracting two projective settings and coupling the remaining
+effects. Further work replaced that proof in the [draft](paper/qubit-instruments.md)
+with a supporting score that also handles three outcomes at either
+label. After bounding the threshold within 0.0000033, Codex found
+an exact boundary test and a proof that it is sharp. An independent
+Codex calculation started from the formulas, without the first
+program, and verified the constants with integer intervals and
+a second method of differentiating on rectangles. A separate AI reader
+examined the complete manuscript.
+We clarified the common input orientation in the equality theorem,
+allowed zero overlap at the orthogonal endpoint and made the
+precision needed between steps of the appendix explicit. The
+arithmetic here uses the second interval implementation.
+AI reviews can share assumptions and mistakes.
+No claim of human mathematical verification or outside peer review.
+
+## Changing the preparation
+
+Codex investigators studied general first measurements, moving
+weights, coherent filters and erasure. A calculation with four
+colors led to the [row inequality](damping/row-certificate.md).
+The final proof gives different weights to representative tables
+to retain correlations in the actual [63 site words](damping/two-crossings.md).
+The project also posed and solved a [variable-weight comparison](damping/three-choices.md)
+of three answers with all binary reports in a different family.
+An investigator given the physical measurements without the
+results independently enumerated the site histories and states
+and obtained a stronger feasible bit. Codex prepared the integer
+checks and account of what they verify. These are arguments and
+internal calculations about a specific measurement order.
+No physical implementation or unrestricted capacity result is claimed.
 
 ## What changed under scrutiny
 

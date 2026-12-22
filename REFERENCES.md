@@ -1,6 +1,6 @@
 # Prior work and the comparisons it supports
 
-**Literature check updated 21 December 2026 UTC.** This is a reading
+**Literature check updated 22 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
 with later revisions. Our comparison is limited to the material
@@ -88,6 +88,29 @@ can conclude for an instrument that also retains a quantum output.
   [Strömberg's 2026 thesis record](https://lup.lub.lu.se/student-papers/search/publication/9229631)
   also addresses simulation of measurements and instruments.
   We make no priority claim.
+
+The [new manuscript](paper/qubit-instruments.md) examines the journal
+and preprint versions under the stated input simulation model.
+The two signs discussed in Section 8 occur in [Supplement D,
+Eq. (31)](https://journals.aps.org/prl/supplemental/10.1103/bhr5-g71p/SuppMat.pdf#page=5)
+and [Appendix D of v2](https://arxiv.org/pdf/2503.00956v2#page=12).
+This issue in the white-noise construction leaves the authors'
+critical visibility unchanged.
+
+For classical decisions versus reproducing quantum outputs, see
+[Matsumoto's erasure example](https://arxiv.org/pdf/1409.5658v1#page=3)
+and [Jenčová on comparing binary experiments](https://arxiv.org/abs/1110.4792v2).
+The statistical distinction in Section 3.1 is already present
+in Matsumoto. Here the erasure record has to come from the
+specified projective simulator, and all ways of returning the
+actual quantum state must be ruled out.
+
+For the joint measurement interpretation compare
+[Yu and coauthors, Theorem 1](https://arxiv.org/pdf/0805.1538v2#page=1),
+[Gühne and coauthors, Section III.A](https://arxiv.org/abs/2112.06784v3)
+and [Kiukas, McNulty and Pellonpää, Propositions 1 and 2](https://arxiv.org/pdf/2011.07239v3#page=2).
+The readout question changes when one allows both outcomes of a
+projective setting to be sent to a single label.
 
 ## Entanglement and reduced states
 

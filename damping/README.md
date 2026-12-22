@@ -33,6 +33,14 @@ the exact rate at one half both remain open.
 
 ## New tests of the first measurement
 
+Two [saved blocks](counted.md) give Alice 100 possible words of
+occupied pairs. With free weights on [63 of the words](two-crossings.md),
+the optimum over every finite first measurement is exactly log₂ 6
+ebits per two blocks. A [second comparison](three-choices.md)
+lets her trade six omission weights under two constraints. There,
+[three answers beat every bit](bit-price.md), even with the
+specified small component of arbitrary preparation noise.
+
 On [two saved blocks](first-tests.md), any [deterministic report](two-saved.md)
 or [noisy report of a binary property](two-noisy.md) leaves at
 most log₂ 6 ebits per pair on repetition. Alice can optimize

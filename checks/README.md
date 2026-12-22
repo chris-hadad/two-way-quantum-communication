@@ -1,10 +1,20 @@
 # Reproduce the checks
 
-For the new work, choose [qubit instruments](#qubit-instruments),
+For the [qubit draft](#the-qubit-draft) start with both instrument
+checks. The [new two-block comparisons](#changing-the-preparation)
+use a separate group. For the earlier studies choose [qubit instruments](#qubit-instruments),
 [short-bank checks](#short-bank), [one bit with three probability
 levels](#ternary) or [eight-block tests](#eight-tests).
 The grid result also uses the [earlier detector checks](#first-measurements).
 Each group below has its own command.
+
+**Use LF line endings for both files and program output.** The
+commands here assume a POSIX environment. In particular, the
+instrument, readout and preparation verifiers hash the exact
+bytes printed by each child process. CRLF output changes those
+hashes even when all input files are correct. On Windows use
+Linux Python inside WSL for these three groups. The tests here
+used macOS on Apple silicon.
 
 For the [paper on matching marginals](../paper/matching.md)
 use the [three files below](#the-matching-paper). The original
@@ -26,7 +36,8 @@ The [matched preparations](#matching-quantum-states),
 [seven-block note](#any-finite-report-at-seven) and
 [first-report study](#how-many-answers) each have a separate
 command. Include all three, the matching paper and the first-measurement
-note, together with the four groups below, for the whole project.
+note, together with the four groups above and the two new groups,
+for the whole project.
 
 For the general replay run this from the root with Python 3.12 or later, the Python
 `lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
@@ -50,10 +61,78 @@ be run separately. [Replay and input hashes](replay.py)
 For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
 bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
 
+## The qubit draft
+
+Use CPython 3.12 or later with the standard library and assertions
+enabled, in an environment with LF output. Keep
+`checks/readouts/` with its six files and the
+[original three-file kit](#qubit-instruments) intact. Run both
+from the repository root.
+
+```sh
+python3 -IBS checks/instruments/verify.py
+python3 -IBS checks/readouts/verify.py
+```
+
+The [new verifier](readouts/verify.py) checks all five input
+digests before launching the programs, checks the outputs and
+reads the inputs again. Require exit zero, empty standard error
+and the final line **All readout, visibility and Pauli checks passed.**
+Allow a few seconds and 128 MiB on a recent laptop.
+
+| Input | Check in the [draft](../paper/qubit-instruments.md) |
+| --- | --- |
+| [readouts.py](readouts/readouts.py) | Sections 3 and 4. Variance identities, shift bounds, both five-outcome scores, limiting primal and dual certificates. |
+| [frames.py](readouts/frames.py) | Section 4. Recover the two labeled maps, including nonzero correlations in both transverse directions, the transpose sign and singular cases. |
+| [pauli.py](readouts/pauli.py) | Section 8. The quartic discriminant on an exact 25 by 25 grid, visibility roots, both radicands and the auxiliary signs. |
+| [sharp.py](readouts/sharp.py) | Section 10. The stationary comparison, the exclusion on 64 intervals, the Hessian and interpolation bounds on 16 rectangles and the final error estimates. |
+| [endpoint.py](readouts/endpoint.py) | Section 10.10. Integer polynomial identities, derivative sign, isolation and the last decimal brackets. |
+
+The second command produces 17 lines. In `sharp.py` the 16 scale
+slices give tight interval bounds used in the later calculations.
+The rounded numbers printed in the manuscript are for orientation.
+The source supplies the proofs of the reductions and the degree
+bounds behind interpolation. These checks alone cannot establish
+that the proposed model covers every projective simulation.
+
+## Changing the preparation
+
+Keep the seven files of `checks/preparation/` together. With the
+same Python requirements run
+
+```sh
+python3 -IBS checks/preparation/verify.py
+```
+
+The [verifier](preparation/verify.py) should print 39 lines ending
+**All two-block preparation checks passed.** Require exit zero and
+empty standard error. Allow a minute and 256 MiB on a recent laptop.
+The numerical tests require no solver, extra modules or network.
+
+* [rows.py](preparation/rows.py) checks [all 2,032 supports](../damping/row-certificate.md)
+  using [prices.txt](preparation/prices.txt) and [anchors.txt](preparation/anchors.txt).
+  It also tests two obstructions to changing the support.
+* [coverage.py](preparation/coverage.py) checks the [63-word lifting](../damping/two-crossings.md)
+  using all site cuts, four tables, moving probabilities and an
+  irregular law with 63 distinct positive weights.
+* [choices.py](preparation/choices.py) checks the [price of a binary report](../damping/bit-price.md),
+  the exact main optimum over every finite alphabet and the
+  enlargement by a component of weight at most $`10^{-8}`$.
+* [trial.py](preparation/trial.py) rebuilds the [physical trial](../damping/three-trial.md),
+  the redesigned bit, early choice and grouping, and the
+  spectra after erasure. Yields here are in ebits per two
+  saved blocks.
+
+On an input error, restore the whole folder from the same
+revision in a fresh directory without extra files. On a failed
+child check, inspect the output line endings and the Python
+environment as well. Stop on any unexplained difference.
+Do not replace an expected hash to accept a different result.
+
 ## Qubit instruments
 
-From the repository root use CPython 3.12+ with assertions.
-Keep the three files in `checks/instruments/` together. Only
+From the repository root use CPython 3.12+ with assertions
+and LF output. Keep the three files in `checks/instruments/` together. Only
 the standard library is required. Allow a few seconds and
 128 MiB. No network or data download.
 
@@ -1879,7 +1958,8 @@ the complete checkout for executable files and numerical tables.
 Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`,
 `checks/seven/`, `checks/reports/`, `checks/marginals/`,
 `checks/matching/`, `checks/detectors/`, `checks/instruments/`,
-`checks/short-bank/`, `checks/ternary/` and `checks/eight-tests/` intact.
+`checks/readouts/`, `checks/preparation/`, `checks/short-bank/`,
+`checks/ternary/` and `checks/eight-tests/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 The full inventory consists of [the runner](replay.py),
@@ -1887,6 +1967,7 @@ the nested [balanced-design verifier](balanced.py), the
 [seven-block](seven/verify.py), [first-report](reports/verify.py),
 [matching note](marginals/verify.py), [matching paper](matching/verify.py),
 [first-measurement](detectors/verify.py), [qubit](instruments/verify.py),
+[qubit draft](readouts/verify.py), [preparation](preparation/verify.py),
 [short-bank](short-bank/verify.py), [ternary](ternary/verify.py)
 and [eight-block](eight-tests/verify.py) verifiers,
 and the inputs listed by these programs. The [22](fees22.json), [23](fees23.json)

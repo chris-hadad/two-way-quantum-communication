@@ -8,6 +8,11 @@ visibilities from [Khandelwal and Tavakoli, Appendix D of v2](https://arxiv.org/
 The thresholds are the authors' results. Their validity here
 does not establish a converse for arbitrary qubit instruments.
 
+For a second derivation of the polynomial and the two auxiliary
+signs to change in the authors' white-noise construction, see
+[Section 8 of the draft](../paper/qubit-instruments.pdf) and the
+[additional tests](../checks/README.md#the-qubit-draft).
+
 Throughout use the [input PVM convention in Eq. (1)](https://arxiv.org/html/2503.00956v2#S2),
 with a qubit input, qubit output and two labels. Use output first
 and reference second. A normalized Choi matrix uses a unit

@@ -4,9 +4,9 @@ Can a sender generate entanglement faster by adjusting each channel input to ear
 
 **Our proof gives a negative answer** for finite-dimensional memoryless channels with free two-way classical communication and no initially shared entanglement. Alice can approach capacity by preparing the same optimized pair of systems each time, keeping one and sending the other. The labs may still need to distill arbitrarily many outputs together.
 
-**21 December 2026 UTC · Qubit instruments and feedback on saved blocks · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
+**22 December 2026 UTC · A draft on qubit instruments and two tests of preparation · Internal research results.** Chris Hadad directed this work. AI systems developed the mathematics and code and performed internal reviews. We invite scrutiny. There is no outside validation, formal verification or claim of priority. [AI contributions](AI-ASSISTANCE.md) · [Provenance and corrections](PROVENANCE.md)
 
-**[Read the matching paper](paper/matching.pdf)** &nbsp; · &nbsp; **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
+**[Read the new qubit draft](paper/qubit-instruments.pdf)** &nbsp; · &nbsp; **[Read the matching paper](paper/matching.pdf)** &nbsp; · &nbsp; **[Read the one-bit paper](paper/one-bit.pdf)** &nbsp; · &nbsp; **[Read the channel proof](proof/README.md)** &nbsp; · &nbsp; **[Run a check](checks/README.md)** &nbsp; · &nbsp; **[Challenge the argument](#where-to-challenge-the-argument)**
 
 [Singh and Wilde](https://arxiv.org/html/2612.25102v1#S3)
 also obtain this capacity formula. Their proof makes each
@@ -22,7 +22,31 @@ proofs and the key result](REFERENCES.md#joint-and-individual-outputs).
 
 ## Can a bit and a qubit hide a four-outcome measurement?
 
-**Yes.** Encode two tetrahedron vertices under each classical
+**Draft 2 · [Projective simulation of qubit instruments and the limits of classical readout](paper/qubit-instruments.pdf)**
+
+Store the second bit in one of two pure qubit states. How far
+apart can they be before a classical simulation fails?
+
+* **One record for all questions.** Up to trace distance 1/2,
+  one classical record can answer every later finite readout
+  request. The exact cutoff for a single record remains open.
+* **A new simulator for each question.** The sharp cutoff for
+  matching every finite readout is about 0.712216. Above it, a
+  binary measurement at one label and a three-outcome measurement
+  at the other can expose the failure. See the
+  [new appendix](paper/qubit-instruments.md#what-the-draft-adds).
+
+Returning the qubit itself is harder. Even for arbitrarily close
+distinct states in this family, simulation requires more than
+16% input depolarization. The maximum visibility jumps to one
+when the states coincide.
+
+[Try the example](paper/qubit-instruments.md) · [Editable source](paper/qubit-instruments.typ)
+· [Checks](checks/README.md#the-qubit-draft) · [AI contributions](AI-ASSISTANCE.md#the-qubit-draft)
+
+### A test with two bits
+
+Encode two tetrahedron vertices under each classical
 label. A binary reading of the output qubit recovers a measurement
 that no random projective measurement on the input can simulate.
 [The example](instruments/shared-choice.md) passes every stated
@@ -52,6 +76,15 @@ any number of outcomes. It extends to a bit with probabilities
 [zero, one and any common middle value](damping/ternary.md) in
 **any** arrangement. A bit with arbitrary probabilities remains open.
 [Three blocks give a tiny gain](damping/gain.md#a-weak-test-of-three-survivors).
+
+**Two ways to change the preparation.** Give Alice a free choice
+of [63 weights](damping/two-crossings.md). No finite first report
+beats optimized silence on that support. Only a line of mixtures
+attains it. On [a different family](damping/three-choices.md)
+three answers beat every two-answer experiment, even when Alice
+can redesign the input for the bit. The advantage survives
+[erasing the measured answer](damping/three-trial.md).
+Both yields are below unrestricted silence.
 
 * [Try the five-by-five grid](damping/two-saved.md#a-grid-that-defeats-the-first-count)
   · [Run the checks](checks/README.md#first-measurements)
@@ -451,12 +484,15 @@ For one continuous reading copy, open [reading.html](reading.html), choose **Dow
 
 ## Try to catch a mistake
 
-For the [qubit instruments](instruments/shared-choice.md) and
+For the [qubit draft](paper/qubit-instruments.md),
+[preparation comparisons](damping/two-crossings.md) and
 [necessary tests at eight](damping/eight-tests.md) use CPython
 3.12+ with the standard library.
 
 ```sh
 python3 -IBS checks/instruments/verify.py
+python3 -IBS checks/readouts/verify.py
+python3 -IBS checks/preparation/verify.py
 python3 -IBS checks/eight-tests/verify.py
 ```
 
@@ -540,6 +576,14 @@ In the [three-site example](proof/experiment.md#a-small-rejection-with-no-floati
 | [After a partition](damping/continuation.md) | For those same pairs, if Bob projects the 64 survivor pairs into at least nine nonempty groups after Alice’s message, even unrestricted joint distillation afterward cannot reach the threshold. |
 
 ## Where to challenge the argument
+
+* [The qubit draft](paper/qubit-instruments.md#where-to-challenge-the-proof)
+  gives a score with just five joint outcomes. Test whether a
+  different allocation of three active names at both labels
+  can evade the comparison in Section 10.4.
+* In the [63-word comparison](damping/two-crossings.md#four-representative-tables),
+  check the weight attached to a table when the original site law
+  is correlated. For a different family [test the deduction for a bit](damping/bit-price.md).
 
 * Can the simulator use an identity projector and an arbitrary
   channel to beat [the qubit witness](instruments/shared-choice.md#the-two-bit-test)?

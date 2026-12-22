@@ -13,6 +13,7 @@ the preparation to suit Bob's proposed measurement.
 | 2 | Can a deterministic report beat optimized silence? | [No, even with any number of answers.](two-saved.md) The optimum over such reports is log₂ 6 ebits per two blocks. |
 | 2 | What if only a yes or no property affects the reporting probabilities? | [Any finite noisy readout of it](two-noisy.md) still cannot beat silence, including when the two error rates differ. |
 | 2 | What if Bob flips a coin on part of the table? | [A bit with one common bias on those cells](ternary.md) cannot beat silence when all other cells are deterministic. A [general channel on four quadrants](quadrant-table.md) also falls short or ties. |
+| 2 | What if both the input law and the entire first measurement can vary? | [On a union of two crossings](two-crossings.md) no finite report beats optimized silence. On [another input region](three-choices.md), three answers outperform every bit, with both options below unrestricted silence. |
 | 8 | Can a first report keep the leading rate of three rails within reach? | A tie requires [over 2,330 effective words left](eight-tests.md) and a [detectable signal on one or two positions](eight-signal.md). See also the [list](word-lists.md) and [noise](detector-noise.md) tests. |
 
 The two-block statement is stronger than an upper bound by the

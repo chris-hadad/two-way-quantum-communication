@@ -1,6 +1,6 @@
 # Contributions, evidence and revisions
 
-**Updated 21 December 2026 UTC.** These results were developed
+**Updated 22 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
 for the division of labor and the limits of the internal checks.
@@ -1896,12 +1896,64 @@ See the [AI account](AI-ASSISTANCE.md#feedback-on-saved-blocks),
 [prior work](REFERENCES.md#qubit-instruments) and
 [reproduction guide](checks/README.md).
 
+## The qubit draft
+
+**Draft 2 · 22 December 2026.** [The paper](paper/qubit-instruments.md)
+develops the [instrument note](https://github.com/chris-hadad/two-way-quantum-communication/blob/ddaeed79ba9f257948db8df6618b7ce417faeaae/instruments/shared-choice.md)
+into a separate manuscript. The original [instrument checks](checks/README.md#qubit-instruments)
+and all three earlier paper PDFs and sources are unchanged.
+Draft 2 is the first repository version of this paper. It adds an exact
+finite-readout threshold to the earlier internal draft. Sections
+3.5 and 3.6 retain the shorter interval proof. The appendix
+proves sharpness and identifies a root of a degree-18 polynomial.
+Section 10.11 explains why carrying only the printed rounded
+constants can lose a sign in the proof.
+
+The draft gives an exact replacement for the qubit sufficiency claim
+in Khandelwal and Tavakoli and states explicitly when one can
+choose the required decomposition. Its new results concern
+nonorthogonal outputs, classical readout thresholds and the
+discontinuous response to noise on the input. At equality the
+input axes can be chosen once for the whole decoded tetrahedron.
+
+**Auxiliary correction to an external formula.** In the white-noise
+example of [Supplement D](https://journals.aps.org/prl/supplemental/10.1103/bhr5-g71p/SuppMat.pdf#page=5),
+Eq. (31), and the [preprint](https://arxiv.org/pdf/2503.00956v2#page=12),
+Eq. (D15), the two printed outer entries of one block already
+exceed the available sum when the auxiliary root is positive.
+Section 8 gives a physical construction, changes two signs and
+recovers the authors' threshold. See the [checks](checks/README.md#the-qubit-draft)
+and [literature comparison](REFERENCES.md#qubit-instruments).
+
+## Two input comparisons
+
+The [63-word theorem](damping/two-crossings.md) permits every finite
+first report with arbitrary preparation weights on the stated support.
+The [arithmetic](damping/row-certificate.md) examines every possible
+nonempty row support. Discarding the dependence between colors and
+names would narrow the result. A contradiction to one price system
+for a larger family gives no counterexample to the physical bound.
+
+The [three-answer comparison](damping/three-choices.md) extends
+the [fixed biased cycle](damping/biased-cycle.md). It lets Alice
+move the six omission weights and redesign her response, keeps a
+single prior across Bob's answers and allows a small arbitrary
+addition to the preparation. The [full-support example](damping/three-trial.md)
+separates all binary reports from three answers and distinguishes
+a measured record discarded afterward from a coherent grouping
+before the measurement. The [checks](checks/README.md#changing-the-preparation)
+include a bit that improves the earlier fixed-input value. All
+these values stay below the free silent optimum on two blocks.
+The general two-block question and ordinary high-loss capacity
+remain open.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-21 December 2026 UTC, qubit instruments and feedback on saved blocks.
-Use the individual citations for the [matching paper](paper/matching.md#rebuild-the-paper)
+22 December 2026 UTC, qubit draft and two input comparisons.
+Use the individual citations for the [qubit draft](paper/qubit-instruments.md#rebuild-the-pdf),
+the [matching paper](paper/matching.md#rebuild-the-paper)
 and the [one-bit paper](paper/README.md#cite-a-specific-version).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
