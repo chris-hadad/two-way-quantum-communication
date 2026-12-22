@@ -1,5 +1,7 @@
 # What survives the two measurements?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md)
+
 Alice sends two excitations across five sites. Bob keeps the
 blocks in which just one survives. On many such blocks, how
 much can Bob tell Alice about the survivors while leaving

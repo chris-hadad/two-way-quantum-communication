@@ -1,5 +1,7 @@
 # Changing the order on the same state
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 At **13 through 21 saved flags** four possible first answers
 cannot match the leading three-rail coefficient in the
 [five-site experiment](counted.md). Alice may correlate all the

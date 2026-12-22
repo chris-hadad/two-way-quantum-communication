@@ -1,5 +1,7 @@
 # The price of getting the whole output right
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md#joint-error-at-exact-probe-supply)
+
 Each individual pair can approach the right state even as the
 **joint** state stays far from the target. What extra
 initial entanglement buys a guarantee on the whole state?

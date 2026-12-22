@@ -1,5 +1,7 @@
 # A price for the other positions
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Use the [five-name experiment and notation](five-names.md).
 This argument applies on **every** position outside the
 independent random prefix. Even if its best numerical

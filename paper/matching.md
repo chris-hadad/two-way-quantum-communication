@@ -1,5 +1,7 @@
 # Matching quantum marginals and different yields in ordered entanglement distillation
 
+[Papers and citations](README.md#papers-and-citations) · [Cite this article](README.md#matching-marginals) · [Research home](../README.md)
+
 **Chris Hadad · 21 December 2026 · Preprint · Internal review only**
 
 [Zenodo, DOI 10.5281/zenodo.25471898](https://zenodo.org/records/25471898)

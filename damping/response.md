@@ -1,5 +1,7 @@
 # When a little information costs entanglement
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 The [earlier calculation](variation.md) located the
 positive quadratic component at a single cut and treated
 the uniform ten-pair input at fixed length. Here we extend

@@ -1,5 +1,7 @@
 # What these tests mean per channel use
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md)
+
 Throughout, a flag means **one survivor from two excitations
 on five sites**. Alice keeps orthogonal labels in the equal
 coherent sum over the ten pairs. The amplitude damping

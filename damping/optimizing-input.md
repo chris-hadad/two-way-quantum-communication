@@ -1,5 +1,7 @@
 # Pricing a change in the preparation
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 We bound the [early and late optima](moving-support.md) for the
 same compulsory bit. Alice can choose any law on the 100 pair
 words. She has 64 joint separating replies at each word. Under

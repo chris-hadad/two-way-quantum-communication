@@ -1,5 +1,7 @@
 # Prior work and the comparisons it supports
 
+[Research home](README.md) · [Capacity](#the-capacity-question) · [Joint and individual outputs](#joint-and-individual-outputs) · [Recent damping results](#recent-half-survival-results) · [First measurements](#first-measurements) · [Qubit instruments](#qubit-instruments) · [Search limits](#limits-of-the-search)
+
 **Literature check updated 22 December 2026 UTC.** This is a reading
 guide to the dependencies and nearby claims. Version labels
 identify the preprints we read. Unversioned links may change
@@ -16,6 +18,14 @@ come from [Abdelhadi et al.](https://arxiv.org/abs/2410.22295v2).
 The reply order and the physical accounting in the [one-bit paper](paper/README.md) and [extended record](paper/record.md) matter when comparing
 with the channel results below. A complete separable list can
 outperform the ordered protocols.
+
+## Recent half-survival results
+
+[Stefano Pirandola, v3, Appendix J.1](https://arxiv.org/html/2611.29650v3#A10.SS1) characterizes ordinary two-way capacity, with an input population budget, by a supremum over finite local circuits and excitation sectors. The test uses unconditional Bell infidelity, including failed branches. Twirling and hashing convert a sufficiently good finite test into a rate. This supplies improving lower bounds without an accuracy stopping rule. See also [what the previous revision established](#december-revision-on-amplitude-damping).
+
+[Appendix J.3–J.5](https://arxiv.org/html/2611.29650v3#A10.SS3) gives exact-count splits and coherent options, including a ten-site split and decisions with one or two losses. Compare [our earlier twelve-site example](damping/README.md#an-example-with-twelve-sites). [Our reconstruction](damping/half-survival.md) checks the ten-site operation and the 180-site examples with and without it. We quote the 480-site rate and its comparison from [equations (220)–(222)](https://arxiv.org/html/2611.29650v3#A10.SS5) separately. We did not locate the decisions required to check that larger policy in the materials we examined.
+
+[Xinglang Zhang and Zhiqing Cui](https://github.com/DelicateNorman/pc-90327/blob/74797320bf36d8e339a2a60f4683a76db141e62b/submission/proof.md) give related recursive splits and an exact one-survivor extraction when the number of excitations divides the block length. Their [Physics Commons submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/3269) includes an exact result for a restricted two-excitation channel. Compare the [fixed-count state and cuts](damping/partitions.md) and [three rails](damping/partitions.md#three-rails-and-six-uses). Their 132-site result and Pirandola's 480-site result concern channel uses. The [two-block comparison](damping/mixed-inputs.md) and [eight-block exclusions](damping/hidden-parity.md) concern an ordered procedure on saved successes. Neither kind of bound answers the unrestricted high-loss question.
 
 ## First measurements
 
@@ -276,6 +286,8 @@ available from any state with positive key.
   and an inaccessible reference.
 
 ## Bosonic channels and marginal simulation
+
+[Version 2, Appendix G](https://arxiv.org/html/2612.27191v2#A7) adds a finite-circuit formulation for the indicated Gaussian channels. Its energy assumptions matter. The comparison below describes the earlier version.
 
 [Stefano Pirandola, Matthew Barber, Leonardo Banchi and Gaetana
 Spedalieri, *Two-way quantum and secret-key capacities of bosonic

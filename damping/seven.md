@@ -1,5 +1,7 @@
 # A finite separation for every number of copies
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 Use the [uniform measured pair](tight.md) with both
 public flags. Let $`F_{\rm SEP}(n,K)`$ be the best overlap
 on $`n`$ pairs with one maximally entangled target of rank

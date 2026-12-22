@@ -1,5 +1,7 @@
 # Choosing the second set of checks after feedback
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 The [one-way bound](nonlinear.md) has a sharp limitation.
 Keep the requirement that the public transcript reconstruct
 the disagreement pattern. Let the labs first compare short

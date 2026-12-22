@@ -1,5 +1,7 @@
 # Four flags and the price of choosing an order
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 A uniform row of 39 possible survivors already earns enough to
 beat three rails on four saved flags. In fact
 $`39^3=59319>59049=3^{10}`$. Can both labs preserve rows

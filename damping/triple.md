@@ -1,5 +1,7 @@
 # Three coupled successes with any number of replies
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 **Theorem.** On a triple of five-site, weight-two probes
 with exactly one survivor each, take any finite local
 protocol with two-way classical communication. Either

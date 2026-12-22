@@ -1,5 +1,7 @@
 # Two surviving excitations distinguish the operation classes
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
 Take a $`(3,2,1)`$ block and a $`(4,3,1)`$ block, independently
 prepared and counted as in [the sector construction](sector.md).
 They need not succeed in the same trial. On this conditional

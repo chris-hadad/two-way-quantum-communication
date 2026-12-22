@@ -1,5 +1,7 @@
 # When a larger Schmidt rank pays less
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 A four-answer measurement on 32 saved flags gives **42.36933
 bits of mean log Schmidt rank**. The high-loss target is 42.26567.
 The same protocol yields **less than 37.12111 ebits**. The words

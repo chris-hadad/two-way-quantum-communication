@@ -1,5 +1,7 @@
 # Five names and a single cut
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Take independent five-site flags. Two of the sites are **twins**,
 called H. The remaining three sites, called L, each form a class
 of their own. Use individual pair weights $`2/15`$ on each of

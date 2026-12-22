@@ -1,5 +1,7 @@
 # Dependence, support and mixing
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 The [two bounds](ten-edges.md) hold separately for changing
 independent axes in each of their ranges, with a different
 pair of high names allowed at every position. Here are

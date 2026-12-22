@@ -1,5 +1,7 @@
 # Why a complete linear report costs entanglement
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Label the five sites by the five elements of the field
 $`𝔽_5`$. Choose the bijection separately at each
 position, before looking at the data. Bob returns the

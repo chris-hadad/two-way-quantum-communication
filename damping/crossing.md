@@ -1,5 +1,7 @@
 # An obstruction from Alice's support alone
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 On three [five-site successes](guesses.md#two-ways-to-obtain-the-signal),
 let Alice report anything with the following property. On each
 axis two **disjoint** occupied pairs are excluded by the report.

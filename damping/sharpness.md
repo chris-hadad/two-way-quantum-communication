@@ -1,5 +1,7 @@
 # Exact thresholds under a bound on the normalized Gram matrices
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 Use the [same occupied-word test](coherence.md) on the composite
 Kraus maps. At bank size $`n`$, fix any permitted upper bound
 $`b_n\ge1`$ on $`\chi_{j,S}`$ for all contributing rows after

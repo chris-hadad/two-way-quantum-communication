@@ -1,5 +1,7 @@
 # How far the qubit rank test can be from simulation
 
+[Research home](../README.md) · [Qubit instruments](README.md) · [Checks](../checks/README.md#qubit-instruments)
+
 Suppose an instrument T passes the [rank-vector conditions](shared-choice.md#what-the-rank-conditions-allow).
 How close is it to an instrument we can actually simulate?
 The answer depends on what noise is allowed. Write

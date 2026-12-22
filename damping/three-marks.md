@@ -1,5 +1,7 @@
 # The three-product sign distinguishes all five names
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 There are three contrasts. Give them equal weight.
 
 The full likelihood has five distinct rows in each coordinate. Waiting helps on the

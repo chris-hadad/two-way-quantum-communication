@@ -1,5 +1,7 @@
 # A grid with one word missing
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 Can a reply that preserves a flat grid of sixteen survivor words
 also produce a copy with one word missing? On the
 [biased cycle](biased-cycle.md) the answer is yes. The harder

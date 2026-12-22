@@ -1,5 +1,7 @@
 # Exact parity reports, including singleton labels
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Give the five sites in each position two colors. One color can be a
 single site. Bob can ask any sequence of parity questions about
 the colors of his survivors, choosing the next question or stopping

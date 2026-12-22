@@ -1,5 +1,7 @@
 # What two rare successes can give us
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 At high loss, most eight-site probes give no entanglement at
 all. Bob can save the successful blocks and process them in
 pairs. The challenge is to keep enough uncertainty from the

@@ -1,5 +1,7 @@
 # The deviation left by a fresh pair
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 Here is the second proof for the [balanced segment](ten-edges.md).
 It applies independently at each position in the
 range $`.01573\le d\le.1`$, even under joint reports.

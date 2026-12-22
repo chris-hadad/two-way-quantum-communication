@@ -1,5 +1,7 @@
 # When one answer usually wins
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 The [first unrestricted finite-alphabet comparison](line-simplex.md)
 covered all of these cases at five flags. The [missing-letter
 proof](reversals.md#a-letter-that-can-be-lost) improves that general

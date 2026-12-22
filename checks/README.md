@@ -1,65 +1,148 @@
 # Reproduce the checks
 
-For the [qubit draft](#the-qubit-draft) start with both instrument
-checks. The [new two-block comparisons](#changing-the-preparation)
-use a separate group. For the earlier studies choose [qubit instruments](#qubit-instruments),
-[short-bank checks](#short-bank), [one bit with three probability
-levels](#ternary) or [eight-block tests](#eight-tests).
-The grid result also uses the [earlier detector checks](#first-measurements).
-Each group below has its own command.
+[Research home](../README.md) · [Papers](#papers) · [Checks by result](#checks-by-result) · [All chapters](../contents.md) · [Requirements for the full project](#complete-coverage)
 
-**Use LF line endings for both files and program output.** The
-commands here assume a POSIX environment. In particular, the
-instrument, readout and preparation verifiers hash the exact
-bytes printed by each child process. CRLF output changes those
-hashes even when all input files are correct. On Windows use
-Linux Python inside WSL for these three groups. The tests here
-used macOS on Apple silicon.
-
-For the [paper on matching marginals](../paper/matching.md)
-use the [three files below](#the-matching-paper). The original
-note has a different command.
-
-For the [one-bit paper](../paper/README.md) use Python 3.12 or
-later with assertions enabled and the standard library alone.
+**Can each output look right while the joint state is far off?**
+From the repository root, use CPython 3.12 or later with assertions
+enabled. This example needs only the standard library.
 
 ```sh
-python3 -IBS checks/replay.py --one-bit
+python3 -BS checks/joint_flags.py
 ```
 
-The [six checks](../paper/README.md#reproduce-the-paper) cover the
-linear bound, the three-block example, the binary projection and
-the all-length limit on a bit. Use `--paper` separately for the
-[extended record](../paper/record.md#reproduce-the-extended-record).
+In the `1600` row, compare `joint r=0` with `individual r=0`.
+At equal probe supply the joint error rounds to **0.47762336**, while
+the individual error rounds to **0.00332419**. Both use half the trace
+norm. Look for this line above the table, then check that the
+program finishes with exit status zero.
 
-The [matched preparations](#matching-quantum-states),
-[seven-block note](#any-finite-report-at-seven) and
-[first-report study](#how-many-answers) each have a separate
-command. Include all three, the matching paper and the first-measurement
-note, together with the four groups above and the two new groups,
-for the whole project.
+```text
+At m=1600 verified 1% thresholds of 93 extra probes or 61 ebits.
+```
 
-For the general replay run this from the root with Python 3.12 or later, the Python
-`lzma` module, NumPy and `clang++` with C++17 and signed 128-bit integers.
+[Why those are the minimum budgets](../proof/joint-simulation.md#lower-bound-and-an-exact-answer)
+· [More joint-state checks](#joint-error-at-exact-probe-supply)
+· [Questions to test](../questions.md)
+
+For [the 252-use damping code](#damping-at-half-survival) use `checks/parity.py`.
+For [the 180-site comparison](#the-180-site-comparison) use `checks/feedback/verify.py --counts`.
+
+## Papers
+
+The checks cover finite examples and inequalities. The
+[papers](../paper/README.md#papers-and-citations) supply the
+reductions and limiting arguments.
+
+| Paper | Checks to run |
+| --- | --- |
+| [Qubit instruments](../paper/qubit-instruments.md) | [Both instrument and readout verifiers](#the-qubit-draft). Standard library, a few seconds. |
+| [Matching quantum marginals](../paper/matching.md) | [Matching paper verifier](#the-matching-paper). Standard library, a few seconds. The [earlier note](#matching-quantum-states) has its own check. |
+| [One nonlinear bit](../paper/README.md) | [Six checks](#one-bit-paper). Standard library, about a minute. |
+| [Extended proof record](../paper/record.md#reproduce-the-extended-record) | [60 checks](#the-preprint-and-its-companion-results). LZMA and C++17, several hours. Add the [one-bit run](#one-bit-paper) for the three-block example. |
+
+## Checks by result
+
+The twelve `checks/*/verify.py` commands run separately from
+[replay.py](replay.py). Two cover the [qubit draft](#the-qubit-draft)
+and one covers the [matching paper](#the-matching-paper).
+The other nine cover the notes below.
+
+| Result | Verifier and extra requirements |
+| --- | --- |
+| Crossing mixtures and eight-flag tests | [Feedback](#feedback). Standard library. Add NumPy for the separate [180-site comparison](#the-180-site-comparison). |
+| Two-block preparation comparisons | [Preparation](#changing-the-preparation). Standard library. |
+| Necessary tests at eight blocks | [Eight tests](#eight-tests). Standard library. |
+| Earlier matching examples | [Matched preparations](#matching-quantum-states). Standard library. |
+| Size of the first report | [Report sizes](#how-many-answers). Standard library. |
+| Any finite first report at seven blocks | [Seven blocks](#any-finite-report-at-seven). LZMA and C++20. |
+| Deterministic and noisy binary predicates | [First measurements](#first-measurements). C++20. |
+| Changing the input and the quadrant bound | [Short bank](#short-bank). C++20. |
+| A bit with probabilities zero, one and a common middle value | [Ternary grid](#ternary) plus [first measurements](#first-measurements) and [short bank](#short-bank). C++20 and **little-endian ARM64 with NEON** for the grid. |
+
+Allow an hour for the [grid](../damping/ternary.md) alone on a
+recent Apple silicon Mac. The `--sample` option gives partial
+results only.
+
+## Complete coverage
+
+Use an intact checkout of one revision and run from its root.
+All scientific checks work offline. Use a POSIX shell, CPython
+3.12 or later with assertions enabled, and **LF line endings
+for files and output**. On Windows use Linux Python in WSL.
+The instrument, readout, preparation and feedback verifiers hash the exact
+output bytes, so CRLF can fail even with correct inputs.
+
+1. Run the [historical replay](#historical-replay) with NumPy,
+   `lzma` and C++17. Allow several hours. Add [the ordinary rate](#damping-at-half-survival)
+   for the matched baseline and [the one-bit run](#one-bit-paper)
+   for the Table 3 breakdown.
+2. Complete four additional C++17 checks for [balanced designs](#balanced-designs),
+   [all ten edges](#all-ten-edges), the [four-class certificate](#four-class-certificate)
+   and the [full four-flag sweep](#full-four-flag-sweep).
+   Check [all four completion markers](#reading-the-output).
+3. Run all [twelve separate verifiers](#checks-by-result), including
+   the three for the qubit and matching papers. Add the second
+   [feedback command](#the-180-site-comparison) for the 180-site calculation. If your machine cannot
+   run the [ARM64 sweep](#ternary), report the grid as unchecked.
+
+For compiled checks, use `clang++` on the path with signed and
+unsigned 128-bit integers, overflow traps (`-ftrapv`) and a temporary
+directory that allows execution. Follow each driver’s flags.
+Require each verification command to finish successfully with the
+stated output. Some [failure controls](#failure-controls) deliberately
+exit nonzero. Building the [reading copy](#reading-copy) is optional.
+
+## Feedback
+
+Use CPython 3.12 or later with the standard library and assertions
+enabled. For **all 4,950 pairs of uniform balanced designs** run both commands from the root.
+Keep the seven files in `checks/preparation/` and the eight files in
+`checks/feedback/` together. Allow a minute and 256 MiB for each.
+
+The first command covers the 1,800 cases where the small sides meet
+in one site at both positions. The second checks the disjoint and
+mixed cases and the numerical bounds at eight. The 900 pairs with
+one cut in common use [an analytic argument](../damping/disjoint-inputs.md#one-cut-in-common).
+For the eight-block calculations alone, run just the second command.
 
 ```sh
-python3 -B checks/replay.py
+python3 -IBS checks/preparation/verify.py
+python3 -IBS checks/feedback/verify.py
 ```
 
-The replay verifies SHA-256 for its scripts, the C++ sources and the data files,
-then runs the scripts in separate processes with assertions enabled. It sets
-common numerical-library thread limits to one. The computation is offline.
-The repository pins LF line endings and preserves the XZ, gzip and zlib inputs as binary.
-If a hash fails, check the revision and the checkout settings before
-running anything from a modified copy.
-Allow several hours on a recent laptop, two GiB of working memory
-and a GiB of free space for temporary programs and tables.
-We tested CPython 3.14.8 and NumPy 2.4.3 on arm64. Time
-varies with machine load. The individual checks below can
-be run separately. [Replay and input hashes](replay.py)
+Require exit zero and empty standard error from both. The
+[preparation check](#changing-the-preparation) ends with
+**All two-block preparation checks passed.** The [feedback verifier](feedback/verify.py)
+checks seven input digests before and after each run. Its last
+line is **Disjoint, mixed and eight-block checks passed.**
 
-For a fast check using only the Python standard library, use `python3 -BS checks/certify.py` for the 252-use lower
-bound and `python3 -BS checks/ceiling.py` for the partition-bound identities.
+* [Row tests](feedback/disjoint.py) cover the [disjoint case](../damping/disjoint-inputs.md) in 108 intervals. [Totals](feedback/totals.py) checks 654 sets of nine coefficients. The charge identities and the matrix inequalities are different steps.
+* [Mixed crossings](feedback/mixed.py) verifies the [remaining geometry](../damping/mixed-inputs.md) using [17 price tables](feedback/selectors.txt). Look for 216 exact and 4,260 strict supports plus 264 strict supports for each weight test.
+* [Hidden parity](feedback/parity.py) uses [two coefficient tables](feedback/parity.json) to verify [strict losses at eight](../damping/hidden-parity.md). The conservative floors are 6,370,904,865 and 6,258,510,888 trillionths of a nat per bank for mixtures of parity laws without replacement and the wider shortfall test. The leading tie requires less than 6,243,930,540 in those units. The 252-use channel code uses a [different program with the same filename](#damping-at-half-survival).
+
+## The 180-site comparison
+
+For the [comparison with Pirandola at 180 sites](../damping/half-survival.md), keep all eight files in `checks/feedback/`. Use CPython 3.12+ and NumPy
+(tested with 2.4.3) in the interpreter's ordinary installation or
+virtual environment. The child uses `-IB` to load it. Allow a minute
+and 256 MiB.
+
+```sh
+python3 -IBS checks/feedback/verify.py --counts
+```
+
+[Counts](feedback/counts.py) checks 910 small cases and 73 survivor
+counts. The rate difference lies between 0.000785915439 and
+0.000785915441 per use. Require exit zero, empty standard error and
+**180-site comparison passed.** This command checks only the 180-site
+calculation. It does not check the
+reported 480-site policy.
+
+The proofs explain the physical measurements and limiting rates.
+On any discrepancy check the revision, missing files, line endings,
+assertions and Python environment, then restart with a fresh copy.
+A failed inequality in one of the adverse examples is expected. A
+failed verifier is not.
 
 ## The qubit draft
 
@@ -74,7 +157,7 @@ python3 -IBS checks/instruments/verify.py
 python3 -IBS checks/readouts/verify.py
 ```
 
-The [new verifier](readouts/verify.py) checks all five input
+The [readout verifier](readouts/verify.py) checks all five input
 digests before launching the programs, checks the outputs and
 reads the inputs again. Require exit zero, empty standard error
 and the final line **All readout, visibility and Pauli checks passed.**
@@ -438,12 +521,31 @@ standard-library programs. Two also appear in the extended run below. The
 [all-length proof](../damping/three-reports.md) makes no change
 to the older frequency checks or to their obstruction at 20.
 
+## One-bit paper
+
+Use CPython 3.12 or later with assertions and the standard library.
+
+```sh
+python3 -IBS checks/replay.py --one-bit
+```
+
+Require exit zero and **All six one-bit checks passed.**
+The [six programs](../paper/README.md#reproduce-the-paper)
+cover the linear bound, the three-block example, the binary
+projection and the all-length limit on a bit. The runner prints the
+six score ranges for Table 3. The `--paper` option selects the
+extended record and omits both direct three-block calculations.
+
 ## The preprint and its companion results
 
-The original `--paper` option reproduces the [extended proof record](../paper/record.md).
-It includes the larger-alphabet calculations. The two direct three-block
-checks in `--one-bit` run separately from this option. For the extended
-record run
+The original `--paper` option reproduces the [extended proof record](../paper/record.md),
+including the larger-alphabet calculations. Use [the one-bit run](#one-bit-paper)
+to add both direct three-block checks.
+
+Use CPython 3.12 or later with assertions and `lzma` from the
+standard library. Use `clang++` with C++17, signed 128-bit integers
+and `-ftrapv`. Allow several hours, two GiB of working memory
+and a GiB of free temporary space. Run from the repository root.
 
 ```sh
 python3 -BS checks/replay.py --paper
@@ -1155,7 +1257,7 @@ are in the mathematical chapters.
 
 ## One noisy rule
 
-The Python replay above checks the [entire triple certificate](predicate_three.py),
+The [historical Python replay](#historical-replay) checks the [entire triple certificate](predicate_three.py),
 the [orbit counts](predicate_count.py) for both sizes and the
 two worst cases. **The full four-flag sweep is a separate C++ step.**
 The replay verifies its source hash but does not compile or run it.
@@ -1212,15 +1314,22 @@ full result.
 
 ### Failure controls
 
-Use the same shell and temporary directory. The first and last
-commands below are **expected to exit 1**. Run them separately
-if your shell stops at the first failure.
+The Python control stands alone. Run it from the repository root.
+**Expect exit 1** with the weaker estimate below.
 
 ```sh
 python3 -BS checks/predicate_three.py 16 1024
-"$work/four" 8 0 10
-clang++ -std=c++17 -O3 -DCELLS=4 checks/predicate_four.cpp -o "$work/coarse"
-"$work/coarse" 8 0 10
+```
+
+For the compiled tests first [set up the temporary folder and compile four](#full-four-flag-sweep).
+Use the same shell. Check that the `work` variable still names that folder.
+The normal subset run and compilation should exit zero. **Expect
+exit 1 only from the last command** in this block.
+
+```sh
+"${work:?use the full four-flag setup first}/four" 8 0 10
+clang++ -std=c++17 -O3 -DCELLS=4 checks/predicate_four.cpp -o "${work:?setup required}/coarse"
+"${work:?setup required}/coarse" 8 0 10
 ```
 
 The coarser triple test gives 8287/2048 bits per triple and cannot
@@ -1598,6 +1707,43 @@ python3 -BS checks/ambiguity.py
   It evaluates the binning error bound without building the
   exponentially large code.
 
+## Historical replay
+
+```sh
+python3 -B checks/replay.py
+```
+
+Use CPython 3.12 or later with assertions, NumPy, `lzma` and
+`clang++` with C++17 and `-ftrapv`. Allow several hours on
+a recent laptop, two GiB of working memory and a GiB of free
+temporary space. We tested CPython 3.14.8 and NumPy 2.4.3 on
+macOS on Apple silicon. Time varies with machine load.
+
+The [runner](replay.py) verifies 716 SHA-256 digests before
+launching 269 top-level checks in separate processes. It sets
+common numerical-library thread limits to one and builds
+comparison programs in temporary directories. Keep the complete
+`checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`
+and `checks/balanced/` folders. The balanced driver verifies its
+own 27 inputs. Preserve XZ, gzip and zlib inputs as binary. On a
+hash failure, check the revision and checkout settings before
+running a modified copy.
+
+The [last line](#reading-the-output) confirms the historical run
+only. This run includes all six one-bit programs and all 60 extended
+programs. Only `--one-bit` and `--paper` pass `--groups` to
+[threshold.py](threshold.py) for Table 3. Run the [matched ordinary
+comparison](#damping-at-half-survival) separately.
+
+For one example from the replay, try `python3 -B checks/physical.py`
+with NumPy. In the [three-site experiment](../proof/experiment.md#a-small-rejection-with-no-floating-point-premise)
+the cutoff changes one observable by about **0.028**. At tolerance
+0.05 that looks acceptable, yet the full trace norm of the state
+difference is about **0.074**. The replay also tests [the repair](../proof/experiment.md#testing-the-walk-including-a-repair).
+
+[What the scripts check](#what-the-scripts-check) · [Shorter tests](#five-letters-and-shorter-orders)
+· [Adverse controls](#adverse-controls)
+
 ## What the scripts check
 
 **Original channel controls.** Apply Kraus matrices to the entire reference and input. Compare the two probe choices, erasure, query routing, the heralded Bell branch and the three- and six-use damping rates. [controls.py](controls.py), [examples](../proof/reconstruction.md), [damping](../damping/README.md)
@@ -1623,6 +1769,35 @@ certificates. The mathematical arguments establish the channel reductions,
 the analytic tail of the four-rotation enclosure and the general
 partition bound. [Conversion](../proof/conversion.md),
 [four rotations](../proof/tangent.md), [damping](../damping/README.md)
+
+## Damping at half survival
+
+The [later 180-site example](../damping/half-survival.md) has a [separate check](#the-180-site-comparison).
+
+To check the **252-use rate above 0.3063014185 ebits per use**,
+keep [the cut table](cuts-252.txt.xz), [certify.py](certify.py)
+and [parity.py](parity.py) together. Use the standard library
+including `lzma`.
+
+```sh
+python3 -BS checks/parity.py
+```
+
+Require exit zero and a line beginning `Parity certificate` and
+ending `beats 0.3063014185`. Compare the [exact integers](#reading-the-output)
+and the [physical argument](../damping/parity.md#checking-the-number).
+To isolate the effect of the coherent actions, compare with the
+first row below. All three rates are achievable lower bounds.
+
+| Comparison | Command and expected output |
+| --- | --- |
+| Same optimization through size 72, coherent actions disabled | `python3 -BS checks/parity.py --ordinary` prints `Ordinary comparison` and `beats 0.305020785266`. |
+| [Original cut policy](../damping/partitions.md#a-finite-rate-certificate) | `python3 -BS checks/certify.py` prints `Certificate` and `beats 0.3050207852`. The final `Hashing alone fails the target` is an expected control. |
+
+For the [small parity examples](#what-the-scripts-check) run
+`python3 -BS checks/eight.py` and `python3 -BS checks/histories.py`.
+For the [partition bound](../damping/partitions.md#why-bigger-count-cuts-cannot-improve-the-leading-coefficient)
+run `python3 -BS checks/ceiling.py`.
 
 ## Additional damping checks
 
@@ -1814,8 +1989,8 @@ The search visits no grid of real or complex weights.
 
 ### Reproduce each new calculation
 
-All 24 additions run as part of the single replay. They
-also run individually. Run each linked script with Python as above. Use `-B`
+All 24 additions run as part of the [historical replay](#historical-replay). They
+also run individually. Run each linked script from the repository root. Use `-B`
 instead of `-BS` for the NumPy group, for example
 `python3 -B checks/rotation.py`.
 For direct numerical runs on a multi-threaded installation,
@@ -1866,9 +2041,10 @@ Look for the [balanced completion line](#balanced-designs),
 and `FULL_MAX` in the [four-flag sweep](#full-four-flag-sweep).
 Each command must exit successfully.
 
-Trace error is the full trace
-norm of the state difference, with the orthogonal failure contribution
-included in the finite qutrit checks. `X` and `Y` are real and imaginary
+The [joint-state example](#joint-error-at-exact-probe-supply) uses
+half the trace norm. In the [cutoff experiment](../proof/experiment.md),
+trace error is the full trace norm of the state difference, including
+the orthogonal failure contribution. `X` and `Y` are real and imaginary
 parts of the label coherence observable. At three sites the dense
 `X` is about `0.771957306`, the cutoff `X` is about `0.743591318` and
 the cutoff full trace error is about `0.074012157`. The walk's printed
@@ -1959,7 +2135,7 @@ Keep `checks/shorter/`, `checks/line_simplex/`, `checks/reversals/`,
 `checks/seven/`, `checks/reports/`, `checks/marginals/`,
 `checks/matching/`, `checks/detectors/`, `checks/instruments/`,
 `checks/readouts/`, `checks/preparation/`, `checks/short-bank/`,
-`checks/ternary/` and `checks/eight-tests/` intact.
+`checks/ternary/`, `checks/eight-tests/` and `checks/feedback/` intact.
 The [shared-mean comparison](shared_means.py) uses
 [edge_means.json](edge_means.json) and [physical_means.json](physical_means.json).
 The full inventory consists of [the runner](replay.py),
@@ -1968,8 +2144,8 @@ the nested [balanced-design verifier](balanced.py), the
 [matching note](marginals/verify.py), [matching paper](matching/verify.py),
 [first-measurement](detectors/verify.py), [qubit](instruments/verify.py),
 [qubit draft](readouts/verify.py), [preparation](preparation/verify.py),
-[short-bank](short-bank/verify.py), [ternary](ternary/verify.py)
-and [eight-block](eight-tests/verify.py) verifiers,
+[short-bank](short-bank/verify.py), [ternary](ternary/verify.py),
+[eight-block](eight-tests/verify.py) and [feedback](feedback/verify.py) verifiers,
 and the inputs listed by these programs. The [22](fees22.json), [23](fees23.json)
 and [24](fees24.json) prices, [mixed cuts at 23](mixed_fees_23.json)
 and [backward comparisons](drift.json) are still required.
@@ -1982,6 +2158,8 @@ From a clean checkout run
 
 ```sh
 npm ci --prefix tools --ignore-scripts --no-audit --no-fund
+node tools/reading.cjs --index > rebuilt-index.md
+cmp contents.md rebuilt-index.md
 node tools/reading.cjs > rebuilt.html
 cmp reading.html rebuilt.html
 ```
@@ -1992,6 +2170,7 @@ Markdown and MathJax build dependencies. The [builder](../tools/reading.cjs)
 reads the same Markdown files used on GitHub. It compiles the
 math at build time, checks references and joins the chapters
 with the supplied [styles](../tools/reading.css) and
-[template](../tools/template.html). The final comparison is silent
-on a byte match. The scientific checks require none of these
+[template](../tools/template.html). Use the chapter and subject lists in the builder to change
+the order. Regenerate `contents.md` with `--index` before rebuilding
+the book. Both comparisons are silent on a byte match. The scientific checks require none of these
 optional build tools.

@@ -1,5 +1,7 @@
 # A long part can hide a shortfall
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 The goal is to put a survivor into a three-site part more
 often without giving away its position. On the [original pair](pool.md) let $`c_i`$ be $`+1`$ at
 sites $`0,\ldots,3`$ and $`-1`$ elsewhere. Bob's first local

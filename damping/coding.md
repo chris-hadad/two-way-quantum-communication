@@ -1,5 +1,7 @@
 # What survives after Alice answers?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 This chapter starts with a prescribed fine word that Alice must
 recover. If reproducing the empirical frequencies of the decisions
 is enough, a [different coding calculation](report-cost.md)

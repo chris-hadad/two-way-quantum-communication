@@ -1,5 +1,7 @@
 # The same first bit permits a larger PPT rate
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 Take the [same uniform preparation and public bit](tight.md).
 Allow operations that remain completely positive on conjugating
 by partial transpose on Bob's side, called PPT operations.

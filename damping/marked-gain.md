@@ -1,5 +1,7 @@
 # All five site names matter for the same replies
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 The best **five-name** protocol below gains
 $`4.780987040172147545457\ldots\cdot10^{-14}`$ bits per triple over
 omission. That is about $`5.35\cdot10^{-20}`$ bits beyond

@@ -1,5 +1,7 @@
 # A positive gap without fixing the input graph
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Take **any** joint preparation in the [ordered experiment](counted.md).
 Let $`p_i`$ be the actual distribution of the unordered pair
 at i. It may be different at each position and size, with

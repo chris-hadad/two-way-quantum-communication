@@ -1,5 +1,7 @@
 # A preparation that costs arbitrarily little at the first test
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 The preparation in [the six-signal example](sharing.md) already
 excludes three rails. But even the **full** survivor entropy at
 that point has a serious limitation. For the original order

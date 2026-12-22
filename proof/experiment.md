@@ -1,5 +1,7 @@
 # When a single observable misses an error
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 For the [qutrit experiment](originals.md) compare an absolute cutoff
 of $`1/8`$ against an error tolerance of $`1/20`$ on the whole state. A
 single observable would let the cutoff pass at three sites. The full

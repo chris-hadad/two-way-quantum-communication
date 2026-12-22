@@ -1,5 +1,7 @@
 # One bit beats both ordered decisions and recovering every mark
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 The [decoding calculation](coding.md) leaves a physical alternative.
 Give Bob three independently prepared successes and ask only for
 a **noisy parity**, without trying to recover his local symbols.

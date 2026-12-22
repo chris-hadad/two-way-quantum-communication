@@ -1,5 +1,7 @@
 # The four-class boundary for coherent grouping
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 With five classes of survivor cells, even a joint
 PPT continuation falls short of three rails. With four, one
 grouping up to relabeling passes the threshold under separable

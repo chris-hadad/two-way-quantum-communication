@@ -1,5 +1,7 @@
 # An exponential bound with public flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 The [first measurement bound](first.md) controls reliable rates.
 Here we bound the total overlap carried by **all** output branches
 above a chosen length. The exponent is independent of the local

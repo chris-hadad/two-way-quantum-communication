@@ -1,5 +1,7 @@
 # A bound even when Alice chooses all the cuts together
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Use the [five-site order](coding.md#input-order-and-score). The
 message S is from the entire survivor word X. R uses all of A
 and S, with any correlations between the decisions. There is no

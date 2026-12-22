@@ -1,5 +1,7 @@
 # How many answers can help?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 A detector has 449 possible answers. Can the last one really
 help if the other laboratory can redesign the entire experiment
 to make do with 448?

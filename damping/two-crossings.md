@@ -1,5 +1,9 @@
 # A free choice of 63 weights and a rigid optimum
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Mixtures of two crossing designs](../contents.md#mixtures-of-two-crossing-designs) · [Checks](../checks/README.md#changing-the-preparation)
+
+[All mixtures of two designs](mixed-inputs.md) · [Disjoint small sides](disjoint-inputs.md)
+
 [The experiment](first-tests.md) · [The row inequality](row-certificate.md)
 · [Check the numbers](../checks/README.md#changing-the-preparation)
 

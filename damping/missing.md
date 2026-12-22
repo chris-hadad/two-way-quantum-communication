@@ -1,5 +1,7 @@
 # A three-outcome test on the missing edge
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Can the two sites with identical companion distributions
 be merged without changing the answer? The [checksum
 test](limits.md#a-large-correction-at-low-yield) shows what

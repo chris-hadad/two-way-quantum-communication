@@ -1,5 +1,7 @@
 # A third exact comparison on the same output
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 A global channel can be required to take every separable input
 of the two laboratories to a separable output. No such requirement
 is imposed here after extension by local identities on other systems.

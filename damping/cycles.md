@@ -1,5 +1,7 @@
 # Pair correlations invisible to the survivors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Choose a cycle through all five sites at each position.
 For every pair record a bit saying whether it is an edge
 of that cycle. Let B be the resulting word, and $`B'`$ the

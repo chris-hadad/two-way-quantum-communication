@@ -1,5 +1,7 @@
 # Shortening a given first experiment
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 [How many answers can help?](how-many.md) · [The fixed-report formula](one-preparation.md)
 
 The [diameter theorem](simplex.md) optimizes all likelihoods

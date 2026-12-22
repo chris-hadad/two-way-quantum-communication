@@ -1,5 +1,7 @@
 # A prediction after hiding the current pair
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Here is a test on the **actual protocol**, valid for any
 prepared law, including correlations across positions.
 It can work when the orientation of every pair is

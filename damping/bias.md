@@ -1,5 +1,7 @@
 # How strongly must the first report favor an endpoint?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 A joint report may depend on the entire bank and have arbitrarily many
 outcomes. Still, if changing one survivor changes the likelihood of any
 outcome by a factor of at most **5.25**, it cannot beat three rails to

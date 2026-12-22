@@ -1,5 +1,7 @@
 # Exchanging two survivors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#eight-tests)
+
 There is extra information at the first position in the
 [prefix proof](eight-prefixes.md). At fixed E,S,R the original
 survivor X and the redrawn survivor W are exchangeable. Consider

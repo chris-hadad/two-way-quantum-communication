@@ -1,5 +1,7 @@
 # All balanced five-site designs with a cap on each pair
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 Alice prepares two occupied sites among five, assigning
 probability $`p_{ij}`$ to each unordered pair. Every site
 must occur with probability $`2/5`$ and no pair with

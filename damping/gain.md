@@ -1,5 +1,7 @@
 # When three rare successes beat independent processing
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 A [new comparison](weak-lines.md) improves the numerical gain slightly. See also [the optimal weak length](weak-length.md) and [the value of retaining all five names](marked-gain.md).
 
 The first differing digit is in the fourteenth decimal place.

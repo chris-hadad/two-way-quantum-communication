@@ -1,5 +1,7 @@
 # Repeated parity checks and a new choice of parts
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 For every fixed positive number $`t`$ of five-site successes the **exact**
 optimum for the following protocol is $`t\log_2(6)/2`$ ebits.
 The rule allows arbitrary joint choices by Alice, repeated

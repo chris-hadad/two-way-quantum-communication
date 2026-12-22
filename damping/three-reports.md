@@ -1,5 +1,7 @@
 # Three answers fall short at every length
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 Can a third answer raise the leading high-loss rate to that of three
 rails? **No, for any number of saved blocks in this measurement order.**
 The input may be correlated across all positions. Both measurements

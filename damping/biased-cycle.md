@@ -1,5 +1,7 @@
 # When a bit stops being enough
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 On two saved five-site flags, biasing a cycle changes how many
 answers Bob needs. Give the two directions probabilities $`p`$ and
 $`1-p`$. At equal weights a bit is optimal. At **every other interior

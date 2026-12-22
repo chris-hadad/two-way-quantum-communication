@@ -1,5 +1,7 @@
 # What a discarded label costs on four flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 On the [tetracode input](error-directions.md), Bob can combine two
 noisy answers before measuring them or measure both labels separately
 and erase the distinction. Alice hears the same three possible

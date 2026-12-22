@@ -1,5 +1,7 @@
 # How the first six pairs pay for the last 27
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 Two constant lists expose the difficulty at 33 flags. We have
 a budget of .021712176 for a sum of two price products.
 On one list the first product must get less than 58 percent.

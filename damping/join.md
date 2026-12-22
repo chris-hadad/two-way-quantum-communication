@@ -1,5 +1,7 @@
 # Mixed positions in a single joint protocol
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 Two different lower bounds on the same deficit need not
 add. This page uses the [balanced pair preparation](ten-edges.md)
 with all positions independent. The [small-weight proof](other-side.md)

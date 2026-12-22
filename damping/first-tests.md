@@ -1,5 +1,7 @@
 # What can Bob learn without giving up too much entanglement?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md#first-measurements)
+
 Bob sees one surviving excitation in each of several blocks.
 He can tell Alice something about their positions before she
 chooses how to process her share of the state. Can the answer
@@ -13,8 +15,10 @@ the preparation to suit Bob's proposed measurement.
 | 2 | Can a deterministic report beat optimized silence? | [No, even with any number of answers.](two-saved.md) The optimum over such reports is log₂ 6 ebits per two blocks. |
 | 2 | What if only a yes or no property affects the reporting probabilities? | [Any finite noisy readout of it](two-noisy.md) still cannot beat silence, including when the two error rates differ. |
 | 2 | What if Bob flips a coin on part of the table? | [A bit with one common bias on those cells](ternary.md) cannot beat silence when all other cells are deterministic. A [general channel on four quadrants](quadrant-table.md) also falls short or ties. |
-| 2 | What if both the input law and the entire first measurement can vary? | [On a union of two crossings](two-crossings.md) no finite report beats optimized silence. On [another input region](three-choices.md), three answers outperform every bit, with both options below unrestricted silence. |
+| 2 | What if both the input law and the entire first measurement can vary? | [On a particular 63-word support](two-crossings.md) no finite report beats optimized silence. On [another input region](three-choices.md), three answers outperform every bit, with both options below unrestricted silence. |
 | 8 | Can a first report keep the leading rate of three rails within reach? | A tie requires [over 2,330 effective words left](eight-tests.md) and a [detectable signal on one or two positions](eight-signal.md). See also the [list](word-lists.md) and [noise](detector-noise.md) tests. |
+
+**Which inputs are still open?** Mix two of the 100 uniform balanced crossing designs. The [full two-component comparison](mixed-inputs.md) settles every such pair at two blocks, including the [disjoint case](disjoint-inputs.md). It leaves general mixtures and arbitrary weights on the 100 words open. At eight, [new restrictions on hidden correlations](hidden-parity.md) rule out a tie on further families. [Reproduce both](../checks/README.md#feedback).
 
 The two-block statement is stronger than an upper bound by the
 three-rail rate. The eight-block question is open for a general

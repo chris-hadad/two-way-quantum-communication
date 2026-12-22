@@ -1,5 +1,7 @@
 # A block of sites can be arbitrarily dependent
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 With at most four first answers at 27 flags, **15 sites can share
 any joint distribution** in each survivor box, provided that
 block and the other twelve

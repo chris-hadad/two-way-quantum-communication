@@ -1,5 +1,7 @@
 # How much can Bob measure on three five-site blocks?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 Take [three successful blocks](pool.md#threshold-and-matched-strategy).
 Before any further messages the [sector bound](sector.md)
 exceeds the three-rail benchmark by about 0.003378 ebits per

@@ -1,5 +1,7 @@
 # From a cut to a channel rate
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md)
+
 The question is about the **coefficient of survival** in
 entanglement per channel use. The [three-rail encoding](https://arxiv.org/html/2410.22295v2#S2.SS2)
 delivers $`v\log_2(3)/3`$ ebits per qubit channel use at

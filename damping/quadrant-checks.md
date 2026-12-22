@@ -1,5 +1,7 @@
 # Covering all four likelihoods
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 [Four-quadrant theorem](quadrant-table.md) ·
 [Run the checks](../checks/README.md#short-bank)
 

@@ -1,5 +1,7 @@
 # A common probe for a fixed adaptive protocol
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 **Update, 16 December 2026 UTC.** [Singh and Wilde, Theorem 3.1](https://arxiv.org/html/2612.25102v1#S3)
 also give (17), (18) and, in Corollary 3.4, the quantum continuity
 bound. See [the comparison](../REFERENCES.md#joint-and-individual-outputs).

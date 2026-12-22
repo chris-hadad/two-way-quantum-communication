@@ -1,5 +1,7 @@
 # When even rare marked pairs make the weak report lose
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 Consider three flags in [the ordered experiment](marked-gain.md). Fix the
 prepared law, possibly correlated. Let Bob's sign likelihood be
 

@@ -1,5 +1,7 @@
 # A sharp high-loss bound without measuring the survivor count
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
 A measurement can keep a coherent superposition of the vacuum and
 one survivor. Its success probability on the vacuum can even be
 chosen to shrink with the survival probability. We give a uniform

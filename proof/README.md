@@ -1,5 +1,7 @@
 # Why one input can be enough
 
+[Short example](reconstruction.md#why-optimizing-matters) · [The proof in five steps](#the-proof-in-five-steps) · [Chapters and dependencies](#reading-order-and-dependencies) · [The joint state](joint-simulation.md) · [Challenges](../questions.md#channel-capacity)
+
 Suppose Alice wants to send quantum information to Bob, and Bob can
 tell her what went wrong after every use. It seems natural to adjust
 the next input in light of his reply. The question is whether the

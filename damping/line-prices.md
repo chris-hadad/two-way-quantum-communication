@@ -1,5 +1,7 @@
 # Four answers on a line of five letters
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 Freeze all but one of Bob's surviving sites. Each of his four
 possible answers now has a list of five likelihoods. In each list
 point to a least likely letter, breaking ties arbitrarily. **Some

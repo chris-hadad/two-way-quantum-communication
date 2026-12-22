@@ -1,5 +1,7 @@
 # What overlapping groups can do
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 After a count of one, put many successes in a bank.
 Alice and Bob can group them differently. On each
 credited refined path require the final Bob effect

@@ -1,5 +1,7 @@
 # Contributions, evidence and revisions
 
+[Research home](README.md) · [Latest comparison](#crossing-mixtures-and-dependent-inputs) · [Contribution map](#contribution-map) · [Corrections](#corrections-and-rejected-claims) · [Cite a paper](paper/README.md#papers-and-citations) · [Cite the project](#citing-and-correcting-a-revision)
+
 **Updated 22 December 2026 UTC.** These results were developed
 under the direction of Chris Hadad, with extensive AI-originated
 mathematics and code. Read the [AI account](AI-ASSISTANCE.md)
@@ -1947,14 +1949,24 @@ these values stay below the free silent optimum on two blocks.
 The general two-block question and ordinary high-loss capacity
 remain open.
 
+## Crossing mixtures and dependent inputs
+
+**22 December 2026 · Research chapters.** The [previous edition](https://github.com/chris-hadad/two-way-quantum-communication/tree/44554ac09f4f6bd9861c638d73dbd9cbe0e47e2e) contains the qubit manuscript and the 63-word theorem. All four manuscript PDFs, editable sources and earlier calculation files are unchanged. The [paper guide](paper/README.md#papers-and-citations) now includes the fixed Zenodo and Hexagon records for Draft 2.
+
+* **Two saved flags.** The earlier [63-word result](damping/two-crossings.md) allows free weights when the small sides meet at both positions. The [common-axis and disjoint proofs](damping/disjoint-inputs.md) and [mixed case](damping/mixed-inputs.md) complete all 4,950 pairs of uniform balanced designs. Check the cancellation [after exchanging both doublets](damping/disjoint-charges.md#adding-the-charges) and the [fixed base in the perturbation](damping/mixed-weights.md#choosing-the-price-at-the-actual-weights). Free weights on all 100 words remain open.
+* **Eight saved flags.** The [parity construction](damping/hidden-parity.md) can remove a survivor word while preserving every seven-edge marginal. The proof retains the dependence in the incident sum. In the shortfall comparison, discard only a nonnegative divergence before applying the signed lower estimate. The exclusions concern the specified families.
+* **Half survival.** The new [literature comparison](REFERENCES.md#recent-half-survival-results) distinguishes our independently computed rates at 180 sites from the larger reported rate. To check our 252-site bound use [the parity certificate](checks/README.md#damping-at-half-survival). The earlier quick-check instructions pointed to the lower-rate original count code.
+* **Reproduction.** [Four programs and a separate count comparison](checks/README.md#feedback) accompany the new chapters. The row tests alone do not check the total allocations. The separate [coefficient program](checks/feedback/totals.py) tests that step. Read the [contribution account](AI-ASSISTANCE.md#two-crossings-and-eight-blocks) for the shared inputs and corrections.
+
 ## Citing and correcting a revision
 
 Identify this work as *Two-way quantum communication from one
 optimized probe*, research repository directed by Chris Hadad,
-22 December 2026 UTC, qubit draft and two input comparisons.
-Use the individual citations for the [qubit draft](paper/qubit-instruments.md#rebuild-the-pdf),
-the [matching paper](paper/matching.md#rebuild-the-paper)
-and the [one-bit paper](paper/README.md#cite-a-specific-version).
+22 December 2026 UTC, crossing mixtures and dependent inputs.
+Use the individual citations for the [one-bit article](paper/README.md#one-nonlinear-bit),
+[technical companion](paper/README.md#technical-companion),
+[matching paper](paper/README.md#matching-marginals)
+and [qubit instruments](paper/README.md#qubit-instruments).
 Include the repository name
 `chris-hadad/two-way-quantum-communication`, the full commit ID and
 the chapter, equation or program being cited. Obtain the ID with

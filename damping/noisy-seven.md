@@ -1,5 +1,7 @@
 # Seven saved blocks, any finite first report
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#any-finite-report-at-seven)
+
 For a test starting at the next length see the
 [sum of RMS norms](rms.md). It excludes a bounded class of
 likelihoods at any length from eight and leaves the general

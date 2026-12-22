@@ -1,5 +1,7 @@
 # A report can be useful and almost invisible to a uniform test
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 At a fixed length an arbitrarily small diameter buys arbitrarily
 little. When the length grows, there is another possibility.
 Bob can make his likelihoods nearly constant on words that

@@ -1,5 +1,7 @@
 # Why rank seven needs more than the quadratic estimate
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 We give another way to prove a strict gap below three rails
 for [a first projective measurement on a fresh pair](first.md).
 In that proof two costs work together. Here we drop the

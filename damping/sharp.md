@@ -1,5 +1,7 @@
 # When Alice can nearly identify all the survivors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 In the [ordered experiment](experiment.md) let
 $`T=H(X\mid A,S)`$ be the uncertainty in the orientations
 left to an analyst knowing Alice's pairs and Bob's report.

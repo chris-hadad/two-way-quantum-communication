@@ -1,5 +1,7 @@
 # The cost of one answer and the price of a hidden transcript
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 With five flags let Bob's first surviving letter decide whether
 to read the others all at once or in pairs. Should he tell Alice
 which letter it was? In the [example below](#numerical-controls)

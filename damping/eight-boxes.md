@@ -1,5 +1,7 @@
 # One pair law for every orientation
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#eight-tests)
+
 For the [two-position signal test](eight-signal.md#why-two-letter-scores-suffice)
 we need a quadratic function F of the sides with $`C\ge uF`$
 in every box, uniform mean at least .009472 and uniform standard

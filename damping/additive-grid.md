@@ -1,5 +1,7 @@
 # The remaining two-by-three box
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#short-bank)
+
 The [box reduction](additive-boxes.md) leaves six cells with
 entries equal to a row function plus a column function. Move
 the minimum of the row function to the column function. Both

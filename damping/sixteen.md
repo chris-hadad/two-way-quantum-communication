@@ -1,5 +1,7 @@
 # A hidden simulation needs sixteen settings
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 For the [sharp sign](three-marks.md), choose a setting independently
 of the input. It gives one fixed deterministic binary labeling of
 the five names at each position and an arbitrary stochastic sign

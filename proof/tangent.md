@@ -1,5 +1,7 @@
 # A four-rotation certificate at every block length
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 **Result on the [test channel](originals.md).** After alignment, four
 controlled collective rotations suffice for full trace error under
 0.0155 before synthesis, for **every** $`N\ge1`$. Including both basis

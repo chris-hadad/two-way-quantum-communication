@@ -1,5 +1,7 @@
 # Four answers from a single error position
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 Bob can tell Alice where to look without telling her what he saw.
 On the four [saved flags](counted.md) below, his survivor word in
 colors differs from a codeword at just one position. Reporting that

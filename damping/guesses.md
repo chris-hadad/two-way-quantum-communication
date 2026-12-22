@@ -1,5 +1,7 @@
 # A return to the same three signals
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 A branch on which Alice guesses every missing position
 correctly can carry **5.099940 bits**. The mean including
 her wrong guesses is only **2.092246 bits**. The good

@@ -1,5 +1,7 @@
 # Which information cost can stand in for actual messages?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 Use the notation and operational restrictions of the
 [coding theorem](report-cost.md). We can replace a cap on the
 asymptotic number of bits in the first message by a cap on

@@ -1,5 +1,7 @@
 # Four answers fall short at every length
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 A fourth answer really can help. On one [four-block input](error-directions.md)
 it adds exactly one eighth of an ebit to the best result with
 three answers. Could it be enough to match the leading rate of

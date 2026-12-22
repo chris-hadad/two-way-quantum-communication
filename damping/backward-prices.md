@@ -1,5 +1,7 @@
 # What a backward walk forgets
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 Imagine reversing the survivor choices one at a time in random
 order. What changes if we leave the last choice alone?
 

@@ -1,5 +1,7 @@
 # Changing the preparation
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 The [reference law](five-names.md) has nine site edges. Bits
 selecting the twin names can be correlated throughout
 the bank for free under the independence condition below.

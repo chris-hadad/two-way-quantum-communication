@@ -1,5 +1,7 @@
 # Why changing only the cosine sum cannot reach 20
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 At 20 flags the [21-flag prices](three-answers.md#two-bounds-paid-on-each-pair) give a genuine
 obstruction to this proof strategy. **Every mixture of those two
 price products and every nonnegative cosine envelope at the same

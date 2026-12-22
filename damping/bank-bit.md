@@ -1,5 +1,7 @@
 # One bit about four million survivors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 **An attainable gain.** In the [ordered experiment](counted.md)
 there is a preparation and one binary report that leave more than
 

@@ -9,19 +9,19 @@
   --sans:system-ui,-apple-system,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-padding-top:1.4rem}
+html{scroll-padding-top:4.2rem}
 body{margin:0;color:var(--ink);background:var(--paper);font:1.16rem/1.62 Charter,"Iowan Old Style",Georgia,serif}
-main{width:min(63.5rem,100%);margin:auto;padding:3rem clamp(1.2rem,5vw,4rem) 6rem}
+main{width:min(63.5rem,100%);margin:auto;padding:2.2rem clamp(1.2rem,5vw,4rem) 6rem}
 a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
 a:hover{color:#93412c}
-a:focus-visible,.scroll:focus-visible{outline:2px solid #944721;outline-offset:.2rem}
+a:focus-visible,.scroll:focus-visible,pre:focus-visible,summary:focus-visible{outline:2px solid #944721;outline-offset:.2rem}
 header,nav,.note,footer,table,.tag{font:500 .92rem/1.5 var(--sans)}
 header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1rem}
 header{font-size:.8rem;color:var(--accent);border-top:2px solid var(--accent);letter-spacing:.085em;text-transform:uppercase;font-weight:650}
 header a,time{color:var(--muted);letter-spacing:.01em;text-transform:none;font-weight:500}
 footer{margin-top:2.6rem;color:var(--muted)}
 h1,h2,h3,h4,h5{font-weight:600;text-wrap:balance;line-height:1.12;letter-spacing:-.022em;margin:1.25em 0 .7em;overflow-wrap:anywhere}
-h1{font-size:clamp(2.3rem,5.5vw,4.25rem);max-width:21ch;margin-top:.8em}
+h1{font-size:clamp(2rem,5.3vw,3.85rem);max-width:25ch;margin:.6em 0 .45em}
 h2{font-size:clamp(1.95rem,4.1vw,3rem)}
 h3{font-size:clamp(1.52rem,3vw,1.88rem);margin-top:2.1em}
 h4{font-size:1.32rem;margin-top:1.95em}
@@ -30,14 +30,39 @@ p{margin:.87em auto .87em 0}
 li+li{margin-top:.7em}
 ul,ol{padding-left:1.5rem}
 li::marker{color:var(--accent);font-weight:600}
-.lead{font-size:clamp(1.28rem,2vw,1.51rem);line-height:1.48;max-width:59ch}
-.result{background:var(--wash);border-left:4px solid var(--accent);padding:.45rem 1.35rem;margin:1.9rem 0}
+.lead{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.48;max-width:59ch}
+.result{background:var(--wash);border-left:4px solid var(--accent);padding:.45rem 1.35rem;margin:1.25rem 0}
 .result p{max-width:72ch}
 .result p+p{font:500 .95rem/1.55 var(--sans);color:#324f4b}
 .intro{font-size:1.1rem}
-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));column-gap:1.7rem;margin:1.5rem 0}
-nav a{display:flex;gap:.75rem;align-items:baseline;border-top:1px solid var(--line);padding:.65rem 0;text-decoration:none}
-nav span{min-width:1.5rem;text-align:center;color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
+#contents{font-size:1.52rem;margin-top:1.5em}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.7rem;margin:.85rem 0 1.2rem}
+nav a{display:block;border-top:1px solid var(--line);padding:.65rem .15rem;text-decoration:none}
+nav a:hover strong,nav a:focus-visible strong{text-decoration:underline}
+nav strong,nav span{display:block}
+nav strong{font-size:1rem}
+nav span{color:var(--muted);font-weight:400}
+.index-links{font:600 .94rem/1.85 var(--sans)}
+article header .topic{font-weight:700;letter-spacing:.01em;color:var(--accent)}
+article header a{overflow-wrap:anywhere}
+article footer a{max-width:47%;overflow-wrap:anywhere}
+article footer a:last-child{text-align:right;margin-left:auto}
+article h3 .return{font:500 .82rem/1.4 var(--sans);letter-spacing:normal;white-space:nowrap;margin-left:.25rem}
+.jump{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;gap:.2rem;margin:.5rem 0 0;background:var(--paper);border-bottom:1px solid var(--line)}
+.jump a{border:0;padding:.66rem .1rem;font-weight:650}
+.jump a:hover,.jump a:focus{text-decoration:underline}
+.jump a:focus{outline:2px solid #944721;outline-offset:-2px}
+header a.next{white-space:nowrap}
+@media screen and (max-width:360px){.jump{font-size:.8rem}}
+@media screen and (max-width:300px){.jump{position:static;flex-wrap:wrap}}
+.separate{color:var(--muted);font:500 .85em/1.35 var(--sans)}
+p:has(>.alias){margin:0;line-height:0}
+.alias{display:inline-block;width:0;height:1px}
+#chapters ul{columns:2;column-gap:3rem;font:500 .97rem/1.45 var(--sans)}
+#chapters li{break-inside:avoid;margin:0;padding:.32rem 0}
+#chapters h3{border-top:1px solid var(--line);padding-top:1rem}
+#chapters h3+p{color:var(--muted)}
+article:target>header{border-color:var(--accent)}
 article{padding-top:4.1rem}
 article h2{margin-top:.85em}
 .scroll,pre{max-width:100%;min-width:0;overflow:auto}
@@ -51,6 +76,8 @@ menclose{padding:.26em .45em;border:1px solid var(--accent)}
 pre{background:#eff3f2;padding:1rem;border:1px solid var(--line);line-height:1.4}
 code{font: .88em/1.45 ui-monospace,"SFMono-Regular",Consolas,monospace;overflow-wrap:anywhere}
 pre code{font-size:.77em}
+pre:has(> code.language-sh),pre:has(> code.language-bash){white-space:pre-wrap;overflow-wrap:anywhere}
+pre>code.language-sh,pre>code.language-bash{font-size:.82em}
 table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.89rem;width:100%;margin:1rem 0}
 th,td{border-bottom:1px solid var(--line);padding:.62rem .54rem;text-align:left;vertical-align:top;min-width:7rem}
 th{font-weight:680;color:var(--accent)}
@@ -59,7 +86,13 @@ details{margin:1.1rem 0}
 summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95rem/1.5 var(--sans)}
 @media screen and (max-width:760px){
   body{font-size:1.08rem}
-  main{padding-top:1.7rem}
+  main{padding-top:1.15rem}
+  nav{grid-template-columns:minmax(0,1fr)}
+  #chapters ul{columns:1}
+  article footer a{max-width:100%}
+  article footer{align-items:flex-start;flex-direction:column}
+  article footer a:last-child{text-align:left;margin-left:0}
+  article header{letter-spacing:.025em}
   .inline{display:inline-block;vertical-align:middle;max-width:100%;overflow:auto;padding:.1em .04em}
   .equation{font-size:.97rem;gap:.45em}
   header{font-size:.73rem}
@@ -71,7 +104,7 @@ summary{cursor:pointer;overflow-wrap:anywhere;color:var(--accent);font:600 .95re
   body{background:white;font-size:11pt;line-height:1.42}
   main{padding:0;max-width:none}
   article{break-before:page;padding-top:0}
-  header a,footer{display:none}
+  header a,footer,.return,.jump{display:none}
   h2,h3,h4,header{break-after:avoid}
   p,li{orphans:3;widows:3}
   a{color:inherit}

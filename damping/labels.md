@@ -1,5 +1,7 @@
 # One binary label per survivor cannot suffice
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Pick any division of the five sites into two colors at each
 position. Bob may use **any** finite stochastic function of
 the whole survivor color word as his first measurement.

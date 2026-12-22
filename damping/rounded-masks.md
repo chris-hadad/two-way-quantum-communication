@@ -1,5 +1,7 @@
 # How to round a biased prediction
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 A cut side may carry three names with probabilities .50, .45
 and .05. Counting all three ignores the bias. Dropping the
 last name would erase a possible outcome. We can instead keep

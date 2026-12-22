@@ -1,5 +1,7 @@
 # A directed test for the positive Euclidean ball
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 [ball.cpp](../checks/balanced/ball.cpp) checks the geometric condition in
 [the mixture proposal](split-forecast.md) for $`d=2`$.
 For all $`w\ge0`$, including the boundary, the required inequality is

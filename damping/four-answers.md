@@ -1,5 +1,7 @@
 # Four answers, four blocks and two different limits
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 Suppose the receiver can send twice as many different answers as a
 bit allows. What should he say? On one input, he should **locate an
 error without giving away the value of the symbol**. That report gains

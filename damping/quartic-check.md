@@ -1,5 +1,7 @@
 # Checking the two quartic reports
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 The [experiments](quartic.md) use exact probabilities. The truncations
 below apply only to their verification. From the repository root run
 

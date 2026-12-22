@@ -1,5 +1,9 @@
 # Two separated laboratories
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
+[Test the cutoff](experiment.md) · [The short circuit](tangent.md)
+
 All vector bases start at zero, except the three cases indexed by $`i=1,2,3`$.
 Let $`A,A',B,E`$ be qutrits. Alice holds $`A'`$, Bob holds $`B`$ and neither
 can access $`E`$. The channel is the partial trace over $`E`$ after

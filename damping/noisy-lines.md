@@ -1,5 +1,7 @@
 # Charging a word on all seven lines
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#any-finite-report-at-seven)
+
 This is the proof of the [seven-block theorem](noisy-seven.md).
 The two laboratories can choose the preparation and both
 measurements together. The price of one first answer will

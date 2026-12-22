@@ -1,5 +1,7 @@
 # When a complete product list can reach the transpose bound
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 The hidden type is a real cost. Once the disagreement word
 is resolved, a complete list of product Kraus operators can
 reach the same asymptotic rate as PPT processing for the

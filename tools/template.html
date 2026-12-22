@@ -9,34 +9,27 @@
 </head>
 <body>
 <main id="top">
-<header class="mast"><span>Quantum information &nbsp; / &nbsp; Research note</span><time datetime="2026-12-22">22 December 2026 UTC</time></header>
+<header class="mast"><span>Quantum information &nbsp; / &nbsp; Research chapters</span><time datetime="2026-12-22">22 December 2026 UTC</time></header>
+<nav class="jump" aria-label="Jump links">
+<a class="skip" href="#contents" aria-label="Skip to reading routes">Start</a>
+<a class="skip" href="#guide" aria-label="Skip to the channel proof">Proof</a>
+<a class="skip" href="#preprint-papers-and-citations">Papers</a>
+<a class="skip" href="#checks">Checks</a>
+<a class="skip" href="#chapters" aria-label="Skip to the full chapter index">Index</a>
+</nav>
 <h1>Two-way quantum communication from one optimized probe</h1>
-<p class="lead">Can a sender generate entanglement faster by adjusting each channel input to earlier messages from the receiver?</p>
+<p class="lead">Can a sender share more entanglement by changing each new input in response to feedback?</p>
 <div class="result">
-<p><strong>Our answer is no</strong> for finite-dimensional memoryless channels with unlimited classical communication both ways and no initial shared entanglement. The sender can approach capacity by repeating a single choice of input. The two laboratories can still use feedback to distill the resulting states together over arbitrarily large blocks.</p>
-<p>This is a proof proposed for scrutiny. The mathematics, code and internal checks involved substantial AI work under human direction. The results have no external review or formal certification.</p>
+<p><strong>Repeating one well-chosen input can approach the same rate.</strong> We count reliable Bell pairs per use of a finite-dimensional memoryless channel in the long run. The labs start without shared entanglement. They can still send free classical messages both ways and process many outputs together.</p>
+<p>Chris Hadad directed the research. AI systems developed the mathematics and code. <a href="#contributions">Internal review only</a> · <a href="#provenance">Evidence and corrections</a></p>
 </div>
-<p class="intro"><a href="#references-joint-and-individual-outputs">Singh and Wilde</a> give the same capacity formula. Their marginal simulation raises a sharper question. What if we want the whole state right? Our <a href="#joint-simulation">joint bound</a> uses one probe output per call plus a square-root supply of extra Bell pairs at fixed accuracy. The <a href="#joint-simulation-lower-bound-and-an-exact-answer">qutrit test</a> shows that order can be necessary.</p>
-<p class="intro"><strong>Draft 2 · <a href="#qubit-paper">Qubit instruments and the limits of classical readout</a>.</strong> How can a single classical record suffice for every test of a qubit, even though the simulator cannot return that qubit? <a href="#qubit-paper-try-the-example">Try the example</a> or <a href="#checks-the-qubit-draft">check the sharp thresholds</a>.</p>
-<p class="intro"><strong>Can a bit and a qubit hide a tetrahedron?</strong> A <a href="#shared-choice">binary instrument</a> passes the rank tests for projective simulation, yet no input projective simulator can reproduce it. Try the <a href="#white-noise">four-label test at visibility ¾</a>, read <a href="#pauli">why the Pauli thresholds survive</a> or <a href="#checks-qubit-instruments">run the checks</a>.</p>
-<p class="intro"><strong>Can feedback help on two saved blocks?</strong> A bit using <a href="#ternary">zero, one and a common third probability</a> cannot beat optimized silence in the specified order. A <a href="#extracting-a-bit">rare bit</a> can already witness a gain on a fixed input. At eight, a tie with three rails requires <a href="#eight-tests">over 2,330 effective survivor words</a>. Start with <a href="#first-tests">the experiment</a> or <a href="#checks-ternary">check the numbers</a>.</p>
-<p class="intro"><strong>Could every small quantum state agree while the yields differ?</strong> On 500 saved blocks <a href="#matching-paper">the matching paper</a> gives two inputs agreeing on all of Bob's system plus any 55 complete blocks. The gap exceeds 7.21 ebits per 500 blocks on repetition in the stated measurement order. Try <a href="#matched-small-six-words-at-eight">the eight-block example</a> or <a href="#checks-the-matching-paper">check the paper calculations</a>.</p>
-<p class="intro"><strong>Can a 449th answer help?</strong> <a href="#how-many">Yes, on eight saved blocks</a> under a small bound on the spread of the likelihoods. See <a href="#simplex">why 449</a> and <a href="#one-preparation">how to use one input</a>. The <a href="#rms">moment test</a> rules out the leading target for a whole class of reports. On long banks <a href="#rare-columns">a smaller gain survives</a> while the diameter vanishes. <a href="#checks-how-many-answers">Check the numbers</a>.</p>
-<p class="intro"><strong>Can four answers match three rails?</strong> <a href="#reversals">No at any length</a> in the five-site experiment with this order of measurements. Through seven saved blocks, <a href="#noisy-seven">any finite first report</a> falls short. Try <a href="#noisy-seven-where-a-false-gain-comes-from">a one-block example</a> or <a href="#checks-any-finite-report-at-seven">the numerical check</a>. <a href="#shared-edges">At 13–21</a> the replies have to work in different orders on the same state.</p>
-<p class="intro">With a free choice of <a href="#two-crossings">63 preparation weights</a>, even a stochastic first answer of arbitrary finite size cannot beat optimized silence on two blocks. In <a href="#three-choices">another family</a> three answers still beat every bit after reoptimizing both inputs. The distinction survives <a href="#three-trial">erasure of the answer</a>.</p>
-<p class="intro">What can a third answer buy? On <a href="#biased-cycle">two saved blocks with a biased cycle</a>, three answers beat every bit on that same preparation. Even so, <a href="#three-reports">three answers fall short of three rails at every length</a> in this measurement order, even when the laboratories can choose any joint preparation. Check <a href="#three-words">the three missing words</a> or the <a href="#opposite-chains">two opposite orders</a>.</p>
-<p class="intro">Start with <a href="#guide">the five-step argument</a>, inspect <a href="#clock-the-absolute-rotations-cancel">the cancellation at its heart</a> or go straight to <a href="#experiment">the failed three-site test</a>. The <a href="#contributions">contribution account</a> and <a href="#provenance">correction record</a> describe what was checked.</p>
-<p class="intro"><strong>Preprints on Zenodo.</strong> Chris Hadad's <a href="https://zenodo.org/records/25457944">one-bit article</a>, <a href="https://zenodo.org/records/25458091">extended proof record</a> and <a href="https://zenodo.org/records/25471898">matching paper</a> have internal verification. See the <a href="#preprint">paper guide</a>, <a href="#record">companion guide</a> and <a href="#contributions-the-focused-paper">AI disclosure</a>. Read the <a href="#threshold">explicit bit</a>, <a href="#density">rank bound</a> or <a href="#sign-words">shorter example</a>. Even with arbitrary joint preparations, <a href="#one-bit">one bit cannot beat three rails</a> to first order in the five-site experiment.</p>
-<p class="intro">The <a href="#balanced">bound for balanced five-site designs</a> compares with the same three-rail coefficient. It allows arbitrary report size on a narrower class of preparations. The ordinary two-way capacity of the damping channel remains open. See also <a href="#complementary">the December revision of the related preprint</a>.</p>
-
-<p class="intro">This reading copy includes the proof chapters and source listings. The PDFs and editable sources are separate downloads. Links to them in this copy show <a href="#paper-files">where to find the files</a>.</p>
-
-<h2 id="contents">Contents</h2>
+<h2 id="contents">Choose a reading route</h2>
 <nav aria-label="Contents">
 <!-- CONTENTS -->
-<a href="#assets"><span>·</span>Program listings and data</a>
 </nav>
-<p class="note">The first two numbered chapters give the main proof. Equations use native MathML. On a small screen, scroll longer equations and tables horizontally. This file contains no active scripts. The checks and their data are supplied in the repository.</p>
+<p class="index-links"><a href="#chapters">All chapters by subject</a> · <a href="#results">Results by question</a> · <a href="#references">Prior work</a> · <a href="#assets">Program listings</a></p>
+<p class="intro"><a href="#references-joint-and-individual-outputs">Singh and Wilde</a> give the same capacity formula. Our <a href="#joint-simulation">joint-state comparison</a> asks what it costs to preserve correlations across an entire experiment. The ordinary capacity of <a href="#damping">amplitude damping</a> remains open.</p>
+<p class="note">Use Find to search this file. Scroll wide equations or tables sideways. The text and native MathML work offline without scripts. <a href="#paper-files">Manuscript files</a> and executable checks come separately. Keep the <a href="#provenance-citing-and-correcting-a-revision">Git revision</a> with this copy.</p>
 <!-- TEXT -->
 <footer><span>Two-way quantum communication</span><a href="#top">Back to the beginning ↑</a></footer>
 </main>

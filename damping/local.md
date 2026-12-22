@@ -1,5 +1,7 @@
 # Keeping two orientations through a local measurement
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 On [the uniform measured pair](halves.md), the canonical
 decoder gives **2.697651543 bits** and, in a separate rank-six
 test, **221/243** overlap. A weighted version gives **305/333**

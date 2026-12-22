@@ -1,5 +1,7 @@
 # A second proof and the high-rate LOCC exponent
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
 This [independent derivation](../PROVENANCE.md#results-on-amplitude-damping) replaces the
 sector expansion by a complex interpolation of the two Kraus
 operators **inside the entire adaptive experiment**. It leads

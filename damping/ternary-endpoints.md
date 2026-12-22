@@ -1,5 +1,7 @@
 # When an endpoint can tie
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#ternary)
+
 [The bit table](ternary.md) · [Coarse intervals](ternary-intervals.md)
 · [Forecasts](ternary-forecasts.md)
 

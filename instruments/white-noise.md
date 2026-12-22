@@ -1,5 +1,7 @@
 # A tetrahedral measurement under white noise
 
+[Research home](../README.md) · [Qubit instruments](README.md) · [Checks](../checks/README.md#qubit-instruments)
+
 The [qubit counterexample](shared-choice.md) uses two labels.
 Here the classical label itself takes four values. There is
 a measurable difference between the rank conditions and

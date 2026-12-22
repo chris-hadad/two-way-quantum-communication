@@ -1,5 +1,7 @@
 # How long a list must the first answer leave?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#first-measurements)
+
 At eight saved blocks there are 390,625 possible survivor words.
 If Bob narrows them to 2,000 with error at most **one in 4,000**,
 can Alice exploit that much information to match three rails at

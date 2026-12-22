@@ -1,5 +1,7 @@
 # Finite bank reconstruction from the five-site flag
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 For the specified $`m=2{,}000{,}000`$ groups of two flags, the entropy gain
 over $`2m B_*`$, in nats per bank, is at least
 

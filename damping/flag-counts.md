@@ -1,5 +1,7 @@
 # Counting active orientations at four, five and six flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 With four balanced cuts, **six** orientations can earn a refund on the
 same reply. Their combined refund can come within half a percent of
 the bound we need. Counting the boxes large enough to qualify leaves

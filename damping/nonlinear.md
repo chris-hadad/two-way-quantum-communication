@@ -1,5 +1,7 @@
 # A reply can matter even when the final decoder is fixed in power
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 Consider the [same public input](readout.md#inputs-and-observable).
 The two labs want to determine the string of disagreements
 between their orientations before proceeding. On the five-hit

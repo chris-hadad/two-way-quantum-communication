@@ -1,5 +1,7 @@
 # Counting and checking the grids
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#ternary)
+
 [The bit table](ternary.md) · [Run the checks](../checks/README.md#ternary)
 
 The calculation starts from the 25 cell positions. It generates

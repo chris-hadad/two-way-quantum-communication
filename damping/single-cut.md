@@ -1,5 +1,7 @@
 # One cut is forced at the optimum
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Use [the overlapping measurement](combined.md) on a triple.
 Even a prior chosen from **all distributions on 1,000
 edge words**, including correlations and zeros, leaves

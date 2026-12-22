@@ -1,5 +1,7 @@
 # What a second survivor reveals about the first pair
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 A heavily biased preparation can have *perfectly uniform*
 survivor labels. It can even retain enough conditional entropy
 to clear the three-rail slope test before either lab speaks. There is another

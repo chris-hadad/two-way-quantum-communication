@@ -1,5 +1,7 @@
 # Two interference terms beyond diagonal effects
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 ## Result
 
 A diagonal final effect lets us work with probabilities on

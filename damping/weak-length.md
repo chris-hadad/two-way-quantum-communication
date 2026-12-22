@@ -1,5 +1,7 @@
 # Three is the optimal length for a single weak report
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 Here one bounds the **maximum** deviation on every survivor
 word. Under a [uniform RMS diameter bound](how-many.md), the
 optimal alphabet at second order instead grows with the length

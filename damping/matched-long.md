@@ -1,5 +1,7 @@
 # Matching eleven percent of the blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#matching-quantum-states)
+
 How can one input look so much like the other and still leave
 nearly the full silent yield? On the low side we use a code
 with few words. On high we use a function of **just a few

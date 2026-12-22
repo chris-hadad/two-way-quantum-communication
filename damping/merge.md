@@ -1,5 +1,7 @@
 # A coherent list that defeats a range of order tests
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 **An obstruction to extending the proof.** On the
 [original pair](unequal.md) there is a complete list of
 product Kraus operators with all of the following properties.

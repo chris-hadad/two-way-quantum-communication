@@ -1,5 +1,7 @@
 # A receiver partition cannot reach the three-rail threshold
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 For the two $`(8,3,1)`$ sectors in [the pooling example](pool.md) let Alice
 start with any joint diagonal filter and announce its outcome.
 For each outcome Bob can use **any partition of his 64 survivor

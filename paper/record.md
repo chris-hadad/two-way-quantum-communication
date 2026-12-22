@@ -1,5 +1,7 @@
 # Extended proof record for five-site entanglement distillation
 
+[Papers and citations](README.md#papers-and-citations) · [Cite this record](README.md#technical-companion) · [Research home](../README.md)
+
 **Chris Hadad · Technical companion · 19 December 2026 · Internal checks only**
 
 [Zenodo companion](https://zenodo.org/records/25458091) · [Zenodo article](https://zenodo.org/records/25457944) · [Hexagon companion](https://hexagonmath.org/abs/2612.05075v1)

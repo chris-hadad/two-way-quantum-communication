@@ -1,5 +1,7 @@
 # Why changing just the strength of the merge fails
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 The [previous chapter](merge.md) used a family of paired operators and checked a square of thresholds. Here a second calculation gives a different mixture and rules out an entire class of local repairs. The inequalities at $`k=6.8`$ leave room for a strict gain. A finite product instrument below earns **2.8188510763579 to 2.8188510763580 bits per successful pair** and meets the two inequalities with equality. Its leading advantage over the three-use benchmark is between 0.0002137432433 and 0.0002137432434 bits per use per unit of $`v`$.
 
 **This instrument fails a necessary LOCC test.** Changing the parameter to $`k=5.8`$ rules out the specified refined instrument. A separate bound below covers mixtures of all matching projectors of any size, the merged construction with its stated pairwise cancellations at *any* weight, and arbitrary zero-yield product outcomes. The bound concerns this family. It leaves open other product maps, different cancellation strategies and other ways to process the state.

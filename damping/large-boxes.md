@@ -1,5 +1,7 @@
 # When the surviving names are almost uniform
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 **A four-answer protocol that reaches the leading three-rail
 target would have to leave a large, uneven box of possibilities.**
 This earlier necessary condition holds in the [ordered five-site

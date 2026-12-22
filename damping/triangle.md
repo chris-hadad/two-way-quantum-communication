@@ -1,5 +1,7 @@
 # One preparation that defeats every joint report
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Divide the five sites into a singleton 0 and two doublets
 1 and 2. Call the parts colors. On each flag choose an edge
 joining colors 01, 02 or 12 with probabilities $`1/5,1/5,3/5`$,

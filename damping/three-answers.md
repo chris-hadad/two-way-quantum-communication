@@ -1,5 +1,7 @@
 # How many first answers does a leading gain need?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 Bob can use [a third answer](permutations.md) to gain a quarter
 of an ebit on three saved flags, compared with the best binary
 report on that input. Could he use it on a longer bank to

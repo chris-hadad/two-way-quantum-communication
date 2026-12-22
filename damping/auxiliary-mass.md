@@ -1,5 +1,7 @@
 # Can more first outcomes share the same correction?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 Here is a limitation on the natural first attempt, allowing
 arbitrary real three-site contrasts and arbitrarily many first
 outcomes. Fix one main cut with small side 34 on all axes.

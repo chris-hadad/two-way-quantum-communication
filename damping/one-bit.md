@@ -1,5 +1,7 @@
 # One bit can help but cannot beat three rails
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 A [nonlinear yes-or-no measurement](threshold.md) can beat
 optimal silence. So can a [shorter bit](sign-words.md) or a
 [fully noisy report](quartic.md). Could the same freedom also

@@ -1,5 +1,7 @@
 # Four flags with a choice of hashing sender
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 A lab can wait until the last message to decide which way to hash.
 The same bound applies to either choice, even if the labs return to
 the four flags many times. The key is to give every prefix a price

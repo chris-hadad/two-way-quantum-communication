@@ -1,5 +1,7 @@
 # A certificate over all likelihoods
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 For every coarse posterior q the proof needs predictions
 that price **all** finer likelihoods f, including zeros.
 Then the predictions must cover every q. Both tasks are

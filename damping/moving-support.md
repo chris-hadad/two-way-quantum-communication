@@ -1,5 +1,7 @@
 # How much of the input must change when a reply can wait?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 **For one specified bit on two saved flags, the best late reply
 gains between .014295801913 and .014295801914 nats over the best
 early one.** Both optimizations can change the preparation.

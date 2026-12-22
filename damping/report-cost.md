@@ -1,5 +1,7 @@
 # The cost of a report that Alice can use
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 A short list can save communication. It can also change the
 quantum operation. Here is a way to shorten the list while
 preserving the intended empirical decisions and at least the

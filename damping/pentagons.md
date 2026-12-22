@@ -1,5 +1,7 @@
 # The five-cycle and a larger part of the balanced polytope
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 ## Result
 
 Use the [five-site experiment](counted.md) at every positive

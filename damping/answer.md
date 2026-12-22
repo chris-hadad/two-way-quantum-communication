@@ -1,5 +1,7 @@
 # A useful bit already known at the losses
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Can Bob help Alice choose the cuts without reducing the
 entropy of the survivors given the losses? **Yes.** The
 answer can be worth more than a tenth of an ebit per flag

@@ -1,5 +1,7 @@
 # The fixed one-percent input
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 On this input the order is strict. Omitting the weak sign earns the
 most. When the sign is compulsory, waiting to choose the cuts earns
 more than choosing them early. In addition, the optimal joint laws of

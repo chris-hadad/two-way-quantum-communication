@@ -1,5 +1,7 @@
 # Four triples sharing six survivors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 Four triples can share six signals and still earn more than
 two disjoint triples at the same individual test strength in the signed family.
 The comparison allows each shared signal to be used twice.

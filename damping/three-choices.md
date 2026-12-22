@@ -1,5 +1,7 @@
 # Three answers still win when the preparation can change
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Mixtures of two crossing designs](../contents.md#mixtures-of-two-crossing-designs) · [Checks](../checks/README.md#changing-the-preparation)
+
 Can a bit catch up with the [three answers on a biased cycle](biased-cycle.md)
 if Alice changes the input to suit the bit? It closes part of the gap.
 Even with all six omission probabilities free to move under two

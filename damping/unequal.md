@@ -1,5 +1,7 @@
 # Unequal weights and the order of the messages
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 **Theorem.** Pool the original one-count successes from
 three excitations on eight sites into pairs. No intermediate
 measurement, partition or first speaker is prescribed. Allow

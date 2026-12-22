@@ -1,5 +1,7 @@
 # Certifying an entropy bound on every row
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Mixtures of two crossing designs](../contents.md#mixtures-of-two-crossing-designs) · [Checks](../checks/README.md#changing-the-preparation)
+
 The [63-word theorem](two-crossings.md) uses one price for every
 occupied color word a and possible survivor color j. This chapter
 gives the proof, the finite data and two tests that explain why the

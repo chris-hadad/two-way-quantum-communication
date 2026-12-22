@@ -1,5 +1,7 @@
 # Both orientations on one real cut
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 Use the [five-site notation and information budget](ten-edges.md).
 The original pair is $`A_i`$ and the redrawn pair is $`B_i`$.
 The redraw keeps the actual loss word E and transcript F.

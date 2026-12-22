@@ -1,5 +1,7 @@
 # A limit at every strength for overlapping products of marks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 One joint diagonal measurement can contain all the triples on the
 same signals. Their useful biases cannot simply be added. The
 following bound holds for **every** positive measurement of the

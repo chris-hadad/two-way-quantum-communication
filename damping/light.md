@@ -1,5 +1,7 @@
 # How two predictions cover the light edges
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 This is the second argument for [balanced designs](balanced.md).
 Use nats, $`c_*=(5/6)\ln 3`$ and $`Y=H(X\mid E,S,R)`$.
 With $`x\le y`$ the two least edge probabilities, use it

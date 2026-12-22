@@ -1,5 +1,7 @@
 # When the entire survivor word is uniform
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 On the [original flags](sharing.md#physical-order-and-exact-score),
 allow arbitrary public diagonal preparation, represented by a
 law $`p`$ of the occupied word $`A`$, with independent fair orientations

@@ -1,5 +1,7 @@
 # Arbitrary two-site receiver blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 The [balanced-basis proof](acyclic.md) needs equal
 diagonal entries inside each coherent two-site block.
 What happens if the receiver favors one site? The

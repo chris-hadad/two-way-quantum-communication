@@ -1,5 +1,7 @@
 # What a first projective measurement costs
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 Take two independent uniform [eight-site blocks](sector.md#the-original-histories-and-the-upper-test)
 with three initial excitations each. Bob has reported exactly one
 survivor in each block. He now holds two eight-dimensional systems.

@@ -1,5 +1,7 @@
 # One explicit yes-or-no question beats omission
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Bob can gain with a **deterministic partition**. He does not need
 an outcome with a finely adjusted likelihood on each word. He
 needs to preserve coherence among the words on the same side

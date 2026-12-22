@@ -1,5 +1,7 @@
 # Exact leading cost when the error must vanish
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 Take either of the [two explicitly specified state families](cost-input.md)
 with the public draw already supplied. Let $`b_N`$ be the maximum
 initial extra Bell stock of a protocol. On these examples the

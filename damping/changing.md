@@ -1,5 +1,7 @@
 # When the preparation changes with the bank
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 A report that carries vanishing information per flag **given the
 losses** can change the best reply even when the support graph is
 connected at every size. The [three-flag example](majority.md)

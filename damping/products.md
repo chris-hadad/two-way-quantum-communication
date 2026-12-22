@@ -1,5 +1,7 @@
 # Comparing products without revealing them
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Give the five sites marks $`+1,+1,-1,-1,0`$ in any order
 at each position. Split the bank into disjoint groups of
 at least three positions each. The product of the survivors'

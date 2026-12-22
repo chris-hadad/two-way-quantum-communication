@@ -1,5 +1,7 @@
 # One preparation for the whole first report
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 We first solve the local problem for a **specified** weak first
 measurement. This is the step that lets us [optimize over all
 such measurements](simplex.md) afterward. One input has to work

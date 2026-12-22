@@ -1,5 +1,7 @@
 # Arbitrary reports on the original flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Here is a converse that does **not** ask what Alice decodes.
 Before an informative preparation, even an unrestricted stochastic
 diagonal message from Bob on the whole bank, followed by arbitrary

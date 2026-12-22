@@ -1,5 +1,7 @@
 # One receiver intervention at any length
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 Consider $`n\ge1`$ independent five-site one-counts with
 an arbitrary initial Alice instrument and announcement.
 Allow one joint Bob instrument chosen from that report

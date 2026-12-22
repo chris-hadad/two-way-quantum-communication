@@ -1,5 +1,7 @@
 # How to prove which replies are indispensable
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 This gives a global certificate for the [two sign
 experiments](sign.md). At the exact optimum **every
 compatible positive-prior entry of the stated menu is

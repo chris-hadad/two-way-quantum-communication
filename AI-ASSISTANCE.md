@@ -1,5 +1,7 @@
 # How this research was made
 
+[Research home](README.md) · [Human direction](#human-direction) · [AI research and review](#ai-research-and-review) · [New checks](#two-crossings-and-eight-blocks) · [Paper guides](paper/README.md#papers-and-citations) · [Corrections](#what-changed-under-scrutiny)
+
 **Updated 22 December 2026 UTC.** Chris Hadad directs this
 project. AI systems developed most of the mathematical arguments
 and wrote the verification software and exposition. That contribution
@@ -1029,6 +1031,16 @@ and obtained a stronger feasible bit. Codex prepared the integer
 checks and account of what they verify. These are arguments and
 internal calculations about a specific measurement order.
 No physical implementation or unrestricted capacity result is claimed.
+
+## Two crossings and eight blocks
+
+**22 December 2026.** Chris requested a researcher-first reorganization with an approachable introduction and continued monitoring of related papers. Two Codex reviewers read the published version from the perspectives of a researcher and a newcomer. Their findings informed the [reading routes](contents.md), [checks by result](checks/README.md#checks-by-result), [paper citations](paper/README.md#papers-and-citations) and [questions](questions.md). Codex wrote the new explanations, software and checks.
+
+For [mixtures of two uniform balanced designs](damping/mixed-inputs.md), Codex developed the moving charges in the disjoint case and the selection rule in the mixed case. A separate calculation worked from the mixed problem and the proposed tables, reconstructing the inequalities and checking the original sites. This verifies a proposed certificate. It is not an independent discovery of the tables.
+
+For [eight blocks](damping/hidden-parity.md), Codex examined correlated preparations and the cost of disclosing a survivor. A separate calculation used the supplied families, coefficients and earlier orientation estimates. An early squared-norm estimate missed a factor of two. The corrected upper estimate is 4/5. Both sets of bounds in the [calculation](damping/parity-checks.md) use the corrected analysis. Different Codex readers examined the mathematics and the public exposition.
+
+The [180-site reconstruction](damping/half-survival.md) starts from Pirandola's public description. Two calculations, one with a recurrence for means and one directly summing hypergeometric probabilities, agree at the reported precision. Both had access to the published rounded comparison. The 480-site figure is reported from the paper. None of these checks is a human replication. Different AI contexts can share systematic mistakes.
 
 ## What changed under scrutiny
 

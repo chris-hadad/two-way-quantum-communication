@@ -1,5 +1,7 @@
 # How many first answers need to be considered?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 For two [saved blocks](first-tests.md), allowing an arbitrary
 finite first report has the same optimum as allowing at most
 **25 answers**. For comparison, even **one bit** can always

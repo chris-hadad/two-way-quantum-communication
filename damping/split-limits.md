@@ -1,5 +1,7 @@
 # Why testing every split stops working at five flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 At four saved flags, [splitting off each position in turn](four-axis.md)
 and combining the four estimates puts the mean entanglement
 below the three-rail target for **every finite answer alphabet**.

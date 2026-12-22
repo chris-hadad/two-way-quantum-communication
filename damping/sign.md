@@ -1,5 +1,7 @@
 # A sharp test where one exceptional reply matters
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Take three [five-site flags](experiment.md) with the
 [dense preparation](#two-preparations). On each, give two
 sites a plus sign, two a minus sign and the fifth a zero.

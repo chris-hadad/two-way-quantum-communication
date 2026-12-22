@@ -1,5 +1,7 @@
 # Sharing signals at a fixed positive strength
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 The [one-sign ceiling](sums.md) limits an entire sum of
 triple products to constant total gain. A **string** of reports
 on the same triples behaves differently. The protocol below

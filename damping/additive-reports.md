@@ -1,5 +1,7 @@
 # A bit with a different bias on every word
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#short-bank)
+
 Bob has two survivors, each with a name from 0 through 4. He
 sends one bit. On names i and j the probability of the first
 answer is

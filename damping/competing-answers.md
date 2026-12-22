@@ -1,5 +1,7 @@
 # Four answers share one word
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 Can four-answer protocols match the leading high-loss rate of three
 rails? Under the two measurements described below, they fall short
 **at every length**. Alice may correlate the inputs across the entire

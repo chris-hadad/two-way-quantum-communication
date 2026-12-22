@@ -1,5 +1,7 @@
 # Noisy reports of a binary property on two blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#first-measurements)
+
 Bob can ask whether the names agree. If they do, he may send
 a red signal 80 percent of the time and blue otherwise. If
 they differ, the probabilities could be 30 percent red, 40

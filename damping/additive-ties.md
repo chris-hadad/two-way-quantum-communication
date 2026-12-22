@@ -1,5 +1,7 @@
 # Which reports can tie silence?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#short-bank)
+
 The [additive report bound](additive-reports.md) is sharp even
 for some informative reports. An answer can be harmless when it
 gives information already determined by the loss and the reply.

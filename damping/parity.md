@@ -1,5 +1,9 @@
 # How a parity measurement increases the half-survival rate
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md#damping-at-half-survival)
+
+[Compare with the later 180- and 480-site constructions](half-survival.md) · [Run the 252-use check](../checks/README.md#damping-at-half-survival)
+
 **12 December 2026.** The two-way entanglement generation rate of
 qubit amplitude damping at survival $`1/2`$ is at least
 **0.3063014185 ebits per physical use**. The [ordinary 252-site

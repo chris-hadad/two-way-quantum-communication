@@ -1,5 +1,7 @@
 # An exponential limit on adaptive transmission
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
 How quickly does success become unlikely above the upper curve?
 We bound the overlap with the desired entangled state for every
 block length. Our bound implies an exponential strong converse

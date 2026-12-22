@@ -1,5 +1,7 @@
 # All target sizes with orthogonal receiver columns
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 On one [measured pair](tight.md), allow any complete
 list of product Kraus operators $`A_j\otimes B_j`$ to local
 dimension $`K`$, retaining all outcomes. On each operator

@@ -1,5 +1,7 @@
 # A uniform strict loss on the balanced segment
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 ## Statement
 
 Prepare independent five-site flags. Designate two sites H and

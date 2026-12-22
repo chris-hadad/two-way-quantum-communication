@@ -1,5 +1,7 @@
 # Why an announced signed swap loses to independent processing
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 A count of compatible inputs gives an upper bound of about
 2.821151 ebits per pair, above the 2.817711 needed to match
 three rails. Yet **even joint PPT distillation after this

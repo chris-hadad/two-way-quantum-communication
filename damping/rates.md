@@ -1,5 +1,7 @@
 # From the public conversation to a rate per qubit sent
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md)
+
 ## The actual transcript
 
 Condition on the actual initial report. With A the occupied word,

@@ -1,5 +1,7 @@
 # A single-hit inequality suffices
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 The comparison works after summing over the original losses. At
 one fixed loss a price reduction used below can fail. Keep both
 the diagonal products and the subtracted positive parts in

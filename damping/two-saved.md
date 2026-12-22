@@ -1,5 +1,7 @@
 # No deterministic report beats silence on two blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#first-measurements)
+
 Write the 25 pairs of possible survivor names in a five-by-five
 grid. Color each cell by the answer Bob will give. He measures
 only the color. Alice knows two occupied rows and two occupied

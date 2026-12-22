@@ -1,5 +1,7 @@
 # Checking the scalar inequality on a whole interval
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Here are the details behind the [coarse side test](side-odds.md).
 Write $`\rho=8/11`$, $`q=1/\rho`$, $`\theta=.075`$. To prove
 the inequality on a band $`l\le\alpha\le h`$ use

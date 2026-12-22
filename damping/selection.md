@@ -1,5 +1,7 @@
 # What a random selection charges to the first message
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 ## Two forecasts and erasure
 
 Use the [two information identities](ten-edges.md) and early parameters from that comparison. Write Z for the first report and earlier survivors. Each shape below lists the number of high and low names on that side.

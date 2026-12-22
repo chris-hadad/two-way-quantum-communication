@@ -1,5 +1,7 @@
 # An all-length test using the actual likelihoods
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 Let J be uniform on all $`5^n`$ possible survivor words of the
 [ordered experiment](counted.md). For any finite
 stochastic first report, measure

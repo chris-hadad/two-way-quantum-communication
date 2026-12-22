@@ -1,5 +1,7 @@
 # Check of the limiting argument and a second effective route
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 This route uses a limit of the same local perturbations. We need
 strong approximation on two specified vectors. A unitary matching
 arbitrary inputs would be a much stronger statement. The argument

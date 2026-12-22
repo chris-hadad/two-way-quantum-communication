@@ -1,5 +1,7 @@
 # What Alice gains by waiting
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 Compare the two timings on the **same input**, keeping Bob's
 actual measurement compulsory. Then allow changes of preparation
 and compare with omission. The [original amplitudes](counted.md)

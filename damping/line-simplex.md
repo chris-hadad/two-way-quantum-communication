@@ -1,5 +1,7 @@
 # Five saved flags and any finite report
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 How much would it help to let Bob send an arbitrarily detailed
 first answer? In the [ordered experiment](counted.md) on five
 saved blocks, **every finite stochastic report** falls short

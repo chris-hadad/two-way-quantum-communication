@@ -1,5 +1,7 @@
 # How three-site contrasts determine the best alphabet
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#how-many-answers)
+
 At eight saved flags there are 390,625 possible survivor words.
 For each first answer divide its likelihood by its uniform mean
 over those words. The **diameter** is the largest RMS difference

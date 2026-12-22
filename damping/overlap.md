@@ -1,5 +1,7 @@
 # Why the connected sign measurements cannot beat three rails
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 We now bound the whole measurement family behind the
 [connected gain](growth.md), with a free initial preparation
 and **all** strengths. There is no expansion in the strength.

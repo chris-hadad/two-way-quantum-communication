@@ -1,5 +1,7 @@
 # A comparison at every loss, with no bound on the number of messages
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 **Main case.** On the original pair of eight-site successes let
 Alice make any first local operation and tell Bob how to divide
 each axis into two halves of four. Bob announces the XOR of his

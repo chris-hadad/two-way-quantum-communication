@@ -1,5 +1,7 @@
 # Waiting helps until the input is free
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Can Bob preserve more entanglement by combining two
 observations of the same survivors? Here is a test on
 three [saved five-site blocks](counted.md). On each

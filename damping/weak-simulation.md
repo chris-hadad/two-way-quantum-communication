@@ -1,5 +1,7 @@
 # Multiplicity changes the projective simulation of the weak test
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md#first-measurements)
+
 Does a measurement with three distinct eigenvalues behave like
 a three-level measurement? Even for one bit, the answer can
 depend on what happens to the quantum state. Here we give

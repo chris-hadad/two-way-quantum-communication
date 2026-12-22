@@ -1,5 +1,7 @@
 # Noncommuting receiver measurements at any length
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 The [one-intervention bound](length.md) survives a
 quantum change of the experiment. Retain the uniform
 five-site weight-two preparation, public count-one

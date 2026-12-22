@@ -1,5 +1,7 @@
 # How long do three rails remain optimal after a count?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
 **From zero through half survival, just four uniform count codes
 give the entire optimum when the labs choose one direction of
 distillation after the count.** Let $`n`$ denote block length,

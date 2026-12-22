@@ -1,5 +1,7 @@
 # Why the three unsharp Pauli thresholds survive
 
+[Research home](../README.md) · [Qubit instruments](README.md) · [Checks](../checks/README.md#qubit-instruments)
+
 The [missing shared choice](shared-choice.md) matters for some
 instruments, including the [four-label example](white-noise.md).
 For the unsharp Pauli family a symmetry supplies exactly that

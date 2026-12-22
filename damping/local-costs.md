@@ -1,5 +1,7 @@
 # Certifying a joint forecast and its prices
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 [The price verifier](../checks/balanced/costs.hpp) checks (1) and (2) of
 [the joint prediction](joint-cost.md) for all supplied rows.
 [The driver](../checks/balanced/costs.cpp) is called by [the complete check](../checks/README.md#balanced-designs).

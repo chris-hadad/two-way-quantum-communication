@@ -1,5 +1,7 @@
 # When the first message costs vanishing information
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Measure Bob's first report S by the extra information it
 carries about X **given the losses E**. This is an entropy
 cost in the proof. Classical communication itself is free.

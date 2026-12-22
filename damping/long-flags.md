@@ -1,5 +1,7 @@
 # A shorter proof from 25 flags onward
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 To finish the [three-answer proof](three-reports.md), keep just five
 sets of coefficients from [the long-length proof](three-answers.md).
 There is no need to optimize two prices together or to find a common

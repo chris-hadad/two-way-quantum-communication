@@ -1,5 +1,7 @@
 # How to cover every intermediate probability
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#ternary)
+
 [The bit table](ternary.md) · [Forecasts at a knot](ternary-forecasts.md)
 
 The two deterministic completions of a grid both obey the

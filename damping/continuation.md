@@ -1,5 +1,7 @@
 # What if the labs distill everything together?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 Consider the original pair of $`(8,3,1)`$ successes. Allow an
 arbitrary local instrument by Alice and public announcement.
 For each announcement Bob chooses **any partition** of the 64

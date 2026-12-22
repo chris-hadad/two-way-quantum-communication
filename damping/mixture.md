@@ -1,5 +1,7 @@
 # Why a common loss law costs something
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Here is the local inequality for the [posterior test](posterior.md).
 The term involving a single loss distribution for the whole
 mixture is important. Giving each hidden case its own loss

@@ -1,5 +1,7 @@
 # Five flags with overlapping answers
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 The [first general comparison at five](line-simplex.md) gives a
 deficit above .00391497 nats for every finite first report.
 The argument here gives a **larger deficit than that first

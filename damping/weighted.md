@@ -1,5 +1,7 @@
 # A communication cost even when later operations are free
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 On the [uniform measured pairs](tight.md) a protocol
 approaching the three-rail target has to communicate in
 **both** directions after the initial reports. There is

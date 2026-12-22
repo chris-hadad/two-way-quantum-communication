@@ -1,5 +1,7 @@
 # Why every bit loses some of the price
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Mixtures of two crossing designs](../contents.md#mixtures-of-two-crossing-designs) · [Checks](../checks/README.md#changing-the-preparation)
+
 A bit has a useful constraint. If the three forward likelihoods on
 one answer are in decreasing order, they are in increasing order on
 the other. The largest entry of each list makes it costly to use

@@ -1,5 +1,7 @@
 # Error and attainability in the response formula
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 The [balanced response bound](response.md) uses the following
 finite norm estimates on three flags. This chapter also
 checks when the local optimizing allocations are really

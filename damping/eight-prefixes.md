@@ -1,5 +1,7 @@
 # A bound along survivor prefixes
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#eight-tests)
+
 If the next survivor letter is predictable after Bob's answer
 and the preceding letters, what happens when Alice's cut puts
 two likely names on opposite sides? Either the side still carries

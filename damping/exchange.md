@@ -1,5 +1,7 @@
 # A phase can help on average and still lose the experiment
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 In this local protocol both labs coherently exchange two
 positions on **both** axes at once. With a small rotation
 at Alice, reversing Bob's phase moves the mean from below

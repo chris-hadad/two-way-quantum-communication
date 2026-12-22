@@ -1,5 +1,7 @@
 # Why a hidden decision still pays the integer price
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 Use nats. The following holds on an entire group. It also applies
 to a group cut out of a larger experiment when the stated Markov
 conditions hold. In particular it gives a sharp one-flag obstruction

@@ -1,5 +1,7 @@
 # A double can leave the same sign
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 On a triple of five-site, two-excitation one-count successes, the
 [ordered upper bound](triple.md) of **2.746125 nats** survives the
 following change. Bob can use any coupled effect diagonal in one product

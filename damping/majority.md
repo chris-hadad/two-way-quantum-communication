@@ -1,5 +1,7 @@
 # When the majority is already known at the losses
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 A single bit raises the optimum by exactly **one sixth of an
 ebit per success** on this preparation. This comparison lets
 the earlier experiment omit the test entirely. The absolute

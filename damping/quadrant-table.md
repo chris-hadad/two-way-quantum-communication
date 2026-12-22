@@ -1,5 +1,7 @@
 # Four arbitrary distributions on two saved blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 Split the five names on each block into two nonempty color
 classes. The two splits can be different. Bob's answer can
 depend on both survivors' colors. For each of the four color pairs he

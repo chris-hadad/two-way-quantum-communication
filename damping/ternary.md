@@ -1,5 +1,7 @@
 # One bit with three possible probabilities
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#ternary)
+
 Bob has one surviving name from each of two saved blocks. He
 could send a red signal with certainty when the two names agree,
 never send red when the first precedes the second, and send red

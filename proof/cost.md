@@ -1,5 +1,7 @@
 # A sharp square-root cost at fixed accuracy
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 For each fixed finite smooth family in [the finite lemma](finite.md)
 and fixed positive error tolerance the extra initial Bell-pair cost
 is $`O(\sqrt N)`$. For **one fixed family of two labels**, satisfying

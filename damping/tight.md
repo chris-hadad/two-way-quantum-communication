@@ -1,5 +1,7 @@
 # How much of the rate can a complete diagonal list keep?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 After the [balanced XOR measurement](halves.md) the best
 asymptotic mean positive reverse hashing yield per pair under
 complete diagonal product Kraus lists is **exactly**

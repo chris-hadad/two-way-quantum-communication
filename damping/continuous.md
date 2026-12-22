@@ -1,5 +1,7 @@
 # A continuous test when the eigenvectors mix all sites
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 The [endpoint calculation](rotation.md) also gives a
 necessary inequality on **any** finite local protocol
 on $`n\ge2`$ successes with this score. The cost below

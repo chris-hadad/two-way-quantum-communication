@@ -1,5 +1,7 @@
 # What wins in the weak limit
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 In the [response spectrum](response.md#the-two-spectra) the
 only positive terms have three centered contrasts on large
 sides, with eigenvalue $`\Gamma`$ for **twice** the quadratic

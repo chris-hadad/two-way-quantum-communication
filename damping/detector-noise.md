@@ -1,5 +1,7 @@
 # Noise before the first report
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#first-measurements)
+
 Suppose Bob calculates his answer probabilities as follows.
 Independently for each surviving name, with probability **3.142%**
 replace it by a uniform name from the five. He can apply any

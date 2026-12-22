@@ -1,5 +1,7 @@
 # Prediction on both ends of a new pair
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 Use the [light-edge calculation](light.md). Here is the
 late part, after the marked positions. The two estimates
 must use the same transcript on the same physical law.

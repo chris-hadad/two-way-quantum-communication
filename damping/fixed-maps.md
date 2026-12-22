@@ -1,5 +1,7 @@
 # Fixing both decisions costs a vanishing rate
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 In [the ordered experiment](counted.md), restricting
 Bob's joint survivor report and Alice's joint separating reply
 to **deterministic functions** preserves the best yield per

@@ -1,5 +1,7 @@
 # What survives if the labs erase the answer?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Mixtures of two crossing designs](../contents.md#mixtures-of-two-crossing-designs) · [Checks](../checks/README.md#changing-the-preparation)
+
 On the [ideal cycle](three-choices.md#attaining-the-price), Alice's
 cut already identifies Bob's answer. We can erase the answer for
 free. Now give every input word positive weight and make every

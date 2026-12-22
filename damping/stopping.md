@@ -1,5 +1,7 @@
 # A test at any point in the conversation
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 The [projective measurement theorem](first.md) starts before Bob
 gets information from Alice. What can we still test if either lab
 can speak first and both can return to the same systems? We can

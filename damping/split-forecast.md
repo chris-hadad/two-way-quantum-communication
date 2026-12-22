@@ -1,5 +1,7 @@
 # Why a sphere can certify all posteriors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 The likelihood that Bob uses on a given survivor is common
 to all its possible partners. A useful way to exploit this is to
 introduce **another** random index chosen from the survivor

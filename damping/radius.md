@@ -1,5 +1,7 @@
 # An explicit neighborhood for uniform survivors
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 We can give a numerical meaning to “sufficiently weak” in the [flat-law test](flat.md).
 With the same notation, for each used report set
 $`g=g_s`$, $`e=\|g\|_\infty`$ and $`t^2=𝔼_U g^2`$ for $`U`$

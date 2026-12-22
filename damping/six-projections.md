@@ -1,5 +1,7 @@
 # Six projections on seven flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 A single name at one site can matter across many choices of
 survivors. Here four answers have physically realizable
 projection values on **all 128 orientations**. Bounding each

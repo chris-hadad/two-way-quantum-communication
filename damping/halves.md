@@ -1,5 +1,7 @@
 # What the second measurement can recover
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 In the [paired experiment](pool.md), Bob has saved two successful
 blocks. Each has one survivor from three occupied sites out of
 eight. Can he learn something about the **pair**, let Alice

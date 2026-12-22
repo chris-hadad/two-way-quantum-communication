@@ -1,5 +1,7 @@
 # Recognizing every instrument with the largest gap
 
+[Research home](../README.md) · [Qubit instruments](README.md) · [Checks](../checks/README.md#qubit-instruments)
+
 [The sharp bounds](sharp-bounds.md) all have the **same equality
 cases**. One can recognize them by the classical label and a
 single binary test of the output. The proof has to allow a

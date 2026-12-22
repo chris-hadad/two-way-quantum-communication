@@ -1,5 +1,7 @@
 # How much coordination does the sector bound allow?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
 See also [the comparison with Pirandola v2](complementary.md). The revised preprint proves the same simple rank guarantee on a single sector. Swapping laboratories and complementing both labels relates the two counting rules.
 
 Take a qubit amplitude-damping channel with survival $`v`$. Alice and

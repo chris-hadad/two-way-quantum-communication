@@ -1,5 +1,7 @@
 # Predicting an answer on some words
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 At seven saved flags there are 78,125 possible survivor
 words. Suppose the first two letters already predict Bob's
 answer whenever the word begins with 00, 01, 10 or 11. He

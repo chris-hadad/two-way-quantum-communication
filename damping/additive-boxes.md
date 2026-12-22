@@ -1,5 +1,7 @@
 # An entropy bound on the whole box
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#short-bank)
+
 The [additive report bound](additive-reports.md) needs a
 prediction of the whole survivor word from the loss and the
 two reports. We will use the same cost on each coordinate as

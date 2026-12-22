@@ -1,5 +1,7 @@
 # Choosing the hashing sender on each path
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 The [triple comparison](triple.md) has a symmetry even though
 the two spaces have very different dimensions. On a
 credited individual Kraus path use either of these rules.

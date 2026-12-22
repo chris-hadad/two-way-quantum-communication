@@ -1,5 +1,7 @@
 # The cost of identifying the loss pattern
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 A natural way to use the five-hit states is to learn which
 pairs have a surviving singleton. Both labs can obtain a bit
 of this pattern by comparing parities. They can also do that

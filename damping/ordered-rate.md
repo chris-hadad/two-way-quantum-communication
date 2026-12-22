@@ -1,5 +1,7 @@
 # What the whole conversation earns
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 One flag is a block with one survivor out of two excitations on
 five sites. For any prior and any number of flags, a
 [restriction on the strength of the first report](bias.md)

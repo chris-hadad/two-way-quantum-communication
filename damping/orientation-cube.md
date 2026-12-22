@@ -1,5 +1,7 @@
 # Four answers on one cube of orientations
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 Imagine seven saved flags. Once Alice's pairs are fixed, there are
 128 ways to choose the survivors. Suppose that for each of Bob's
 four possible answers the most favorable choices are exactly

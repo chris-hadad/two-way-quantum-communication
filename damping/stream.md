@@ -1,5 +1,7 @@
 # Choosing the next pool by feedback
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 The [single-message result](soft.md) can be used **repeatedly**
 on a long stream. It also has a five-site version. The receiver
 may process the selected groups in any order, with arbitrary

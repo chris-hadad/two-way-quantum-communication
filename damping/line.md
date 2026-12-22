@@ -1,5 +1,7 @@
 # Sharp integer prices with coherent two-site blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 The [bank bound](acyclic.md) uses a line through the two
 points $`(m,\ln\,m)`$ and $`(m+1,\ln(m+1))`$. This page proves
 the inequality for one signal. The slope works even on the

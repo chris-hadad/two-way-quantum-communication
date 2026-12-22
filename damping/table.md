@@ -1,5 +1,7 @@
 # An entropy inequality on four by sixteen cells
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 Here is the finite part of the [ordered comparison](triple.md).
 It covers **every pair of nonnegative real tables**. The
 combinatorial search is over supports. We never discretize

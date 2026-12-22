@@ -1,5 +1,7 @@
 # Why three signals are exceptional
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 For the optimization over lengths and input preparations, see [the uniform estimate](weak-length.md). The [new balanced-design result](response.md) covers more than the uniform ten-pair input considered here.
 
 The [construction](gain.md) began as a test of an upper bound.

@@ -1,5 +1,7 @@
 # Linear parities cannot improve on revealing the orientations
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 After the [same public bit](readout.md#inputs-and-observable),
 one can compare many orientation bits at once. Good error
 correcting codes let the labs learn the disagreement pattern

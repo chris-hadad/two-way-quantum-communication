@@ -1,5 +1,7 @@
 # What partitioning can and cannot do
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md#damping-at-half-survival)
+
 Use the qubit channel with **survival** $`v`$ and loss probability
 $`1-v`$. All logarithms in the rate formulas are in bits. The channel
 isometry sends $`|0\rangle`$ to $`|0,0\rangle`$ and $`|1\rangle`$ to

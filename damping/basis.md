@@ -1,5 +1,7 @@
 # What a balanced basis changes about a lost excitation
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 Suppose two sites are occupied and only one excitation survives. In the site basis
 the loss label is the **other** site. Change to the sum and
 difference modes on the two sites and the loss now carries the

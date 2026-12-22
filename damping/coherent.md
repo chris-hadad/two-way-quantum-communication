@@ -1,5 +1,7 @@
 # A coherent failure of the single-cut price
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three survivors and one return message](../contents.md#three-survivors-and-one-return-message) · [Checks](../checks/README.md)
+
 The price $`P`$ in [the ordered proof](triple.md#one-cut-of-three-signals)
 fails on a physical path with a single possible receiver hit per
 active word. A complete product list shows that **even adding a fixed

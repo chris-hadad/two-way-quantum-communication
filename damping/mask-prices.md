@@ -1,5 +1,7 @@
 # The cost of two possible replies
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Here is the finite step of [the one-bit theorem](one-bit.md).
 For $`3\le n\le25`$ we prove
 $`\Delta=n\ln(5/2)-Y>n/1250`$. This includes a noisy

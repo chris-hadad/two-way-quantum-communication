@@ -1,5 +1,7 @@
 # A second proof for the six-by-six array
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 This gives an independent route to the equality case of the
 [weighted proof](unequal.md#equality-for-the-price). It uses a second
 contact argument and scalar inequalities in place of the positive

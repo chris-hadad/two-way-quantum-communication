@@ -1,5 +1,7 @@
 # A single joint receiver message cannot win
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 Start with [the paired experiment](pool.md). On a pair of the $`(8,3,1)`$ successes, allow Alice any initial
 joint filter and report. Bob makes **one** diagonal instrument on
 the whole survivor pair and reports its outcome. His weights may

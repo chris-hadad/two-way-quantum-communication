@@ -1,5 +1,7 @@
 # Extracting a useful bit from any number of answers
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 Fix **one preparation** on any number n of [saved blocks](first-tests.md).
 Suppose an experiment earns g nats more than the best strategy
 on this preparation with Bob's first measurement omitted. If

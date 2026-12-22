@@ -1,5 +1,7 @@
 # What a faster decoder has to do on impossible inputs
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 For the [uniform split preparation and XOR](tight.md), use the
 [PPT distillation problem](ppt.md) with the same one-survivor
 basis. The fidelity effect $`B`$ is the target projector pulled

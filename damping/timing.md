@@ -1,5 +1,7 @@
 # The value of waiting for a message
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md)
+
 The two timing questions ask different laboratories to wait.
 On a pair Alice benefits from hearing Bob's compulsory test
 before choosing her cuts. Skipping that test altogether gives

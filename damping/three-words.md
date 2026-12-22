@@ -1,5 +1,7 @@
 # Three words that all three replies miss
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 In the [five-site experiment](counted.md), Bob may give any of
 three answers on a word of three survivors. Alice may choose her
 separating cuts after hearing the answer. Both choices can be

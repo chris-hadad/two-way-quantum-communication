@@ -1,5 +1,7 @@
 # Can any noisy Boolean rule beat three rails?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 A [later proof](labels.md) covers **all** joint reporting
 on fixed binary site labels at every length. This earlier
 calculation uses a different, finite certificate. Its masks,

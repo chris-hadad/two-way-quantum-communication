@@ -1,5 +1,7 @@
 # Two classical labels, one quantum output and a shared choice
 
+[Research home](../README.md) · [Qubit instruments](README.md) · [Checks](../checks/README.md#qubit-instruments)
+
 [Read the standalone draft](../paper/qubit-instruments.pdf) ·
 [What changes with nonorthogonal outputs?](../paper/qubit-instruments.md)
 

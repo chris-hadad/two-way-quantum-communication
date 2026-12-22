@@ -1,5 +1,7 @@
 # A fresh companion that can depend on the old one
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Balanced preparations and all ten edges](../contents.md#balanced-preparations-and-all-ten-edges) · [Checks](../checks/README.md)
+
 ## Scope and margin
 
 Under the hypotheses of the [pentagon result](pentagons.md), allow

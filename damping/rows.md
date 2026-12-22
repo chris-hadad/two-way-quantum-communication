@@ -1,5 +1,7 @@
 # A sharp division of the survivor rows already spends too much
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 Use the uniform split preparation and XOR on each pair. Alice
 can report four or five hits without disturbance. Allow an
 arbitrary joint Alice instrument across the bank. On each

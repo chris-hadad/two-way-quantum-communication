@@ -1,5 +1,7 @@
 # A five-cycle at the critical density
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 At one density the ordinary bound comes too close. The
 translator of a single bit follows an odd cycle through
 the possible outputs. This lets us compute the exact

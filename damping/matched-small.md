@@ -1,5 +1,7 @@
 # How to upper-bound every conversation on one input
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#matching-quantum-states)
+
 At eight flags the [two matching preparations](same-marginals.md)
 can be specified by two lists of binary words. Use all even-parity
 words on high. On low use just six words, written as integers

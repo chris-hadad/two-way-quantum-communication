@@ -1,5 +1,7 @@
 # A test before the receiver measures
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 The first preparation changes what can be distilled, even
 if the receiver is free to change the rest of the experiment.
 On the five-site flags, average the mass of the most probable

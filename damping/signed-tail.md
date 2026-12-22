@@ -1,5 +1,7 @@
 # Four answers from 34 flags onward
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 At 35 flags, take the trigonometric score from Appendix K of
 [version 3.0](https://github.com/chris-hadad/two-way-quantum-communication/blob/734e1951a11ec65861400a1bfca82bfb5b523a2b/paper/one-bit.pdf) and evaluate it at $`x=3/4`$.
 The result is about .00049424. Replace every coefficient by

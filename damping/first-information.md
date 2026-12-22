@@ -1,5 +1,7 @@
 # What the receiver has to disclose
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 At 32 flags suppose a report with four possible answers has two
 features. One answer occurs with probability .17, and another tells
 Alice almost exactly which words Bob could have seen. Can they

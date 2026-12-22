@@ -1,5 +1,7 @@
 # Forecasts when some probabilities are small
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 [Four-quadrant theorem](quadrant-table.md) ·
 [Prices and cases 1 through 3](quadrant-prices.md)
 

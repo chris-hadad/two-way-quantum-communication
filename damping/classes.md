@@ -1,5 +1,7 @@
 # How many rectangles must a coherent decoder connect?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 Two [one-survivor blocks](pool.md#threshold-and-matched-strategy)
 give Bob a pair of positions, one in each block. Think of them
 as a cell in an eight-by-eight grid. After Alice's first

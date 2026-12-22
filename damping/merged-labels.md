@@ -1,5 +1,7 @@
 # A strict loss on merging site names
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 Keep Alice's entire preparation and reply from the
 [five-site test](marked-gain.md). How much can Bob
 recover if he allows any binary channel but loses even

@@ -1,6 +1,45 @@
-# One nonlinear bit versus complete linear reports in entanglement distillation
+# Papers on entanglement and measurement
 
-[Separate paper on matching quantum marginals](matching.md) · [All research results](../README.md)
+[Research home](../README.md) · [Which check to run](../checks/README.md#papers) · [All chapters](../contents.md) · [How to cite the repository](../PROVENANCE.md#citing-and-correcting-a-revision)
+
+## Papers and citations
+
+Three articles and one technical companion. The [channel capacity proof](../proof/README.md) is in the research chapters. All four papers below are public preprints with [internal AI-assisted checks](../AI-ASSISTANCE.md). The Zenodo links identify fixed versions with the same PDFs as this repository. Hexagon typesets each paper separately from editable LaTeX. Use the cited edition for page references.
+
+* **Can one bit help?** [One nonlinear bit](#one-nonlinear-bit) · [PDF](one-bit.pdf)
+* **Can four answers reach three rails?** [Extended proof record](#technical-companion) · [PDF](record.pdf)
+* **Can every small state agree while rates differ?** [Matching marginals](#matching-marginals) · [PDF](matching.pdf)
+* **Can every readout work while the quantum output fails?** [Qubit instruments](#qubit-instruments) · [PDF](qubit-instruments.pdf)
+
+### One nonlinear bit
+
+Chris Hadad. *One nonlinear bit versus complete linear reports in entanglement distillation*. 19 December 2026. [DOI 10.5281/zenodo.25457944](https://zenodo.org/records/25457944) · [Hexagon 2612.05074v1](https://hexagonmath.org/abs/2612.05074v1)
+
+[Article guide](#one-nonlinear-bit-versus-complete-linear-reports-in-entanglement-distillation) · [PDF](one-bit.pdf) · [Typst source](one-bit.typ) · [Six checks](#reproduce-the-paper)
+
+### Technical companion
+
+Chris Hadad. *Extended proof record for five-site entanglement distillation*. 19 December 2026. [DOI 10.5281/zenodo.25458091](https://zenodo.org/records/25458091) · [Hexagon 2612.05075v1](https://hexagonmath.org/abs/2612.05075v1)
+
+[Companion guide](record.md) · [PDF](record.pdf) · [Typst source](record.typ) · [Extended checks](record.md#reproduce-the-extended-record)
+
+Cite this record for the larger alphabets, including Theorem 6. The short article stands alone. The [earlier long versions](record.md#earlier-versions) keep their own numbering.
+
+### Matching marginals
+
+Chris Hadad. *Matching quantum marginals and different yields in ordered entanglement distillation*. 21 December 2026. [DOI 10.5281/zenodo.25471898](https://zenodo.org/records/25471898) · [Hexagon 2612.05267v1](https://hexagonmath.org/abs/2612.05267v1)
+
+[Paper guide](matching.md) · [PDF](matching.pdf) · [Typst source](matching.typ) · [Paper checks](../checks/README.md#the-matching-paper)
+
+### Qubit instruments
+
+Chris Hadad. *Projective simulation of qubit instruments and the limits of classical readout*. Draft 2, 22 December 2026. [DOI 10.5281/zenodo.25530656](https://zenodo.org/records/25530656) · [Hexagon 2612.06042v1](https://hexagonmath.org/abs/2612.06042v1)
+
+[Paper guide](qubit-instruments.md) · [PDF](qubit-instruments.pdf) · [Typst source](qubit-instruments.typ) · [Both checks](../checks/README.md#the-qubit-draft)
+
+## One nonlinear bit versus complete linear reports in entanglement distillation
+
+[Papers and citations](#papers-and-citations) · [All research results](../README.md)
 
 **Chris Hadad · 19 December 2026 · Public preprint · Internal review only**
 
@@ -22,7 +61,7 @@ blocks. Bob uses one positive diagonal filter per answer. Alice then
 chooses separating cuts. The laboratories can distill jointly afterward.
 One bit limits **Bob's first answer**, with other communication allowed.
 
-## Three results
+### Three results
 
 | Question | Result | Where to look |
 | --- | --- | --- |
@@ -40,7 +79,7 @@ for the two signs on every pair word. Changing the relative mass of
 the tables generally destroys this property. At the correct weights,
 reversing Bob's bias while keeping the replies turns the gain into a loss.
 
-## Reproduce the paper
+### Reproduce the paper
 
 Use Python 3.12 or later with assertions enabled. No compiler, NumPy,
 data archive or network connection is needed. From the repository root run
@@ -70,7 +109,7 @@ individually. The `--one-bit` convenience option was added here.
 A successful run verifies the finite inequalities under the
 reductions in the paper. Read the reductions separately.
 
-## Rebuild the PDF
+### Rebuild the PDF
 
 The source contains the tables, formulas and bibliography. With
 the Python package `typst==0.15.2` installed, run from the repository
@@ -94,7 +133,7 @@ The embedded engine identifies itself as Typst 0.15.1. The pinned
 build on Apple silicon reproduced the PDF byte for byte. A different
 engine or platform can change the output.
 
-## Cite a specific version
+### Cite a specific version
 
 Chris Hadad, *One nonlinear bit versus complete linear reports in
 entanglement distillation*, preprint, 19 December 2026,

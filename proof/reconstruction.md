@@ -1,5 +1,7 @@
 # Three ways a proof can go wrong
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 The [capacity proof](README.md) needs a good input, a faithful
 reference and an affordable operation on the two laboratories.
 Here are ways to check each requirement. The first two examples

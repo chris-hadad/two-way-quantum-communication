@@ -1,5 +1,7 @@
 # How many bits should Bob spend on the first message?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 This is a rate curve for a particular source. See also the
 [general empirical coordination result](report-cost.md) and
 the [regularized comparison](report-limits.md) over all

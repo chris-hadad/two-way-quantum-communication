@@ -1,5 +1,7 @@
 # Information left after a message
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 An upper bound on the full continuation can be much simpler than
 an optimization over filters. It applies to arbitrary finite
 pools of the [count sectors](sector.md). In this note all

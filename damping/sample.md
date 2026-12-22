@@ -1,5 +1,7 @@
 # How the first message pays for a random prefix
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 Use the [class and site notation](five-names.md). We first prove
 an inequality on four classes. This is enough even if the
 two names in H have arbitrary correlations across time,

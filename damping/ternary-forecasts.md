@@ -1,5 +1,7 @@
 # Certifying a yield at one probability
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#ternary)
+
 [The bit table](ternary.md) · [Why the credits suffice](ternary-intervals.md)
 
 An upper bound has to allow all preparations and all replies.

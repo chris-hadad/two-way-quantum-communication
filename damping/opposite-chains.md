@@ -1,5 +1,7 @@
 # Why opposite orders work for 7 through 24 flags
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 Imagine that all nine cuts split the five sites into two and three.
 Write **high** when the survivor is on the three-site side. Suppose
 one orientation uses the first five positions high and another uses

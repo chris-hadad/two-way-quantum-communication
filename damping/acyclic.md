@@ -1,5 +1,7 @@
 # When coherent mergers cannot improve on independent processing
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Rank and coherent decoding](../contents.md#rank-and-coherent-decoding) · [Checks](../checks/README.md)
+
 Suppose Alice groups the first two successes in a bank of
 three while Bob groups the last two. The two groups
 overlap. Does it help to let Bob merge sites coherently

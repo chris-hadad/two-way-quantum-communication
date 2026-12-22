@@ -1,5 +1,7 @@
 # Two positions near a constant likelihood
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#first-measurements)
+
 In the [five-site experiment](first-tests.md) on two saved
 blocks, suppose each likelihood column b is identically zero
 or satisfies

@@ -1,5 +1,7 @@
 # A uniform loss on two fixed lines
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 For either of the following values of $`\tau`$, allow any prior on the
 1,000 pair words and any correlated Alice reply supported on products
 of separating cuts. Bob's likelihood is

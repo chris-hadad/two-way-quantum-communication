@@ -1,5 +1,7 @@
 # Checking a large bank without enumerating its words
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Run **python3 -BS checks/bank_steps.py** from the repository root with assertions
 enabled. This calculation checks the $`\ln N`$ contribution,
 enough for a gain above $`2.442\cdot10^{-11}`$ ebits per flag.

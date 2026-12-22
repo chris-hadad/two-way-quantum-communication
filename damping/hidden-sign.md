@@ -1,5 +1,7 @@
 # What happens if Bob reads the two products?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [All five names and sharp reports](../contents.md#all-five-names-and-sharp-reports) · [Checks](../checks/README.md)
+
 The [single public sign](combined.md) can be generated
 classically in several ways. Their likelihoods agree
 after averaging. To retain the sign's quantum yield it

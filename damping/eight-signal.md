@@ -1,5 +1,7 @@
 # A signal on one or two positions
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#eight-tests)
+
 A first report that leaves many [effective survivor words](eight-tests.md)
 can still fail by revealing too little about **individual letters
 and pairs of letters**. The following test takes only Bob's

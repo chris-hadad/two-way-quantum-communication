@@ -1,5 +1,7 @@
 # Allowing an ambiguous reply
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Which first report to use](../contents.md#which-first-report-to-use) · [Checks](../checks/README.md)
+
 What if an occupied pair can have both sites in the same part?
 For a **fixed prior and first instrument**, admitting such pairs
 can beat every crossing reply, even a joint reply on arbitrarily

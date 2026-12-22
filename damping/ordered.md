@@ -1,5 +1,7 @@
 # Any number of returns, with a condition only on Bob's last effect
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 For arbitrary diagonal final weights see [the subsequent theorem](unequal.md).
 The flat case below still gives a smaller numerical upper bound.
 

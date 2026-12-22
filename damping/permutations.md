@@ -1,5 +1,7 @@
 # What a third answer buys
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Three and four answers](../contents.md#three-and-four-answers) · [Checks](../checks/README.md)
+
 On three saved five-site blocks, Bob can preserve **one quarter
 of an ebit more than any binary report in this order** by using three
 possible answers. This compares the best strategies on **one

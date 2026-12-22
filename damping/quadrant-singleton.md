@@ -1,5 +1,7 @@
 # Forecasts for a rare singleton color
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 [Four-quadrant theorem](quadrant-table.md) ·
 [Prices and cut types](quadrant-prices.md) ·
 [Cases 4 through 6](quadrant-small.md)

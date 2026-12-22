@@ -1,5 +1,7 @@
 # How much more could the signed test earn?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Weak measurements and overlapping signals](../contents.md#weak-measurements-and-overlapping-signals) · [Checks](../checks/README.md)
+
 The [three-signal gain](gain.md) uses $`f=(1,-1,0,0,0)`$ and
 a report with likelihood
 

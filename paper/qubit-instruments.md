@@ -1,6 +1,12 @@
 # Projective simulation of qubit instruments and the limits of classical readout
 
-**Chris Hadad · Draft 2 · 22 December 2026 · Internal AI review**
+[Papers and citations](README.md#papers-and-citations) · [Cite this article](README.md#qubit-instruments) · [Research home](../README.md)
+
+**Chris Hadad · Draft 2 · 22 December 2026 · Preprint · Internal AI review**
+
+[Zenodo, DOI 10.5281/zenodo.25530656](https://zenodo.org/records/25530656) · [Hexagon 2612.06042v1](https://hexagonmath.org/abs/2612.06042v1)
+
+The repository and Zenodo PDFs agree. Hexagon builds its own PDF from the LaTeX source.
 
 [Read the tagged PDF](qubit-instruments.pdf) · [Editable Typst source](qubit-instruments.typ)
 · [Reproduce the calculations](../checks/README.md#the-qubit-draft)
@@ -118,7 +124,7 @@ The source includes the bibliography. Use the exact revision for
 a byte comparison on the tested Apple silicon setup. Other platforms
 or engines can change the bytes.
 
-For a draft citation include the author, title, Draft 2, manuscript
+For a GitHub citation include the author, title, Draft 2, manuscript
 date, this repository's full Git revision and `paper/qubit-instruments.pdf`.
 The draft is separate from the papers on [one bit](README.md),
 [larger alphabets](record.md) and [matching marginals](matching.md).

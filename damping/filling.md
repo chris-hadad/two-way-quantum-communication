@@ -1,5 +1,7 @@
 # What steering toward a longer part can buy
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two rare successes](../contents.md#two-rare-successes) · [Checks](../checks/README.md)
+
 **Sharp result.** In the [eight-site experiment](steering.md),
 allow an arbitrary adaptive prefix of local filters on the
 original pair before the following announcement. Alice assigns

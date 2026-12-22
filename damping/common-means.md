@@ -1,5 +1,7 @@
 # Two orders can agree on every mean and still disagree
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Proving the four-answer bound](../contents.md#proving-the-four-answer-bound) · [Checks](../checks/README.md)
+
 In the [four-answer proof](shared-edges.md) the same projection
 is used on every visit to the same set of surviving sites.
 How much of that requirement do we need?

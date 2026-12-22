@@ -1,5 +1,7 @@
 # How many survivors of the same word can point in one direction?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 Use [the measured pair](tight.md) and a complete separable
 decoder on $`n`$ pairs. Bob can coherently merge exponentially many
 survivor strings. There is still a bound if few of those strings

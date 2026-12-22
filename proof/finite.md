@@ -1,5 +1,7 @@
 # Coherence at finite block length
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
 **Finite conversion lemma.** A random block of nearby
 channel outputs can be turned into the coherently labelled program by
 two separated labs. The construction below gives a computable threshold.

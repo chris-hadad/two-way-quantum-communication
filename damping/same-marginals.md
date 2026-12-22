@@ -1,5 +1,7 @@
 # The same small quantum states can give different yields
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Report size and matching marginals](../contents.md#report-size-and-matching-marginals) · [Checks](../checks/README.md#matching-quantum-states)
+
 **Later paper.** [The standalone preprint](../paper/matching.md)
 strengthens both long-range comparisons below and adds an
 explicit example at 54. This note and its calculations give

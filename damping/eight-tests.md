@@ -1,5 +1,9 @@
 # What the first report must leave at eight blocks
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Seven and eight saved blocks](../contents.md#seven-and-eight-saved-blocks) · [Checks](../checks/README.md#eight-tests)
+
+[Dependent preparations ruled out at eight](hidden-parity.md) · [Numerical checks](../checks/README.md#eight-tests)
+
 How precisely could Bob locate the surviving excitations while
 still matching the leading rate of three rails? There are
 390,625 survivor words on eight saved five-site blocks. In the

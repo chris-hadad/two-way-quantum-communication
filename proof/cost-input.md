@@ -1,5 +1,9 @@
 # Two questions about entanglement cost
 
+[Research home](../README.md) · [Capacity proof](README.md) · [Checks](../checks/README.md)
+
+[The fixed-accuracy solution](cost.md) · [The vanishing-error solution](coefficient.md)
+
 All dimensions are finite, operations in each lab and two-way classical
 communication are free. Count the maximum number of initial shared
 Bell pairs over all branches. No catalysts or other nonlocal resources.

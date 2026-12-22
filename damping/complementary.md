@@ -1,6 +1,10 @@
 # Two approaches to damping probes and sector extraction
 
-The [December revision](https://arxiv.org/abs/2611.29650)
+[Research home](../README.md) · [Amplitude damping](README.md) · [Damping rates and assisted operations](../contents.md#damping-rates-and-assisted-operations) · [Checks](../checks/README.md)
+
+For [v3, including the circuit formula and half-survival update](../REFERENCES.md#recent-half-survival-results), see the [protocol comparison](half-survival.md). The discussion below uses v2.
+
+The [13 December revision](https://arxiv.org/abs/2611.29650v2)
 of Stefano Pirandola's preprint on amplitude damping
 adds results closely related to this repository.
 Read [Section VI](https://arxiv.org/html/2611.29650v2#S6)

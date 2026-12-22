@@ -1,5 +1,7 @@
 # Which way must the labs talk?
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [After a public bit](../contents.md#after-a-public-bit) · [Checks](../checks/README.md)
+
 A one-way distillation problem starts **after** the specified
 preparation and public measurements. A count reported by Bob
 is part of the preparation even when later messages go from

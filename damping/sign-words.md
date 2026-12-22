@@ -1,5 +1,7 @@
 # A shorter deterministic bit from sign words
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Bob tests many signed sums and announces **whether any one reaches
 a threshold**. He keeps the scores, the winning indices and even
 the number of hits out of the transcript. Alice prepares one

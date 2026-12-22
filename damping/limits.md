@@ -1,5 +1,7 @@
 # Where the estimates stop
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 The [orientation bound](bias.md) uses something the
 [complete product list](triple.md#the-complete-list)
 does not supply. Conditional on past survivors and future

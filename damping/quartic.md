@@ -1,5 +1,7 @@
 # A fully noisy bit with quartic odds
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [One bit and linear reports](../contents.md#one-bit-and-linear-reports) · [Checks](../checks/README.md)
+
 Bob can help Alice choose cuts even when **both answers are possible on
 every input**. He sends one bit for a whole bank of saved [five-site
 flags](experiment.md#the-experiment). Alice waits for the answer and

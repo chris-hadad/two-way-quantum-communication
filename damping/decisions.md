@@ -1,5 +1,7 @@
 # How far a local decision can reach
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Hidden decisions and new survivors](../contents.md#hidden-decisions-and-new-survivors) · [Checks](../checks/README.md)
+
 The [group bound](levels.md) has a use beyond coding a particular
 auxiliary. It excludes a leading win with **any joint receiver
 message**, when Alice can use her occupied pairs in order in

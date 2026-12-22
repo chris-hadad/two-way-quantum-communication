@@ -1,5 +1,7 @@
 # Why the adjustments cancel
 
+[Research home](../README.md) · [Amplitude damping](README.md) · [Two blocks and noisy reports](../contents.md#two-blocks-and-noisy-reports) · [Checks](../checks/README.md#short-bank)
+
 For one answer in the [four-quadrant theorem](quadrant-table.md)
 call its four probabilities a likelihood column. Write
 $`b=(b_{00},b_{01},b_{10},b_{11})`$ for this column, $`b(x)`$ for the extension to 25 cells and
